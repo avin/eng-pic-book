@@ -5,6 +5,7 @@ import { loadCard, PARTS_OF_SPEECH } from "./card";
 import { Modal } from "./Modal";
 import type { Voice } from "./speech";
 import { speak } from "./speech";
+import { SpeakerHigh } from "@phosphor-icons/react";
 
 /** The loaded card of one word; the dialog opens only once the open word's card is here. */
 type CardState =
@@ -13,10 +14,7 @@ type CardState =
 
 export function SpeakerIcon({ className = "card__speaker" }: { className?: string }) {
   return (
-    <svg aria-hidden="true" className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor"
-      strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M4 10v4h4l5 4V6L8 10zM16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11" />
-    </svg>
+    <SpeakerHigh weight="bold" aria-hidden="true" className={className} />
   );
 }
 

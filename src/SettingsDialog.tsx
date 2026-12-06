@@ -33,6 +33,17 @@ export function SettingsDialog({
       )}
 
       <label className="settings__row">
+        <span>Скрывать ответы при открытии страницы</span>
+        <input
+          type="checkbox"
+          role="switch"
+          className="switch"
+          checked={settings.maskOnOpen}
+          onChange={(event) => updateSettings({ maskOnOpen: event.target.checked })}
+        />
+      </label>
+
+      <label className="settings__row">
         <span>Зачитывать слово при раскрытии</span>
         <input
           type="checkbox"

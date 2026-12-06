@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useState } from "react";
 
 export interface Settings {
+  /** Open every page with all answers masked; when off, a page opens with them all revealed. */
+  maskOnOpen: boolean;
   /** Read the English word aloud when its answer is revealed. */
   speakOnReveal: boolean;
   /** Show a "…" button beside a revealed word on hover that opens its card. */
@@ -19,7 +21,7 @@ export type Voice = Pick<Settings, "voiceURI" | "rate" | "pitch">;
 export const DEFAULT_VOICE: Voice = { voiceURI: null, rate: 1, pitch: 1 };
 
 const STORAGE_KEY = "eng-pic-book:settings";
-const DEFAULT_SETTINGS: Settings = { speakOnReveal: true, showCardButton: true, ...DEFAULT_VOICE };
+const DEFAULT_SETTINGS: Settings = { maskOnOpen: true, speakOnReveal: true, showCardButton: true, ...DEFAULT_VOICE };
 
 function loadSettings(): Settings {
   try {

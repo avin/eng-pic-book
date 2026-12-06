@@ -1,5 +1,6 @@
-import { useEffect, useLayoutEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { CSSProperties } from "react";
+import { ArrowCounterClockwise, CaretLeft, CaretRight, DotsThree, ExclamationMark, SlidersHorizontal } from "@phosphor-icons/react";
 import type { Label, Page, Region, Word } from "./book";
 import { usePanZoom } from "./usePanZoom";
 import { SettingsDialog } from "./SettingsDialog";
@@ -8,24 +9,6 @@ import { speak, useSettings } from "./speech";
 
 // One size for every caption, scaled with the page width.
 const CAPTION_FONT_SIZE = "2cqw";
-
-type IconName = "previous" | "next" | "reset" | "settings";
-
-const iconPaths: Record<IconName, string> = {
-  previous: "m14 6-6 6 6 6",
-  next: "m10 6 6 6-6 6",
-  reset: "M3 11a9 9 0 1 1 2.7 6.4M3 5v6h6",
-  settings: "M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M10 14v6",
-};
-
-function Icon({ name }: { name: IconName }) {
-  return (
-    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"
-      stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-      <path d={iconPaths[name]} />
-    </svg>
-  );
-}
 
 function position(region: Region): CSSProperties {
   return {
@@ -129,9 +112,7 @@ function Answer({
                 {openCard && (
                   <button type="button" className="answer__more" onClick={openCard}
                     aria-label={`Карточка слова «${word.english}»`} aria-haspopup="dialog">
-                    <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor">
-                      <circle cx="3" cy="8" r="1.5" /><circle cx="8" cy="8" r="1.5" /><circle cx="13" cy="8" r="1.5" />
-                    </svg>
+                    <DotsThree weight="bold" aria-hidden="true" />
                   </button>
                 )}
               </span>
@@ -171,9 +152,18 @@ function pageHash(index: number) {
   return `#${index + 1}`;
 }
 
+/** The answers a freshly opened page shows: none, or all of them when masking on open is off. */
+function revealedOnOpen(page: Page, maskOnOpen: boolean) {
+  return maskOnOpen ? new Set<number>() : new Set(page.labels.keys());
+}
+
 export function Reader({ pages, words }: ReaderProps) {
+  const [settings, updateSettings] = useSettings();
   const [pageIndex, setPageIndex] = useState(() => pageIndexFromHash(pages.length) ?? 0);
-  const [revealed, setRevealed] = useState<Set<number>>(() => new Set());
+  const [revealed, setRevealed] = useState(() => revealedOnOpen(pages[pageIndex], settings.maskOnOpen));
+  // The hash listener below is set up once, so it reads the setting through a ref.
+  const maskOnOpenRef = useRef(settings.maskOnOpen);
+  maskOnOpenRef.current = settings.maskOnOpen;
   const page = pages[pageIndex];
   const hasPrevious = pageIndex > 0;
   const hasNext = pageIndex < pages.length - 1;
@@ -182,7 +172,6 @@ export function Reader({ pages, words }: ReaderProps) {
   const { viewportRef, contentRef, view, dragging, placeAtStart } = usePanZoom((target) => {
     if (target.dataset.wordId) setCardWordId(target.dataset.wordId);
   });
-  const [settings, updateSettings] = useSettings();
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   // A new page keeps the zoom level but starts from its top-left corner.
@@ -192,14 +181,13 @@ export function Reader({ pages, words }: ReaderProps) {
   // and this listener shows the page it names (also on Back/Forward).
   useEffect(() => {
     function showPageFromHash() {
-      const index = pageIndexFromHash(pages.length);
+      let index = pageIndexFromHash(pages.length);
       if (index === null) {
         history.replaceState(null, "", pageHash(0));
-        setPageIndex(0);
-      } else {
-        setPageIndex(index);
+        index = 0;
       }
-      setRevealed(new Set());
+      setPageIndex(index);
+      setRevealed(revealedOnOpen(pages[index], maskOnOpenRef.current));
     }
 
     if (pageIndexFromHash(pages.length) === null) {
@@ -207,7 +195,7 @@ export function Reader({ pages, words }: ReaderProps) {
     }
     window.addEventListener("hashchange", showPageFromHash);
     return () => window.removeEventListener("hashchange", showPageFromHash);
-  }, [pages.length]);
+  }, [pages]);
 
   function openPage(index: number) {
     window.location.hash = pageHash(index);
@@ -242,7 +230,7 @@ export function Reader({ pages, words }: ReaderProps) {
       <nav className="floating floating--left" aria-label="Навигация по книге">
         <button type="button" className="icon-button" disabled={!hasPrevious}
           onClick={() => openPage(pageIndex - 1)} aria-label="Предыдущая страница" title="Предыдущая страница (←)">
-          <Icon name="previous" />
+          <CaretLeft weight="bold" />
         </button>
         <label className="page-select">
           <select aria-label="Страница" value={pageIndex}
@@ -259,18 +247,25 @@ export function Reader({ pages, words }: ReaderProps) {
         </label>
         <button type="button" className="icon-button" disabled={!hasNext}
           onClick={() => openPage(pageIndex + 1)} aria-label="Следующая страница" title="Следующая страница (→)">
-          <Icon name="next" />
+          <CaretRight weight="bold" />
         </button>
       </nav>
 
       <div className="floating floating--right">
-        <button type="button" className="icon-button" disabled={revealed.size === 0}
-          onClick={() => setRevealed(new Set())} aria-label="Скрыть ответы" title="Скрыть ответы">
-          <Icon name="reset" />
-        </button>
+        {revealed.size === 0 ? (
+          <button type="button" className="icon-button"
+            onClick={() => setRevealed(new Set(page.labels.keys()))} aria-label="Показать ответы" title="Показать ответы">
+            <ExclamationMark weight="bold" />
+          </button>
+        ) : (
+          <button type="button" className="icon-button"
+            onClick={() => setRevealed(new Set())} aria-label="Скрыть ответы" title="Скрыть ответы">
+            <ArrowCounterClockwise weight="bold" />
+          </button>
+        )}
         <button type="button" className="icon-button" onClick={() => setSettingsOpen(true)}
           aria-label="Настройки" title="Настройки" aria-haspopup="dialog">
-          <Icon name="settings" />
+          <SlidersHorizontal weight="bold" />
         </button>
       </div>
 

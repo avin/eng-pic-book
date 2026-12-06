@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef } from "react";
 import type { ReactNode } from "react";
+import { X } from "@phosphor-icons/react";
 
 /** A modal <dialog>: closes on Esc, the close button, or a click on the backdrop. */
 export function Modal({
@@ -44,8 +45,7 @@ export function Modal({
         <header className="modal__header">
           <h2 id={titleId}>{title}</h2>
           <button type="button" className="icon-button" onClick={onClose} aria-label="Закрыть">
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              strokeWidth="1.7" strokeLinecap="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
+            <X weight="bold" aria-hidden="true" />
           </button>
         </header>
         {children}
