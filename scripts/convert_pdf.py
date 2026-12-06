@@ -264,11 +264,24 @@ def main() -> None:
         png = PAGES_DIR / f"{number:03d}.png"
         webp = PAGES_DIR / f"{number:03d}.webp"
         pix.save(png)
+        # Pages whose captions all run bottom-to-top are turned clockwise so the text reads horizontally.
+        turn = all(entry["rotation"] == -90 for entry in entries)
         with Image.open(png) as image:
+            if turn:
+                image = image.transpose(Image.Transpose.ROTATE_270)
             image.save(webp, "WEBP", quality=88, method=5)
         png.unlink()
 
         page_rect = original.rect
+
+        def region(rect: fitz.Rect) -> dict:
+            x, y = rect.x0 / page_rect.width, rect.y0 / page_rect.height
+            width, height = rect.width / page_rect.width, rect.height / page_rect.height
+            if turn:
+                x, y, width, height = 1 - y - height, x, height, width
+            return {key: round(value, 6) for key, value in
+                    (("x", x), ("y", y), ("width", width), ("height", height))}
+
         labels = []
         for entry in entries:
             rect = entry.pop("rect")
@@ -276,17 +289,9 @@ def main() -> None:
             words[word_id] = {key: entry[key] for key in ("english", "russian", "pronunciationRu", "ipa")}
             labels.append({
                 "wordId": word_id,
-                "x": round(rect.x0 / page_rect.width, 6),
-                "y": round(rect.y0 / page_rect.height, 6),
-                "width": round(rect.width / page_rect.width, 6),
-                "height": round(rect.height / page_rect.height, 6),
-                "prompt": ({
-                    "x": round(entry["promptRect"].x0 / page_rect.width, 6),
-                    "y": round(entry["promptRect"].y0 / page_rect.height, 6),
-                    "width": round(entry["promptRect"].width / page_rect.width, 6),
-                    "height": round(entry["promptRect"].height / page_rect.height, 6),
-                } if entry["promptRect"] else None),
-                **({"rotation": entry["rotation"]} if entry["rotation"] else {}),
+                **region(rect),
+                "prompt": region(entry["promptRect"]) if entry["promptRect"] else None,
+                **({"rotation": entry["rotation"]} if entry["rotation"] and not turn else {}),
             })
             counts["words"] += 1
             counts["ipaMissing"] += entry["ipa"] is None or entry["ipa"] == ""
@@ -295,8 +300,8 @@ def main() -> None:
         pages.append({
             "number": number,
             "title": get_title(original),
-            "width": round(page_rect.width * SCALE),
-            "height": round(page_rect.height * SCALE),
+            "width": round((page_rect.height if turn else page_rect.width) * SCALE),
+            "height": round((page_rect.width if turn else page_rect.height) * SCALE),
             "image": f"pages/{number:03d}.webp",
             "labels": labels,
         })
