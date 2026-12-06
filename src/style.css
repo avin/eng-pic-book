@@ -284,7 +284,7 @@ button:focus-visible,
 }
 
 .card {
-  width: min(560px, calc(100vw - 24px));
+  width: min(660px, calc(100vw - 24px));
   max-height: calc(100dvh - 24px);
 }
 
@@ -298,7 +298,7 @@ button:focus-visible,
   border: 0;
   background: none;
   color: inherit;
-  font-size: 22px;
+  font-size: 28px;
   font-weight: 700;
 }
 
@@ -307,8 +307,8 @@ button:focus-visible,
 
 .card__speaker {
   flex: none;
-  width: 16px;
-  height: 16px;
+  width: 19px;
+  height: 19px;
   color: var(--muted);
 }
 
@@ -317,12 +317,12 @@ button:focus-visible,
   flex-wrap: wrap;
   gap: 4px 10px;
   margin: -6px 0 0;
-  font-size: 14px;
+  font-size: 17px;
 }
 
 .card__pronunciation { font-style: italic; color: var(--muted); }
 
-.card__status { margin: 0; color: var(--muted); font-size: 14px; }
+.card__status { margin: 0; color: var(--muted); font-size: 17px; }
 
 .card__senses {
   display: grid;
@@ -345,7 +345,7 @@ button:focus-visible,
   align-items: baseline;
   gap: 4px 8px;
   margin: 0;
-  font-size: 15px;
+  font-size: 18px;
 }
 
 .card__sense-head::before {
@@ -353,18 +353,18 @@ button:focus-visible,
   font-weight: 700;
 }
 
-.card__pos { color: var(--muted); font-style: italic; font-size: 13px; }
+.card__pos { color: var(--muted); font-style: italic; font-size: 16px; }
 
 .card__badge {
   padding: 1px 6px;
   border-radius: 4px;
   background: color-mix(in srgb, var(--accent) 14%, transparent);
   color: var(--accent);
-  font-size: 11.5px;
+  font-size: 13.5px;
   font-weight: 600;
 }
 
-.card__meaning { margin: 4px 0 6px; color: var(--muted); font-size: 13.5px; }
+.card__meaning { margin: 4px 0 6px; color: var(--muted); font-size: 16.5px; }
 
 .card__examples {
   display: grid;
@@ -389,14 +389,14 @@ button:focus-visible,
 
 .card__example:hover { background: #0000000a; }
 .card__example .card__speaker { grid-row: span 2; margin-top: 2px; }
-.card__en { font-size: 14.5px; }
-.card__ru { grid-column: 2; color: var(--muted); font-size: 13px; }
+.card__en { font-size: 18px; }
+.card__ru { grid-column: 2; color: var(--muted); font-size: 16px; }
 
 .card__heading {
   margin: 0 0 4px;
   padding-top: 12px;
   border-top: 1px solid var(--line);
-  font-size: 13px;
+  font-size: 16px;
   text-transform: uppercase;
   letter-spacing: .04em;
   color: var(--muted);
@@ -407,5 +407,5 @@ button:focus-visible,
   padding: 8px 10px;
   border-radius: 6px;
   background: #0000000a;
-  font-size: 13px;
+  font-size: 16px;
 }
