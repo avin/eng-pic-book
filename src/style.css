@@ -139,11 +139,25 @@ button:focus-visible,
 
 .answer__pronunciation { font-style: italic; }
 
-.reader {
-  height: 100dvh;
+.reader { height: 100dvh; }
+
+.viewport {
+  position: fixed;
+  inset: 0;
   display: grid;
   place-items: center;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
 }
+
+.viewport--dragging,
+.viewport--dragging * {
+  cursor: grabbing !important;
+  user-select: none !important;
+}
+
 
 .floating {
   position: fixed;

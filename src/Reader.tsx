@@ -1,6 +1,7 @@
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 import type { CSSProperties } from "react";
 import type { Label, Page, Region, Word } from "./book";
+import { usePanZoom } from "./usePanZoom";
 
 // One size for every caption, scaled with the page width.
 const CAPTION_FONT_SIZE = "2cqw";
@@ -155,6 +156,10 @@ export function Reader({ pages, words }: ReaderProps) {
   const page = pages[pageIndex];
   const hasPrevious = pageIndex > 0;
   const hasNext = pageIndex < pages.length - 1;
+  const { viewportRef, contentRef, view, dragging, placeAtStart } = usePanZoom();
+
+  // A new page keeps the zoom level but starts from its top-left corner.
+  useLayoutEffect(placeAtStart, [page.number, placeAtStart]);
 
   // The URL hash is the source of truth: openPage only changes the hash,
   // and this listener shows the page it names (also on Back/Forward).
@@ -168,7 +173,6 @@ export function Reader({ pages, words }: ReaderProps) {
         setPageIndex(index);
       }
       setRevealed(new Set());
-      window.scrollTo(0, 0);
     }
 
     if (pageIndexFromHash(pages.length) === null) {
@@ -239,20 +243,25 @@ export function Reader({ pages, words }: ReaderProps) {
         </button>
       </div>
 
-      <div className="page-sheet" key={page.number}
-        style={{ "--page-aspect": page.width / page.height } as CSSProperties}>
-        <img className="page-sheet__image" src={`${import.meta.env.BASE_URL}${page.image}`}
-          width={page.width} height={page.height} alt={`Иллюстрация на странице ${page.number}`} />
-        {page.labels.map((label, index) => (
-          <Answer
-            key={index}
-            label={label}
-            pageAspect={page.height / page.width}
-            word={words[label.wordId]}
-            revealed={revealed.has(index)}
-            reveal={() => setRevealed((previous) => new Set(previous).add(index))}
-          />
-        ))}
+      <div ref={viewportRef} className={dragging ? "viewport viewport--dragging" : "viewport"}>
+        <div ref={contentRef} className="page-sheet" key={page.number}
+          style={{
+            "--page-aspect": page.width / page.height,
+            transform: `translate(${view.x}px, ${view.y}px) scale(${view.scale})`,
+          } as CSSProperties}>
+          <img className="page-sheet__image" src={`${import.meta.env.BASE_URL}${page.image}`} draggable={false}
+            width={page.width} height={page.height} alt={`Иллюстрация на странице ${page.number}`} />
+          {page.labels.map((label, index) => (
+            <Answer
+              key={index}
+              label={label}
+              pageAspect={page.height / page.width}
+              word={words[label.wordId]}
+              revealed={revealed.has(index)}
+              reveal={() => setRevealed((previous) => new Set(previous).add(index))}
+            />
+          ))}
+        </div>
       </div>
     </main>
   );
