@@ -240,6 +240,26 @@ def get_title(page: fitz.Page) -> str:
     return " · ".join(text for _, text in row)
 
 
+HEADER_BOTTOM = 48.6
+SIDEBAR_WIDTH = 54
+
+
+def content_rect(page: fitz.Page) -> fitz.Rect:
+    """Page area without the coloured header and section sidebar.
+
+    The sidebar alternates sides with page parity, but blank pages dropped from the
+    book break parity, so its side is read from the full-height fill drawn there.
+    """
+    rect = page.rect
+    for drawing in page.get_drawings():
+        bounds = drawing["rect"]
+        if drawing.get("fill") is not None and bounds.height > rect.height * .8 and bounds.width < 80:
+            if bounds.x0 < rect.x0 + 10:
+                return fitz.Rect(rect.x0 + SIDEBAR_WIDTH, HEADER_BOTTOM, rect.x1, rect.y1)
+            return fitz.Rect(rect.x0, HEADER_BOTTOM, rect.x1 - SIDEBAR_WIDTH, rect.y1)
+    raise ValueError(f"page {page.number + 1}: section sidebar not found")
+
+
 def main() -> None:
     PAGES_DIR.mkdir(parents=True, exist_ok=True)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -260,7 +280,11 @@ def main() -> None:
             page.add_redact_annot(rect, fill=False, cross_out=False)
         if redactions:
             page.apply_redactions(images=0, graphics=0, text=0)
-        pix = page.get_pixmap(matrix=fitz.Matrix(SCALE, SCALE), alpha=False)
+        page_rect = content_rect(original)
+        for entry in entries:
+            if not page_rect.contains(entry["rect"]) or not page_rect.contains(entry["promptRect"]):
+                raise ValueError(f"page {number}: {entry['english']!r} lies outside the cropped area")
+        pix = page.get_pixmap(matrix=fitz.Matrix(SCALE, SCALE), clip=page_rect, alpha=False)
         png = PAGES_DIR / f"{number:03d}.png"
         webp = PAGES_DIR / f"{number:03d}.webp"
         pix.save(png)
@@ -272,10 +296,9 @@ def main() -> None:
             image.save(webp, "WEBP", quality=88, method=5)
         png.unlink()
 
-        page_rect = original.rect
-
         def region(rect: fitz.Rect) -> dict:
-            x, y = rect.x0 / page_rect.width, rect.y0 / page_rect.height
+            x = (rect.x0 - page_rect.x0) / page_rect.width
+            y = (rect.y0 - page_rect.y0) / page_rect.height
             width, height = rect.width / page_rect.width, rect.height / page_rect.height
             if turn:
                 x, y, width, height = 1 - y - height, x, height, width
@@ -300,8 +323,8 @@ def main() -> None:
         pages.append({
             "number": number,
             "title": get_title(original),
-            "width": round((page_rect.height if turn else page_rect.width) * SCALE),
-            "height": round((page_rect.width if turn else page_rect.height) * SCALE),
+            "width": pix.height if turn else pix.width,
+            "height": pix.width if turn else pix.height,
             "image": f"pages/{number:03d}.webp",
             "labels": labels,
         })
