@@ -3,6 +3,7 @@ import type { Word } from "./book";
 import type { Example, WordCard } from "./card";
 import { loadCard, PARTS_OF_SPEECH } from "./card";
 import { Modal } from "./Modal";
+import type { Voice } from "./speech";
 import { speak } from "./speech";
 
 type CardState =
@@ -10,9 +11,9 @@ type CardState =
   | { status: "missing" }
   | { status: "ready"; card: WordCard };
 
-function SpeakerIcon() {
+export function SpeakerIcon({ className = "card__speaker" }: { className?: string }) {
   return (
-    <svg aria-hidden="true" className="card__speaker" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    <svg aria-hidden="true" className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor"
       strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
       <path d="M4 10v4h4l5 4V6L8 10zM16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11" />
     </svg>
@@ -20,11 +21,11 @@ function SpeakerIcon() {
 }
 
 /** An English sentence with its translation; a click reads the English aloud. */
-function Spoken({ example, voiceURI }: { example: Example; voiceURI: string | null }) {
+function Spoken({ example, voice }: { example: Example; voice: Voice }) {
   return (
     <li>
       <button type="button" className="card__example" title="Озвучить"
-        onClick={() => speak(example.en, voiceURI)}>
+        onClick={() => speak(example.en, voice)}>
         <SpeakerIcon />
         <span lang="en" className="card__en">{example.en}</span>
         <span className="card__ru">{example.ru}</span>
@@ -36,12 +37,12 @@ function Spoken({ example, voiceURI }: { example: Example; voiceURI: string | nu
 export function WordCardDialog({
   wordId,
   word,
-  voiceURI,
+  voice,
   onClose,
 }: {
   wordId: string | null;
   word: Word | undefined;
-  voiceURI: string | null;
+  voice: Voice;
   onClose: () => void;
 }) {
   const [state, setState] = useState<CardState>({ status: "loading" });
@@ -62,7 +63,7 @@ export function WordCardDialog({
     <Modal open={wordId !== null && word !== undefined} onClose={onClose} className="card"
       title={word && (
         <button type="button" lang="en" className="card__word" title="Озвучить"
-          onClick={() => speak(word.english, voiceURI)}>
+          onClick={() => speak(word.english, voice)}>
           {word.english} <SpeakerIcon />
         </button>
       )}>
@@ -90,7 +91,7 @@ export function WordCardDialog({
                 <p className="card__meaning">{sense.meaning}</p>
                 <ul className="card__examples">
                   {sense.examples.map((example, exampleIndex) => (
-                    <Spoken key={exampleIndex} example={example} voiceURI={voiceURI} />
+                    <Spoken key={exampleIndex} example={example} voice={voice} />
                   ))}
                 </ul>
               </li>
@@ -102,7 +103,7 @@ export function WordCardDialog({
               <h3 className="card__heading">Выражения</h3>
               <ul className="card__examples">
                 {state.card.phrases.map((phrase, index) => (
-                  <Spoken key={index} example={phrase} voiceURI={voiceURI} />
+                  <Spoken key={index} example={phrase} voice={voice} />
                 ))}
               </ul>
             </section>

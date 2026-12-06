@@ -1,8 +1,17 @@
 import { Modal } from "./Modal";
 import type { Settings } from "./speech";
 import { speak, speechSupported, useEnglishVoices } from "./speech";
+import { SpeakerIcon } from "./WordCardDialog";
 
 const SAMPLE_WORD = "chimney";
+
+type Tuning = "rate" | "pitch";
+
+/** Ranges kept to what sounds usable; the browser itself allows a wider rate range. */
+const TUNINGS: { key: Tuning; label: string; min: number; max: number; step: number; format: (value: number) => string }[] = [
+  { key: "rate", label: "Скорость", min: 0.5, max: 2, step: 0.05, format: (value) => `×${value.toFixed(2)}` },
+  { key: "pitch", label: "Высота тона", min: 0, max: 2, step: 0.05, format: (value) => value.toFixed(2) },
+];
 
 export function SettingsDialog({
   open,
@@ -52,13 +61,33 @@ export function SettingsDialog({
             ))}
           </select>
           <button type="button" className="settings__listen" disabled={!speechSupported}
-            onClick={() => speak(SAMPLE_WORD, settings.voiceURI)}>
-            Прослушать
+            title="Прослушать" aria-label="Прослушать"
+            onClick={() => speak(SAMPLE_WORD, settings)}>
+            <SpeakerIcon className="settings__listen-icon" />
           </button>
         </div>
-        <p className="settings__note">
-          Клик по английскому слову на странице всегда зачитывает его этим голосом.
-        </p>
+      </div>
+
+      <div className="settings__sliders">
+        {TUNINGS.map(({ key, label, min, max, step, format }) => (
+          <div key={key} className="settings__field">
+            <div className="settings__slider-label">
+              <label htmlFor={`settings-${key}`}>{label}</label>
+              <output htmlFor={`settings-${key}`}>{format(settings[key])}</output>
+            </div>
+            <input
+              id={`settings-${key}`}
+              type="range"
+              className="settings__slider"
+              min={min}
+              max={max}
+              step={step}
+              value={settings[key]}
+              disabled={!speechSupported}
+              onChange={(event) => updateSettings({ [key]: Number(event.target.value) })}
+            />
+          </div>
+        ))}
       </div>
     </Modal>
   );

@@ -5,10 +5,19 @@ export interface Settings {
   speakOnReveal: boolean;
   /** `voiceURI` of the chosen speech-synthesis voice; null picks a default English one. */
   voiceURI: string | null;
+  /** Speaking rate: 1 is normal; the browser accepts 0.1–10. */
+  rate: number;
+  /** Voice pitch: 1 is normal; the browser accepts 0–2. */
+  pitch: number;
 }
 
+/** How a word is spoken: the parts of Settings that speak() needs. */
+export type Voice = Pick<Settings, "voiceURI" | "rate" | "pitch">;
+
+export const DEFAULT_VOICE: Voice = { voiceURI: null, rate: 1, pitch: 1 };
+
 const STORAGE_KEY = "eng-pic-book:settings";
-const DEFAULT_SETTINGS: Settings = { speakOnReveal: true, voiceURI: null };
+const DEFAULT_SETTINGS: Settings = { speakOnReveal: true, ...DEFAULT_VOICE };
 
 function loadSettings(): Settings {
   try {
@@ -98,12 +107,14 @@ function spokenText(english: string) {
 }
 
 /** Reads an English word aloud, interrupting whatever is being read. */
-export function speak(english: string, voiceURI: string | null) {
+export function speak(english: string, { voiceURI, rate, pitch }: Voice) {
   if (!synth) return;
   synth.cancel();
   const utterance = new SpeechSynthesisUtterance(spokenText(english));
   const voice = findVoice(voiceURI);
   if (voice) utterance.voice = voice;
   utterance.lang = voice?.lang ?? "en-GB";
+  utterance.rate = rate;
+  utterance.pitch = pitch;
   synth.speak(utterance);
 }

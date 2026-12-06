@@ -278,9 +278,9 @@ export function Reader({ pages, words }: ReaderProps) {
               revealed={revealed.has(index)}
               reveal={() => {
                 setRevealed((previous) => new Set(previous).add(index));
-                if (settings.speakOnReveal) speak(words[label.wordId].english, settings.voiceURI);
+                if (settings.speakOnReveal) speak(words[label.wordId].english, settings);
               }}
-              say={() => speak(words[label.wordId].english, settings.voiceURI)}
+              say={() => speak(words[label.wordId].english, settings)}
             />
           ))}
         </div>
@@ -289,7 +289,7 @@ export function Reader({ pages, words }: ReaderProps) {
       <SettingsDialog open={settingsOpen} onClose={() => setSettingsOpen(false)}
         settings={settings} updateSettings={updateSettings} />
       <WordCardDialog wordId={cardWordId} word={cardWordId ? words[cardWordId] : undefined}
-        voiceURI={settings.voiceURI} onClose={() => setCardWordId(null)} />
+        voice={settings} onClose={() => setCardWordId(null)} />
     </main>
   );
 }

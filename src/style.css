@@ -235,8 +235,12 @@ button:focus-visible,
 }
 
 .settings__listen {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
   min-height: 32px;
-  padding-inline: 12px;
+  padding: 0;
   border: 1px solid var(--line);
   border-radius: 6px;
   background: white;
@@ -244,6 +248,16 @@ button:focus-visible,
 }
 
 .settings__listen:not(:disabled):hover { background: #f4f0e6; }
+.settings__listen-icon { width: 19px; height: 19px; }
+
+.settings__sliders { display: flex; gap: 20px; }
+.settings__sliders > .settings__field { flex: 1; min-width: 0; }
+
+.settings__slider-label { display: flex; justify-content: space-between; gap: 16px; }
+.settings__slider-label output { color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.settings__slider { width: 100%; margin: 0; accent-color: var(--accent); }
+.settings__slider:disabled { opacity: .46; }
 
 .settings__note { margin: 0; color: var(--muted); font-size: 12.5px; }
 
@@ -278,6 +292,7 @@ button:focus-visible,
 .switch:disabled { cursor: default; opacity: .46; }
 
 .switch:focus-visible,
+.settings__slider:focus-visible,
 .settings__voice select:focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
