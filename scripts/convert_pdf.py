@@ -219,25 +219,60 @@ def get_entries(page: fitz.Page, number: int) -> tuple[list[dict], list[fitz.Rec
     return unique, redact_rects, notes
 
 
-def get_title(page: fitz.Page) -> str:
-    candidates = []
+def get_headings(page: fitz.Page) -> list[tuple[float, float, str]]:
+    """Horizontal Russian topic headings as (y, x, text).
+
+    The section name running vertically down the coloured sidebar (e.g. «ДОМ») is not a
+    heading of the page itself, so only left-to-right lines count.
+    """
+    headings = []
     for block in page.get_text("dict")["blocks"]:
         for line in block.get("lines", []):
+            if line["dir"] != (1.0, 0.0):
+                continue
             for span in line["spans"]:
-                if span["bbox"][1] < 112 and span["font"] in ("MyriadPro-BoldCond", "MyriadPro-Bold"):
+                if span["font"] in ("MyriadPro-BoldCond", "MyriadPro-Bold"):
                     text = clean_text(span["text"]).strip("• ")
                     if re.search(r"[А-ЯЁ]{2,}", text):
-                        candidates.append((span["bbox"][1], span["bbox"][0], text))
-    if not candidates:
+                        headings.append((span["bbox"][1], span["bbox"][0], text))
+    return sorted(headings)
+
+
+# Pages that continue the main topic rather than a small boxed subtopic just before them:
+# geometry alone cannot tell the two apart.
+TITLE_OVERRIDES = {
+    21: "ИНСТРУМЕНТЫ",  # after the «СВЁРЛА ДЛЯ ДРЕЛИ» box on page 20
+    146: "ПОЕЗД",  # after the «ТИПЫ ПОЕЗДОВ» strip on page 145
+}
+
+
+def get_title(page: fitz.Page, carried: str) -> tuple[str, str]:
+    """Return the page title and the topic that carries over to the next page.
+
+    `carried` is the topic in effect at the end of the previous page: a page that does
+    not open with its own heading continues it.
+    """
+    override = TITLE_OVERRIDES.get(page.number + 1)
+    if override:
+        return override, override
+    headings = get_headings(page)
+    if not headings:
         text_lines = [line.strip() for line in page.get_text().splitlines() if line.strip()]
         if (len(text_lines) == 2 and re.search(r"[А-Яа-яЁё]", text_lines[0]) and
                 re.fullmatch(r"[A-Za-z ]+", text_lines[1])):
-            return text_lines[0]
-        return ""
-    # Prominent Russian section heading(s), left-to-right at its top line.
-    top = min(y for y, _, _ in candidates)
-    row = sorted((x, text) for y, x, text in candidates if y <= top + 18)
-    return " · ".join(text for _, text in row)
+            return text_lines[0], text_lines[0]
+        return carried, carried
+    top = headings[0][0]
+    if top < 112:
+        # Prominent heading(s) at the top of the page, left to right.
+        row = sorted((x, text) for y, x, text in headings if y <= top + 18)
+        parts = [text for _, text in row]
+    else:
+        # The page opens with the previous topic; new topics start further down.
+        parts = [carried] if carried else []
+        parts += [text for _, _, text in headings]
+    title = " · ".join(dict.fromkeys(parts))
+    return title, headings[-1][2]
 
 
 HEADER_BOTTOM = 48.6
@@ -268,9 +303,11 @@ def main() -> None:
     pages = []
     counts = Counter()
     notes = []
+    topic = ""
 
     for page_index, original in enumerate(doc):
         number = page_index + 1
+        title, topic = get_title(original, topic)
         entries, redactions, page_notes = get_entries(original, number)
         notes.extend(page_notes)
         if not entries:
@@ -322,7 +359,7 @@ def main() -> None:
             counts["translationMissing"] += not entry["russian"]
         pages.append({
             "number": number,
-            "title": get_title(original),
+            "title": title,
             "width": pix.height if turn else pix.width,
             "height": pix.width if turn else pix.height,
             "image": f"pages/{number:03d}.webp",

@@ -561,7 +561,7 @@
   },
   {
     "number": 5,
-    "title": "ДОМ",
+    "title": "ГОСТИНАЯ",
     "width": 1013,
     "height": 1367,
     "image": "pages/005.webp",
@@ -891,7 +891,7 @@
   },
   {
     "number": 7,
-    "title": "ДОМ",
+    "title": "СПАЛЬНЯ · ПОСТЕЛЬНОЕ БЕЛЬЁ",
     "width": 1013,
     "height": 1367,
     "image": "pages/007.webp",
@@ -1373,7 +1373,7 @@
   },
   {
     "number": 10,
-    "title": "ДОМ",
+    "title": "ПОСУДА И СТОЛОВЫЕ ПРИБОРЫ · КУХНЯ",
     "width": 1013,
     "height": 1367,
     "image": "pages/010.webp",
@@ -2076,7 +2076,7 @@
   },
   {
     "number": 13,
-    "title": "ДОМ",
+    "title": "КУХОННАЯ УТВАРЬ",
     "width": 1013,
     "height": 1367,
     "image": "pages/013.webp",
@@ -2814,7 +2814,7 @@
   },
   {
     "number": 17,
-    "title": "ДОМ",
+    "title": "ВАННАЯ КОМНАТА",
     "width": 1013,
     "height": 1367,
     "image": "pages/017.webp",
@@ -3222,7 +3222,7 @@
   },
   {
     "number": 19,
-    "title": "ДОМ",
+    "title": "МАСТЕРСКАЯ · ВИДЫ РАБОТЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/019.webp",
@@ -3656,7 +3656,7 @@
   },
   {
     "number": 21,
-    "title": "ДОМ",
+    "title": "ИНСТРУМЕНТЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/021.webp",
@@ -4537,7 +4537,7 @@
   },
   {
     "number": 26,
-    "title": "ЛЮДИ",
+    "title": "ТЕЛО",
     "width": 1013,
     "height": 1367,
     "image": "pages/026.webp",
@@ -5982,7 +5982,7 @@
   },
   {
     "number": 32,
-    "title": "ЛЮДИ",
+    "title": "СЕМЬЯ",
     "width": 1013,
     "height": 1367,
     "image": "pages/032.webp",
@@ -6286,7 +6286,7 @@
   },
   {
     "number": 35,
-    "title": "ЗДОРОВЬЕ",
+    "title": "БОЛЕЗНЬ · НА ПРИЁМЕ У ВРАЧА",
     "width": 1013,
     "height": 1367,
     "image": "pages/035.webp",
@@ -6629,7 +6629,7 @@
   },
   {
     "number": 37,
-    "title": "ЗДОРОВЬЕ",
+    "title": "ТРАВМА · НЕТРАДИЦИОННАЯ МЕДИЦИНА",
     "width": 1013,
     "height": 1367,
     "image": "pages/037.webp",
@@ -7011,7 +7011,7 @@
   },
   {
     "number": 40,
-    "title": "РАБОТА",
+    "title": "ПРОФЕССИИ",
     "width": 1013,
     "height": 1367,
     "image": "pages/040.webp",
@@ -7228,7 +7228,7 @@
   },
   {
     "number": 41,
-    "title": "РАБОТА",
+    "title": "ПРОФЕССИИ",
     "width": 1013,
     "height": 1367,
     "image": "pages/041.webp",
@@ -7445,7 +7445,7 @@
   },
   {
     "number": 42,
-    "title": "РАБОТА",
+    "title": "ПРОФЕССИИ",
     "width": 1013,
     "height": 1367,
     "image": "pages/042.webp",
@@ -7866,7 +7866,7 @@
   },
   {
     "number": 44,
-    "title": "РАБОТА",
+    "title": "ОФИС",
     "width": 1013,
     "height": 1367,
     "image": "pages/044.webp",
@@ -8630,7 +8630,7 @@
   },
   {
     "number": 49,
-    "title": "ОБУЧЕНИЕ",
+    "title": "ШКОЛА",
     "width": 1013,
     "height": 1367,
     "image": "pages/049.webp",
@@ -9459,7 +9459,7 @@
   },
   {
     "number": 53,
-    "title": "ОБУЧЕНИЕ",
+    "title": "ВЫСШЕЕ ОБРАЗОВАНИЕ · БИБЛИОТЕКА",
     "width": 1013,
     "height": 1367,
     "image": "pages/053.webp",
@@ -9902,7 +9902,7 @@
   },
   {
     "number": 57,
-    "title": "ПОКУПКИ",
+    "title": "УНИВЕРМАГ",
     "width": 1013,
     "height": 1367,
     "image": "pages/057.webp",
@@ -10093,7 +10093,7 @@
   },
   {
     "number": 58,
-    "title": "ПОКУПКИ",
+    "title": "УНИВЕРМАГ",
     "width": 1013,
     "height": 1367,
     "image": "pages/058.webp",
@@ -10475,7 +10475,7 @@
   },
   {
     "number": 60,
-    "title": "ПОКУПКИ",
+    "title": "МУЖСКАЯ ОДЕЖДА",
     "width": 1013,
     "height": 1367,
     "image": "pages/060.webp",
@@ -10922,7 +10922,7 @@
   },
   {
     "number": 62,
-    "title": "ПОКУПКИ",
+    "title": "ЖЕНСКАЯ ОДЕЖДА",
     "width": 1013,
     "height": 1367,
     "image": "pages/062.webp",
@@ -11343,7 +11343,7 @@
   },
   {
     "number": 64,
-    "title": "ПОКУПКИ",
+    "title": "ОБУВЬ · ГОЛОВНЫЕ УБОРЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/064.webp",
@@ -11699,7 +11699,7 @@
   },
   {
     "number": 66,
-    "title": "ПОКУПКИ",
+    "title": "СУМКИ",
     "width": 1013,
     "height": 1367,
     "image": "pages/066.webp",
@@ -12259,7 +12259,7 @@
   },
   {
     "number": 69,
-    "title": "ПОКУПКИ",
+    "title": "СУПЕРМАРКЕТ",
     "width": 1013,
     "height": 1367,
     "image": "pages/069.webp",
@@ -12424,7 +12424,7 @@
   },
   {
     "number": 70,
-    "title": "ПОКУПКИ",
+    "title": "СУПЕРМАРКЕТ",
     "width": 1013,
     "height": 1367,
     "image": "pages/070.webp",
@@ -13609,7 +13609,7 @@
   },
   {
     "number": 77,
-    "title": "ПИЩА",
+    "title": "РЫБА И МОРЕПРОДУКТЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/077.webp",
@@ -13978,7 +13978,7 @@
   },
   {
     "number": 79,
-    "title": "ПИЩА",
+    "title": "ОВОЩИ",
     "width": 1013,
     "height": 1367,
     "image": "pages/079.webp",
@@ -14143,7 +14143,7 @@
   },
   {
     "number": 80,
-    "title": "ПИЩА",
+    "title": "ОВОЩИ",
     "width": 1013,
     "height": 1367,
     "image": "pages/080.webp",
@@ -14321,7 +14321,7 @@
   },
   {
     "number": 81,
-    "title": "ПИЩА",
+    "title": "ОВОЩИ",
     "width": 1013,
     "height": 1367,
     "image": "pages/081.webp",
@@ -14716,7 +14716,7 @@
   },
   {
     "number": 83,
-    "title": "ПИЩА",
+    "title": "ФРУКТЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/083.webp",
@@ -14894,7 +14894,7 @@
   },
   {
     "number": 84,
-    "title": "ПИЩА",
+    "title": "ФРУКТЫ · ЯГОДЫ И БАХЧЕВЫЕ КУЛЬТУРЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/084.webp",
@@ -15046,7 +15046,7 @@
   },
   {
     "number": 85,
-    "title": "ПИЩА",
+    "title": "ЯГОДЫ И БАХЧЕВЫЕ КУЛЬТУРЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/085.webp",
@@ -15363,7 +15363,7 @@
   },
   {
     "number": 87,
-    "title": "ПИЩА",
+    "title": "ОРЕХИ · СУХОФРУКТЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/087.webp",
@@ -16353,7 +16353,7 @@
   },
   {
     "number": 93,
-    "title": "ПИЩА",
+    "title": "ПРЯНОСТИ",
     "width": 1013,
     "height": 1367,
     "image": "pages/093.webp",
@@ -16670,7 +16670,7 @@
   },
   {
     "number": 95,
-    "title": "ПИЩА",
+    "title": "СЫРЫ · МОЛОКО",
     "width": 1013,
     "height": 1367,
     "image": "pages/095.webp",
@@ -17039,7 +17039,7 @@
   },
   {
     "number": 97,
-    "title": "ПИЩА",
+    "title": "ПИРОЖНЫЕ И ДЕСЕРТЫ · ПРАЗДНИЧНЫЕ ТОРТЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/097.webp",
@@ -17460,7 +17460,7 @@
   },
   {
     "number": 99,
-    "title": "ПИЩА",
+    "title": "ХЛЕБ И МУКА · ВЫПЕКАНИЕ ХЛЕБА",
     "width": 1013,
     "height": 1367,
     "image": "pages/099.webp",
@@ -17625,7 +17625,7 @@
   },
   {
     "number": 100,
-    "title": "ПИЩА",
+    "title": "ВЫПЕКАНИЕ ХЛЕБА · ЯЙЦА",
     "width": 1013,
     "height": 1367,
     "image": "pages/100.webp",
@@ -18758,7 +18758,7 @@
   },
   {
     "number": 107,
-    "title": "ОБЩЕСТВЕННОЕ ПИТАНИЕ",
+    "title": "БАР",
     "width": 1013,
     "height": 1367,
     "image": "pages/107.webp",
@@ -19279,7 +19279,7 @@
   },
   {
     "number": 110,
-    "title": "ОБЩЕСТВЕННОЕ ПИТАНИЕ",
+    "title": "РЕСТОРАН · СЕРВИРОВКА СТОЛА",
     "width": 1013,
     "height": 1367,
     "image": "pages/110.webp",
@@ -19379,7 +19379,7 @@
   },
   {
     "number": 111,
-    "title": "ОБЩЕСТВЕННОЕ ПИТАНИЕ",
+    "title": "СЕРВИРОВКА СТОЛА",
     "width": 1013,
     "height": 1367,
     "image": "pages/111.webp",
@@ -19900,7 +19900,7 @@
   },
   {
     "number": 114,
-    "title": "ОБЩЕСТВЕННОЕ ПИТАНИЕ",
+    "title": "БЫСТРОЕ ПИТАНИЕ",
     "width": 1013,
     "height": 1367,
     "image": "pages/114.webp",
@@ -20334,7 +20334,7 @@
   },
   {
     "number": 116,
-    "title": "ОБЩЕСТВЕННОЕ ПИТАНИЕ",
+    "title": "ЗАВТРАК",
     "width": 1013,
     "height": 1367,
     "image": "pages/116.webp",
@@ -20703,7 +20703,7 @@
   },
   {
     "number": 118,
-    "title": "ОБЩЕСТВЕННОЕ ПИТАНИЕ",
+    "title": "ОСНОВНОЕ БЛЮДО · СПОСОБЫ ПРИГОТОВЛЕНИЯ",
     "width": 1013,
     "height": 1367,
     "image": "pages/118.webp",
@@ -20868,7 +20868,7 @@
   },
   {
     "number": 119,
-    "title": "ОБЩЕСТВЕННОЕ ПИТАНИЕ",
+    "title": "СПОСОБЫ ПРИГОТОВЛЕНИЯ",
     "width": 1013,
     "height": 1367,
     "image": "pages/119.webp",
@@ -21441,7 +21441,7 @@
   },
   {
     "number": 123,
-    "title": "СЛУЖБЫ",
+    "title": "БАНК · ФИНАНСЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/123.webp",
@@ -21784,7 +21784,7 @@
   },
   {
     "number": 125,
-    "title": "СЛУЖБЫ",
+    "title": "ВЕСТИБЮЛЬ · НОМЕР · ОБСЛУЖИВАНИЕ",
     "width": 1013,
     "height": 1367,
     "image": "pages/125.webp",
@@ -22088,7 +22088,7 @@
   },
   {
     "number": 127,
-    "title": "СЛУЖБЫ",
+    "title": "ПОЧТА · ТЕЛЕФОН",
     "width": 1013,
     "height": 1367,
     "image": "pages/127.webp",
@@ -22761,7 +22761,7 @@
   },
   {
     "number": 131,
-    "title": "СЛУЖБЫ",
+    "title": "ПОЛИЦИЯ",
     "width": 1013,
     "height": 1367,
     "image": "pages/131.webp",
@@ -23104,7 +23104,7 @@
   },
   {
     "number": 133,
-    "title": "СЛУЖБЫ",
+    "title": "ПОЖАРНАЯ КОМАНДА",
     "width": 1013,
     "height": 1367,
     "image": "pages/133.webp",
@@ -23408,7 +23408,7 @@
   },
   {
     "number": 136,
-    "title": "ТРАНСПОРТ",
+    "title": "ДОРОГИ",
     "width": 1013,
     "height": 1367,
     "image": "pages/136.webp",
@@ -23660,7 +23660,7 @@
   },
   {
     "number": 138,
-    "title": "ТРАНСПОРТ",
+    "title": "ДОРОЖНЫЕ ЗНАКИ · ЗАПРАВОЧНАЯ СТАНЦИЯ",
     "width": 1013,
     "height": 1367,
     "image": "pages/138.webp",
@@ -24624,7 +24624,7 @@
   },
   {
     "number": 144,
-    "title": "ТРАНСПОРТ",
+    "title": "ОБЩЕСТВЕННЫЙ ТРАНСПОРТ",
     "width": 1013,
     "height": 1367,
     "image": "pages/144.webp",
@@ -25006,7 +25006,7 @@
   },
   {
     "number": 146,
-    "title": "ТРАНСПОРТ",
+    "title": "ПОЕЗД",
     "width": 1013,
     "height": 1367,
     "image": "pages/146.webp",
@@ -25336,7 +25336,7 @@
   },
   {
     "number": 148,
-    "title": "ТРАНСПОРТ",
+    "title": "АЭРОПОРТ · САЛОН",
     "width": 1013,
     "height": 1367,
     "image": "pages/148.webp",
@@ -25475,7 +25475,7 @@
   },
   {
     "number": 149,
-    "title": "ТРАНСПОРТ",
+    "title": "САЛОН",
     "width": 1367,
     "height": 1013,
     "image": "pages/149.webp",
@@ -25640,7 +25640,7 @@
   },
   {
     "number": 150,
-    "title": "ТРАНСПОРТ",
+    "title": "САЛОН",
     "width": 1013,
     "height": 1367,
     "image": "pages/150.webp",
@@ -26035,7 +26035,7 @@
   },
   {
     "number": 152,
-    "title": "ТРАНСПОРТ",
+    "title": "СУДНО",
     "width": 1013,
     "height": 1367,
     "image": "pages/152.webp",
@@ -26378,7 +26378,7 @@
   },
   {
     "number": 154,
-    "title": "ТРАНСПОРТ",
+    "title": "ДРУГИЕ СУДА",
     "width": 1013,
     "height": 1367,
     "image": "pages/154.webp",
@@ -27437,7 +27437,7 @@
   },
   {
     "number": 160,
-    "title": "ДОСУГ",
+    "title": "КИНОТЕАТР · КОНЦЕРТ",
     "width": 1013,
     "height": 1367,
     "image": "pages/160.webp",
@@ -27706,7 +27706,7 @@
   },
   {
     "number": 161,
-    "title": "ДОСУГ",
+    "title": "КОНЦЕРТ",
     "width": 1013,
     "height": 1367,
     "image": "pages/161.webp",
@@ -27871,7 +27871,7 @@
   },
   {
     "number": 162,
-    "title": "ДОСУГ",
+    "title": "КОНЦЕРТ · МУЗЫКАЛЬНЫЕ ИНСТРУМЕНТЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/162.webp",
@@ -28062,7 +28062,7 @@
   },
   {
     "number": 163,
-    "title": "ДОСУГ",
+    "title": "МУЗЫКАЛЬНЫЕ ИНСТРУМЕНТЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/163.webp",
@@ -28227,7 +28227,7 @@
   },
   {
     "number": 164,
-    "title": "ДОСУГ",
+    "title": "МУЗЫКАЛЬНЫЕ ИНСТРУМЕНТЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/164.webp",
@@ -28431,7 +28431,7 @@
   },
   {
     "number": 165,
-    "title": "ДОСУГ",
+    "title": "МУЗЫКАЛЬНЫЕ ИНСТРУМЕНТЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/165.webp",
@@ -29499,7 +29499,7 @@
   },
   {
     "number": 171,
-    "title": "ДОСУГ",
+    "title": "ПЛЯЖ",
     "width": 1013,
     "height": 1367,
     "image": "pages/171.webp",
@@ -30011,7 +30011,7 @@
   },
   {
     "number": 174,
-    "title": "СПОРТ",
+    "title": "ФУТБОЛ",
     "width": 1013,
     "height": 1367,
     "image": "pages/174.webp",
@@ -30380,7 +30380,7 @@
   },
   {
     "number": 176,
-    "title": "СПОРТ",
+    "title": "ХОККЕЙ С ШАЙБОЙ · ХОККЕЙ НА ТРАВЕ · ХОККЕЙ С МЯЧОМ НА ЛЬДУ",
     "width": 1013,
     "height": 1367,
     "image": "pages/176.webp",
@@ -30775,7 +30775,7 @@
   },
   {
     "number": 178,
-    "title": "СПОРТ",
+    "title": "БАСКЕТБОЛ · ДЕЙСТВИЯ",
     "width": 1013,
     "height": 1367,
     "image": "pages/178.webp",
@@ -31448,7 +31448,7 @@
   },
   {
     "number": 182,
-    "title": "СПОРТ",
+    "title": "ТЕННИС · УДАРЫ · ИГРЫ С РАКЕТКОЙ",
     "width": 1013,
     "height": 1367,
     "image": "pages/182.webp",
@@ -31791,7 +31791,7 @@
   },
   {
     "number": 184,
-    "title": "СПОРТ",
+    "title": "ЛЁГКАЯ АТЛЕТИКА",
     "width": 1013,
     "height": 1367,
     "image": "pages/184.webp",
@@ -32963,7 +32963,7 @@
   },
   {
     "number": 190,
-    "title": "СПОРТ",
+    "title": "АКАДЕМИЧЕСКАЯ ГРЕБЛЯ · БЕЗОПАСНОСТЬ",
     "width": 1013,
     "height": 1367,
     "image": "pages/190.webp",
@@ -34070,7 +34070,7 @@
   },
   {
     "number": 196,
-    "title": "УДАРЫ · УДАРЫ",
+    "title": "УДАРЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/196.webp",
@@ -34413,7 +34413,7 @@
   },
   {
     "number": 198,
-    "title": "СПОРТ",
+    "title": "ВОЛЬНАЯ БОРЬБА",
     "width": 1013,
     "height": 1367,
     "image": "pages/198.webp",
@@ -35637,7 +35637,7 @@
   },
   {
     "number": 204,
-    "title": "СПОРТ",
+    "title": "ПЛОЩАДКА · ДЕЙСТВИЯ",
     "width": 1013,
     "height": 1367,
     "image": "pages/204.webp",
@@ -35954,7 +35954,7 @@
   },
   {
     "number": 206,
-    "title": "СПОРТ",
+    "title": "ФИТНЕС",
     "width": 1013,
     "height": 1367,
     "image": "pages/206.webp",
@@ -36566,7 +36566,7 @@
   },
   {
     "number": 210,
-    "title": "ОКРУЖАЮЩАЯ СРЕДА",
+    "title": "ОСВОЕНИЕ КОСМОСА",
     "width": 1013,
     "height": 1367,
     "image": "pages/210.webp",
@@ -37152,7 +37152,7 @@
   },
   {
     "number": 213,
-    "title": "ОКРУЖАЮЩАЯ СРЕДА",
+    "title": "СТРОЕНИЕ ЗЕМЛИ",
     "width": 1013,
     "height": 1367,
     "image": "pages/213.webp",
@@ -37469,7 +37469,7 @@
   },
   {
     "number": 215,
-    "title": "ОКРУЖАЮЩАЯ СРЕДА",
+    "title": "ЛАНДШАФТ",
     "width": 1013,
     "height": 1367,
     "image": "pages/215.webp",
@@ -37634,7 +37634,7 @@
   },
   {
     "number": 216,
-    "title": "ОКРУЖАЮЩАЯ СРЕДА",
+    "title": "ЛАНДШАФТ",
     "width": 1013,
     "height": 1367,
     "image": "pages/216.webp",
@@ -38129,7 +38129,7 @@
   },
   {
     "number": 219,
-    "title": "ОКРУЖАЮЩАЯ СРЕДА",
+    "title": "ПОГОДА",
     "width": 1013,
     "height": 1367,
     "image": "pages/219.webp",
@@ -38585,7 +38585,7 @@
   },
   {
     "number": 222,
-    "title": "ОКРУЖАЮЩАЯ СРЕДА",
+    "title": "ЗДАНИЯ И СООРУЖЕНИЯ",
     "width": 1013,
     "height": 1367,
     "image": "pages/222.webp",
@@ -38915,7 +38915,7 @@
   },
   {
     "number": 224,
-    "title": "ОКРУЖАЮЩАЯ СРЕДА",
+    "title": "СТИЛИ",
     "width": 1013,
     "height": 1367,
     "image": "pages/224.webp",
@@ -39054,7 +39054,7 @@
   },
   {
     "number": 225,
-    "title": "ОКРУЖАЮЩАЯ СРЕДА",
+    "title": "СТИЛИ",
     "width": 1013,
     "height": 1367,
     "image": "pages/225.webp",
@@ -39670,7 +39670,7 @@
   },
   {
     "number": 228,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "МЛЕКОПИТАЮЩИЕ",
     "width": 1013,
     "height": 1367,
     "image": "pages/228.webp",
@@ -39926,7 +39926,7 @@
   },
   {
     "number": 229,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "МЛЕКОПИТАЮЩИЕ",
     "width": 1013,
     "height": 1367,
     "image": "pages/229.webp",
@@ -40091,7 +40091,7 @@
   },
   {
     "number": 230,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "МЛЕКОПИТАЮЩИЕ",
     "width": 1013,
     "height": 1367,
     "image": "pages/230.webp",
@@ -40295,7 +40295,7 @@
   },
   {
     "number": 231,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "МЛЕКОПИТАЮЩИЕ",
     "width": 1013,
     "height": 1367,
     "image": "pages/231.webp",
@@ -40499,7 +40499,7 @@
   },
   {
     "number": 232,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "МЛЕКОПИТАЮЩИЕ",
     "width": 1013,
     "height": 1367,
     "image": "pages/232.webp",
@@ -40703,7 +40703,7 @@
   },
   {
     "number": 233,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "МЛЕКОПИТАЮЩИЕ",
     "width": 1013,
     "height": 1367,
     "image": "pages/233.webp",
@@ -41111,7 +41111,7 @@
   },
   {
     "number": 235,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "ПТИЦЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/235.webp",
@@ -41276,7 +41276,7 @@
   },
   {
     "number": 236,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "ПТИЦЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/236.webp",
@@ -41493,7 +41493,7 @@
   },
   {
     "number": 237,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "ПТИЦЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/237.webp",
@@ -41888,7 +41888,7 @@
   },
   {
     "number": 239,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "РЫБЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/239.webp",
@@ -42092,7 +42092,7 @@
   },
   {
     "number": 240,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "РЫБЫ",
     "width": 1013,
     "height": 1367,
     "image": "pages/240.webp",
@@ -42704,7 +42704,7 @@
   },
   {
     "number": 243,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "БЕСПОЗВОНОЧНЫЕ",
     "width": 1013,
     "height": 1367,
     "image": "pages/243.webp",
@@ -42908,7 +42908,7 @@
   },
   {
     "number": 244,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "БЕСПОЗВОНОЧНЫЕ",
     "width": 1013,
     "height": 1367,
     "image": "pages/244.webp",
@@ -43342,7 +43342,7 @@
   },
   {
     "number": 246,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "ХВОЙНЫЕ · ШИРОКОЛИСТВЕННЫЕ",
     "width": 1013,
     "height": 1367,
     "image": "pages/246.webp",
@@ -43507,7 +43507,7 @@
   },
   {
     "number": 247,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "ШИРОКОЛИСТВЕННЫЕ",
     "width": 1013,
     "height": 1367,
     "image": "pages/247.webp",
@@ -43902,7 +43902,7 @@
   },
   {
     "number": 249,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "ЦВЕТУЩИЕ РАСТЕНИЯ",
     "width": 1013,
     "height": 1367,
     "image": "pages/249.webp",
@@ -44106,7 +44106,7 @@
   },
   {
     "number": 250,
-    "title": "ФЛОРА И ФАУНА",
+    "title": "ЦВЕТУЩИЕ РАСТЕНИЯ",
     "width": 1013,
     "height": 1367,
     "image": "pages/250.webp",
