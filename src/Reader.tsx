@@ -2,14 +2,12 @@ import { useEffect, useState } from "react";
 import type { CSSProperties } from "react";
 import type { Label, Page, Region, Word } from "./book";
 
-type IconName = "book" | "previous" | "next" | "reset" | "chevron";
+type IconName = "previous" | "next" | "reset";
 
 const iconPaths: Record<IconName, string> = {
-  book: "M12 7c-3-2-6-2-9-1v13c3-1 6-1 9 1 3-2 6-2 9-1V6c-3-1-6-1-9 1Zm0 0v13",
   previous: "m14 6-6 6 6 6",
   next: "m10 6 6 6-6 6",
   reset: "M3 11a9 9 0 1 1 2.7 6.4M3 5v6h6",
-  chevron: "m6 9 6 6 6-6",
 };
 
 function Icon({ name }: { name: IconName }) {
@@ -166,76 +164,53 @@ export function Reader({ pages, words }: ReaderProps) {
   }, [hasNext, hasPrevious, pageIndex]);
 
   return (
-    <>
-      <header className="masthead">
-        <div className="masthead__inner">
-          <div className="brand-icon"><Icon name="book" /></div>
-          <h1>Английский в картинках</h1>
-        </div>
-      </header>
-
-      <main className="reader">
-        <nav className="toolbar" aria-label="Навигация по книге">
-          <div className="pagination">
-            <button type="button" className="icon-button" disabled={!hasPrevious}
-              onClick={() => openPage(pageIndex - 1)} aria-label="Предыдущая страница" title="Предыдущая страница (←)">
-              <Icon name="previous" />
-            </button>
-            <label className="page-select">
-              <select aria-label="Страница" value={pageIndex}
-                onChange={(event) => openPage(Number(event.target.value))}>
-                {pages.map((item, index) => (
-                  <option value={index} key={item.number}>
-                    {index + 1}. {item.title || "Страница"}
-                  </option>
-                ))}
-              </select>
-              <span aria-hidden="true" className="page-select__value">
-                <span>{pageIndex + 1} <span className="total">/ {pages.length}</span></span>
-                <Icon name="chevron" />
-              </span>
-            </label>
-            <button type="button" className="icon-button" disabled={!hasNext}
-              onClick={() => openPage(pageIndex + 1)} aria-label="Следующая страница" title="Следующая страница (→)">
-              <Icon name="next" />
-            </button>
-          </div>
-          <button type="button" className="reset-button" disabled={revealed.size === 0}
-            onClick={() => setRevealed(new Set())}>
-            <Icon name="reset" /> Скрыть ответы
-          </button>
-        </nav>
-
-        <div className="page-heading" aria-live="polite">
-          <h2>{page.title || `Страница ${page.number}`}</h2>
-          {page.labels.length > 0 && (
-            <span className="page-heading__progress">
-              Открыто {revealed.size} из {page.labels.length}
-            </span>
-          )}
-        </div>
-
-        {page.labels.length > 0 && (
-          <p className="hint"><span aria-hidden="true" />Нажмите на красную плашку, чтобы увидеть перевод.</p>
-        )}
-
-        <div className="page-frame">
-          <div className="page-sheet" key={page.number}>
-            <img className="page-sheet__image" src={`${import.meta.env.BASE_URL}${page.image}`}
-              width={page.width} height={page.height} alt={`Иллюстрация на странице ${page.number}`} />
-            {page.labels.map((label, index) => (
-              <Answer
-                key={index}
-                label={label}
-                pageAspect={page.height / page.width}
-                word={words[label.wordId]}
-                revealed={revealed.has(index)}
-                reveal={() => setRevealed((previous) => new Set(previous).add(index))}
-              />
+    <main className="reader">
+      <nav className="floating floating--left" aria-label="Навигация по книге">
+        <button type="button" className="icon-button" disabled={!hasPrevious}
+          onClick={() => openPage(pageIndex - 1)} aria-label="Предыдущая страница" title="Предыдущая страница (←)">
+          <Icon name="previous" />
+        </button>
+        <label className="page-select">
+          <select aria-label="Страница" value={pageIndex}
+            onChange={(event) => openPage(Number(event.target.value))}>
+            {pages.map((item, index) => (
+              <option value={index} key={item.number}>
+                {index + 1}. {item.title || "Страница"}
+              </option>
             ))}
-          </div>
-        </div>
-      </main>
-    </>
+          </select>
+          <span aria-hidden="true" className="page-select__value">
+            <span>{pageIndex + 1} <span className="total">/ {pages.length}</span></span>
+          </span>
+        </label>
+        <button type="button" className="icon-button" disabled={!hasNext}
+          onClick={() => openPage(pageIndex + 1)} aria-label="Следующая страница" title="Следующая страница (→)">
+          <Icon name="next" />
+        </button>
+      </nav>
+
+      <div className="floating floating--right">
+        <button type="button" className="icon-button" disabled={revealed.size === 0}
+          onClick={() => setRevealed(new Set())} aria-label="Скрыть ответы" title="Скрыть ответы">
+          <Icon name="reset" />
+        </button>
+      </div>
+
+      <div className="page-sheet" key={page.number}
+        style={{ "--page-aspect": page.width / page.height } as CSSProperties}>
+        <img className="page-sheet__image" src={`${import.meta.env.BASE_URL}${page.image}`}
+          width={page.width} height={page.height} alt={`Иллюстрация на странице ${page.number}`} />
+        {page.labels.map((label, index) => (
+          <Answer
+            key={index}
+            label={label}
+            pageAspect={page.height / page.width}
+            word={words[label.wordId]}
+            revealed={revealed.has(index)}
+            reveal={() => setRevealed((previous) => new Set(previous).add(index))}
+          />
+        ))}
+      </div>
+    </main>
   );
 }
