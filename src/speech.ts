@@ -3,6 +3,8 @@ import { useCallback, useEffect, useState } from "react";
 export interface Settings {
   /** Read the English word aloud when its answer is revealed. */
   speakOnReveal: boolean;
+  /** Show a "…" button beside a revealed word on hover that opens its card. */
+  showCardButton: boolean;
   /** `voiceURI` of the chosen speech-synthesis voice; null picks a default English one. */
   voiceURI: string | null;
   /** Speaking rate: 1 is normal; the browser accepts 0.1–10. */
@@ -17,7 +19,7 @@ export type Voice = Pick<Settings, "voiceURI" | "rate" | "pitch">;
 export const DEFAULT_VOICE: Voice = { voiceURI: null, rate: 1, pitch: 1 };
 
 const STORAGE_KEY = "eng-pic-book:settings";
-const DEFAULT_SETTINGS: Settings = { speakOnReveal: true, ...DEFAULT_VOICE };
+const DEFAULT_SETTINGS: Settings = { speakOnReveal: true, showCardButton: true, ...DEFAULT_VOICE };
 
 function loadSettings(): Settings {
   try {

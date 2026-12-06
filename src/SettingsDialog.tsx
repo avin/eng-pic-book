@@ -45,6 +45,20 @@ export function SettingsDialog({
       </label>
 
       <div className="settings__field">
+        <label className="settings__row">
+          <span>Кнопка «…» у слова для открытия карточки</span>
+          <input
+            type="checkbox"
+            role="switch"
+            className="switch"
+            checked={settings.showCardButton}
+            onChange={(event) => updateSettings({ showCardButton: event.target.checked })}
+          />
+        </label>
+        <p className="settings__note">Карточку также открывает долгое нажатие на английское слово.</p>
+      </div>
+
+      <div className="settings__field">
         <label htmlFor="settings-voice">Голос</label>
         <div className="settings__voice">
           <select

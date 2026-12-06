@@ -178,6 +178,49 @@ button:focus-visible,
 .answer__english { cursor: pointer; }
 .answer__english:hover { color: var(--accent); }
 
+/* The card button sits just right of the word, over whatever follows it, and shows on hover. */
+.answer__word { position: relative; }
+
+.answer__more {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  display: grid;
+  place-items: center;
+  width: 1.5em;
+  height: 1.1em;
+  margin-left: 0.15em;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 0.25em;
+  background: white;
+  color: var(--accent);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-50%);
+  transition: opacity .12s;
+}
+
+/* A transparent bridge over the gap, so moving to the button keeps the hover. */
+.answer__more::before {
+  content: "";
+  position: absolute;
+  inset: -1px auto -1px calc(-0.15em - 1px);
+  width: 0.15em;
+}
+
+.answer__more svg { width: 70%; height: 70%; }
+.answer__more:hover { background: #f4f0e6; }
+
+.answer__word:hover .answer__more,
+.answer__more:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.answer__more:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+
 .modal {
   width: min(420px, calc(100vw - 24px));
   padding: 0;

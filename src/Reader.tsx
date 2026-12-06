@@ -78,6 +78,7 @@ function Answer({
   revealed,
   reveal,
   say,
+  openCard,
 }: {
   label: Label;
   pageAspect: number;
@@ -85,6 +86,8 @@ function Answer({
   revealed: boolean;
   reveal: () => void;
   say: () => void;
+  /** Opens the word's card from a button beside the word; without it only a long press does. */
+  openCard?: () => void;
 }) {
   const answer = captionLayout(label, pageAspect, label.rotation);
   const prompt = captionLayout(label.prompt, pageAspect, label.rotation);
@@ -120,8 +123,18 @@ function Answer({
         <div className="answer answer--revealed" style={{ ...position(label), fontSize: CAPTION_FONT_SIZE }}>
           <span className="caption-content" style={answer.style ?? captionAlignment(label)}>
             <span>
-              <strong lang="en" className="answer__english"
-                data-hold data-word-id={label.wordId} onClick={say}>{word.english}</strong>
+              <span className="answer__word">
+                <strong lang="en" className="answer__english"
+                  data-hold data-word-id={label.wordId} onClick={say}>{word.english}</strong>
+                {openCard && (
+                  <button type="button" className="answer__more" onClick={openCard}
+                    aria-label={`Карточка слова «${word.english}»`} aria-haspopup="dialog">
+                    <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor">
+                      <circle cx="3" cy="8" r="1.5" /><circle cx="8" cy="8" r="1.5" /><circle cx="13" cy="8" r="1.5" />
+                    </svg>
+                  </button>
+                )}
+              </span>
               {ipa && !separateIpa && <> <span lang="und-fonipa">{ipa}</span></>}
             </span>
             {separateIpa && <span lang="und-fonipa">{ipa}</span>}
@@ -165,7 +178,7 @@ export function Reader({ pages, words }: ReaderProps) {
   const hasPrevious = pageIndex > 0;
   const hasNext = pageIndex < pages.length - 1;
   const [cardWordId, setCardWordId] = useState<string | null>(null);
-  // A long press on a revealed English word opens its card.
+  // A long press on a revealed English word opens its card, as does the button beside it.
   const { viewportRef, contentRef, view, dragging, placeAtStart } = usePanZoom((target) => {
     if (target.dataset.wordId) setCardWordId(target.dataset.wordId);
   });
@@ -281,6 +294,7 @@ export function Reader({ pages, words }: ReaderProps) {
                 if (settings.speakOnReveal) speak(words[label.wordId].english, settings);
               }}
               say={() => speak(words[label.wordId].english, settings)}
+              openCard={settings.showCardButton ? () => setCardWordId(label.wordId) : undefined}
             />
           ))}
         </div>
