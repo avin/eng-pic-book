@@ -21,6 +21,8 @@ function clamp(value: number, min: number, max: number) {
 
 /**
  * Figma-style navigation: the wheel zooms around the cursor and a left-button drag pans.
+ * On a touch screen one finger pans and two fingers pinch: the zoom follows the distance
+ * between them and the content point between them follows their midpoint.
  * A press that does not move past DRAG_THRESHOLD stays an ordinary click.
  * Holding still on a `[data-hold]` element for HOLD_MS calls `onHold` with that element
  * instead: that press no longer pans and its click is swallowed.
@@ -74,37 +76,74 @@ export function usePanZoom(onHold?: (target: HTMLElement) => void) {
     let press: { id: number; x: number; y: number; start: View; moved: boolean; held: boolean } | null = null;
     let holdTimer: ReturnType<typeof setTimeout> | undefined;
     let suppressClick = false;
+    /** Fingers currently on the screen, by pointer id. */
+    const touches = new Map<number, { x: number; y: number }>();
+    let pinch: { distance: number; midX: number; midY: number; start: View } | null = null;
 
     function cancelHold() {
       clearTimeout(holdTimer);
       holdTimer = undefined;
     }
 
-    function onWheel(event: WheelEvent) {
+    /**
+     * Moves the content point that was at (fromX, fromY) under view `from` to (toX, toY)
+     * at the given scale.
+     */
+    function zoomTo(from: View, fromX: number, fromY: number, toX: number, toY: number, scale: number) {
       const content = contentRef.current;
       if (!content || !viewport) return;
-      event.preventDefault();
-
-      const delta = event.deltaMode === WheelEvent.DOM_DELTA_LINE ? event.deltaY * 16 : event.deltaY;
-      const current = viewRef.current;
-      const scale = clamp(current.scale * Math.exp(-delta * ZOOM_SPEED), MIN_SCALE, MAX_SCALE);
-
       // The content's untransformed centre on screen (offsets ignore transforms);
       // the transform is applied around it.
       const viewportRect = viewport.getBoundingClientRect();
       const originX = viewportRect.left + content.offsetLeft + content.offsetWidth / 2;
       const originY = viewportRect.top + content.offsetTop + content.offsetHeight / 2;
-      // Keep the content point under the cursor in place.
-      const pointX = (event.clientX - originX - current.x) / current.scale;
-      const pointY = (event.clientY - originY - current.y) / current.scale;
+      const pointX = (fromX - originX - from.x) / from.scale;
+      const pointY = (fromY - originY - from.y) / from.scale;
       setView({
         scale,
-        x: event.clientX - originX - pointX * scale,
-        y: event.clientY - originY - pointY * scale,
+        x: toX - originX - pointX * scale,
+        y: toY - originY - pointY * scale,
       });
     }
 
+    function onWheel(event: WheelEvent) {
+      event.preventDefault();
+      const delta = event.deltaMode === WheelEvent.DOM_DELTA_LINE ? event.deltaY * 16 : event.deltaY;
+      const current = viewRef.current;
+      const scale = clamp(current.scale * Math.exp(-delta * ZOOM_SPEED), MIN_SCALE, MAX_SCALE);
+      // Keep the content point under the cursor in place.
+      zoomTo(current, event.clientX, event.clientY, event.clientX, event.clientY, scale);
+    }
+
+    function twoTouches() {
+      const [a, b] = [...touches.values()];
+      return { distance: Math.max(1, Math.hypot(b.x - a.x, b.y - a.y)), midX: (a.x + b.x) / 2, midY: (a.y + b.y) / 2 };
+    }
+
+    function startPinch() {
+      cancelHold();
+      if (press && !press.moved) {
+        press.moved = true;
+        window.getSelection()?.removeAllRanges();
+        setDragging(true);
+      }
+      for (const id of touches.keys()) {
+        try {
+          viewport!.setPointerCapture(id);
+        } catch {
+          // The pointer is already gone; its pointerup will still arrive.
+        }
+      }
+      pinch = { ...twoTouches(), start: viewRef.current };
+    }
+
     function onPointerDown(event: PointerEvent) {
+      if (event.pointerType === "touch") {
+        touches.set(event.pointerId, { x: event.clientX, y: event.clientY });
+        // A second finger turns the press into a pinch; a third one is ignored.
+        if (touches.size === 2 && press && !press.held) startPinch();
+        if (!event.isPrimary) return;
+      }
       if (event.button !== 0 || !event.isPrimary) return;
       const current = { id: event.pointerId, x: event.clientX, y: event.clientY, start: viewRef.current,
         moved: false, held: false };
@@ -122,6 +161,18 @@ export function usePanZoom(onHold?: (target: HTMLElement) => void) {
     }
 
     function onPointerMove(event: PointerEvent) {
+      const touch = touches.get(event.pointerId);
+      if (touch) {
+        touch.x = event.clientX;
+        touch.y = event.clientY;
+      }
+      if (pinch) {
+        if (!touch || touches.size < 2) return;
+        const { distance, midX, midY } = twoTouches();
+        const scale = clamp(pinch.start.scale * distance / pinch.distance, MIN_SCALE, MAX_SCALE);
+        zoomTo(pinch.start, pinch.midX, pinch.midY, midX, midY, scale);
+        return;
+      }
       if (!press || event.pointerId !== press.id || !viewport || press.held) return;
       const dx = event.clientX - press.x;
       const dy = event.clientY - press.y;
@@ -137,6 +188,20 @@ export function usePanZoom(onHold?: (target: HTMLElement) => void) {
     }
 
     function onPointerEnd(event: PointerEvent) {
+      touches.delete(event.pointerId);
+      if (pinch) {
+        if (touches.size >= 2) return;
+        pinch = null;
+        // The finger left on the screen carries on panning from where the pinch stopped.
+        const [rest] = [...touches.entries()];
+        if (rest && press) {
+          press.id = rest[0];
+          press.x = rest[1].x;
+          press.y = rest[1].y;
+          press.start = viewRef.current;
+          return;
+        }
+      }
       if (!press || event.pointerId !== press.id) return;
       cancelHold();
       if (press.moved || press.held) {
