@@ -2,16 +2,19 @@ import { useEffect, useLayoutEffect, useState } from "react";
 import type { CSSProperties } from "react";
 import type { Label, Page, Region, Word } from "./book";
 import { usePanZoom } from "./usePanZoom";
+import { SettingsDialog } from "./SettingsDialog";
+import { speak, useSettings } from "./speech";
 
 // One size for every caption, scaled with the page width.
 const CAPTION_FONT_SIZE = "2cqw";
 
-type IconName ="previous" | "next" | "reset";
+type IconName = "previous" | "next" | "reset" | "settings";
 
 const iconPaths: Record<IconName, string> = {
   previous: "m14 6-6 6 6 6",
   next: "m10 6 6 6-6 6",
   reset: "M3 11a9 9 0 1 1 2.7 6.4M3 5v6h6",
+  settings: "M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M10 14v6",
 };
 
 function Icon({ name }: { name: IconName }) {
@@ -73,12 +76,14 @@ function Answer({
   word,
   revealed,
   reveal,
+  say,
 }: {
   label: Label;
   pageAspect: number;
   word: Word;
   revealed: boolean;
   reveal: () => void;
+  say: () => void;
 }) {
   const answer = captionLayout(label, pageAspect, label.rotation);
   const prompt = captionLayout(label.prompt, pageAspect, label.rotation);
@@ -121,7 +126,7 @@ function Answer({
         {revealed && (
           <span className="caption-content" style={answer.style ?? captionAlignment(label)}>
             <span>
-              <strong lang="en">{word.english}</strong>
+              <strong lang="en" className="answer__english" title="Озвучить" onClick={say}>{word.english}</strong>
               {ipa && !separateIpa && <> <span lang="und-fonipa">{ipa}</span></>}
             </span>
             {separateIpa && <span lang="und-fonipa">{ipa}</span>}
@@ -157,6 +162,8 @@ export function Reader({ pages, words }: ReaderProps) {
   const hasPrevious = pageIndex > 0;
   const hasNext = pageIndex < pages.length - 1;
   const { viewportRef, contentRef, view, dragging, placeAtStart } = usePanZoom();
+  const [settings, updateSettings] = useSettings();
+  const [settingsOpen, setSettingsOpen] = useState(false);
 
   // A new page keeps the zoom level but starts from its top-left corner.
   useLayoutEffect(placeAtStart, [page.number, placeAtStart]);
@@ -193,7 +200,7 @@ export function Reader({ pages, words }: ReaderProps) {
       }
 
       if (event.target instanceof HTMLElement &&
-        event.target.closest("input, select, textarea, [contenteditable]")) {
+        event.target.closest("input, select, textarea, [contenteditable], dialog")) {
         return;
       }
 
@@ -241,6 +248,10 @@ export function Reader({ pages, words }: ReaderProps) {
           onClick={() => setRevealed(new Set())} aria-label="Скрыть ответы" title="Скрыть ответы">
           <Icon name="reset" />
         </button>
+        <button type="button" className="icon-button" onClick={() => setSettingsOpen(true)}
+          aria-label="Настройки" title="Настройки" aria-haspopup="dialog">
+          <Icon name="settings" />
+        </button>
       </div>
 
       <div ref={viewportRef} className={dragging ? "viewport viewport--dragging" : "viewport"}>
@@ -258,11 +269,18 @@ export function Reader({ pages, words }: ReaderProps) {
               pageAspect={page.height / page.width}
               word={words[label.wordId]}
               revealed={revealed.has(index)}
-              reveal={() => setRevealed((previous) => new Set(previous).add(index))}
+              reveal={() => {
+                setRevealed((previous) => new Set(previous).add(index));
+                if (settings.speakOnReveal) speak(words[label.wordId].english, settings.voiceURI);
+              }}
+              say={() => speak(words[label.wordId].english, settings.voiceURI)}
             />
           ))}
         </div>
       </div>
+
+      <SettingsDialog open={settingsOpen} onClose={() => setSettingsOpen(false)}
+        settings={settings} updateSettings={updateSettings} />
     </main>
   );
 }
