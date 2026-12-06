@@ -2,7 +2,10 @@ import { useEffect, useState } from "react";
 import type { CSSProperties } from "react";
 import type { Label, Page, Region, Word } from "./book";
 
-type IconName = "previous" | "next" | "reset";
+// One size for every caption, scaled with the page width.
+const CAPTION_FONT_SIZE = "2cqw";
+
+type IconName ="previous" | "next" | "reset";
 
 const iconPaths: Record<IconName, string> = {
   previous: "m14 6-6 6 6 6",
@@ -94,19 +97,13 @@ function Answer({
     availableHeight / (lineCount + 1),
   );
   const separateIpa = Boolean(ipa) && separateSize > inlineSize;
-  const fontSize = separateIpa ? separateSize : inlineSize;
-  const promptHeight = 100 * prompt.height;
-  const promptLines = Math.max(1, Math.round(promptHeight / 2.3));
-  const promptFontSize = Math.min(
-    0.88 * promptHeight / promptLines,
-    155 * prompt.width * promptLines / word.russian.length,
-  );
+  const promptLines = Math.max(1, Math.round(100 * prompt.height / 2.3));
 
   return (
     <>
       <span className="prompt" style={{
         ...position(label.prompt),
-        fontSize: `${promptFontSize}cqw`,
+        fontSize: CAPTION_FONT_SIZE,
         whiteSpace: promptLines === 1 ? "nowrap" : undefined,
       }}>
         <span className="caption-content" style={prompt.style}>{word.russian}</span>
@@ -114,7 +111,7 @@ function Answer({
       <button
         type="button"
         className={revealed ? "answer answer--revealed" : "answer answer--masked"}
-        style={{ ...position(label), fontSize: `${fontSize}cqw` }}
+        style={{ ...position(label), fontSize: CAPTION_FONT_SIZE }}
         aria-label={revealed ? undefined : `Показать перевод «${word.russian}»`}
         aria-disabled={revealed}
         tabIndex={revealed ? -1 : undefined}

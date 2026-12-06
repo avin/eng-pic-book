@@ -96,7 +96,7 @@ button:focus-visible,
 
 .prompt {
   position: absolute;
-  font-family: Georgia, serif;
+  font-family: "Segoe UI", system-ui, sans-serif;
   line-height: 1.05;
   text-align: center;
   color: #252525;
@@ -129,7 +129,7 @@ button:focus-visible,
   color: #252525;
   cursor: text;
   user-select: text;
-  font-family: Georgia, serif;
+  font-family: "Segoe UI", system-ui, sans-serif;
 }
 
 .answer--revealed span {
