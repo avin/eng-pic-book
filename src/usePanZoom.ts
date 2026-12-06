@@ -69,6 +69,24 @@ export function usePanZoom(onHold?: (target: HTMLElement) => void) {
     });
   }, [setView]);
 
+  /** Keeps the zoom level and pans just enough to bring `element` (inside the content) into view. */
+  const bringIntoView = useCallback((element: Element) => {
+    const viewport = viewportRef.current;
+    if (!viewport) return;
+    const target = element.getBoundingClientRect();
+    const frame = viewport.getBoundingClientRect();
+    const margin = 8;
+    function shift(start: number, end: number, frameStart: number, frameEnd: number) {
+      if (start >= frameStart + margin && end <= frameEnd - margin) return 0;
+      // Not fully in view: centre it.
+      return (frameStart + frameEnd) / 2 - (start + end) / 2;
+    }
+    const current = viewRef.current;
+    const dx = shift(target.left, target.right, frame.left, frame.right);
+    const dy = shift(target.top, target.bottom, frame.top, frame.bottom);
+    if (dx || dy) setView({ ...current, x: current.x + dx, y: current.y + dy });
+  }, [setView]);
+
   useEffect(() => {
     const viewport = viewportRef.current;
     if (!viewport) return;
@@ -237,5 +255,5 @@ export function usePanZoom(onHold?: (target: HTMLElement) => void) {
     };
   }, [setView]);
 
-  return { viewportRef, contentRef, view, dragging, placeAtStart };
+  return { viewportRef, contentRef, view, dragging, placeAtStart, bringIntoView };
 }
