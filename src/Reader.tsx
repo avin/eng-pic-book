@@ -49,6 +49,20 @@ function captionLayout(region: Region, pageAspect: number, rotation?: number) {
   };
 }
 
+// Follow the Russian caption: if it hugs only the left or right edge of the
+// label box, align the revealed answer the same way instead of centring it.
+function captionAlignment(label: Label): CSSProperties | undefined {
+  if (label.rotation !== undefined) return undefined;
+  const tolerance = 0.006;
+  const { prompt } = label;
+  const left = Math.abs(prompt.x - label.x) < tolerance;
+  const right = Math.abs(prompt.x + prompt.width - label.x - label.width) < tolerance;
+  if (left === right) return undefined;
+  return left
+    ? { alignItems: "flex-start", textAlign: "left" }
+    : { alignItems: "flex-end", textAlign: "right" };
+}
+
 function Answer({
   label,
   pageAspect,
@@ -107,7 +121,7 @@ function Answer({
         onClick={revealed ? undefined : reveal}
       >
         {revealed && (
-          <span className="caption-content" style={answer.style}>
+          <span className="caption-content" style={answer.style ?? captionAlignment(label)}>
             <span>
               <strong lang="en">{word.english}</strong>
               {ipa && !separateIpa && <> <span lang="und-fonipa">{ipa}</span></>}
