@@ -1,13 +1,5 @@
 [
   {
-    "number": 1,
-    "title": "дом",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/001.webp",
-    "labels": []
-  },
-  {
     "number": 2,
     "title": "ДОМ",
     "width": 1148,
@@ -4275,14 +4267,6 @@
     ]
   },
   {
-    "number": 24,
-    "title": "люди",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/024.webp",
-    "labels": []
-  },
-  {
     "number": 25,
     "title": "ТЕЛО",
     "width": 1148,
@@ -6123,14 +6107,6 @@
     ]
   },
   {
-    "number": 33,
-    "title": "здоровье",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/033.webp",
-    "labels": []
-  },
-  {
     "number": 34,
     "title": "БОЛЕЗНЬ",
     "width": 1148,
@@ -6828,14 +6804,6 @@
         }
       }
     ]
-  },
-  {
-    "number": 38,
-    "title": "работа",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/038.webp",
-    "labels": []
   },
   {
     "number": 39,
@@ -8457,14 +8425,6 @@
     ]
   },
   {
-    "number": 47,
-    "title": "обучение",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/047.webp",
-    "labels": []
-  },
-  {
     "number": 48,
     "title": "ШКОЛА",
     "width": 1148,
@@ -9661,14 +9621,6 @@
         }
       }
     ]
-  },
-  {
-    "number": 54,
-    "title": "покупки",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/054.webp",
-    "labels": []
   },
   {
     "number": 55,
@@ -13055,14 +13007,6 @@
         }
       }
     ]
-  },
-  {
-    "number": 73,
-    "title": "пища",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/073.webp",
-    "labels": []
   },
   {
     "number": 74,
@@ -18023,14 +17967,6 @@
     ]
   },
   {
-    "number": 102,
-    "title": "общественное питание",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/102.webp",
-    "labels": []
-  },
-  {
     "number": 103,
     "title": "КАФЕ",
     "width": 1148,
@@ -21300,14 +21236,6 @@
     ]
   },
   {
-    "number": 121,
-    "title": "службы",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/121.webp",
-    "labels": []
-  },
-  {
     "number": 122,
     "title": "БАНК",
     "width": 1148,
@@ -23286,14 +23214,6 @@
         }
       }
     ]
-  },
-  {
-    "number": 134,
-    "title": "транспорт",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/134.webp",
-    "labels": []
   },
   {
     "number": 135,
@@ -26707,14 +26627,6 @@
     ]
   },
   {
-    "number": 155,
-    "title": "досуг",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/155.webp",
-    "labels": []
-  },
-  {
     "number": 156,
     "title": "ДОСУГ",
     "width": 1148,
@@ -29769,14 +29681,6 @@
         }
       }
     ]
-  },
-  {
-    "number": 172,
-    "title": "спорт",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/172.webp",
-    "labels": []
   },
   {
     "number": 173,
@@ -36247,14 +36151,6 @@
     ]
   },
   {
-    "number": 207,
-    "title": "окружающая среда",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/207.webp",
-    "labels": []
-  },
-  {
     "number": 208,
     "title": "КОСМОС",
     "width": 1148,
@@ -39496,14 +39392,6 @@
         }
       }
     ]
-  },
-  {
-    "number": 226,
-    "title": "флора и фауна",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/226.webp",
-    "labels": []
   },
   {
     "number": 227,
@@ -44795,373 +44683,5 @@
         }
       }
     ]
-  },
-  {
-    "number": 253,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/253.webp",
-    "labels": []
-  },
-  {
-    "number": 254,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/254.webp",
-    "labels": []
-  },
-  {
-    "number": 255,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/255.webp",
-    "labels": []
-  },
-  {
-    "number": 256,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/256.webp",
-    "labels": []
-  },
-  {
-    "number": 257,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/257.webp",
-    "labels": []
-  },
-  {
-    "number": 258,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/258.webp",
-    "labels": []
-  },
-  {
-    "number": 259,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/259.webp",
-    "labels": []
-  },
-  {
-    "number": 260,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/260.webp",
-    "labels": []
-  },
-  {
-    "number": 261,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/261.webp",
-    "labels": []
-  },
-  {
-    "number": 262,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/262.webp",
-    "labels": []
-  },
-  {
-    "number": 263,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/263.webp",
-    "labels": []
-  },
-  {
-    "number": 264,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/264.webp",
-    "labels": []
-  },
-  {
-    "number": 265,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/265.webp",
-    "labels": []
-  },
-  {
-    "number": 266,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/266.webp",
-    "labels": []
-  },
-  {
-    "number": 267,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/267.webp",
-    "labels": []
-  },
-  {
-    "number": 268,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/268.webp",
-    "labels": []
-  },
-  {
-    "number": 269,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/269.webp",
-    "labels": []
-  },
-  {
-    "number": 270,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/270.webp",
-    "labels": []
-  },
-  {
-    "number": 271,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/271.webp",
-    "labels": []
-  },
-  {
-    "number": 272,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/272.webp",
-    "labels": []
-  },
-  {
-    "number": 273,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/273.webp",
-    "labels": []
-  },
-  {
-    "number": 274,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/274.webp",
-    "labels": []
-  },
-  {
-    "number": 275,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/275.webp",
-    "labels": []
-  },
-  {
-    "number": 276,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/276.webp",
-    "labels": []
-  },
-  {
-    "number": 277,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/277.webp",
-    "labels": []
-  },
-  {
-    "number": 278,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/278.webp",
-    "labels": []
-  },
-  {
-    "number": 279,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/279.webp",
-    "labels": []
-  },
-  {
-    "number": 280,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/280.webp",
-    "labels": []
-  },
-  {
-    "number": 281,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/281.webp",
-    "labels": []
-  },
-  {
-    "number": 282,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/282.webp",
-    "labels": []
-  },
-  {
-    "number": 283,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/283.webp",
-    "labels": []
-  },
-  {
-    "number": 284,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/284.webp",
-    "labels": []
-  },
-  {
-    "number": 285,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/285.webp",
-    "labels": []
-  },
-  {
-    "number": 286,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/286.webp",
-    "labels": []
-  },
-  {
-    "number": 287,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/287.webp",
-    "labels": []
-  },
-  {
-    "number": 288,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/288.webp",
-    "labels": []
-  },
-  {
-    "number": 289,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/289.webp",
-    "labels": []
-  },
-  {
-    "number": 290,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/290.webp",
-    "labels": []
-  },
-  {
-    "number": 291,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/291.webp",
-    "labels": []
-  },
-  {
-    "number": 292,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/292.webp",
-    "labels": []
-  },
-  {
-    "number": 293,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/293.webp",
-    "labels": []
-  },
-  {
-    "number": 294,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/294.webp",
-    "labels": []
-  },
-  {
-    "number": 295,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/295.webp",
-    "labels": []
-  },
-  {
-    "number": 296,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/296.webp",
-    "labels": []
-  },
-  {
-    "number": 297,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/297.webp",
-    "labels": []
-  },
-  {
-    "number": 298,
-    "title": "",
-    "width": 1148,
-    "height": 1488,
-    "image": "pages/298.webp",
-    "labels": []
   }
 ]

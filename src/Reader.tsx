@@ -129,7 +129,7 @@ interface ReaderProps {
 }
 
 export function Reader({ pages, words }: ReaderProps) {
-  const [pageIndex, setPageIndex] = useState(1);
+  const [pageIndex, setPageIndex] = useState(0);
   const [revealed, setRevealed] = useState<Set<number>>(() => new Set());
   const page = pages[pageIndex];
   const hasPrevious = pageIndex > 0;
@@ -186,12 +186,12 @@ export function Reader({ pages, words }: ReaderProps) {
                 onChange={(event) => openPage(Number(event.target.value))}>
                 {pages.map((item, index) => (
                   <option value={index} key={item.number}>
-                    {item.number}. {item.title || "Страница"}
+                    {index + 1}. {item.title || "Страница"}
                   </option>
                 ))}
               </select>
               <span aria-hidden="true" className="page-select__value">
-                <span>{page.number} <span className="total">/ {pages.length}</span></span>
+                <span>{pageIndex + 1} <span className="total">/ {pages.length}</span></span>
                 <Icon name="chevron" />
               </span>
             </label>

@@ -253,6 +253,8 @@ def main() -> None:
         number = page_index + 1
         entries, redactions, page_notes = get_entries(original, number)
         notes.extend(page_notes)
+        if not entries:
+            continue
         page = doc[page_index]
         for rect in redactions:
             page.add_redact_annot(rect, fill=False, cross_out=False)
