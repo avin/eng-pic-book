@@ -6,10 +6,10 @@ import { Modal } from "./Modal";
 import type { Voice } from "./speech";
 import { speak } from "./speech";
 
+/** The loaded card of one word; the dialog opens only once the open word's card is here. */
 type CardState =
-  | { status: "loading" }
-  | { status: "missing" }
-  | { status: "ready"; card: WordCard };
+  | { wordId: string; status: "missing" }
+  | { wordId: string; status: "ready"; card: WordCard };
 
 export function SpeakerIcon({ className = "card__speaker" }: { className?: string }) {
   return (
@@ -45,22 +45,25 @@ export function WordCardDialog({
   voice: Voice;
   onClose: () => void;
 }) {
-  const [state, setState] = useState<CardState>({ status: "loading" });
+  const [state, setState] = useState<CardState | null>(null);
 
   useEffect(() => {
     if (!wordId) return;
     let current = true;
-    setState({ status: "loading" });
     loadCard(wordId)
-      .then((card) => { if (current) setState(card ? { status: "ready", card } : { status: "missing" }); })
-      .catch(() => { if (current) setState({ status: "missing" }); });
+      .then((card) => {
+        if (current) setState(card ? { wordId, status: "ready", card } : { wordId, status: "missing" });
+      })
+      .catch(() => { if (current) setState({ wordId, status: "missing" }); });
     return () => { current = false; };
   }, [wordId]);
+
+  const loaded = wordId !== null && state?.wordId === wordId;
 
   const ipa = word?.ipa ? `[${word.ipa}]` : null;
 
   return (
-    <Modal open={wordId !== null && word !== undefined} onClose={onClose} className="card"
+    <Modal open={loaded && word !== undefined} onClose={onClose} className="card"
       title={word && (
         <button type="button" lang="en" className="card__word" title="Озвучить"
           onClick={() => speak(word.english, voice)}>
@@ -75,10 +78,9 @@ export function WordCardDialog({
         </p>
       )}
 
-      {state.status === "loading" && <p className="card__status">Загрузка…</p>}
-      {state.status === "missing" && <p className="card__status">Карточка для этого слова ещё не готова.</p>}
+      {state?.status === "missing" && <p className="card__status">Карточка для этого слова ещё не готова.</p>}
 
-      {state.status === "ready" && (
+      {state?.status === "ready" && (
         <>
           <ol className="card__senses">
             {state.card.senses.map((sense, index) => (
