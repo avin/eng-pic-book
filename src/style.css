@@ -121,7 +121,6 @@ button:focus-visible,
 }
 
 .answer--masked { background: var(--accent); }
-.answer--masked:hover { outline: 1px solid var(--accent); }
 .answer--masked:focus-visible { outline-offset: 1px; }
 
 .answer--revealed {
