@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-06-deltoid",
+  "english": "deltoid",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дельтовидная мышца", "дельтовидная"],
+      "meaning": "Округлая мышца, покрывающая плечевой сустав; она поднимает руку в сторону.",
+      "inBook": true,
+      "examples": [
+        { "en": "The deltoid lifts your arm out to the side.", "ru": "Дельтовидная мышца поднимает руку в сторону." },
+        { "en": "Shoulder presses are good for the deltoid.", "ru": "Жим гантелей над головой хорошо нагружает дельтовидную мышцу." }
+      ]
+    }
+  ]
+}

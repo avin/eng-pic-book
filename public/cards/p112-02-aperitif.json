@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p112-02-aperitif",
+  "english": "apéritif",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аперитив"],
+      "meaning": "Напиток, который пьют перед едой, чтобы возбудить аппетит. Обычно это вино или напиток с горьковатым вкусом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Guests were offered an apéritif before dinner.", "ru": "Перед ужином гостям предложили аперитив." },
+        { "en": "She ordered a dry sherry as an apéritif.", "ru": "В качестве аперитива она заказала сухой херес." },
+        { "en": "Let's have an apéritif on the terrace before lunch.", "ru": "Давайте выпьем аперитив на террасе перед обедом." }
+      ]
+    }
+  ]
+}

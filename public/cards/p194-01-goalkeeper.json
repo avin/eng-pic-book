@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p194-01-goalkeeper",
+  "english": "goalkeeper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["голкипер", "вратарь"],
+      "meaning": "Игрок, который защищает свои ворота и не даёт команде соперника забить мяч.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our goalkeeper made three great saves in the first half.", "ru": "Наш вратарь сделал три отличных сейва в первом тайме." },
+        { "en": "The goalkeeper threw the ball to a teammate.", "ru": "Вратарь бросил мяч партнёру." },
+        { "en": "He is the best goalkeeper in the league.", "ru": "Он лучший вратарь в лиге." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p149-08-armrest",
+  "english": "armrest",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "подлокотник"
+      ],
+      "meaning": "Опора по бокам кресла или сиденья, на которую удобно положить руку или локоть.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She rested her arm on the armrest.",
+          "ru": "Она положила руку на подлокотник."
+        },
+        {
+          "en": "The middle armrest folds down in the back seat.",
+          "ru": "Средний подлокотник на заднем сиденье откидывается вниз."
+        },
+        {
+          "en": "This chair has a soft armrest, which is very comfortable.",
+          "ru": "У этого кресла мягкий подлокотник, очень удобно."
+        }
+      ]
+    }
+  ]
+}

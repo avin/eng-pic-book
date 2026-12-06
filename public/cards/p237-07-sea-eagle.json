@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-07-sea-eagle",
+  "english": "sea eagle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["орлан"],
+      "meaning": "Крупный хищный орёл, который живёт у морских побережий и озёр и в основном питается рыбой.",
+      "inBook": true,
+      "examples": [
+        { "en": "A sea eagle swooped low over the water and grabbed a fish.", "ru": "Орлан низко спикировал над водой и схватил рыбу." },
+        { "en": "The sea eagle built its huge nest on a rocky cliff.", "ru": "Орлан построил огромное гнездо на скалистом обрыве." },
+        { "en": "We watched a sea eagle circling above the bay.", "ru": "Мы смотрели, как орлан кружит над бухтой." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-07-vodka-and-orange",
+  "english": "vodka and orange",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["водка с апельсиновым соком"],
+      "meaning": "Простой коктейль из водки и апельсинового сока, который подают со льдом в высоком стакане.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have a vodka and orange, please.", "ru": "Мне водку с апельсиновым соком, пожалуйста." },
+        { "en": "Vodka and orange is a simple drink to make at home.", "ru": "Водку с апельсиновым соком несложно приготовить дома." }
+      ]
+    }
+  ]
+}

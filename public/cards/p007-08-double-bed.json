@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p007-08-double-bed",
+  "english": "double bed",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["двуспальная кровать"],
+      "meaning": "Кровать, рассчитанная на двух человек.",
+      "inBook": true,
+      "examples": [
+        { "en": "They bought a new double bed for the main bedroom.", "ru": "Они купили новую двуспальную кровать для большой спальни." },
+        { "en": "The double bed takes up most of the room.", "ru": "Двуспальная кровать занимает почти всю комнату." }
+      ]
+    }
+  ]
+}

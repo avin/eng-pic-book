@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-05-hit-v",
+  "english": "hit (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["попасть", "поразить"],
+      "meaning": "Попасть в цель при стрельбе, броске или ударе.",
+      "inBook": true,
+      "examples": [
+        { "en": "She hit the target right in the centre.", "ru": "Она попала точно в центр мишени." },
+        { "en": "The ball hit the window and broke the glass.", "ru": "Мяч ударил в окно и разбил стекло." }
+      ]
+    }
+  ]
+}

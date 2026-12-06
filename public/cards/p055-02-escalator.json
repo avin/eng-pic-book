@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p055-02-escalator",
+  "english": "escalator",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["эскалатор"],
+      "meaning": "Движущаяся лестница, которая сама поднимает или опускает людей между этажами в магазине, метро или аэропорту.",
+      "inBook": true,
+      "examples": [
+        { "en": "We took the escalator down to the underground platform.", "ru": "Мы спустились на эскалаторе на платформу метро." },
+        { "en": "The escalator is out of order, so we'll use the stairs.", "ru": "Эскалатор не работает, поэтому пойдём по лестнице." },
+        { "en": "Please stand on the right when you use the escalator.", "ru": "Пожалуйста, стойте справа, когда пользуетесь эскалатором." }
+      ]
+    }
+  ]
+}

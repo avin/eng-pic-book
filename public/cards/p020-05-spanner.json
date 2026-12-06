@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-05-spanner",
+  "english": "spanner",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гаечный ключ"],
+      "meaning": "Металлический инструмент с открытым зевом на конце, которым откручивают и закручивают гайки и болты.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a spanner to tighten the nut on the pipe.", "ru": "Затяните гайку на трубе гаечным ключом." },
+        { "en": "I need a ten-millimetre spanner for this bolt.", "ru": "Для этого болта мне нужен гаечный ключ на десять миллиметров." },
+        { "en": "He keeps his spanners in a long metal rack.", "ru": "Он хранит свои гаечные ключи в длинной металлической стойке." }
+      ]
+    }
+  ],
+  "note": "В британском английском — spanner, в американском — wrench."
+}

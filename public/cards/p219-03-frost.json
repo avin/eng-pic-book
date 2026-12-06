@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p219-03-frost",
+  "english": "frost",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["иней", "заморозок"],
+      "meaning": "Белый налёт из ледяных кристалликов, который появляется на траве, крышах и стёклах в морозную ночь.",
+      "inBook": true,
+      "examples": [
+        { "en": "The grass was white with frost this morning.", "ru": "Этим утром трава была белой от инея." },
+        { "en": "There was a hard frost last night, so the car windscreen was icy.", "ru": "Прошлой ночью были сильные заморозки, и лобовое стекло машины обледенело." }
+      ]
+    }
+  ]
+}

@@ -3,6 +3,7 @@ import type { CSSProperties } from "react";
 import type { Label, Page, Region, Word } from "./book";
 import { usePanZoom } from "./usePanZoom";
 import { SettingsDialog } from "./SettingsDialog";
+import { WordCardDialog } from "./WordCardDialog";
 import { speak, useSettings } from "./speech";
 
 // One size for every caption, scaled with the page width.
@@ -114,26 +115,28 @@ function Answer({
       }}>
         <span className="caption-content" style={prompt.style}>{word.russian}</span>
       </span>
-      <button
-        type="button"
-        className={revealed ? "answer answer--revealed" : "answer answer--masked"}
-        style={{ ...position(label), fontSize: CAPTION_FONT_SIZE }}
-        aria-label={revealed ? undefined : `Показать перевод «${word.russian}»`}
-        aria-disabled={revealed}
-        tabIndex={revealed ? -1 : undefined}
-        onClick={revealed ? undefined : reveal}
-      >
-        {revealed && (
+      {revealed ? (
+        // Not a <button>: Chrome neither selects nor copies text inside a button.
+        <div className="answer answer--revealed" style={{ ...position(label), fontSize: CAPTION_FONT_SIZE }}>
           <span className="caption-content" style={answer.style ?? captionAlignment(label)}>
             <span>
-              <strong lang="en" className="answer__english" title="Озвучить" onClick={say}>{word.english}</strong>
+              <strong lang="en" className="answer__english" title="Клик — озвучить, удержание — карточка слова"
+                data-hold data-word-id={label.wordId} onClick={say}>{word.english}</strong>
               {ipa && !separateIpa && <> <span lang="und-fonipa">{ipa}</span></>}
             </span>
             {separateIpa && <span lang="und-fonipa">{ipa}</span>}
             {word.pronunciationRu && <span className="answer__pronunciation">{word.pronunciationRu}</span>}
           </span>
-        )}
-      </button>
+        </div>
+      ) : (
+        <button
+          type="button"
+          className="answer answer--masked"
+          style={{ ...position(label), fontSize: CAPTION_FONT_SIZE }}
+          aria-label={`Показать перевод «${word.russian}»`}
+          onClick={reveal}
+        />
+      )}
     </>
   );
 }
@@ -161,7 +164,11 @@ export function Reader({ pages, words }: ReaderProps) {
   const page = pages[pageIndex];
   const hasPrevious = pageIndex > 0;
   const hasNext = pageIndex < pages.length - 1;
-  const { viewportRef, contentRef, view, dragging, placeAtStart } = usePanZoom();
+  const [cardWordId, setCardWordId] = useState<string | null>(null);
+  // A long press on a revealed English word opens its card.
+  const { viewportRef, contentRef, view, dragging, placeAtStart } = usePanZoom((target) => {
+    if (target.dataset.wordId) setCardWordId(target.dataset.wordId);
+  });
   const [settings, updateSettings] = useSettings();
   const [settingsOpen, setSettingsOpen] = useState(false);
 
@@ -281,6 +288,8 @@ export function Reader({ pages, words }: ReaderProps) {
 
       <SettingsDialog open={settingsOpen} onClose={() => setSettingsOpen(false)}
         settings={settings} updateSettings={updateSettings} />
+      <WordCardDialog wordId={cardWordId} word={cardWordId ? words[cardWordId] : undefined}
+        voiceURI={settings.voiceURI} onClose={() => setCardWordId(null)} />
     </main>
   );
 }

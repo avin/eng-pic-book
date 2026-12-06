@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p235-10-nightingale",
+  "english": "nightingale",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["соловей"],
+      "meaning": "Скромная коричневатая птица, которая поёт красивой и сложной трелью, в основном ночью и весной.",
+      "inBook": true,
+      "examples": [
+        { "en": "A nightingale sang in the bushes at the bottom of the garden.", "ru": "В кустах в конце сада пел соловей." },
+        { "en": "We sat outside and listened to the nightingale until midnight.", "ru": "Мы сидели на улице и слушали соловья до полуночи." },
+        { "en": "Nightingales are famous for their beautiful song.", "ru": "Соловьи известны своим красивым пением." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-16-sieve",
+  "english": "sieve",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сито"],
+      "meaning": "Посуда с мелкой сеткой, через которую просеивают муку или процеживают жидкость, отделяя крупные кусочки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pass the flour through a sieve before baking.", "ru": "Просейте муку через сито перед выпечкой." },
+        { "en": "The sieve is blocked with tea leaves.", "ru": "Сито забилось чайными листьями." },
+        { "en": "Use a fine sieve for icing sugar.", "ru": "Используйте мелкое сито для сахарной пудры." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["просеивать"],
+      "meaning": "Пропускать сыпучий продукт через сито, чтобы убрать комки и сделать его мягким и пушистым.",
+      "examples": [
+        { "en": "Sieve the flour and baking powder together.", "ru": "Просейте муку и разрыхлитель вместе." },
+        { "en": "She sieved the sauce to make it smooth.", "ru": "Она процедила соус через сито, чтобы он стал гладким." },
+        { "en": "Sieve the icing sugar over the cake.", "ru": "Просейте сахарную пудру над тортом." }
+      ]
+    }
+  ]
+}

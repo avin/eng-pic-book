@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-07-return",
+  "english": "return",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["приём подачи", "ответный удар"],
+      "meaning": "В теннисе: ответный удар по мячу, которым игрок возвращает подачу или удар соперника.",
+      "inBook": true,
+      "examples": [
+        { "en": "Her return of serve was excellent.", "ru": "Её приём подачи был отличным." },
+        { "en": "He hit a fast return to the back of the court.", "ru": "Он сделал быстрый ответный удар в глубину корта." },
+        { "en": "A good return puts pressure on the server.", "ru": "Хороший приём подачи создаёт давление на подающего." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обратный билет", "возвращение"],
+      "meaning": "Билет на поездку туда и обратно или возврат в исходное место после поездки.",
+      "examples": [
+        { "en": "I bought a return ticket to London.", "ru": "Я купил билет до Лондона и обратно." },
+        { "en": "We missed the last train on our return from the match.", "ru": "По дороге обратно с матча мы опоздали на последний поезд." },
+        { "en": "Welcome back! We missed you during your return.", "ru": "С возвращением! Мы скучали по тебе, пока тебя не было." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-02-chestnut",
+  "english": "chestnut",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "каштан"
+      ],
+      "meaning": "Блестящий тёмно-коричневый орех, который растёт в колючей кожуре на каштановом дереве; его обычно печут или варят.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We roasted chestnuts on the open fire at Christmas.",
+          "ru": "На Рождество мы жарили каштаны на открытом огне."
+        },
+        {
+          "en": "Sweet chestnuts are my favourite in winter.",
+          "ru": "Съедобные каштаны — мои любимые зимой."
+        },
+        {
+          "en": "The shiny chestnut fell out of its prickly case.",
+          "ru": "Блестящий каштан выпал из своей колючей кожуры."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": [
+        "каштановый",
+        "тёмно-рыжий"
+      ],
+      "meaning": "Цвет тёмно-рыжего оттенка коричневого, как у спелого каштана; обычно говорят о волосах и масти лошадей.",
+      "examples": [
+        {
+          "en": "She has long chestnut hair.",
+          "ru": "У неё длинные каштановые волосы."
+        },
+        {
+          "en": "He rode a chestnut horse across the field.",
+          "ru": "Он проскакал через поле на лошади каштановой масти."
+        }
+      ]
+    }
+  ]
+}

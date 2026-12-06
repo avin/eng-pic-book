@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-01-cleaver",
+  "english": "cleaver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["секач", "мясницкий нож"],
+      "meaning": "Тяжёлый широкий нож с прямоугольным лезвием, которым рубят мясо и кости.",
+      "inBook": true,
+      "examples": [
+        { "en": "The butcher split the bone with a cleaver.", "ru": "Мясник разрубил кость секачом." },
+        { "en": "Use a cleaver to chop through the chicken bones.", "ru": "Используйте секач, чтобы разрубить куриные кости." },
+        { "en": "A heavy cleaver is easier to use on thick meat.", "ru": "Тяжёлым секачом удобнее резать толстое мясо." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-14-rigging",
+  "english": "rigging",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бегучий такелаж", "такелаж"],
+      "meaning": "Система тросов и канатов на парусном судне, с помощью которых поднимают, опускают и регулируют паруса.",
+      "inBook": true,
+      "examples": [
+        { "en": "Check the rigging for worn ropes before every race.", "ru": "Перед каждой гонкой проверяйте тросы такелажа на износ." },
+        { "en": "The sailors climbed the rigging to fix the damaged sail.", "ru": "Моряки поднялись по такелажу, чтобы починить повреждённый парус." },
+        { "en": "Tighten the rigging so the mast stays straight.", "ru": "Натяните такелаж, чтобы мачта стояла прямо." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-15-cedar",
+  "english": "cedar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кедр"],
+      "meaning": "Большое вечнозелёное хвойное дерево с ароматной древесиной и мягкими иглами, собранными в розетки; растёт в горах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The garden was shaded by a huge cedar.", "ru": "Сад был в тени огромного кедра." },
+        { "en": "Cedar wood smells lovely and is used for chests.", "ru": "Кедровая древесина приятно пахнет, из неё делают сундуки." },
+        { "en": "The cedar tree on the hill is hundreds of years old.", "ru": "Кедру на холме уже сотни лет." }
+      ]
+    }
+  ]
+}

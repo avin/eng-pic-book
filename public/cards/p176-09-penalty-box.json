@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-09-penalty-box",
+  "english": "penalty box",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скамейка штрафников", "штрафная скамья"],
+      "meaning": "Скамья у борта хоккейной площадки, куда судья отправляет игрока за нарушение правил; он должен просидеть там определённое время.",
+      "inBook": true,
+      "examples": [
+        { "en": "The player spent two minutes in the penalty box.", "ru": "Игрок провёл две минуты на скамейке штрафников." },
+        { "en": "After the rough tackle he was sent to the penalty box.", "ru": "После грубого подката его отправили на скамейку штрафников." }
+      ]
+    }
+  ]
+}

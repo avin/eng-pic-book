@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-08-orchestra",
+  "english": "orchestra",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["оркестр"],
+      "meaning": "Большая группа музыкантов, которые вместе играют под управлением дирижёра.",
+      "inBook": true,
+      "examples": [
+        { "en": "The orchestra played a symphony by Beethoven.", "ru": "Оркестр исполнил симфонию Бетховена." },
+        { "en": "She joined the school orchestra last year.", "ru": "В прошлом году она вступила в школьный оркестр." },
+        { "en": "The orchestra tuned their instruments before the concert.", "ru": "Перед концертом оркестр настроил инструменты." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["партер"],
+      "meaning": "Передние ряды кресел в зрительном зале театра, ближе всего к сцене; в британском английском так называют места в партере.",
+      "examples": [
+        { "en": "We had seats in the orchestra, close to the stage.", "ru": "Наши места были в партере, близко к сцене." },
+        { "en": "The orchestra was almost full on the opening night.", "ru": "В первый вечер партер был почти полон." },
+        { "en": "Seats in the orchestra are the most expensive.", "ru": "Места в партере самые дорогие." }
+      ]
+    }
+  ]
+}

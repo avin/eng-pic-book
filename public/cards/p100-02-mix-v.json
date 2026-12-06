@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-02-mix-v",
+  "english": "mix (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["замешивать", "смешивать"],
+      "meaning": "Соединять ингредиенты в однородную массу, например при приготовлении теста или крема.",
+      "inBook": true,
+      "examples": [
+        { "en": "Mix the eggs and sugar until pale and fluffy.", "ru": "Взбивайте яйца с сахаром, пока масса не станет светлой и пышной." },
+        { "en": "Gently mix the dry ingredients with the butter.", "ru": "Аккуратно смешайте сухие ингредиенты с маслом." },
+        { "en": "He mixed the batter in a big plastic bowl.", "ru": "Он замесил тесто в большой пластиковой миске." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["смесь"],
+      "meaning": "Готовая смесь сухих ингредиентов, в которую нужно добавить воду, молоко или яйца.",
+      "examples": [
+        { "en": "I bought a packet of chocolate cake mix.", "ru": "Я купила пакет смеси для шоколадного кекса." },
+        { "en": "Add water to the mix and stir until smooth.", "ru": "Добавьте воду в смесь и размешайте до гладкости." },
+        { "en": "The pancake mix needs to rest for ten minutes.", "ru": "Смесь для блинов нужно оставить на десять минут." }
+      ]
+    }
+  ]
+}

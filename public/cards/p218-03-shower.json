@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p218-03-shower",
+  "english": "shower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ливень", "кратковременный дождь"],
+      "meaning": "Короткий дождь, часто сильный, который быстро начинается и быстро заканчивается.",
+      "inBook": true,
+      "examples": [
+        { "en": "Expect scattered showers this afternoon.", "ru": "Днём ожидаются местами кратковременные дожди." },
+        { "en": "We got caught in a sudden shower on the way home.", "ru": "По дороге домой нас застал внезапный ливень." },
+        { "en": "A heavy shower passed over the town.", "ru": "Над городом прошёл сильный ливень." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["душ"],
+      "meaning": "Устройство для мытья, из которого вода льётся сверху; также сам процесс мытья под ним.",
+      "examples": [
+        { "en": "I'll have a quick shower before we go out.", "ru": "Я быстро приму душ, прежде чем мы выйдем." },
+        { "en": "The shower in the hotel room was broken.", "ru": "Душ в номере гостиницы был сломан." }
+      ]
+    }
+  ]
+}

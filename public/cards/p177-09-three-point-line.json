@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p177-09-three-point-line",
+  "english": "three-point line",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трёхочковая линия", "линия трёхочкового броска"],
+      "meaning": "Дугообразная линия на баскетбольной площадке; попадание мячом из-за неё приносит три очка.",
+      "inBook": true,
+      "examples": [
+        { "en": "He scored a basket from behind the three-point line.", "ru": "Он забросил мяч из-за трёхочковой линии." },
+        { "en": "The shooter stood just outside the three-point line.", "ru": "Бросающий стоял чуть за трёхочковой линией." }
+      ]
+    }
+  ]
+}

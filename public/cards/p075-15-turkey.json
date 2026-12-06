@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-15-turkey",
+  "english": "turkey",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["индейка", "индюк", "индюшатина"],
+      "meaning": "Крупная домашняя птица с мясом, которое часто готовят на праздники. Мясо индейки считается нежирным.",
+      "inBook": true,
+      "examples": [
+        { "en": "We always have roast turkey at Christmas.", "ru": "На Рождество у нас всегда запечённая индейка." },
+        { "en": "Turkey is leaner than chicken.", "ru": "Индейка нежирнее курицы." },
+        { "en": "The turkey weighed nearly five kilos.", "ru": "Индейка весила почти пять килограммов." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p128-03-neonatal-incubator",
+  "english": "neonatal incubator",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["неонатальный инкубатор", "инкубатор для новорождённых"],
+      "meaning": "Закрытая кроватка с контролем температуры и кислорода, в которой выхаживают недоношенных или больных новорождённых.",
+      "inBook": true,
+      "examples": [
+        { "en": "The premature baby stayed in a neonatal incubator for three weeks.", "ru": "Недоношенный малыш три недели провёл в неонатальном инкубаторе." },
+        { "en": "The nurses checked the temperature inside the neonatal incubator every hour.", "ru": "Медсёстры каждый час проверяли температуру внутри неонатального инкубатора." },
+        { "en": "Doctors placed the twins in a neonatal incubator after the birth.", "ru": "После родов врачи поместили близнецов в неонатальный инкубатор." }
+      ]
+    }
+  ]
+}

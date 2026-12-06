@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-07-helmet",
+  "english": "helmet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["каска", "шлем"],
+      "meaning": "Твёрдый защитный головной убор, который защищает голову от ударов при работе или езде.",
+      "inBook": true,
+      "examples": [
+        { "en": "Firefighters must wear a helmet at all times.", "ru": "Пожарные должны всегда носить каску." },
+        { "en": "She put on her helmet before getting on the bike.", "ru": "Она надела шлем, прежде чем сесть на велосипед." }
+      ]
+    }
+  ]
+}

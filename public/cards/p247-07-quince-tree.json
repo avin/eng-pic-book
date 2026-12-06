@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-07-quince-tree",
+  "english": "quince tree",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["айва"],
+      "meaning": "Небольшое фруктовое дерево с жёлтыми ароматными плодами. Айву обычно варят или запекают, потому что в сыром виде она твёрдая и вяжущая.",
+      "inBook": true,
+      "examples": [
+        { "en": "The quince tree produces hard yellow fruit in autumn.", "ru": "Айва даёт твёрдые жёлтые плоды осенью." },
+        { "en": "Grandma made jam from the quinces she picked off the tree.", "ru": "Бабушка сварила варенье из айвы, которую сорвала с дерева." }
+      ]
+    }
+  ]
+}

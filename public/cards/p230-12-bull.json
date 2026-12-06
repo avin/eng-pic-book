@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-12-bull",
+  "english": "bull",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бык"],
+      "meaning": "Взрослый самец крупного домашнего скота, например коровы; на ферме его используют для размножения.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bull stood in the field, chewing grass slowly.", "ru": "Бык стоял в поле и медленно жевал траву." },
+        { "en": "Farmers must keep a careful eye on a bull.", "ru": "Фермеры должны внимательно следить за быком." },
+        { "en": "A bull charged at the fence when the gate opened.", "ru": "Бык бросился на изгородь, когда открыли ворота." }
+      ]
+    }
+  ]
+}

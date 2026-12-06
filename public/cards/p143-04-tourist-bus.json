@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p143-04-tourist-bus",
+  "english": "tourist bus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["туристический автобус", "экскурсионный автобус"],
+      "meaning": "Автобус для экскурсий, который возит туристов по главным достопримечательностям города и часто позволяет выходить и садиться в любой точке маршрута.",
+      "inBook": true,
+      "examples": [
+        { "en": "We took a tourist bus around the city to see the main sights.", "ru": "Мы поехали по городу на туристическом автобусе, чтобы осмотреть главные достопримечательности." },
+        { "en": "The tourist bus stops at fifteen famous landmarks.", "ru": "Туристический автобус останавливается у пятнадцати известных достопримечательностей." },
+        { "en": "Hop on the tourist bus outside the cathedral if you like.", "ru": "Если хотите, садитесь на экскурсионный автобус у собора." }
+      ]
+    }
+  ]
+}

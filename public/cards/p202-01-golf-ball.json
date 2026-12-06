@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p202-01-golf-ball",
+  "english": "golf ball",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мяч для игры в гольф", "мяч для гольфа"],
+      "meaning": "Маленький твёрдый мяч с углублениями на поверхности, которым играют в гольф.",
+      "inBook": true,
+      "examples": [
+        { "en": "He hit the golf ball straight down the fairway.", "ru": "Он отправил мяч прямо по фервею." },
+        { "en": "Golf balls are small and easy to lose in long grass.", "ru": "Мячи для гольфа маленькие, и их легко потерять в высокой траве." },
+        { "en": "She bought a box of new golf balls for the summer.", "ru": "Она купила коробку новых мячей для гольфа на лето." }
+      ]
+    }
+  ]
+}

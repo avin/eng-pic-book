@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p110-01-child-s-meal",
+  "english": "child’s meal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["детское меню", "детский обед"],
+      "meaning": "Порция еды в ресторане или кафе для ребёнка. Она обычно меньше по размеру и дешевле, чем взрослая.",
+      "inBook": true,
+      "examples": [
+        { "en": "Do you have a child's meal for my five-year-old?", "ru": "У вас есть детское меню для моего пятилетнего сына?" },
+        { "en": "The child's meal comes with a small toy.", "ru": "Детский обед подают с маленькой игрушкой." }
+      ]
+    }
+  ]
+}

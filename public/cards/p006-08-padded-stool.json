@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p006-08-padded-stool",
+  "english": "padded stool",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пуф", "табурет с мягким сиденьем"],
+      "meaning": "Низкое сиденье без спинки, обитое мягкой тканью; на нём сидят или ставят ноги.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sat on the padded stool to put on her shoes.", "ru": "Она села на пуф, чтобы надеть туфли." },
+        { "en": "A padded stool stands at the foot of the bed.", "ru": "В ногах кровати стоит пуф." }
+      ]
+    }
+  ]
+}

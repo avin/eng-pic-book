@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-02-stamen",
+  "english": "stamen",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тычинка"],
+      "meaning": "Мужская часть цветка: тонкая нить с пыльником, в котором созревает пыльца.",
+      "inBook": true,
+      "examples": [
+        { "en": "Each stamen ends in a small yellow pollen sac.", "ru": "Каждая тычинка заканчивается маленьким жёлтым пыльником." },
+        { "en": "Count the stamens inside the lily flower.", "ru": "Посчитай тычинки внутри цветка лилии." }
+      ]
+    }
+  ]
+}

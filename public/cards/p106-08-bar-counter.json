@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p106-08-bar-counter",
+  "english": "bar counter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["барная стойка", "стойка бара"],
+      "meaning": "Длинная стойка в баре, за которой работает бармен и где сидят гости.",
+      "inBook": true,
+      "examples": [
+        { "en": "We sat at the bar counter and watched the cocktails being made.", "ru": "Мы сидели у барной стойки и смотрели, как готовят коктейли." },
+        { "en": "Wipe down the bar counter before the evening rush.", "ru": "Протрите барную стойку перед вечерним наплывом гостей." },
+        { "en": "Put the empty glasses back on the bar counter.", "ru": "Поставьте пустые стаканы обратно на барную стойку." }
+      ]
+    }
+  ]
+}

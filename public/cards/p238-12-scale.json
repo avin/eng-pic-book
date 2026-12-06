@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p238-12-scale",
+  "english": "scale",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чешуя"],
+      "meaning": "Тонкая плоская пластинка, покрывающая кожу рыб, змей и некоторых других животных.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fish's scales shone silver in the sunlight.", "ru": "Чешуя рыбы блестела серебром на солнце." },
+        { "en": "The snake's scales are smooth and dry.", "ru": "Чешуя змеи гладкая и сухая." },
+        { "en": "Please remove the scales before you cook the fish.", "ru": "Пожалуйста, очистите рыбу от чешуи перед готовкой." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["масштаб"],
+      "meaning": "Соотношение между размером изображения или модели и размером реального объекта, например на карте или в чертеже.",
+      "examples": [
+        { "en": "This map has a scale of one to ten thousand.", "ru": "Масштаб этой карты — один к десяти тысячам." },
+        { "en": "The architect drew the house on a small scale.", "ru": "Архитектор нарисовал дом в небольшом масштабе." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["весы"],
+      "meaning": "Прибор для измерения массы; в этом значении чаще употребляется во множественном числе «scales».",
+      "examples": [
+        { "en": "She weighed the flour on the kitchen scales.", "ru": "Она взвесила муку на кухонных весах." },
+        { "en": "Put the parcel on the scale, please.", "ru": "Положите посылку на весы, пожалуйста." }
+      ]
+    }
+  ]
+}

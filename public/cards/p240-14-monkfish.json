@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p240-14-monkfish",
+  "english": "monkfish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["морской чёрт", "удильщик"],
+      "meaning": "Крупная морская донная рыба с широкой головой и большой пастью; её мясо ценится в кулинарии.",
+      "inBook": true,
+      "examples": [
+        { "en": "Monkfish has firm, white meat with no bones.", "ru": "Мясо морского чёрта плотное, белое и без костей." },
+        { "en": "Monkfish tail is often grilled or roasted.", "ru": "Хвост морского чёрта часто жарят на гриле или запекают." },
+        { "en": "The monkfish waited on the seabed for prey.", "ru": "Морской чёрт поджидал добычу на морском дне." }
+      ]
+    }
+  ]
+}

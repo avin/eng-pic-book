@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p076-03-rainbow-trout",
+  "english": "rainbow trout",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["радужная форель"],
+      "meaning": "Пресноводная рыба семейства лососевых с розоватой полосой на боку. Её выращивают на фермах и готовят целиком.",
+      "inBook": true,
+      "examples": [
+        { "en": "Rainbow trout is often served with toasted almonds.", "ru": "Радужную форель часто подают с поджаренным миндалём." },
+        { "en": "We caught a rainbow trout in the river.", "ru": "Мы поймали радужную форель в реке." },
+        { "en": "Rainbow trout is sold fresh at the local fish counter.", "ru": "Радужную форель продают свежей в местном рыбном отделе." }
+      ]
+    }
+  ]
+}

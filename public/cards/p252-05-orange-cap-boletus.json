@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p252-05-orange-cap-boletus",
+  "english": "orange-cap boletus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подосиновик"],
+      "meaning": "Съедобный гриб с ярко-оранжевой или красновато-оранжевой шляпкой; растёт в лесу рядом с осинами.",
+      "inBook": true,
+      "examples": [
+        { "en": "An orange-cap boletus has a bright red-orange cap.", "ru": "У подосиновика яркая красновато-оранжевая шляпка." },
+        { "en": "We found an orange-cap boletus near the aspen trees.", "ru": "Мы нашли подосиновик возле осин." },
+        { "en": "Orange-cap boletus is delicious when it is fried.", "ru": "Подосиновик очень вкусный, если его пожарить." }
+      ]
+    }
+  ]
+}

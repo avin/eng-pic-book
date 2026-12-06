@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-05-bake-v",
+  "english": "bake (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["выпекать", "запекать"],
+      "meaning": "Готовить хлеб, торты и печенье в духовке; так же готовят и другие блюда сухим жаром.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll bake a cake for Mum's birthday.", "ru": "Я испеку торт ко дню рождения мамы." },
+        { "en": "They baked the potatoes for about an hour.", "ru": "Они запекли картофель примерно за час." },
+        { "en": "Bake the biscuits until golden brown.", "ru": "Выпекайте печенье до золотистого цвета." }
+      ]
+    }
+  ]
+}

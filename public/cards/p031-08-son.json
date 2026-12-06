@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-08-son",
+  "english": "son",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сын"],
+      "meaning": "Мальчик или мужчина по отношению к своим родителям.",
+      "inBook": true,
+      "examples": [
+        { "en": "Their son plays the piano beautifully.", "ru": "Их сын прекрасно играет на пианино." },
+        { "en": "My son starts school next September.", "ru": "Мой сын пойдёт в школу в следующем сентябре." },
+        { "en": "She has one son and two daughters.", "ru": "У неё один сын и две дочери." }
+      ]
+    }
+  ]
+}

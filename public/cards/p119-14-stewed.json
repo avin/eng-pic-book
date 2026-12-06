@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-14-stewed",
+  "english": "stewed",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["тушёный", "тушённый на медленном огне"],
+      "meaning": "Медленно приготовленный на слабом огне в небольшом количестве жидкости; чаще всего так говорят о мясе и фруктах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The stewed beef was tender after three hours.", "ru": "Тушёная говядина стала мягкой через три часа." },
+        { "en": "Stewed apples with custard are a classic pudding.", "ru": "Тушёные яблоки с заварным кремом — классический пудинг." },
+        { "en": "Stewed lamb with carrots smelled wonderful in the kitchen.", "ru": "Тушёная баранина с морковью так вкусно пахла на кухне." }
+      ]
+    }
+  ]
+}

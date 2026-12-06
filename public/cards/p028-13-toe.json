@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-13-toe",
+  "english": "toe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["палец ноги"],
+      "meaning": "Один из пальцев стопы.",
+      "inBook": true,
+      "examples": [
+        { "en": "I stubbed my toe on the bed frame.", "ru": "Я ударил палец ноги о раму кровати." },
+        { "en": "She wiggled her toes in the warm sand.", "ru": "Она шевелила пальцами ног в тёплом песке." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["носок (обуви)"],
+      "meaning": "Передняя часть обуви, которая закрывает пальцы ног.",
+      "examples": [
+        { "en": "The toe of my boot is scuffed.", "ru": "Носок моего ботинка поцарапан." },
+        { "en": "These shoes have pointed toes.", "ru": "У этих туфель острые носы." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "on your toes", "ru": "начеку, настороже" }
+  ]
+}

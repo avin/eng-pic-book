@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p233-02-white-whale",
+  "english": "white whale",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["белуха"],
+      "meaning": "Небольшой белый зубатый кит, который живёт в холодных арктических водах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The white whale has a round head and no dorsal fin.", "ru": "У белухи круглая голова и нет спинного плавника." },
+        { "en": "White whales often swim in small groups near the ice.", "ru": "Белухи часто плавают небольшими группами у кромки льда." }
+      ]
+    }
+  ],
+  "note": "В английском чаще говорят «beluga»."
+}

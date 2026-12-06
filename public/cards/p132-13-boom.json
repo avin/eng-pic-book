@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-13-boom",
+  "english": "boom",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стрела крана", "стрела"],
+      "meaning": "Длинная подвижная балка на кране или пожарной машине, которая поднимает груз или людей на высоту.",
+      "inBook": true,
+      "examples": [
+        { "en": "The crane's boom swung slowly over the building site.", "ru": "Стрела крана медленно двигалась над стройплощадкой." },
+        { "en": "The fire engine's boom reached the top floor of the flats.", "ru": "Стрела пожарной машины доставала до верхнего этажа дома." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грохот", "гул"],
+      "meaning": "Громкий глухой звук, например от взрыва, грома или падения тяжёлого предмета.",
+      "examples": [
+        { "en": "We heard a loud boom from the next street.", "ru": "Мы услышали громкий грохот с соседней улицы." },
+        { "en": "Thunder gave a sudden boom right over the house.", "ru": "Гром внезапно грохнул прямо над домом." }
+      ]
+    }
+  ]
+}

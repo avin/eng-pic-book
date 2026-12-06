@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p143-07-tram",
+  "english": "tram",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трамвай"],
+      "meaning": "Городской электрический рельсовый транспорт, который ходит по улицам по собственным рельсам.",
+      "inBook": true,
+      "examples": [
+        { "en": "We took the tram across the city to the museum.", "ru": "Мы доехали на трамвае через весь город до музея." },
+        { "en": "The tram stop is just around the corner from the school.", "ru": "Трамвайная остановка находится прямо за углом от школы." },
+        { "en": "Trams in Manchester run on tracks in the middle of the street.", "ru": "Трамваи в Манчестере ходят по рельсам посреди улицы." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-16-trap-and-skeet-shooting",
+  "english": "trap and skeet shooting",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стендовая стрельба"],
+      "meaning": "Стрельба из ружья по летящим глиняным тарелочкам, которые выбрасывает специальное устройство.",
+      "inBook": true,
+      "examples": [
+        { "en": "Trap and skeet shooting is popular in the countryside.", "ru": "Стендовая стрельба популярна в сельской местности." },
+        { "en": "In trap and skeet shooting, he hit eighteen of twenty clay pigeons.", "ru": "В стендовой стрельбе он поразил восемнадцать из двадцати тарелочек." },
+        { "en": "Trap and skeet shooting use shotguns rather than rifles.", "ru": "В стендовой стрельбе используют ружья, а не винтовки." }
+      ]
+    }
+  ]
+}

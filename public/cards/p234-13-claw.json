@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-13-claw",
+  "english": "claw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "коготь"
+      ],
+      "meaning": "Острый изогнутый ноготь на лапе животного или птицы; помогает лазать, копать и держать добычу.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The cat's claws scratched the sofa again.",
+          "ru": "Кошачьи когти опять поцарапали диван."
+        },
+        {
+          "en": "An eagle grips its prey with sharp claws.",
+          "ru": "Орёл держит добычу острыми когтями."
+        },
+        {
+          "en": "Trim the dog's claws so they don't snag the carpet.",
+          "ru": "Подстриги собаке когти, чтобы они не цеплялись за ковёр."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "клешня"
+      ],
+      "meaning": "Большая крепкая клешня рака, краба или омара, которой они хватают добычу и защищаются.",
+      "examples": [
+        {
+          "en": "The lobster snapped its claw at the diver.",
+          "ru": "Омар щёлкнул клешнёй на ныряльщика."
+        },
+        {
+          "en": "Crabs use their large claws to catch food.",
+          "ru": "Крабы ловят еду своими большими клешнями."
+        },
+        {
+          "en": "Hold the crab carefully by the back of its claw.",
+          "ru": "Аккуратно держите краба за основание клешни."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": [
+        "царапать",
+        "цепляться"
+      ],
+      "meaning": "Царапать чем-то острым; также судорожно хвататься или цепляться руками за что-то.",
+      "examples": [
+        {
+          "en": "The kitten clawed at the curtains and ripped them.",
+          "ru": "Котёнок вцепился в занавески когтями и порвал их."
+        },
+        {
+          "en": "He clawed his way up the steep rocky slope.",
+          "ru": "Он цеплялся за камни, карабкаясь по крутому склону."
+        },
+        {
+          "en": "She clawed at the sheet in her sleep.",
+          "ru": "Во сне она судорожно хваталась за простыню."
+        }
+      ]
+    }
+  ]
+}

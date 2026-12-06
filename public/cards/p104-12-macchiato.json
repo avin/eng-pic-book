@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-12-macchiato",
+  "english": "macchiato",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["макиато"],
+      "meaning": "Эспрессо с небольшим количеством вспененного молока сверху. Кофе получается крепче, чем латте.",
+      "inBook": true,
+      "examples": [
+        { "en": "A macchiato is a shot of espresso with a little foam.", "ru": "Макиато — это порция эспрессо с небольшим количеством пены." },
+        { "en": "I'll have a caramel macchiato, please.", "ru": "Мне, пожалуйста, карамельный макиато." },
+        { "en": "He prefers a macchiato to a big milky latte.", "ru": "Он предпочитает макиато большому молочному латте." }
+      ]
+    }
+  ]
+}

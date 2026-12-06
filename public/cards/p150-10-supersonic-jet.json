@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-10-supersonic-jet",
+  "english": "supersonic jet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сверхзвуковой реактивный самолёт", "сверхзвуковой самолёт"],
+      "meaning": "Реактивный самолёт, который летает быстрее скорости звука. Таких самолётов сейчас очень мало, и обычно это военные или экспериментальные машины.",
+      "inBook": true,
+      "examples": [
+        { "en": "The supersonic jet crossed the Atlantic in under four hours.", "ru": "Сверхзвуковой самолёт пересёк Атлантику меньше чем за четыре часа." },
+        { "en": "Concorde was a famous British and French supersonic jet.", "ru": "Конкорд был известным британско-французским сверхзвуковым самолётом." },
+        { "en": "The engineers tested the new supersonic jet in the desert.", "ru": "Инженеры испытали новый сверхзвуковой самолёт в пустыне." }
+      ]
+    }
+  ]
+}

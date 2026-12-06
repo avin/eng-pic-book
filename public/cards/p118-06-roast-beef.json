@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p118-06-roast-beef",
+  "english": "roast beef",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ростбиф"],
+      "meaning": "Большой кусок говядины, запечённый целиком в духовке; его часто подают в воскресный обед с овощами и подливой.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had roast beef with Yorkshire puddings on Sunday.", "ru": "В воскресенье мы ели ростбиф с йоркширскими пудингами." },
+        { "en": "My dad always carves the roast beef at Christmas.", "ru": "Папа всегда режет ростбиф на Рождество." },
+        { "en": "Roast beef is a classic British dish.", "ru": "Ростбиф — классическое британское блюдо." }
+      ]
+    }
+  ]
+}

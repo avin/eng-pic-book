@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p116-13-cake",
+  "english": "cake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пирожное", "торт", "кекс"],
+      "meaning": "Сладкое выпечное изделие из муки, яиц, сахара и масла; бывает пирожным на одну порцию или большим тортом.",
+      "inBook": true,
+      "examples": [
+        { "en": "She baked a chocolate cake for my birthday.", "ru": "Она испекла шоколадный торт на мой день рождения." },
+        { "en": "Would you like a slice of cake with your tea?", "ru": "Хотите кусочек торта к чаю?" },
+        { "en": "We bought a cream cake from the bakery.", "ru": "Мы купили в пекарне пирожное с кремом." }
+      ]
+    }
+  ]
+}

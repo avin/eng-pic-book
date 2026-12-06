@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p221-11-moat",
+  "english": "moat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ров", "водяной ров"],
+      "meaning": "Глубокий ров, заполненный водой, который окружал средневековый замок или крепость для защиты.",
+      "inBook": true,
+      "examples": [
+        { "en": "A wooden bridge crossed the moat to the castle gate.", "ru": "Деревянный мост вёл через ров к воротам замка." },
+        { "en": "The castle was surrounded by a deep, wide moat.", "ru": "Замок был окружён глубоким широким рвом." }
+      ]
+    }
+  ]
+}

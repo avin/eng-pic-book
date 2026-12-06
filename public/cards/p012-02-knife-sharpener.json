@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-02-knife-sharpener",
+  "english": "knife sharpener",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ножеточка", "точилка для ножей"],
+      "meaning": "Приспособление или прибор для заточки ножей, то есть для восстановления острого лезвия.",
+      "inBook": true,
+      "examples": [
+        { "en": "I use a knife sharpener to keep my knives sharp.", "ru": "Я пользуюсь ножеточкой, чтобы ножи оставались острыми." },
+        { "en": "Pull the blade slowly through the knife sharpener.", "ru": "Медленно проведите лезвие через ножеточку." },
+        { "en": "This electric knife sharpener is very easy to use.", "ru": "Эта электрическая ножеточка очень удобна в использовании." }
+      ]
+    }
+  ]
+}

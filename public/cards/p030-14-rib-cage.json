@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-14-rib-cage",
+  "english": "rib cage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грудная клетка"],
+      "meaning": "Костный каркас груди из рёбер, грудины и позвоночника, который защищает сердце и лёгкие.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lungs sit inside the rib cage.", "ru": "Лёгкие находятся внутри грудной клетки." },
+        { "en": "He winced when I pressed on his rib cage.", "ru": "Он поморщился, когда я надавил на его грудную клетку." }
+      ]
+    }
+  ]
+}

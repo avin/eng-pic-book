@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-21-little-toe",
+  "english": "little toe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мизинец ноги", "мизинец"],
+      "meaning": "Самый маленький палец стопы, расположенный с внешней стороны.",
+      "inBook": true,
+      "examples": [
+        { "en": "She broke her little toe when she kicked the bed.", "ru": "Она сломала мизинец ноги, ударившись о кровать." },
+        { "en": "New shoes gave him a sore spot on his little toe.", "ru": "Новые туфли натёрли ему мозоль на мизинце ноги." }
+      ]
+    }
+  ]
+}

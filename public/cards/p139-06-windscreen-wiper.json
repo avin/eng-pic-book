@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-06-windscreen-wiper",
+  "english": "windscreen wiper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стеклоочиститель", "дворник"],
+      "meaning": "Рычаг с резиновой щёткой на лобовом стекле машины; очищает стекло от дождя, снега и грязи.",
+      "inBook": true,
+      "examples": [
+        { "en": "Switch on the windscreen wipers, it has started to rain.", "ru": "Включите дворники, начался дождь." },
+        { "en": "The wipers squeaked across the dry glass.", "ru": "Дворники скрипели по сухому стеклу." },
+        { "en": "One of the windscreen wipers was torn and needed replacing.", "ru": "Одна из щёток стеклоочистителя была порвана, её нужно было заменить." }
+      ]
+    }
+  ],
+  "note": "Обычно говорят во множественном числе: wipers."
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-19-leg",
+  "english": "leg",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ножка", "окорочок"],
+      "meaning": "Нижняя часть ноги птицы, которую продают и готовят отдельно. Часто её жарят или запекают целиком.",
+      "inBook": true,
+      "examples": [
+        { "en": "A roast chicken leg with chips is a cheap lunch.", "ru": "Запечённая куриная ножка с картошкой фри — недорогой обед." },
+        { "en": "A chicken leg takes about forty minutes to cook.", "ru": "Куриная ножка готовится примерно сорок минут." },
+        { "en": "Remove the skin from the turkey leg before you braise it.", "ru": "Снимите кожу с индюшачьей ножки перед тем, как тушить её." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нога"],
+      "meaning": "Конечность человека или животного, на которой мы стоим и ходим.",
+      "examples": [
+        { "en": "He broke his leg playing football.", "ru": "Он сломал ногу, играя в футбол." },
+        { "en": "She has long legs and loves running.", "ru": "У неё длинные ноги, и она обожает бегать." },
+        { "en": "The dog rested its front leg on my knee.", "ru": "Собака положила переднюю лапу мне на колено." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "pull someone's leg", "ru": "разыгрывать кого-то" }
+  ]
+}

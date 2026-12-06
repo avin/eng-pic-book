@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-04-net",
+  "english": "net",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "сетка"
+      ],
+      "meaning": "Сетка, натянутая сзади на воротах; мяч, попавший в неё, означает гол.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The ball flew into the top corner of the net.",
+          "ru": "Мяч влетел в верхний угол сетки."
+        },
+        {
+          "en": "The goalkeeper pulled the torn net back into place.",
+          "ru": "Вратарь поправил порванную сетку."
+        }
+      ]
+    }
+  ]
+}

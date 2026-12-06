@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p140-03-hatchback",
+  "english": "hatchback",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хэтчбэк"],
+      "meaning": "Легковой автомобиль с коротким кузовом, у которого задняя дверь поднимается вместе с окном и багажник соединён с салоном.",
+      "inBook": true,
+      "examples": [
+        { "en": "We have a small hatchback for driving around the city.", "ru": "У нас есть маленький хэтчбэк для поездок по городу." },
+        { "en": "The shopping fitted easily in the back of the hatchback.", "ru": "Покупки легко поместились в задней части хэтчбэка." },
+        { "en": "She learned to drive in a red hatchback.", "ru": "Она научилась водить на красном хэтчбэке." }
+      ]
+    }
+  ]
+}

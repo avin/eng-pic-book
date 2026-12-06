@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p221-05-town",
+  "english": "town",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["провинциальный город", "небольшой город"],
+      "meaning": "Населённый пункт меньше города, но больше деревни, со своим центром, магазинами и рынком.",
+      "inBook": true,
+      "examples": [
+        { "en": "We live in a small market town in Kent.", "ru": "Мы живём в небольшом торговом городке в Кенте." },
+        { "en": "The town has a lovely old market square.", "ru": "В городке есть красивая старинная рыночная площадь." }
+      ]
+    }
+  ]
+}

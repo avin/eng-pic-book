@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-08-flyover",
+  "english": "flyover",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["эстакада", "путепровод"],
+      "meaning": "Мост или приподнятая дорога, по которой машины проезжают над другой дорогой или железнодорожными путями.",
+      "inBook": true,
+      "examples": [
+        { "en": "We drove over the flyover to avoid the traffic lights.", "ru": "Мы проехали по эстакаде, чтобы не стоять на светофоре." },
+        { "en": "The new flyover has cut our journey by ten minutes.", "ru": "Новая эстакада сократила нашу дорогу на десять минут." },
+        { "en": "Pigeons often nest under the flyover.", "ru": "Голуби часто гнездятся под эстакадой." }
+      ]
+    }
+  ]
+}

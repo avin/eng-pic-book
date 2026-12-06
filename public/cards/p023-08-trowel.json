@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-08-trowel",
+  "english": "trowel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["совок", "садовый совок"],
+      "meaning": "Небольшой ручной инструмент с короткой ручкой и изогнутым металлическим лопаточкой для пересадки растений и копания ямок.",
+      "inBook": true,
+      "examples": [
+        { "en": "Dig a small hole with a trowel for the seedling.", "ru": "Выкопайте маленькую ямку совком для рассады." },
+        { "en": "She kept her trowel in the pocket of her apron.", "ru": "Она держала садовый совок в кармане фартука." },
+        { "en": "Use the trowel to lift the plant out of the pot.", "ru": "Совком вытащите растение из горшка." }
+      ]
+    }
+  ]
+}

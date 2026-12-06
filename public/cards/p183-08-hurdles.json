@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p183-08-hurdles",
+  "english": "hurdles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бег с препятствиями", "барьеры"],
+      "meaning": "Вид лёгкой атлетики: спортсмены перепрыгивают через барьеры, расставленные по дорожке через равные промежутки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hurdles are set at equal distances along the track.", "ru": "Барьеры стоят на дорожке на одинаковом расстоянии друг от друга." },
+        { "en": "She fell over the third hurdle during the final.", "ru": "В финале она упала, зацепив третий барьер." },
+        { "en": "He trains for the hundred-metre hurdles every week.", "ru": "Он каждую неделю тренируется в беге на сто метров с барьерами." }
+      ]
+    }
+  ]
+}

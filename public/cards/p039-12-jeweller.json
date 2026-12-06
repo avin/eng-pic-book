@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-12-jeweller",
+  "english": "jeweller",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ювелир"],
+      "meaning": "Мастер или продавец, который делает, чинит и продаёт украшения из золота, серебра и драгоценных камней.",
+      "inBook": true,
+      "examples": [
+        { "en": "The jeweller repaired my grandmother's gold ring.", "ru": "Ювелир починил золотое кольцо моей бабушки." },
+        { "en": "She bought a silver necklace from the jeweller's on the high street.", "ru": "Она купила серебряное ожерелье в ювелирном магазине на главной улице." }
+      ]
+    }
+  ]
+}

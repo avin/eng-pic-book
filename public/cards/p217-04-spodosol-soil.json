@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p217-04-spodosol-soil",
+  "english": "spodosol soil",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["подзолистые почвы", "подзолы"],
+      "meaning": "Почвы холодных и влажных лесов, с светлым вымытым верхним слоем и бедные питательными веществами.",
+      "inBook": true,
+      "examples": [
+        { "en": "Spodosol soil forms under conifer forests in cold, wet climates.", "ru": "Подзолистые почвы образуются под хвойными лесами в холодном и влажном климате." },
+        { "en": "Spodosol is poor in nutrients, so farmers add fertiliser.", "ru": "Подзолы бедны питательными веществами, поэтому фермеры вносят удобрения." },
+        { "en": "The pale top layer of spodosol is easily washed away.", "ru": "Светлый верхний слой подзола легко вымывается." }
+      ]
+    }
+  ]
+}

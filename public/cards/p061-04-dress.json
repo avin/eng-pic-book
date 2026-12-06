@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-04-dress",
+  "english": "dress",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["платье"],
+      "meaning": "Женская одежда в один предмет, состоящая из верха и юбки; используется в любой обстановке.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought a green dress for her sister's wedding.", "ru": "Она купила зелёное платье на свадьбу сестры." },
+        { "en": "This dress is too short for the office.", "ru": "Это платье слишком короткое для офиса." },
+        { "en": "My daughter wears a dress to every birthday party.", "ru": "Моя дочка надевает платье на каждый день рождения." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["одеваться", "одевать"],
+      "meaning": "Надевать одежду, а также одевать кого-то, особенно ребёнка; в разговорной речи часто означает «одеться».",
+      "examples": [
+        { "en": "She dressed quickly and ran out of the house.", "ru": "Она быстро оделась и выбежала из дома." },
+        { "en": "He dressed his little son in a warm coat.", "ru": "Он одел маленького сына в тёплое пальто." },
+        { "en": "We dressed for the party in our best clothes.", "ru": "Мы оделись на вечеринку в лучшие наряды." }
+      ]
+    }
+  ]
+}

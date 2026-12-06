@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-01-rifle",
+  "english": "rifle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["винтовка", "ружьё"],
+      "meaning": "Длинное огнестрельное оружие с нарезным стволом, из которого стреляют, прижимая приклад к плечу.",
+      "inBook": true,
+      "examples": [
+        { "en": "He aimed his rifle carefully at the target.", "ru": "Он тщательно прицелился из винтовки в мишень." },
+        { "en": "The soldier cleaned his rifle after the exercise.", "ru": "Солдат почистил винтовку после учений." }
+      ]
+    }
+  ]
+}

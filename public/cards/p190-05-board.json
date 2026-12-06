@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-05-board",
+  "english": "board",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["доска"],
+      "meaning": "Плоская плавучая доска, на которой стоит и катается спортсмен, например при виндсёрфинге или сёрфинге.",
+      "inBook": true,
+      "examples": [
+        { "en": "She carried her board down to the beach at dawn.", "ru": "На рассвете она понесла свою доску на пляж." },
+        { "en": "The board wobbled as he tried to stand up on it.", "ru": "Доска шаталась, когда он пытался встать на неё." },
+        { "en": "Fix the sail to the board before you go into the water.", "ru": "Прикрепите парус к доске, прежде чем заходить в воду." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "on board", "ru": "на борту" }
+  ]
+}

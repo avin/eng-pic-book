@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-14-teapot",
+  "english": "teapot",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["заварочный чайник", "чайник"],
+      "meaning": "Чайник с носиком и крышкой, в котором заваривают чай; обычно его ставят на стол.",
+      "inBook": true,
+      "examples": [
+        { "en": "Let the tea brew in the teapot for five minutes.", "ru": "Дайте чаю настояться в заварочном чайнике пять минут." },
+        { "en": "She poured hot water into the teapot.", "ru": "Она налила горячую воду в заварочный чайник." },
+        { "en": "The teapot has a chip on its spout.", "ru": "На носике заварочного чайника есть скол." }
+      ]
+    }
+  ]
+}

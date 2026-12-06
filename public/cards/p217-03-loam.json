@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p217-03-loam",
+  "english": "loam",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["суглинок"],
+      "meaning": "Почва из смеси песка, глины и ила; хорошо держит влагу и считается одной из самых плодородных.",
+      "inBook": true,
+      "examples": [
+        { "en": "Loam is ideal for growing vegetables.", "ru": "Суглинок идеально подходит для выращивания овощей." },
+        { "en": "The garden has rich, dark loam.", "ru": "В саду богатый тёмный суглинок." },
+        { "en": "Plant roses in loam that drains well.", "ru": "Сажайте розы в суглинок, хорошо пропускающий воду." }
+      ]
+    }
+  ]
+}

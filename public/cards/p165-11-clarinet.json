@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-11-clarinet",
+  "english": "clarinet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кларнет"],
+      "meaning": "Деревянный духовой инструмент с одной тростью и мягким, чистым звуком; играют, дуя в мундштук.",
+      "inBook": true,
+      "examples": [
+        { "en": "My daughter has been learning the clarinet for two years.", "ru": "Моя дочь учится играть на кларнете уже два года." },
+        { "en": "The clarinet solo was the highlight of the concert.", "ru": "Соло на кларнете стало кульминацией концерта." }
+      ]
+    }
+  ]
+}

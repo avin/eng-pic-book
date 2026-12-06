@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-16-fire-escape",
+  "english": "fire escape",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пожарная лестница", "аварийный выход"],
+      "meaning": "Наружная металлическая лестница на стене здания, по которой люди спускаются при пожаре.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our flat has a fire escape at the back of the building.", "ru": "В нашей квартире есть пожарная лестница на задней стороне дома." },
+        { "en": "They climbed down the fire escape when the smoke got thick.", "ru": "Они спустились по пожарной лестнице, когда дым сильно сгустился." }
+      ]
+    }
+  ]
+}

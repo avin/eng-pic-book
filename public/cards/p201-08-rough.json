@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-08-rough",
+  "english": "rough",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бурьян", "высокая трава"],
+      "meaning": "Длинная неподстриженная трава по краям фервея, где мяч труднее отбить. Если мяч попал в rough, игрок получает неудобную позицию.",
+      "inBook": true,
+      "examples": [
+        { "en": "His ball landed in the rough, so he had to play it carefully.", "ru": "Его мяч упал в высокую траву, поэтому ему пришлось играть очень осторожно." },
+        { "en": "The rough is so long that you can barely see the ball.", "ru": "Трава такая длинная, что мяч почти не видно." },
+        { "en": "Stay out of the rough if you want a good score.", "ru": "Не попадайте в высокую траву, если хотите хороший результат." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["неровный", "грубый", "приблизительный"],
+      "meaning": "Неровный, шероховатый на ощупь или недостаточно гладкий; также так называют что-то примерное, не точное.",
+      "examples": [
+        { "en": "The road was rough and full of holes.", "ru": "Дорога была неровной и вся в ямах." },
+        { "en": "The sea was too rough for the boats to leave the harbour.", "ru": "Море было слишком бурным, и лодки не вышли из гавани." },
+        { "en": "I only have a rough idea of the cost.", "ru": "У меня есть только примерное представление о стоимости." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-03-milk",
+  "english": "milk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["молоко"],
+      "meaning": "Белая жидкость, которую дают коровы и другие млекопитающие; её пьют и используют для приготовления еды.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a cup of tea with milk, please.", "ru": "Чашку чая с молоком, пожалуйста." },
+        { "en": "The children drank a glass of cold milk after school.", "ru": "Дети выпили стакан холодного молока после школы." },
+        { "en": "Don't forget to buy milk on the way home.", "ru": "Не забудь купить молоко по дороге домой." }
+      ]
+    }
+  ]
+}

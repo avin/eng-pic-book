@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-08-sundress",
+  "english": "sundress",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сарафан"],
+      "meaning": "Лёгкое летнее платье без рукавов, часто на бретельках, которое носят в жаркую погоду.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a yellow sundress on the beach.", "ru": "На пляже она была в жёлтом сарафане." },
+        { "en": "A cotton sundress is cool on hot days.", "ru": "Хлопковый сарафан прохладный в жаркие дни." },
+        { "en": "Pack a sundress and sandals for the holiday.", "ru": "Возьми в отпуск сарафан и босоножки." }
+      ]
+    }
+  ]
+}

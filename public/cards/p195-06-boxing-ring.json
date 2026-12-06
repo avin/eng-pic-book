@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p195-06-boxing-ring",
+  "english": "boxing ring",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ринг"],
+      "meaning": "Квадратная площадка, огороженная канатами, на которой проходят боксёрские поединки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The boxers stepped into the ring to loud cheers.", "ru": "Боксёры вышли на ринг под громкие аплодисменты." },
+        { "en": "The ring is surrounded by ropes on all four sides.", "ru": "Ринг окружён канатами со всех четырёх сторон." },
+        { "en": "She had never fought in a boxing ring before.", "ru": "Она никогда раньше не выходила на боксёрский ринг." }
+      ]
+    }
+  ]
+}

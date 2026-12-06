@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-02-financial-advisor",
+  "english": "financial advisor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["финансовый консультант"],
+      "meaning": "Специалист, который советует, как распоряжаться деньгами: о сбережениях, инвестициях, кредитах и страховании.",
+      "inBook": true,
+      "examples": [
+        { "en": "A financial advisor helped us plan for our retirement.", "ru": "Финансовый консультант помог нам спланировать пенсию." },
+        { "en": "Ask a financial advisor before you invest your savings.", "ru": "Перед тем как вкладывать сбережения, посоветуйтесь с финансовым консультантом." },
+        { "en": "My sister works as a financial advisor in Manchester.", "ru": "Моя сестра работает финансовым консультантом в Манчестере." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p243-06-jellyfish",
+  "english": "jellyfish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["медуза"],
+      "meaning": "Морское животное с прозрачным студенистым телом и длинными щупальцами, которое плавает в толще воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "A jellyfish drifted gently past the boat.", "ru": "Медуза плавно проплыла мимо лодки." },
+        { "en": "Be careful, there were jellyfish near the beach today.", "ru": "Будьте осторожны, сегодня возле пляжа были медузы." }
+      ]
+    }
+  ]
+}

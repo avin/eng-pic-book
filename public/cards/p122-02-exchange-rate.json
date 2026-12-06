@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p122-02-exchange-rate",
+  "english": "exchange rate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обменный курс", "валютный курс"],
+      "meaning": "Цена, по которой одна валюта обменивается на другую, например фунты на евро или доллары.",
+      "inBook": true,
+      "examples": [
+        { "en": "The exchange rate is better in the city than at the airport.", "ru": "Обменный курс в городе выгоднее, чем в аэропорту." },
+        { "en": "What is the exchange rate for pounds to dollars today?", "ru": "Какой сегодня обменный курс фунта к доллару?" },
+        { "en": "The exchange rate for euros has risen this month.", "ru": "Курс евро за этот месяц вырос." }
+      ]
+    }
+  ]
+}

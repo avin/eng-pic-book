@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p005-03-chandelier",
+  "english": "chandelier",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["люстра"],
+      "meaning": "Подвесной светильник с несколькими рожками или плафонами, обычно висящий на потолке большой комнаты.",
+      "inBook": true,
+      "examples": [
+        { "en": "A crystal chandelier hung from the ceiling.", "ru": "С потолка свисала хрустальная люстра." },
+        { "en": "Turn on the chandelier, it's getting dark in here.", "ru": "Включи люстру, здесь уже темнеет." }
+      ]
+    }
+  ]
+}

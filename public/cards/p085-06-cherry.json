@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p085-06-cherry",
+  "english": "cherry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вишня", "черешня"],
+      "meaning": "Маленький круглый плод с гладкой кожицей и косточкой внутри, красного или тёмного цвета. Вишня кислее, черешня слаще.",
+      "inBook": true,
+      "examples": [
+        { "en": "She picked a cherry from the tree and ate it.", "ru": "Она сорвала вишню с дерева и съела её." },
+        { "en": "The sweet cherries were dark red and juicy.", "ru": "Сладкая черешня была тёмно-красной и сочной." },
+        { "en": "A bowl of cherries sat on the kitchen table.", "ru": "На кухонном столе стояла миска вишни." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "the cherry on top", "ru": "вишенка на торте, что-то приятное сверх уже хорошего" }
+  ]
+}

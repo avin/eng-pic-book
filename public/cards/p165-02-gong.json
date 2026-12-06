@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-02-gong",
+  "english": "gong",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гонг"],
+      "meaning": "Большой металлический диск, подвешенный на раме; по нему ударяют колотушкой, и он звучит долго и протяжно.",
+      "inBook": true,
+      "examples": [
+        { "en": "The teacher struck the gong to start the lesson.", "ru": "Учитель ударил в гонг, чтобы начать урок." },
+        { "en": "The sound of the gong echoed through the temple.", "ru": "Звук гонга разнёсся по всему храму." },
+        { "en": "A large brass gong hung in the hall.", "ru": "В зале висел большой медный гонг." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-07-shin",
+  "english": "shin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["голень"],
+      "meaning": "Передняя часть ноги между коленом и стопой.",
+      "inBook": true,
+      "examples": [
+        { "en": "He kicked the ball and hurt his shin.", "ru": "Он ударил по мячу и ушиб голень." },
+        { "en": "She has a bruise on her shin from the bike pedal.", "ru": "На голени у неё синяк от педали велосипеда." },
+        { "en": "Footballers wear shin pads to protect their legs.", "ru": "Футболисты надевают щитки на голени, чтобы защитить ноги." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["карабкаться", "взбираться"],
+      "meaning": "Разговорное слово: быстро залезать куда-то, цепляясь руками и ногами, например на дерево или по канату.",
+      "examples": [
+        { "en": "He shinned up the tree to rescue the cat.", "ru": "Он вскарабкался на дерево, чтобы спасти кошку." },
+        { "en": "We shinned up the rope in the gym.", "ru": "Мы залезли по канату в спортзале." },
+        { "en": "The children shinned over the garden wall to get the ball.", "ru": "Дети перелезли через садовую стену, чтобы достать мяч." }
+      ]
+    }
+  ]
+}

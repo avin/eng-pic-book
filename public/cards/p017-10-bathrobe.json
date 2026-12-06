@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-10-bathrobe",
+  "english": "bathrobe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["банный халат"],
+      "meaning": "Мягкий широкий халат из махровой ткани, который надевают после купания или душа.",
+      "inBook": true,
+      "examples": [
+        { "en": "He put on a warm bathrobe after his swim.", "ru": "После плавания он надел тёплый банный халат." },
+        { "en": "Her bathrobe has the hotel's name embroidered on the pocket.", "ru": "На кармане её банного халата вышито название отеля." }
+      ]
+    }
+  ]
+}

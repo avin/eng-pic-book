@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-02-nape",
+  "english": "nape",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["затылок"],
+      "meaning": "Задняя часть шеи у основания головы.",
+      "inBook": true,
+      "examples": [
+        { "en": "A cold draught blew on the nape of my neck.", "ru": "Холодный сквозняк дунул мне в затылок." },
+        { "en": "She tied her hair back at the nape.", "ru": "Она собрала волосы в хвост у самого затылка." }
+      ]
+    }
+  ]
+}

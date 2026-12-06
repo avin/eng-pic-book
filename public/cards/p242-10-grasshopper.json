@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-10-grasshopper",
+  "english": "grasshopper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кузнечик"],
+      "meaning": "Зелёное или коричневое насекомое с длинными задними ногами, которое хорошо прыгает в траве.",
+      "inBook": true,
+      "examples": [
+        { "en": "A grasshopper jumped out of the long grass.", "ru": "Кузнечик выпрыгнул из высокой травы." },
+        { "en": "Grasshoppers can jump many times their own body length.", "ru": "Кузнечики могут прыгать на расстояние во много раз больше своего тела." }
+      ]
+    }
+  ]
+}

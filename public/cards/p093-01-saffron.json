@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-01-saffron",
+  "english": "saffron",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шафран"],
+      "meaning": "Тычинки крокуса, собираемые вручную и очень дорогие; дают блюдам золотистый цвет и тонкий аромат, например паэлье и ризотто.",
+      "inBook": true,
+      "examples": [
+        { "en": "Soak a pinch of saffron in warm water.", "ru": "Замочите щепотку шафрана в тёплой воде." },
+        { "en": "Saffron gives the risotto its golden colour.", "ru": "Шафран придаёт ризотто золотистый цвет." },
+        { "en": "Real saffron is one of the most expensive spices.", "ru": "Настоящий шафран — одна из самых дорогих пряностей." }
+      ]
+    }
+  ]
+}

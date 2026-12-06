@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-12-plate",
+  "english": "plate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мелкая тарелка", "тарелка"],
+      "meaning": "Плоская посуда, на которую кладут основное блюдо; из неё едят.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the cake on a small plate.", "ru": "Положите торт на маленькую тарелку." },
+        { "en": "She cleared the plates from the table.", "ru": "Она убрала тарелки со стола." },
+        { "en": "The plate slipped out of my hands and broke.", "ru": "Тарелка выскользнула у меня из рук и разбилась." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["блюдо", "порция"],
+      "meaning": "Порция еды, которую подают на тарелке, например в ресторане или кафе.",
+      "examples": [
+        { "en": "He ordered a plate of fish and chips.", "ru": "Он заказал блюдо из рыбы с картофелем фри." },
+        { "en": "The cheese and ham plate is served with bread.", "ru": "Тарелка с сыром и ветчиной подаётся с хлебом." },
+        { "en": "I'm too full for another plate of pasta.", "ru": "Я слишком сыт, чтобы съесть ещё одну порцию пасты." }
+      ]
+    }
+  ]
+}

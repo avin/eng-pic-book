@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p194-08-snorkel",
+  "english": "snorkel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трубка", "дыхательная трубка"],
+      "meaning": "Изогнутая трубка, которую вставляют в рот, чтобы дышать воздухом у поверхности воды, не поднимая головы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the end of the snorkel in your mouth and breathe through it.", "ru": "Вставь конец трубки в рот и дыши через неё." },
+        { "en": "She swam across the bay with a mask and snorkel.", "ru": "Она переплыла залив в маске и с трубкой." },
+        { "en": "Keep the top of the snorkel above the water.", "ru": "Держи верхний конец трубки над водой." }
+      ]
+    }
+  ]
+}

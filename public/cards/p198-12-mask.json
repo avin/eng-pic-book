@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p198-12-mask",
+  "english": "mask",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["маска"],
+      "meaning": "Защитная решётчатая маска на лице, которую надевают при фехтовании и некоторых единоборствах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fencer lowered her mask over her face.", "ru": "Фехтовальщица опустила маску на лицо." },
+        { "en": "Always wear your mask when you fence.", "ru": "Всегда надевай маску, когда фехтуешь." },
+        { "en": "His mask was scratched after the last bout.", "ru": "Его маска была поцарапана после прошлого боя." }
+      ]
+    }
+  ]
+}

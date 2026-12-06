@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p138-06-give-way",
+  "english": "give way",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["уступить дорогу"],
+      "meaning": "Пропустить другой транспорт или пешеходов и подождать, прежде чем ехать дальше; так написано на знаке «Уступите дорогу».",
+      "inBook": true,
+      "examples": [
+        { "en": "You must give way to pedestrians at the crossing.", "ru": "На переходе вы должны уступить дорогу пешеходам." },
+        { "en": "Drivers on the side road have to give way to cars on the main road.", "ru": "Водители на второстепенной дороге должны уступать дорогу машинам на главной." },
+        { "en": "She gave way to an ambulance coming up behind her.", "ru": "Она уступила дорогу скорой помощи, которая ехала сзади." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["обрушиться", "не выдержать"],
+      "meaning": "Сломаться или провалиться под нагрузкой; о полу, мосте, верёвке или опоре.",
+      "examples": [
+        { "en": "The old wooden floor gave way under his weight.", "ru": "Старый деревянный пол провалился под его весом." },
+        { "en": "The rope gave way and the box crashed to the ground.", "ru": "Верёвка лопнула, и ящик упал на землю." }
+      ]
+    }
+  ],
+  "note": "Знак GIVE WAY в Великобритании соответствует нашему знаку «Уступите дорогу»."
+}

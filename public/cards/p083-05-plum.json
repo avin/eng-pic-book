@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-05-plum",
+  "english": "plum",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["слива"],
+      "meaning": "Небольшой сочный плод с гладкой кожицей и косточкой внутри; бывает фиолетовым, жёлтым или красным.",
+      "inBook": true,
+      "examples": [
+        { "en": "She picked a ripe plum from the tree in the garden.", "ru": "Она сорвала спелую сливу с дерева в саду." },
+        { "en": "The plums were bruised, so we made a crumble.", "ru": "Сливы были помятые, поэтому мы испекли пирог с крошкой." },
+        { "en": "My grandmother makes plum jam every August.", "ru": "Моя бабушка варит сливовое варенье каждый август." }
+      ]
+    }
+  ]
+}

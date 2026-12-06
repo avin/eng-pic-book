@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p240-12-butterfly-fish",
+  "english": "butterfly fish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крылатка", "рыба-бабочка"],
+      "meaning": "Яркая тропическая рыба с широкими плавниками, похожими на крылья; живёт среди коралловых рифов.",
+      "inBook": true,
+      "examples": [
+        { "en": "A butterfly fish swam among the bright coral.", "ru": "Рыба-бабочка плавала среди ярких кораллов." },
+        { "en": "Many butterfly fish have striking patterns.", "ru": "Многие рыбы-бабочки имеют яркую окраску." },
+        { "en": "We spotted a butterfly fish on the reef.", "ru": "Мы заметили рыбу-бабочку на рифе." }
+      ]
+    }
+  ]
+}

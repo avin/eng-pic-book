@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-08-troposphere",
+  "english": "troposphere",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тропосфера"],
+      "meaning": "Самый нижний слой атмосферы, в котором мы живём и где образуются облака, дожди и ветер.",
+      "inBook": true,
+      "examples": [
+        { "en": "Almost all of our weather happens in the troposphere.", "ru": "Почти вся наша погода формируется в тропосфере." },
+        { "en": "Planes usually fly above the troposphere to avoid turbulence.", "ru": "Самолёты обычно летят над тропосферой, чтобы избежать турбулентности." },
+        { "en": "The troposphere gets colder the higher you climb.", "ru": "Чем выше поднимаешься в тропосфере, тем холоднее." }
+      ]
+    }
+  ]
+}

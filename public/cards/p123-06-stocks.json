@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-06-stocks",
+  "english": "stocks",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ценные бумаги", "акции"],
+      "meaning": "Акции компаний, которыми торгуют на бирже. Инвесторы покупают их в надежде заработать на росте цены.",
+      "inBook": true,
+      "examples": [
+        { "en": "He lost a lot of money when stocks crashed.", "ru": "Он потерял много денег, когда курс акций рухнул." },
+        { "en": "She invests her savings in stocks and bonds.", "ru": "Она вкладывает сбережения в акции и облигации." },
+        { "en": "Stocks rose again early this morning.", "ru": "Утром курс ценных бумаг снова вырос." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["запасы"],
+      "meaning": "Товары, которые хранятся в магазине или на складе и ждут продажи или использования.",
+      "examples": [
+        { "en": "The shop has large stocks of winter coats.", "ru": "В магазине большие запасы зимних пальто." },
+        { "en": "We are running low on stocks of paper.", "ru": "У нас заканчиваются запасы бумаги." }
+      ]
+    }
+  ]
+}

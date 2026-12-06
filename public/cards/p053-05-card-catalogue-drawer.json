@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p053-05-card-catalogue-drawer",
+  "english": "card catalogue drawer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["каталог", "ящик картотечного каталога"],
+      "meaning": "Выдвижной ящик в библиотеке, где в алфавитном порядке лежат карточки с названиями книг, именами авторов и номерами полок.",
+      "inBook": true,
+      "examples": [
+        { "en": "Look in the card catalogue drawer for books by Dickens.", "ru": "Посмотрите в ящике картотечного каталога книги Диккенса." },
+        { "en": "Each card in the drawer gives the shelf number.", "ru": "На каждой карточке в ящике указан номер полки." },
+        { "en": "The old card catalogue drawer is now covered in dust.", "ru": "Старые ящики каталога теперь покрыты пылью." }
+      ]
+    }
+  ],
+  "note": "Сейчас библиотеки чаще используют электронный каталог (online catalogue), а картотеки остаются в старых библиотеках."
+}

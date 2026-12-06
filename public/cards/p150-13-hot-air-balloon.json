@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-13-hot-air-balloon",
+  "english": "hot-air balloon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["воздушный шар"],
+      "meaning": "Большой шар из ткани с корзиной под ним. Воздух внутри шара нагревают горелкой, и тогда шар поднимается в небо.",
+      "inBook": true,
+      "examples": [
+        { "en": "We floated over the valley in a hot-air balloon.", "ru": "Мы плыли над долиной на воздушном шаре." },
+        { "en": "The hot-air balloon rose slowly into the morning sky.", "ru": "Воздушный шар медленно поднимался в утреннее небо." },
+        { "en": "The burner roared every few minutes to keep the balloon up.", "ru": "Горелка гудела каждые несколько минут, чтобы шар не опускался." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-09-prow",
+  "english": "prow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нос", "нос корабля"],
+      "meaning": "Передняя часть корабля или лодки, которая первой встречает волны и движется вперёд.",
+      "inBook": true,
+      "examples": [
+        { "en": "A wave crashed against the prow of the ferry.", "ru": "Волна ударила в нос парома." },
+        { "en": "The children stood at the prow, pointing at the dolphins.", "ru": "Дети стояли на носу и показывали на дельфинов." },
+        { "en": "Spray flew over the prow as the boat sped up.", "ru": "Брызги летели над носом лодки, когда она набирала скорость." }
+      ]
+    }
+  ],
+  "note": "В современном английском для носа корабля чаще говорят bow; prow звучит книжнее и поэтичнее."
+}

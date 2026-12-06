@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-01-apse",
+  "english": "apse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["апсида"],
+      "meaning": "Полукруглое или многогранное выступающее углубление в восточной части храма, обычно за алтарём.",
+      "inBook": true,
+      "examples": [
+        { "en": "The altar stands in the apse at the far end of the church.", "ru": "Алтарь стоит в апсиде в дальнем конце церкви." },
+        { "en": "Mosaics cover the curved wall of the apse.", "ru": "Мозаика покрывает изогнутую стену апсиды." }
+      ]
+    }
+  ]
+}

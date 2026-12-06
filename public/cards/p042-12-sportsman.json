@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-12-sportsman",
+  "english": "sportsman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "спортсмен"
+      ],
+      "meaning": "Человек, который занимается спортом профессионально или очень серьёзно, участвует в соревнованиях.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He is a keen sportsman and plays football every weekend.",
+          "ru": "Он увлечённый спортсмен, по выходным играет в футбол."
+        },
+        {
+          "en": "The sportsman won a gold medal at the Olympics.",
+          "ru": "Спортсмен завоевал золотую медаль на Олимпиаде."
+        },
+        {
+          "en": "Every sportsman needs a good coach.",
+          "ru": "Каждому спортсмену нужен хороший тренер."
+        }
+      ]
+    }
+  ],
+  "note": "Для женщины говорят sportswoman; в современном языке часто используют sportsperson."
+}

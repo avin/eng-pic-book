@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-16-angle",
+  "english": "angle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["угол"],
+      "meaning": "Фигура, которую образуют два луча или отрезка, выходящие из одной точки. Величину угла измеряют в градусах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Measure the angle with a protractor.", "ru": "Измерьте угол транспортиром." },
+        { "en": "The two lines meet at a right angle.", "ru": "Эти две линии пересекаются под прямым углом." },
+        { "en": "The angle of the roof is about forty degrees.", "ru": "Угол наклона крыши составляет около сорока градусов." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["точка зрения", "ракурс"],
+      "meaning": "Способ рассмотреть вопрос или предмет, позиция, с которой на что-то смотрят.",
+      "examples": [
+        { "en": "Let’s look at the problem from a different angle.", "ru": "Давайте посмотрим на проблему с другой точки зрения." },
+        { "en": "The photographer took the picture from an unusual angle.", "ru": "Фотограф сделал снимок под необычным ракурсом." },
+        { "en": "She approached the question from a legal angle.", "ru": "Она подошла к этому вопросу с юридической стороны." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "at an angle", "ru": "под углом" }
+  ]
+}

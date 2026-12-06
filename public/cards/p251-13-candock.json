@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-13-candock",
+  "english": "candock",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кубышка"],
+      "meaning": "Водное растение с жёлтыми цветками и плавающими круглыми листьями; похоже на кувшинку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Candock flowers float on the surface of the pond.", "ru": "Цветки кубышки плавают на поверхности пруда." },
+        { "en": "The yellow candock opens in the morning sun.", "ru": "Жёлтая кубышка раскрывается под утренним солнцем." },
+        { "en": "Frogs like to sit on the candock leaves.", "ru": "Лягушки любят сидеть на листьях кубышки." }
+      ]
+    }
+  ]
+}

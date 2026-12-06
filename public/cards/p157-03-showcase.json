@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p157-03-showcase",
+  "english": "showcase",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["витрина"],
+      "meaning": "Застеклённый шкаф или ящик, в котором в музее или магазине выставляют небольшие предметы, чтобы их было видно.",
+      "inBook": true,
+      "examples": [
+        { "en": "The small coins are kept in a glass showcase.", "ru": "Мелкие монеты хранятся в застеклённой витрине." },
+        { "en": "A gold necklace sits in the showcase by the door.", "ru": "Золотое ожерелье лежит в витрине у двери." },
+        { "en": "Please don't touch the objects inside the showcase.", "ru": "Пожалуйста, не трогайте предметы внутри витрины." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["демонстрировать", "представлять"],
+      "meaning": "Показывать что-то выгодно и заметно, чтобы привлечь внимание публики к лучшему, что есть.",
+      "examples": [
+        { "en": "The festival showcases young local bands.", "ru": "На фестивале демонстрируют молодые местные группы." },
+        { "en": "The shop window showcases the new spring collection.", "ru": "В витрине магазина представлена новая весенняя коллекция." },
+        { "en": "The gallery will showcase her photographs next month.", "ru": "В следующем месяце галерея покажет её фотографии." }
+      ]
+    }
+  ]
+}

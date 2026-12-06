@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-09-hand-rail",
+  "english": "hand rail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перила", "поручень"],
+      "meaning": "Планка вдоль лестницы или стены, за которую держатся рукой, чтобы не упасть.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hold the hand rail when you go down the steps.", "ru": "Держитесь за перила, когда спускаетесь по ступенькам." },
+        { "en": "The old staircase had a polished wooden hand rail.", "ru": "У старой лестницы были отполированные деревянные перила." },
+        { "en": "Please use the hand rail, the stairs are wet.", "ru": "Пожалуйста, держитесь за поручень, ступеньки мокрые." }
+      ]
+    }
+  ]
+}

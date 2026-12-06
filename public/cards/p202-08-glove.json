@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p202-08-glove",
+  "english": "glove",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "перчатка",
+        "боксёрская перчатка"
+      ],
+      "meaning": "Предмет одежды для кисти руки; в спорте — защитная перчатка, которая смягчает удары и защищает руки.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He pulled on his boxing gloves before the round.",
+          "ru": "Он надел боксёрские перчатки перед раундом."
+        },
+        {
+          "en": "She wore thin leather gloves in the winter.",
+          "ru": "Зимой она носила тонкие кожаные перчатки."
+        },
+        {
+          "en": "Keep your gloves up to protect your chin.",
+          "ru": "Держи перчатки у подбородка, чтобы защитить его."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "the gloves are off",
+      "ru": "пора переходить к решительным действиям"
+    }
+  ]
+}

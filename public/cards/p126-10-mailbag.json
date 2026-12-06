@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p126-10-mailbag",
+  "english": "mailbag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сумка почтальона", "почтовая сумка"],
+      "meaning": "Большая сумка, в которой почтальон носит письма и посылки во время доставки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The postman put the letters into his mailbag.", "ru": "Почтальон сложил письма в свою сумку." },
+        { "en": "The mailbag was heavy after the Christmas rush.", "ru": "После рождественской суеты сумка почтальона стала очень тяжёлой." },
+        { "en": "She slung the mailbag over her shoulder and set off.", "ru": "Она перекинула почтовую сумку через плечо и пошла." }
+      ]
+    }
+  ]
+}

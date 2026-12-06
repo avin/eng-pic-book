@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-07-crust",
+  "english": "crust",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "корка",
+        "корочка"
+      ],
+      "meaning": "Твёрдая наружная часть хлеба, пирога или пиццы, которая отличается от мягкой середины.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Cut the crusts off the sandwiches for the children.",
+          "ru": "Отрежьте корки с бутербродов для детей."
+        },
+        {
+          "en": "I always eat the soft middle and leave the crust.",
+          "ru": "Я всегда ем мягкую середину и оставляю корку."
+        },
+        {
+          "en": "The pie had a golden, flaky crust.",
+          "ru": "У пирога была золотистая хрустящая корочка."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "твёрдый слой",
+        "кора"
+      ],
+      "meaning": "Твёрдый внешний слой чего-либо, например льда на снегу или земной коры.",
+      "examples": [
+        {
+          "en": "The snow had a thin crust of ice on top.",
+          "ru": "Сверху снег покрывала тонкая ледяная корка."
+        },
+        {
+          "en": "The Earth's crust is made of several large plates.",
+          "ru": "Земная кора состоит из нескольких больших плит."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "He earns a crust as a driving instructor.",
+      "ru": "Он зарабатывает на жизнь инструктором по вождению."
+    }
+  ]
+}

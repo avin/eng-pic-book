@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p022-07-courtyard",
+  "english": "courtyard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сад во дворе", "внутренний двор", "двор"],
+      "meaning": "Открытое пространство, окружённое со всех сторон стенами или зданиями; здесь — небольшой сад внутри такого двора.",
+      "inBook": true,
+      "examples": [
+        { "en": "The flats around the courtyard share a small garden.", "ru": "Квартиры вокруг двора делят небольшой садик." },
+        { "en": "Children played football in the courtyard after school.", "ru": "После школы дети играли в футбол во дворе." },
+        { "en": "There is a fountain in the middle of the old courtyard.", "ru": "Посреди старого внутреннего двора стоит фонтан." }
+      ]
+    }
+  ]
+}

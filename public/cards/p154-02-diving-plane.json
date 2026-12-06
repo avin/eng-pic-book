@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-02-diving-plane",
+  "english": "diving plane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["горизонтальные рули"],
+      "meaning": "Горизонтальные рули на подводной лодке, которые регулируют погружение и всплытие.",
+      "inBook": true,
+      "examples": [
+        { "en": "The diving planes tilt the submarine downwards.", "ru": "Горизонтальные рули наклоняют подводную лодку вниз." },
+        { "en": "Lower the diving planes to begin the descent.", "ru": "Опусти горизонтальные рули, чтобы начать погружение." }
+      ]
+    }
+  ]
+}

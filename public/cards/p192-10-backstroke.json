@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-10-backstroke",
+  "english": "backstroke",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плавание на спине"],
+      "meaning": "Стиль плавания, при котором пловец лежит на спине и поочерёдно гребёт руками назад.",
+      "inBook": true,
+      "examples": [
+        { "en": "Backstroke is my favourite event at the gala.", "ru": "Плавание на спине — моя любимая дисциплина на соревнованиях." },
+        { "en": "He can swim backstroke, but he prefers front crawl.", "ru": "Он умеет плавать на спине, но предпочитает кроль." },
+        { "en": "Lie back and try a few strokes of backstroke.", "ru": "Ляг на спину и попробуй несколько гребков на спине." }
+      ]
+    }
+  ]
+}

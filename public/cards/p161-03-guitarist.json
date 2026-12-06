@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p161-03-guitarist",
+  "english": "guitarist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гитарист"],
+      "meaning": "Музыкант, который играет на гитаре.",
+      "inBook": true,
+      "examples": [
+        { "en": "The guitarist played a short solo at the end.", "ru": "В конце гитарист сыграл короткое соло." },
+        { "en": "He is a talented guitarist who writes his own songs.", "ru": "Он талантливый гитарист, который сочиняет свои песни." },
+        { "en": "The guitarist tuned his strings before the show.", "ru": "Перед выступлением гитарист настроил струны." }
+      ]
+    }
+  ]
+}

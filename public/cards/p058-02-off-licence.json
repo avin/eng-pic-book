@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p058-02-off-licence",
+  "english": "off-licence",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["винный магазин"],
+      "meaning": "Магазин, где продают алкогольные напитки — вино, пиво, крепкие напитки — для того, чтобы унести домой.",
+      "inBook": true,
+      "examples": [
+        { "en": "We picked up a bottle of wine from the off-licence on the corner.", "ru": "Бутылку вина мы купили в винном магазине на углу." },
+        { "en": "The off-licence closes at ten o'clock.", "ru": "Винный магазин закрывается в десять вечера." },
+        { "en": "Can I buy some beer at the off-licence?", "ru": "Можно купить пива в винном магазине?" }
+      ]
+    }
+  ],
+  "note": "В Британии off-licence — магазин, где продают алкоголь навынос. В США похожий магазин называют liquor store."
+}

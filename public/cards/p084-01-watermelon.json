@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p084-01-watermelon",
+  "english": "watermelon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["арбуз"],
+      "meaning": "Большой круглый или продолговатый плод с зелёной полосатой коркой и сочной красной мякотью, в которой много семян.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ate watermelon in the garden on a hot day.", "ru": "В жаркий день мы ели арбуз в саду." },
+        { "en": "The watermelon was cold and very sweet.", "ru": "Арбуз был холодный и очень сладкий." },
+        { "en": "Watermelon seeds can be black or white.", "ru": "Семена арбуза бывают чёрными или белыми." }
+      ]
+    }
+  ]
+}

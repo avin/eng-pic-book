@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-08-mitre-block",
+  "english": "mitre block",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["усорез"],
+      "meaning": "Направляющая с прорезями под углом 45 градусов, в которую кладут заготовку и пилят её ножовкой, чтобы получить точный угол.",
+      "inBook": true,
+      "examples": [
+        { "en": "Place the moulding in the mitre block before sawing.", "ru": "Положите молдинг в усорез перед распиливанием." },
+        { "en": "Use a mitre block to get a neat corner on the picture frame.", "ru": "С помощью усореза получите аккуратный угол рамы для картины." },
+        { "en": "The mitre block holds the wood at a fixed angle.", "ru": "Усорез держит доску под фиксированным углом." }
+      ]
+    }
+  ],
+  "note": "В британском английском — mitre, в американском — miter."
+}

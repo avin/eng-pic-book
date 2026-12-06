@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p124-05-reception",
+  "english": "reception",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ресепшен", "стойка регистрации"],
+      "meaning": "Место в гостинице, офисе или больнице, где встречают посетителей, оформляют заселение и отвечают на вопросы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Ask at reception for a map of the town.", "ru": "Спросите на ресепшене карту города." },
+        { "en": "The reception desk is open twenty-four hours a day.", "ru": "Стойка регистрации работает круглосуточно." },
+        { "en": "Please wait in reception until the doctor is ready.", "ru": "Пожалуйста, подождите в регистратуре, пока врач не освободится." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["приём", "банкет"],
+      "meaning": "Торжественный приём или праздничный вечер с угощением, например после свадьбы или в посольстве.",
+      "examples": [
+        { "en": "The wedding reception was held in a country hotel.", "ru": "Свадебный банкет прошёл в загородной гостинице." },
+        { "en": "We are invited to a reception at the embassy on Friday.", "ru": "В пятницу нас пригласили на приём в посольство." }
+      ]
+    }
+  ]
+}

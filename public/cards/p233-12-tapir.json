@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p233-12-tapir",
+  "english": "tapir",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тапир"],
+      "meaning": "Крупное копытное с короткой подвижной мордой-хоботком, которое живёт в лесах Южной Америки и Азии.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tapir uses its short trunk to pull leaves off branches.", "ru": "Тапир использует короткий хоботок, чтобы срывать листья с веток." },
+        { "en": "A tapir swims well and often cools off in rivers.", "ru": "Тапир хорошо плавает и часто охлаждается в реках." }
+      ]
+    }
+  ]
+}

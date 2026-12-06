@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p064-07-footwear-brush",
+  "english": "footwear brush",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["щётка для обуви"],
+      "meaning": "Щётка с жёсткой щетиной, которой счищают грязь и пыль с обуви перед тем, как наносить крем.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a footwear brush to get the mud off your boots.", "ru": "Используйте щётку для обуви, чтобы смыть грязь с ботинок." },
+        { "en": "He keeps a footwear brush by the front door.", "ru": "Щётка для обуви у него всегда стоит у входной двери." }
+      ]
+    }
+  ]
+}

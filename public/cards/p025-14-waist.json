@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-14-waist",
+  "english": "waist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["талия"],
+      "meaning": "Самая узкая часть туловища между грудной клеткой и бёдрами.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a belt around her waist.", "ru": "Она повязала ремень на талии." },
+        { "en": "The dress has a tight waist and a full skirt.", "ru": "У платья узкая талия и пышная юбка." },
+        { "en": "The swimmer's waist is very slim.", "ru": "Талия у пловца очень тонкая." }
+      ]
+    }
+  ]
+}

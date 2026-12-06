@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-13-shuttlecock",
+  "english": "shuttlecock",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["волан"],
+      "meaning": "Снаряд для бадминтона: полусферическое основание с перьями по кругу. Его перебрасывают через сетку ракеткой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The shuttlecock flew high over the net.", "ru": "Волан взлетел высоко над сеткой." },
+        { "en": "Feathers on a shuttlecock make it fall slowly.", "ru": "Перья на волане делают его падение медленным." },
+        { "en": "We lost our only shuttlecock in the garden.", "ru": "Мы потеряли наш единственный волан в саду." }
+      ]
+    }
+  ]
+}

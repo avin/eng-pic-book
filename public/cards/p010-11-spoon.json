@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-11-spoon",
+  "english": "spoon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["десертная ложка", "ложка"],
+      "meaning": "Столовый прибор с овальной чашечкой на длинной ручке, которым едят десерт, кашу или мешают напитки.",
+      "inBook": true,
+      "examples": [
+        { "en": "She ate her pudding with a spoon.", "ru": "Она ела пудинг десертной ложкой." },
+        { "en": "Stir your coffee with a clean spoon.", "ru": "Размешайте кофе чистой ложкой." },
+        { "en": "The spoons are in the second drawer.", "ru": "Ложки лежат во втором ящике." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["зачерпывать ложкой", "класть ложкой"],
+      "meaning": "Брать или перекладывать что-то ложкой, например сахар, соус или мороженое.",
+      "examples": [
+        { "en": "She spooned sugar into her tea.", "ru": "Она положила сахар в чай ложкой." },
+        { "en": "Spoon the sauce over the chicken.", "ru": "Полейте курицу соусом ложкой." },
+        { "en": "He spooned ice cream into the bowls.", "ru": "Он разложил мороженое по мискам ложкой." }
+      ]
+    }
+  ]
+}

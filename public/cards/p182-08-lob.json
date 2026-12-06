@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-08-lob",
+  "english": "lob",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свеча"],
+      "meaning": "В теннисе: высокий мяч, перелетающий над головой соперника, который стоит у сетки.",
+      "inBook": true,
+      "examples": [
+        { "en": "She played a lob over his head.", "ru": "Она сыграла свечу над его головой." },
+        { "en": "The lob landed just inside the baseline.", "ru": "Свеча упала чуть внутри задней линии." },
+        { "en": "A well-timed lob can win the point.", "ru": "Точно рассчитанная свеча может выиграть розыгрыш." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["подбрасывать", "посылать свечу"],
+      "meaning": "В теннисе: ударить мяч высоко над головой соперника, чтобы он перелетел через него.",
+      "examples": [
+        { "en": "He lobbed the ball over the net player.", "ru": "Он подбросил мяч над игроком у сетки." },
+        { "en": "When the opponent came to the net, she lobbed him.", "ru": "Когда соперница вышла к сетке, она послала ей свечу." },
+        { "en": "Try to lob the ball high when you are in trouble.", "ru": "Старайтесь подбрасывать мяч высоко, когда вам трудно." }
+      ]
+    }
+  ]
+}

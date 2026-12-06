@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-09-actor",
+  "english": "actor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "актёр",
+        "актриса"
+      ],
+      "meaning": "Человек, который играет роли в театре, кино или на телевидении.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He trained as an actor at a drama school in London.",
+          "ru": "Он учился на актёра в театральной школе в Лондоне."
+        },
+        {
+          "en": "The actor forgot his lines during the first performance.",
+          "ru": "Актёр забыл свои реплики на первом спектакле."
+        }
+      ]
+    }
+  ],
+  "note": "В английском actor употребляется и для мужчин, и для женщин; слово actress сейчас звучит старомодно."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-13-camera-shop",
+  "english": "camera shop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фототовары", "фотомагазин"],
+      "meaning": "Магазин, где продают фотоаппараты, объективы, карты памяти и аксессуары для фотографии.",
+      "inBook": true,
+      "examples": [
+        { "en": "I took my old camera to the camera shop to get it fixed.", "ru": "Я отнёс свой старый фотоаппарат в фотомагазин, чтобы его починить." },
+        { "en": "The camera shop sells memory cards and camera bags.", "ru": "В фотомагазине продают карты памяти и сумки для фотоаппаратов." },
+        { "en": "He spent hours in the camera shop, comparing lenses.", "ru": "Он провёл несколько часов в фотомагазине, сравнивая объективы." }
+      ]
+    }
+  ]
+}

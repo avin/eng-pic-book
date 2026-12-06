@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p027-08-chin",
+  "english": "chin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подбородок"],
+      "meaning": "Выступающая нижняя часть лица, под ртом.",
+      "inBook": true,
+      "examples": [
+        { "en": "He rested his chin on his hand.", "ru": "Он подпёр подбородок рукой." },
+        { "en": "She has a small scar on her chin.", "ru": "У неё на подбородке маленький шрам." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p235-08-cuckoo",
+  "english": "cuckoo",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кукушка"],
+      "meaning": "Птица, которая не высиживает собственных птенцов, а откладывает яйца в гнёзда других птиц; самцы поют характерное «ку-ку».",
+      "inBook": true,
+      "examples": [
+        { "en": "The cuckoo lays its eggs in other birds' nests.", "ru": "Кукушка откладывает яйца в чужие гнёзда." },
+        { "en": "We heard the cuckoo calling from the wood in May.", "ru": "В мае мы услышали кукушку из леса." },
+        { "en": "The cuckoo clock on the wall struck eight.", "ru": "Часы с кукушкой на стене пробили восемь." }
+      ]
+    }
+  ]
+}

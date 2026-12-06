@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p152-07-coastguard",
+  "english": "coastguard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["береговая охрана", "береговой охранник"],
+      "meaning": "Государственная служба, которая следит за побережьем, спасает людей на море и контролирует безопасность судоходства; также так называют сотрудника этой службы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The coastguard rescued the crew of the sinking boat.", "ru": "Береговая охрана спасла экипаж тонущей лодки." },
+        { "en": "Two coastguards searched the cliffs for the missing swimmer.", "ru": "Двое береговых охранников искали пропавшего пловца у скал." },
+        { "en": "A coastguard helicopter circled above the bay all afternoon.", "ru": "Вертолёт береговой охраны весь день кружил над бухтой." }
+      ]
+    }
+  ]
+}

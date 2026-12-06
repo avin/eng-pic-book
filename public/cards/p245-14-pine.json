@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-14-pine",
+  "english": "pine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сосна"],
+      "meaning": "Хвойное дерево с длинными иглами, которые растут пучками по две-пять штук; древесина смолистая и пахнет хвоей.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pine trees smelt sweet in the summer heat.", "ru": "В летней жаре сосны пахли смолой." },
+        { "en": "We built the shed out of pine planks.", "ru": "Сарай мы построили из сосновых досок." },
+        { "en": "A pine cone fell on the path.", "ru": "На тропинку упала сосновая шишка." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["тосковать", "томиться"],
+      "meaning": "Сильно тосковать по кому-то или по чему-то, особенно по дому или по близким; обычно с предлогом for.",
+      "examples": [
+        { "en": "She pined for her home in the village.", "ru": "Она тосковала по своему дому в деревне." },
+        { "en": "He still pines for his old friends.", "ru": "Он до сих пор тоскует по старым друзьям." },
+        { "en": "The dog pined after its owner when she left.", "ru": "Когда хозяйка уехала, собака тосковала по ней." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p122-01-bank-manager",
+  "english": "bank manager",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["менеджер банка", "управляющий отделением банка"],
+      "meaning": "Сотрудник банка, который руководит отделением и решает вопросы кредитов и счетов клиентов.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need to speak to the bank manager about my loan.", "ru": "Мне нужно поговорить с менеджером банка о кредите." },
+        { "en": "The bank manager approved our mortgage application.", "ru": "Управляющий отделением одобрил нашу заявку на ипотеку." },
+        { "en": "My bank manager is very friendly and helpful.", "ru": "Мой менеджер в банке очень дружелюбный и отзывчивый." }
+      ]
+    }
+  ]
+}

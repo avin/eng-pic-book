@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p125-07-room-service",
+  "english": "room service",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обслуживание в номер", "обслуживание номеров"],
+      "meaning": "Услуга гостиницы, при которой еду и напитки приносят прямо в номер гостя.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered a pizza from room service.", "ru": "Мы заказали пиццу с обслуживанием в номер." },
+        { "en": "Room service is available until eleven at night.", "ru": "Обслуживание в номер работает до одиннадцати вечера." },
+        { "en": "The hotel's room service brought breakfast at eight.", "ru": "Обслуживание в номер принесло завтрак в восемь часов." }
+      ]
+    }
+  ]
+}

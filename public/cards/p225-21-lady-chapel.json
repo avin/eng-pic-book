@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-21-lady-chapel",
+  "english": "Lady chapel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["капелла Богоматери"],
+      "meaning": "Часовня в восточной части собора или церкви, посвящённая Деве Марии.",
+      "inBook": true,
+      "examples": [
+        { "en": "The Lady chapel is at the far east end of the cathedral.", "ru": "Капелла Богоматери находится в самом восточном конце собора." },
+        { "en": "Candles burn in the Lady chapel every evening.", "ru": "Каждый вечер в капелле Богоматери горят свечи." }
+      ]
+    }
+  ]
+}

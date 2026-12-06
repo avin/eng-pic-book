@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-14-chilli",
+  "english": "chilli",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перец чили", "острый перец"],
+      "meaning": "Небольшой очень острый перец зелёного или красного цвета; его добавляют в блюда, чтобы сделать их острее.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add one chopped chilli to the sauce.", "ru": "Добавьте один нарезанный перец чили в соус." },
+        { "en": "Be careful, these chillies are very hot.", "ru": "Осторожно, эти перцы очень острые." },
+        { "en": "He likes his curry with extra chilli.", "ru": "Он любит карри с дополнительным перцем чили." }
+      ]
+    }
+  ],
+  "note": "Блюдо с фаршем и фасолью называется chilli con carne; в британском написании chilli пишется с двумя l."
+}

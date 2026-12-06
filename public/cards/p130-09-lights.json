@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-09-lights",
+  "english": "lights",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["проблесковый маячок", "мигалка"],
+      "meaning": "Яркие мигающие огни на крыше полицейской машины, скорой помощи или пожарной машины, которые привлекают внимание.",
+      "inBook": true,
+      "examples": [
+        { "en": "The police car flashed its blue lights as it turned the corner.", "ru": "Полицейская машина мигала синими огнями, поворачивая за угол." },
+        { "en": "The ambulance raced through the town with its lights flashing.", "ru": "Скорая помощь мчалась по городу с мигающими огнями." }
+      ]
+    }
+  ]
+}

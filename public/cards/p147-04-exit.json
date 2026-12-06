@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-04-exit",
+  "english": "exit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["выход"],
+      "meaning": "Дверь или проход, через который можно выйти из здания, транспорта или помещения.",
+      "inBook": true,
+      "examples": [
+        { "en": "The emergency exit is behind that red door.", "ru": "Аварийный выход находится за той красной дверью." },
+        { "en": "Please follow the signs to the exit.", "ru": "Пожалуйста, следуйте указателям к выходу." },
+        { "en": "There is only one exit from the station at night.", "ru": "Ночью с вокзала есть только один выход." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["выходить", "покидать"],
+      "meaning": "Покинуть место, помещение или программу. Обычно пишут в более официальной речи или в инструкциях.",
+      "examples": [
+        { "en": "Please exit the plane in an orderly way.", "ru": "Пожалуйста, покидайте самолёт спокойно и по очереди." },
+        { "en": "Press Escape to exit the menu.", "ru": "Нажмите Escape, чтобы выйти из меню." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-03-geyser",
+  "english": "geyser",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гейзер"],
+      "meaning": "Горячий источник, который время от времени выбрасывает вверх столб воды и пара из-за подземной вулканической активности.",
+      "inBook": true,
+      "examples": [
+        { "en": "The geyser shoots water high into the air every hour.", "ru": "Гейзер каждый час выбрасывает воду высоко в воздух." },
+        { "en": "Tourists gathered to watch the geyser erupt.", "ru": "Туристы собрались посмотреть, как бьёт гейзер." },
+        { "en": "Steam rose from the geyser in the cold morning.", "ru": "Холодным утром от гейзера поднимался пар." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["газовая колонка", "водонагреватель"],
+      "meaning": "Бытовой газовый водонагреватель для ванной или кухни; это значение характерно для британского английского.",
+      "examples": [
+        { "en": "The geyser in the bathroom heats the water quickly.", "ru": "Колонка в ванной быстро нагревает воду." },
+        { "en": "Our geyser broke, so we had no hot water.", "ru": "Наша колонка сломалась, и горячей воды не было." }
+      ]
+    }
+  ],
+  "note": "В британском английском geyser чаще означает газовую колонку (водонагреватель), а не гейзер в природе."
+}

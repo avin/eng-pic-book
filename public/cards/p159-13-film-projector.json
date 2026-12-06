@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p159-13-film-projector",
+  "english": "film projector",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кинопроектор"],
+      "meaning": "Аппарат, который пропускает свет через киноплёнку и выводит изображение на экран.",
+      "inBook": true,
+      "examples": [
+        { "en": "The old film projector made a loud clicking noise.", "ru": "Старый кинопроектор громко щёлкал." },
+        { "en": "The projector shines light through the film onto the screen.", "ru": "Проектор пропускает свет через плёнку на экран." },
+        { "en": "The engineer repaired the film projector before the show.", "ru": "Перед показом механик починил кинопроектор." }
+      ]
+    }
+  ]
+}

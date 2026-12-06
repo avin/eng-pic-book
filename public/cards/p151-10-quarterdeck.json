@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-10-quarterdeck",
+  "english": "quarterdeck",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ют", "кормовая палуба"],
+      "meaning": "Верхняя палуба в задней части корабля, где обычно находятся командир и старшие офицеры.",
+      "inBook": true,
+      "examples": [
+        { "en": "The captain paced the quarterdeck every morning.", "ru": "Каждое утро капитан расхаживал по юту." },
+        { "en": "Officers gathered on the quarterdeck for the ceremony.", "ru": "Офицеры собрались на юте на церемонию." },
+        { "en": "The helmsman stood on the quarterdeck, steering the ship.", "ru": "Рулевой стоял на юте и управлял кораблём." }
+      ]
+    }
+  ]
+}

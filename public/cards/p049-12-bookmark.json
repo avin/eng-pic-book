@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-12-bookmark",
+  "english": "bookmark",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["закладка"],
+      "meaning": "Полоска бумаги, картона или ленты, которую кладут между страницами, чтобы не потерять место в книге.",
+      "inBook": true,
+      "examples": [
+        { "en": "She used a ribbon as a bookmark.", "ru": "Она использовала ленточку как закладку." },
+        { "en": "I lost my bookmark somewhere in the library book.", "ru": "Я где-то потерял закладку в библиотечной книге." },
+        { "en": "Put a bookmark on the page so you can find it.", "ru": "Положи закладку на страницу, чтобы легко её найти." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["закладка"],
+      "meaning": "Сохранённая в браузере ссылка на сайт, чтобы быстро вернуться к нему позже.",
+      "examples": [
+        { "en": "I saved the news site as a bookmark.", "ru": "Я сохранил новостной сайт в закладки." },
+        { "en": "Add this page to your bookmarks.", "ru": "Добавь эту страницу в закладки." }
+      ]
+    }
+  ]
+}

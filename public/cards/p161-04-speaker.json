@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p161-04-speaker",
+  "english": "speaker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["усилитель", "колонка"],
+      "meaning": "Устройство, которое усиливает звук и выводит его через громкоговоритель; на концерте такие колонки стоят у сцены.",
+      "inBook": true,
+      "examples": [
+        { "en": "The band turned up the speakers during the song.", "ru": "Во время песни группа сделала колонки громче." },
+        { "en": "Two huge speakers stood on either side of the stage.", "ru": "По обе стороны сцены стояли две огромные колонки." },
+        { "en": "The sound from the speaker was far too loud.", "ru": "Звук из колонки был слишком громким." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["докладчик", "выступающий"],
+      "meaning": "Человек, который выступает перед аудиторией с речью или докладом.",
+      "examples": [
+        { "en": "The speaker at the conference talked about climate change.", "ru": "Докладчик на конференции говорил об изменении климата." },
+        { "en": "A guest speaker opened the meeting with a joke.", "ru": "Почётный гость открыл собрание шуткой." },
+        { "en": "The speaker received a warm round of applause.", "ru": "Выступающего тепло поаплодировали." }
+      ]
+    }
+  ]
+}

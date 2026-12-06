@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p144-04-bus-stop",
+  "english": "bus stop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["остановка автобуса", "автобусная остановка"],
+      "meaning": "Место на улице, где автобус останавливается, чтобы пассажиры вошли или вышли.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wait for me at the bus stop outside the library.", "ru": "Подожди меня на автобусной остановке у библиотеки." },
+        { "en": "The bus stop is on the other side of the road.", "ru": "Автобусная остановка находится на другой стороне дороги." },
+        { "en": "I got off at the wrong bus stop and walked back.", "ru": "Я вышел не на той остановке и пошёл обратно пешком." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-09-upper-circle",
+  "english": "upper circle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["второй ярус"],
+      "meaning": "Второй ярус мест в театре, расположенный над первым ярусом и дальше от сцены, где билеты обычно дешевле.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our seats were in the upper circle, high above the stage.", "ru": "Наши места были во втором ярусе, высоко над сценой." },
+        { "en": "The upper circle has the cheapest tickets in the theatre.", "ru": "Во втором ярусе самые дешёвые билеты в театре." },
+        { "en": "From the upper circle you can see the whole stage.", "ru": "Со второго яруса видна вся сцена." }
+      ]
+    }
+  ]
+}

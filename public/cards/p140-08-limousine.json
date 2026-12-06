@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p140-08-limousine",
+  "english": "limousine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лимузин"],
+      "meaning": "Длинный роскошный автомобиль с просторным салоном, обычно с водителем; его берут для торжеств и важных гостей.",
+      "inBook": true,
+      "examples": [
+        { "en": "They arrived at the wedding in a white limousine.", "ru": "На свадьбу они приехали на белом лимузине." },
+        { "en": "A driver waited beside the limousine outside the hotel.", "ru": "У гостиницы рядом с лимузином ждал водитель." },
+        { "en": "The actress stepped out of the limousine onto the red carpet.", "ru": "Актриса вышла из лимузина на красную дорожку." }
+      ]
+    }
+  ]
+}

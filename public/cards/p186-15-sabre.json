@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-15-sabre",
+  "english": "sabre",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сабля"],
+      "meaning": "Фехтовальное оружие с изогнутым лёгким клинком; в поединке им засчитываются удары по верхней части тела соперника.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sabre has a curved blade and a light, flexible guard.", "ru": "У сабли изогнутый клинок и лёгкая гарда." },
+        { "en": "He trained with a sabre every week at the club.", "ru": "Каждую неделю он тренировался с саблей в клубе." }
+      ]
+    }
+  ]
+}

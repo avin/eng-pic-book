@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p240-01-sea-horse",
+  "english": "sea horse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["морской конёк"],
+      "meaning": "Маленькая морская рыбка с головой, похожей на конскую; держится хвостом за водоросли и плавает медленно.",
+      "inBook": true,
+      "examples": [
+        { "en": "A sea horse holds on to seaweed with its tail.", "ru": "Морской конёк держится за водоросли хвостом." },
+        { "en": "Sea horses are unusual because the male carries the eggs.", "ru": "Морские коньки необычны тем, что самец вынашивает яйца." },
+        { "en": "The aquarium has tiny sea horses in one tank.", "ru": "В аквариуме есть крошечные морские коньки в одном бассейне." }
+      ]
+    }
+  ]
+}

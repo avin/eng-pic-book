@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-08-vanilla-milkshake",
+  "english": "vanilla milkshake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ванильный молочный коктейль", "ванильный милкшейк"],
+      "meaning": "Холодный напиток из молока, мороженого и ванили, взбитый до густой пенистой консистенции.",
+      "inBook": true,
+      "examples": [
+        { "en": "A vanilla milkshake is a classic treat at seaside cafés.", "ru": "Ванильный молочный коктейль — классическое лакомство в прибрежных кафе." },
+        { "en": "Can I have a vanilla milkshake instead of tea?", "ru": "Можно мне ванильный молочный коктейль вместо чая?" },
+        { "en": "The vanilla milkshake had a thick, creamy texture.", "ru": "Ванильный молочный коктейль был густым и сливочным." }
+      ]
+    }
+  ]
+}

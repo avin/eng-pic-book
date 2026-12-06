@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p174-04-head-v",
+  "english": "head (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["играть головой"],
+      "meaning": "Ударять мяч головой, чтобы передать его партнёру или отправить в ворота.",
+      "inBook": true,
+      "examples": [
+        { "en": "He headed the ball into the net.", "ru": "Он головой отправил мяч в сетку." },
+        { "en": "She headed the ball clear of the defence.", "ru": "Она головой выбила мяч из зоны обороны." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["голова"],
+      "meaning": "Верхняя часть тела человека, в которой находится мозг; также означает ум, способность думать.",
+      "examples": [
+        { "en": "He hit his head on the low door.", "ru": "Он ударился головой о низкую дверь." },
+        { "en": "Use your head and think before you speak.", "ru": "Думай головой и сначала подумай, потом говори." }
+      ]
+    }
+  ]
+}

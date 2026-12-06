@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p022-09-landscape-garden",
+  "english": "landscape garden",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ландшафтный парк", "ландшафтный сад"],
+      "meaning": "Большой сад или парк, устроенный так, чтобы выглядеть естественно: с холмами, озёрами и группами деревьев. Такие парки часто создавали при загородных домах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The country house is surrounded by a famous landscape garden.", "ru": "Загородный дом окружён знаменитым ландшафтным парком." },
+        { "en": "Many landscape gardens were designed in the eighteenth century.", "ru": "Многие ландшафтные парки создавались в восемнадцатом веке." },
+        { "en": "We walked around the lake in the landscape garden.", "ru": "Мы гуляли вокруг озера в ландшафтном парке." }
+      ]
+    }
+  ]
+}

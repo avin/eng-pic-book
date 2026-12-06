@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-03-inner-core",
+  "english": "inner core",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["внутреннее ядро"],
+      "meaning": "Самая внутренняя часть Земли, в центре планеты, под жидким внешним ядром. Она очень горячая и твёрдая из-за огромного давления.",
+      "inBook": true,
+      "examples": [
+        { "en": "The inner core is solid because of the huge pressure.", "ru": "Внутреннее ядро твёрдое из-за огромного давления." },
+        { "en": "Scientists study the inner core using seismic waves.", "ru": "Учёные изучают внутреннее ядро с помощью сейсмических волн." },
+        { "en": "The inner core is almost as hot as the surface of the Sun.", "ru": "Внутреннее ядро почти такое же горячее, как поверхность Солнца." }
+      ]
+    }
+  ]
+}

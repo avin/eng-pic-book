@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p185-10-horizontal-bar",
+  "english": "horizontal bar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перекладина"],
+      "meaning": "Снаряд спортивной гимнастики: высокая горизонтальная перекладина, на которой выполняют махи и перевороты.",
+      "inBook": true,
+      "examples": [
+        { "en": "He swung around the horizontal bar and let go at the top.", "ru": "Он прокрутился вокруг перекладины и отпустил её в верхней точке." },
+        { "en": "The horizontal bar was set at two and a half metres.", "ru": "Перекладину установили на высоте два с половиной метра." },
+        { "en": "Her coach showed her how to grip the horizontal bar.", "ru": "Тренер показал ей, как правильно держать перекладину." }
+      ]
+    }
+  ]
+}

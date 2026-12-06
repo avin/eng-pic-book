@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p136-08-traffic-policeman",
+  "english": "traffic policeman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сотрудник дорожной полиции", "регулировщик"],
+      "meaning": "Полицейский, который регулирует движение на перекрёстке или на дороге.",
+      "inBook": true,
+      "examples": [
+        { "en": "The traffic policeman waved us through the junction.", "ru": "Регулировщик махнул нам, чтобы мы проехали перекрёсток." },
+        { "en": "A traffic policeman stopped the cars during the parade.", "ru": "Во время парада регулировщик останавливал машины." },
+        { "en": "We asked the traffic policeman for directions to the station.", "ru": "Мы спросили дорогу до вокзала у сотрудника дорожной полиции." }
+      ]
+    }
+  ]
+}

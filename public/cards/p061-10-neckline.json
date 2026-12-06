@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-10-neckline",
+  "english": "neckline",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ворот", "вырез"],
+      "meaning": "Линия выреза на одежде вокруг шеи и груди; о том, какой формы этот вырез: круглый, V-образный и т. д.",
+      "inBook": true,
+      "examples": [
+        { "en": "She chose a dress with a V-shaped neckline.", "ru": "Она выбрала платье с V-образным вырезом." },
+        { "en": "The neckline of the blouse is trimmed with lace.", "ru": "Ворот блузки отделан кружевом." },
+        { "en": "A high neckline is good for a cold day.", "ru": "Высокий ворот хорошо подходит для холодного дня." }
+      ]
+    }
+  ]
+}

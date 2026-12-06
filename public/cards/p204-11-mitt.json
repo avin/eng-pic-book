@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p204-11-mitt",
+  "english": "mitt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перчатка", "бейсбольная перчатка"],
+      "meaning": "Большая мягкая перчатка без отдельных пальцев, которой ловят мяч кетчер или игрок в бейсбол.",
+      "inBook": true,
+      "examples": [
+        { "en": "The catcher held up his mitt to catch the fast ball.", "ru": "Кетчер поднял перчатку, чтобы поймать быстрый мяч." },
+        { "en": "He keeps his old mitt in the garage.", "ru": "Свою старую перчатку он хранит в гараже." },
+        { "en": "A new mitt needs to be broken in before the season.", "ru": "Новую перчатку нужно разносить перед сезоном." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прихватка", "рукавица"],
+      "meaning": "Толстая рукавица, которой берут горячую посуду из духовки или со сковороды.",
+      "examples": [
+        { "en": "Put on an oven mitt before you take out the tray.", "ru": "Надень прихватку, прежде чем доставать противень." },
+        { "en": "She grabbed the hot dish with a mitt.", "ru": "Она взяла горячую миску рукавицей." },
+        { "en": "Where did you put the oven mitts?", "ru": "Куда ты положил прихватки?" }
+      ]
+    }
+  ]
+}

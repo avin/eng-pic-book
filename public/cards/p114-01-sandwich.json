@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-01-sandwich",
+  "english": "sandwich",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сэндвич", "бутерброд"],
+      "meaning": "Два ломтика хлеба с начинкой между ними, например с сыром, ветчиной или овощами.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a ham sandwich on brown bread, please.", "ru": "Мне, пожалуйста, сэндвич с ветчиной на чёрном хлебе." },
+        { "en": "She packed a cheese sandwich for her lunch.", "ru": "Она взяла с собой сэндвич с сыром на обед." },
+        { "en": "Cut the sandwich into triangles for the children.", "ru": "Разрежьте сэндвич на треугольники для детей." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "open sandwich", "ru": "открытый бутерброд" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p006-10-bedspread",
+  "english": "bedspread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["покрывало"],
+      "meaning": "Декоративное покрывало, которым накрывают кровать поверх одеяла.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bedspread is decorated with blue flowers.", "ru": "Покрывало украшено синими цветами." },
+        { "en": "She pulled the bedspread straight and smoothed it out.", "ru": "Она расправила покрывало и разгладила его." }
+      ]
+    }
+  ]
+}

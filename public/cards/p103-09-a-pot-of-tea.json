@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p103-09-a-pot-of-tea",
+  "english": "a pot of tea",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чайник чая"],
+      "meaning": "Чайник с заваренным чаем, из которого гости сами наливают напиток в свои чашки; обычно его подают на двоих и больше.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered a pot of tea for two.", "ru": "Мы заказали чайник чая на двоих." },
+        { "en": "The waiter brought a pot of tea and scones.", "ru": "Официант принёс чайник чая и скон." },
+        { "en": "Let the tea brew for five minutes in the pot.", "ru": "Дайте чаю настояться пять минут в чайнике." }
+      ]
+    }
+  ]
+}

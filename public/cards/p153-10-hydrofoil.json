@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-10-hydrofoil",
+  "english": "hydrofoil",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["судно на подводных крыльях"],
+      "meaning": "Быстроходное судно, корпус которого поднимается над водой на подводных крыльях.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hydrofoil crossed to the island in twenty minutes.", "ru": "Судно на подводных крыльях доплыло до острова за двадцать минут." },
+        { "en": "We felt sick on the hydrofoil during the storm.", "ru": "Во время шторма нам стало плохо на судне на подводных крыльях." }
+      ]
+    }
+  ]
+}

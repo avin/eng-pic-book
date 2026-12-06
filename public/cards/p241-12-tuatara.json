@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-12-tuatara",
+  "english": "tuatara",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гаттерия"],
+      "meaning": "Редкая ящерообразная рептилия, которая живёт только на островах Новой Зеландии; похожа на ящерицу, но относится к отдельному роду.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tuatara is a reptile found only in New Zealand.", "ru": "Гаттерия — рептилия, которую встречают только в Новой Зеландии." },
+        { "en": "Tuataras are sometimes called living fossils.", "ru": "Гаттерий иногда называют живыми ископаемыми." }
+      ]
+    }
+  ]
+}

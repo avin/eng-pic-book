@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-14-spikes",
+  "english": "spikes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["иголки", "колючки"],
+      "meaning": "Острые жёсткие выступы на теле ежа или дикобраза; защищают животное от врагов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The porcupine raised its spikes when the dog barked.", "ru": "Дикобраз поднял иглы, когда залаяла собака." },
+        { "en": "Be careful, the hedgehog's spikes can prick your hand.", "ru": "Осторожно, иголки ежа могут уколоть руку." },
+        { "en": "The animal's back was covered in long, sharp spikes.", "ru": "Спина животного была покрыта длинными острыми иглами." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шипы"],
+      "meaning": "Выступы на подошве спортивной обуви, которые не дают скользить по траве или грунту.",
+      "examples": [
+        { "en": "He changed into football boots with metal spikes.", "ru": "Он переобулся в футбольные бутсы с металлическими шипами." },
+        { "en": "Running spikes give you a better grip on the track.", "ru": "Беговые шипы лучше держат на дорожке." },
+        { "en": "The grass was slippery, so I wore boots with spikes.", "ru": "Трава была скользкой, поэтому я надел бутсы с шипами." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p076-08-sea-bream",
+  "english": "sea bream",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дорада"],
+      "meaning": "Морская рыба с нежным белым мясом, которую часто жарят или запекают целиком. Популярна в средиземноморской кухне.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grilled sea bream with lemon is a light summer dish.", "ru": "Дорада на гриле с лимоном — лёгкое летнее блюдо." },
+        { "en": "The fishmonger told us the sea bream was caught this morning.", "ru": "Продавец сказал, что дораду поймали сегодня утром." },
+        { "en": "Stuff the sea bream with herbs before baking it.", "ru": "Перед запеканием начините дораду зеленью." }
+      ]
+    }
+  ]
+}

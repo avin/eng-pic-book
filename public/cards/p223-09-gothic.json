@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-09-gothic",
+  "english": "gothic",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["готика"],
+      "meaning": "Стиль средневековой архитектуры XII–XVI веков: стрельчатые арки, высокие шпили, витражи и массивные контрфорсы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The Gothic is famous for its soaring spires and pointed arches.", "ru": "Готика известна своими взмывающими ввысь шпилями и стрельчатыми арками." },
+        { "en": "Many cathedrals in northern France were built in the Gothic.", "ru": "Многие соборы на севере Франции построены в готике." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["готический", "мрачный"],
+      "meaning": "Относящийся к готике; также о чём-то мрачном, таинственном, с оттенком ужаса, как в готических романах.",
+      "examples": [
+        { "en": "The old house has a gothic look, with pointed windows and dark stone.", "ru": "У старого дома готический вид: стрельчатые окна и тёмный камень." },
+        { "en": "She loves gothic novels full of ghosts and ruined castles.", "ru": "Она любит готические романы с привидениями и руинами замков." }
+      ]
+    }
+  ]
+}

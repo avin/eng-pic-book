@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-14-traffic",
+  "english": "traffic",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дорожное движение", "поток машин"],
+      "meaning": "Все автомобили и другие транспортные средства, которые едут по дороге в данный момент.",
+      "inBook": true,
+      "examples": [
+        { "en": "The traffic was heavy this morning.", "ru": "Утром дорожное движение было очень интенсивным." },
+        { "en": "We got stuck in traffic on the way to work.", "ru": "По дороге на работу мы застряли в потоке машин." },
+        { "en": "Be careful of the traffic when you cross the road.", "ru": "Будьте осторожны с машинами, когда переходите дорогу." }
+      ]
+    }
+  ]
+}

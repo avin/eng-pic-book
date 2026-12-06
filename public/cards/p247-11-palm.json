@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-11-palm",
+  "english": "palm",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пальма"],
+      "meaning": "Тропическое дерево с длинными перистыми листьями на верхушке ствола; растёт в жарких странах и на курортах.",
+      "inBook": true,
+      "examples": [
+        { "en": "They lay in the shade of a palm on the beach.", "ru": "Они лежали в тени пальмы на пляже." },
+        { "en": "Coconuts hang from the top of the palm.", "ru": "Кокосы свисают с верхушки пальмы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ладонь"],
+      "meaning": "Внутренняя сторона кисти руки от запястья до основания пальцев.",
+      "examples": [
+        { "en": "She held the small bird in the palm of her hand.", "ru": "Она держала маленькую птичку на ладони." },
+        { "en": "He rubbed cream into his palms until they felt soft.", "ru": "Он втирал крем в ладони, пока они не стали мягкими." }
+      ]
+    }
+  ]
+}

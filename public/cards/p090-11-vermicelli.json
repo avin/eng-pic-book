@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p090-11-vermicelli",
+  "english": "vermicelli",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вермишель"],
+      "meaning": "Очень тонкие макаронные или рисовые нити; их ломают и варят в супе или подают с овощами и мясом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Vermicelli is a very thin pasta, often used in soup.", "ru": "Вермишель — очень тонкая паста, которую часто кладут в суп." },
+        { "en": "Break the vermicelli into the boiling broth.", "ru": "Ломайте вермишель прямо в кипящий бульон." },
+        { "en": "Rice vermicelli softens within minutes in hot water.", "ru": "Рисовая вермишель размягчается за несколько минут в горячей воде." }
+      ]
+    }
+  ]
+}

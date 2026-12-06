@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-04-chocolate-chip",
+  "english": "chocolate chip",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шоколадная крошка", "шоколадная капля"],
+      "meaning": "Мелкий кусочек шоколада, который добавляют в тесто для печенья, кексов и булочек. При выпечке он слегка плавится.",
+      "inBook": true,
+      "examples": [
+        { "en": "She added chocolate chips to the cookie dough.", "ru": "Она добавила шоколадную крошку в тесто для печенья." },
+        { "en": "Chocolate chip cookies are my son's favourite.", "ru": "Печенье с шоколадной крошкой — любимое у моего сына." },
+        { "en": "Scatter a handful of chocolate chips over the muffins.", "ru": "Посыпьте маффины горстью шоколадной крошки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p027-05-ear",
+  "english": "ear",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ухо"],
+      "meaning": "Орган слуха, расположенный по бокам головы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She whispered a secret in my ear.", "ru": "Она прошептала мне на ухо секрет." },
+        { "en": "The baby has tiny, pierced ears.", "ru": "У малышки маленькие проколотые уши." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колос"],
+      "meaning": "Верхушка стебля злаков, на которой созревают зёрна, например пшеницы.",
+      "examples": [
+        { "en": "The field of wheat was full of golden ears.", "ru": "Пшеничное поле было полно золотистых колосьев." },
+        { "en": "Each ear of corn had rows of yellow kernels.", "ru": "На каждом початке кукурузы были ряды жёлтых зёрен." }
+      ]
+    }
+  ]
+}

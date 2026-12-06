@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p005-05-standard-lamp",
+  "english": "standard lamp",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["торшер"],
+      "meaning": "Высокая напольная лампа на подставке, которую ставят рядом с креслом или диваном.",
+      "inBook": true,
+      "examples": [
+        { "en": "She reads under the standard lamp by the sofa.", "ru": "Она читает под торшером у дивана." },
+        { "en": "Switch on the standard lamp in the corner, please.", "ru": "Включи, пожалуйста, торшер в углу." }
+      ]
+    }
+  ]
+}

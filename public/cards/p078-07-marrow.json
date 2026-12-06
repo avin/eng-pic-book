@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-07-marrow",
+  "english": "marrow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кабачок"],
+      "meaning": "Крупный кабачок с толстой светло-зелёной кожурой и большими семенами; его обычно начиняют фаршем или запекают.",
+      "inBook": true,
+      "examples": [
+        { "en": "We stuffed a marrow with rice and minced beef.", "ru": "Мы начинили кабачок рисом и говяжьим фаршем." },
+        { "en": "A marrow is usually much bigger than a courgette.", "ru": "Кабачок обычно намного крупнее цуккини." },
+        { "en": "Grandad grew a huge marrow on his allotment.", "ru": "Дедушка вырастил огромный кабачок на своём участке." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["костный мозг"],
+      "meaning": "Мягкое вещество внутри костей, в котором образуются клетки крови. В кулинарии его используют как ингредиент для бульонов и закусок.",
+      "examples": [
+        { "en": "Bone marrow is used to make a rich stock.", "ru": "Костный мозг используют для приготовления густого бульона." },
+        { "en": "The doctor took a small sample of bone marrow.", "ru": "Врач взял небольшой образец костного мозга." },
+        { "en": "Roast marrow bones are a classic starter in British pubs.", "ru": "Запечённые мозговые кости — классическая закуска в британских пабах." }
+      ]
+    }
+  ]
+}

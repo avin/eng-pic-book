@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p163-04-bass-guitar",
+  "english": "bass guitar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бас-гитара"],
+      "meaning": "Гитара с низким звуком, обычно с четырьмя толстыми струнами; задаёт басовую основу в группе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bass guitar gives the song its deep, steady beat.", "ru": "Бас-гитара придаёт песне глубокий и ровный ритм." },
+        { "en": "Our bassist plays a bass guitar with four strings.", "ru": "Наш басист играет на бас-гитаре с четырьмя струнами." },
+        { "en": "Can you hear the bass guitar over the drums?", "ru": "Ты слышишь бас-гитару поверх барабанов?" }
+      ]
+    }
+  ]
+}

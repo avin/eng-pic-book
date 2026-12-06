@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-06-dough",
+  "english": "dough",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тесто"],
+      "meaning": "Мягкая масса из муки, воды и других ингредиентов, из которой пекут хлеб, пиццу и выпечку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Roll out the dough on a floured surface.", "ru": "Раскатайте тесто на поверхности, посыпанной мукой." },
+        { "en": "The dough doubled in size overnight.", "ru": "За ночь тесто выросло вдвое." },
+        { "en": "She pressed her thumb into the soft dough.", "ru": "Она вдавила большой палец в мягкое тесто." }
+      ]
+    }
+  ]
+}

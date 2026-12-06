@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-02-referee",
+  "english": "referee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "судья"
+      ],
+      "meaning": "Официальное лицо, которое следит за соблюдением правил матча, назначает штрафные и показывает карточки игрокам.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The referee blew the whistle to start the game.",
+          "ru": "Судья свистнул, и игра началась."
+        },
+        {
+          "en": "The referee showed him a yellow card.",
+          "ru": "Судья показал ему жёлтую карточку."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": [
+        "судить"
+      ],
+      "meaning": "Работать судьёй на матче: следить за игрой и принимать решения.",
+      "examples": [
+        {
+          "en": "She has refereed three cup finals.",
+          "ru": "Она судила три финала кубка."
+        },
+        {
+          "en": "Who is refereeing the match tonight?",
+          "ru": "Кто судит матч сегодня вечером?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-03-outfield",
+  "english": "outfield",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["внешнее поле", "аутфилд"],
+      "meaning": "Дальняя часть бейсбольного поля, за внутренним полем (infield), где стоят игроки внешнего поля.",
+      "inBook": true,
+      "examples": [
+        { "en": "A long hit landed in the outfield and the runner reached second base.", "ru": "Длинный удар пришёлся на внешнее поле, и бегун добежал до второй базы." },
+        { "en": "The outfield was wet, so the game was delayed.", "ru": "Внешнее поле было мокрым, поэтому игру отложили." },
+        { "en": "Three players stood in the outfield, watching the batter.", "ru": "Три игрока стояли на внешнем поле и следили за отбивающим." }
+      ]
+    }
+  ]
+}

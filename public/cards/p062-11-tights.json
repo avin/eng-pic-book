@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-11-tights",
+  "english": "tights",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "колготки"
+      ],
+      "meaning": "Тонкая эластичная одежда, которая закрывает ноги от пояса до ступней; их носят под юбкой или платьем.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She put on a pair of black tights under her skirt.",
+          "ru": "Она надела чёрные колготки под юбку."
+        },
+        {
+          "en": "These tights have a hole in the knee.",
+          "ru": "В этих колготках дырка на колене."
+        },
+        {
+          "en": "It is cold, so wear thick tights today.",
+          "ru": "Сегодня холодно, так что надень плотные колготки."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "трико",
+        "лосины"
+      ],
+      "meaning": "Плотно облегающие эластичные брюки для спорта, танцев или езды на велосипеде.",
+      "examples": [
+        {
+          "en": "Dancers wear black tights for class.",
+          "ru": "Танцоры надевают чёрное трико на занятия."
+        },
+        {
+          "en": "She wears thermal tights for running in winter.",
+          "ru": "Зимой для бега она надевает термолосины."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском tights — колготки; в американском чаще говорят pantyhose."
+}

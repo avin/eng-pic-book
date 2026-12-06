@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-14-bat",
+  "english": "bat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бита"],
+      "meaning": "Длинная гладкая палка, которой отбивают мяч в бейсболе или крикете.",
+      "inBook": true,
+      "examples": [
+        { "en": "He picked up his bat and walked to home plate.", "ru": "Он взял биту и пошёл к домашней базе." },
+        { "en": "A wooden bat can break if you hit the ball too hard.", "ru": "Деревянная бита может сломаться, если слишком сильно ударить по мячу." },
+        { "en": "Each player needs a good bat and a helmet.", "ru": "Каждому игроку нужны хорошая бита и шлем." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["летучая мышь"],
+      "meaning": "Ночное летающее животное с крыльями, которое охотится на насекомых и ориентируется по звуку.",
+      "examples": [
+        { "en": "A bat flew around the garden at dusk.", "ru": "В сумерках летучая мышь кружила над садом." },
+        { "en": "Bats use sound to find their way in the dark.", "ru": "Летучие мыши используют звук, чтобы находить дорогу в темноте." },
+        { "en": "We watched a small bat hanging upside down in the barn.", "ru": "Мы смотрели, как маленькая летучая мышь висит вниз головой в сарае." }
+      ]
+    }
+  ]
+}

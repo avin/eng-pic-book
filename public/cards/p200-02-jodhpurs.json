@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-02-jodhpurs",
+  "english": "jodhpurs",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рейтузы", "бриджи для верховой езды"],
+      "meaning": "Плотные брюки для верховой езды, обычно расширенные в бёдрах и узкие внизу, с накладками на внутренней стороне колена.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore white jodhpurs and polished black boots.", "ru": "Она была в белых рейтузах и начищенных чёрных сапогах." },
+        { "en": "My jodhpurs are too tight around the knees.", "ru": "Мои рейтузы слишком тесные в коленях." }
+      ]
+    }
+  ]
+}

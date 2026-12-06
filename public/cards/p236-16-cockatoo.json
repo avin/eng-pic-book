@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-16-cockatoo",
+  "english": "cockatoo",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["какаду"],
+      "meaning": "Попугай с высоким хохолком на голове, который птица поднимает и опускает; очень шумный и общительный.",
+      "inBook": true,
+      "examples": [
+        { "en": "The white cockatoo raised its crest when it got excited.", "ru": "Белый какаду поднял хохолок, когда разволновался." },
+        { "en": "Cockatoos can be very noisy in the early morning.", "ru": "Какаду бывают очень шумными рано утром." },
+        { "en": "A cockatoo sat on its perch and screeched loudly.", "ru": "Какаду сидел на жёрдочке и громко вопил." }
+      ]
+    }
+  ]
+}

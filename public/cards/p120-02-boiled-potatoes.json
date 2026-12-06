@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p120-02-boiled-potatoes",
+  "english": "boiled potatoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отварной картофель", "варёная картошка"],
+      "meaning": "Картофель, сваренный целиком или нарезанный в воде; обычно подаётся как гарнир, часто с маслом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Boiled potatoes with butter are a simple side dish.", "ru": "Отварной картофель с маслом — простой гарнир." },
+        { "en": "Could we have boiled potatoes instead of chips, please?", "ru": "Можно нам отварной картофель вместо картошки фри, пожалуйста?" },
+        { "en": "The roast lamb came with boiled potatoes and mint sauce.", "ru": "Жареная баранина подавалась с отварным картофелем и мятным соусом." }
+      ]
+    }
+  ]
+}

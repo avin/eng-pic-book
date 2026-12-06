@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p122-13-paying-in-slips",
+  "english": "paying-in slips",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["платёжные бланки", "бланки для внесения денег"],
+      "meaning": "Бланки, которые заполняют, чтобы внести наличные или чеки на свой банковский счёт.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fill in a paying-in slip before you join the queue.", "ru": "Заполните бланк для внесения денег, прежде чем встать в очередь." },
+        { "en": "She took a few paying-in slips from the desk.", "ru": "Она взяла несколько бланков со стола." },
+        { "en": "Write the amount clearly on the paying-in slip.", "ru": "Четко напишите сумму на бланке для внесения денег." }
+      ]
+    }
+  ],
+  "note": "Британский термин. В американском английском говорят «deposit slip»."
+}

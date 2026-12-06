@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-14-primrose",
+  "english": "primrose",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["примула"],
+      "meaning": "Ранневесенний цветок с нежными жёлтыми цветками и морщинистыми листьями; растёт в лесах и садах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Primroses appeared along the hedge in early March.", "ru": "В начале марта вдоль живой изгороди появились примулы." },
+        { "en": "She planted a row of primroses by the porch.", "ru": "Она посадила ряд примул у крыльца." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["бледно-жёлтый", "светло-жёлтый"],
+      "meaning": "Нежный бледно-жёлтый цвет, как у одноимённого цветка.",
+      "examples": [
+        { "en": "She painted the kitchen walls a soft primrose yellow.", "ru": "Она покрасила стены кухни в нежный бледно-жёлтый цвет." },
+        { "en": "The curtains were primrose and white.", "ru": "Шторы были бледно-жёлтыми и белыми." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-04-flying-buttress",
+  "english": "flying buttress",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["арочный контрфорс"],
+      "meaning": "Контрфорс в виде арки, перекинутой от верха стены к отдельной опоре; в готических соборах несёт нагрузку от свода.",
+      "inBook": true,
+      "examples": [
+        { "en": "Flying buttresses carry the weight of the roof outside the church.", "ru": "Арочные контрфорсы несут вес крыши снаружи церкви." },
+        { "en": "The cathedral is famous for its graceful flying buttresses.", "ru": "Собор известен изящными арочными контрфорсами." }
+      ]
+    }
+  ]
+}

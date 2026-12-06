@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p167-05-cemetery",
+  "english": "cemetery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кладбище"],
+      "meaning": "Место, где хоронят умерших; обычно с надгробиями, деревьями и дорожками.",
+      "inBook": true,
+      "examples": [
+        { "en": "They buried her in the old cemetery near the church.", "ru": "Её похоронили на старом кладбище возле церкви." },
+        { "en": "The cemetery is peaceful, and many people walk there.", "ru": "На кладбище тихо, и многие люди приходят туда гулять." }
+      ]
+    }
+  ]
+}

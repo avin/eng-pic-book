@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p141-04-back-seat",
+  "english": "back seat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["заднее сиденье"],
+      "meaning": "Сиденье или ряд сидений в задней части салона автомобиля.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children sat in the back seat.", "ru": "Дети сидели на заднем сиденье." },
+        { "en": "I’ll put the shopping on the back seat.", "ru": "Я положу покупки на заднее сиденье." },
+        { "en": "The dog jumped onto the back seat as soon as the door opened.", "ru": "Собака запрыгнула на заднее сиденье, как только открыли дверь." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "take a back seat", "ru": "отойти на второй план" }
+  ]
+}

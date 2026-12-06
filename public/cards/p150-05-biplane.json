@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-05-biplane",
+  "english": "biplane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["биплан", "двукрылый самолёт"],
+      "meaning": "Самолёт с двумя парами крыльев, которые расположены одно над другим. Такие самолёты были популярны в начале XX века, сейчас их в основном показывают на авиашоу и в музеях.",
+      "inBook": true,
+      "examples": [
+        { "en": "Early biplanes had two pairs of wings, one above the other.", "ru": "У ранних бипланов было две пары крыльев, одна над другой." },
+        { "en": "The museum displays a red biplane from the 1920s.", "ru": "В музее выставлен красный биплан 1920-х годов." },
+        { "en": "Pilots performed loops in the old biplane at the air show.", "ru": "На авиашоу пилоты выполняли петли на старом биплане." }
+      ]
+    }
+  ]
+}

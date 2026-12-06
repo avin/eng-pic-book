@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-05-deep-fried",
+  "english": "deep fried",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["жареный во фритюре", "во фритюре"],
+      "meaning": "Обжаренный в большом количестве горячего масла, в котором продукт полностью погружён; получается хрустящая корочка.",
+      "inBook": true,
+      "examples": [
+        { "en": "Deep fried onion rings are crispy but very greasy.", "ru": "Луковые кольца, жареные во фритюре, хрустящие, но очень жирные." },
+        { "en": "We ordered deep fried prawns as a starter.", "ru": "Мы заказали креветки во фритюре в качестве закуски." },
+        { "en": "Deep fried food is best eaten while it is hot.", "ru": "Блюда во фритюре лучше есть горячими." }
+      ]
+    }
+  ]
+}

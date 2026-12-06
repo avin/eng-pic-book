@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-07-portal",
+  "english": "portal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["портал"],
+      "meaning": "Большой, обычно богато украшенный вход в здание, особенно в соборе; обрамление такого входа.",
+      "inBook": true,
+      "examples": [
+        { "en": "The carved portal of the cathedral is famous across Europe.", "ru": "Резной портал собора известен по всей Европе." },
+        { "en": "We waited under the stone portal for the guide.", "ru": "Мы ждали экскурсовода под каменным порталом." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["онлайн-портал", "портал"],
+      "meaning": "Веб-сайт, который собирает информацию и доступ к разным сервисам в одном месте.",
+      "examples": [
+        { "en": "The council website is a portal for all local services.", "ru": "Сайт местного совета — портал для всех местных услуг." },
+        { "en": "She logged in to the online portal to check her account.", "ru": "Она зашла в онлайн-портал, чтобы проверить свой счёт." }
+      ]
+    }
+  ]
+}

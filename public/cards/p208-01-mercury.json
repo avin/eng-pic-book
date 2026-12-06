@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-01-mercury",
+  "english": "Mercury",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "Меркурий"
+      ],
+      "meaning": "Самая близкая к Солнцу планета Солнечной системы; маленькая, почти без атмосферы.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Mercury is the closest planet to the Sun.",
+          "ru": "Меркурий — ближайшая к Солнцу планета."
+        },
+        {
+          "en": "Mercury is one of the smallest planets in the solar system.",
+          "ru": "Меркурий — одна из самых маленьких планет Солнечной системы."
+        },
+        {
+          "en": "A year on Mercury lasts only eighty-eight Earth days.",
+          "ru": "Год на Меркурии длится всего восемьдесят восемь земных суток."
+        }
+      ]
+    }
+  ],
+  "note": "Строчное mercury означает ртуть."
+}

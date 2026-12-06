@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p063-09-brogues",
+  "english": "brogues",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мужские полуботинки", "броги"],
+      "meaning": "Классические кожаные мужские туфли или полуботинки со шнуровкой и узором-перфорацией на носке.",
+      "inBook": true,
+      "examples": [
+        { "en": "He polished his brown brogues before the wedding.", "ru": "Перед свадьбой он начистил коричневые полуботинки." },
+        { "en": "He wore brogues with his grey suit.", "ru": "Он надел полуботинки к серому костюму." },
+        { "en": "Good leather brogues last for many years.", "ru": "Хорошие кожаные полуботинки служат много лет." }
+      ]
+    }
+  ]
+}

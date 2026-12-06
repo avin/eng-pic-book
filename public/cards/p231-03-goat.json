@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-03-goat",
+  "english": "goat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коза"],
+      "meaning": "Домашнее животное с рогами и бородкой; его держат ради молока, мяса и шерсти.",
+      "inBook": true,
+      "examples": [
+        { "en": "The goat chewed through the rope and escaped the field.", "ru": "Коза перегрызла верёвку и сбежала с поля." },
+        { "en": "Goats will eat almost anything they find.", "ru": "Козы едят почти всё, что находят." },
+        { "en": "We milked the goat every morning in the summer.", "ru": "Летом мы каждое утро доили козу." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p185-03-gymnast",
+  "english": "gymnast",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гимнастка", "гимнаст"],
+      "meaning": "Спортсмен, который выполняет упражнения в спортивной или художественной гимнастике.",
+      "inBook": true,
+      "examples": [
+        { "en": "The gymnast landed her somersault perfectly.", "ru": "Гимнастка идеально приземлила сальто." },
+        { "en": "Every young gymnast dreams of Olympic gold.", "ru": "Каждая юная гимнастка мечтает об олимпийском золоте." },
+        { "en": "He is a talented gymnast who trains at the club.", "ru": "Он талантливый гимнаст, который тренируется в клубе." }
+      ]
+    }
+  ],
+  "note": "Слово gymnast не показывает пол: так называют и мужчин, и женщин."
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p187-03-lane",
+  "english": "lane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["беговая дорожка", "дорожка"],
+      "meaning": "Отдельная полоса на стадионе или в бассейне, по которой бежит или плывёт один спортсмен.",
+      "inBook": true,
+      "examples": [
+        { "en": "Each skater runs in a separate lane on the track.", "ru": "Каждый конькобежец бежит по своей дорожке." },
+        { "en": "The swimmer stayed in her lane all the way to the wall.", "ru": "Пловчиха до самой стенки держалась своей дорожки." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["переулок", "узкая дорога"],
+      "meaning": "Узкая улица или дорога, часто между домами или полями.",
+      "examples": [
+        { "en": "We walked down a quiet lane behind the church.", "ru": "Мы шли по тихому переулку за церковью." },
+        { "en": "The narrow country lane was lined with hedges.", "ru": "Узкая сельская дорога была обсажена живой изгородью." }
+      ]
+    }
+  ]
+}

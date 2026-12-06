@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p222-03-synagogue",
+  "english": "synagogue",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["синагога"],
+      "meaning": "Здание, где иудеи собираются для молитвы, богослужения и изучения Торы.",
+      "inBook": true,
+      "examples": [
+        { "en": "We visited the synagogue in the old part of the city.", "ru": "Мы посетили синагогу в старой части города." },
+        { "en": "The service in the synagogue begins at sunset on Friday.", "ru": "Служба в синагоге начинается в пятницу на закате." }
+      ]
+    }
+  ]
+}

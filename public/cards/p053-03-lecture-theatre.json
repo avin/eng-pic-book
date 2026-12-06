@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p053-03-lecture-theatre",
+  "english": "lecture theatre",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аудитория"],
+      "meaning": "Большой зал в университете с рядами сидений, где читают лекции большой группе студентов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our history lecture is in the big lecture theatre.", "ru": "Лекция по истории будет в большой аудитории." },
+        { "en": "The lecture theatre holds three hundred students.", "ru": "В аудитории помещаются триста студентов." },
+        { "en": "Please switch off your phones before entering the lecture theatre.", "ru": "Пожалуйста, выключите телефоны перед входом в аудиторию." }
+      ]
+    }
+  ],
+  "note": "В британском английском — lecture theatre; в американском чаще говорят auditorium или lecture hall."
+}

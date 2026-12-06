@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-07-drum-kit",
+  "english": "drum kit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ударная установка"],
+      "meaning": "Набор барабанов и тарелок, на котором играет один музыкант, обычно сидя; основа рок- и джазовых групп.",
+      "inBook": true,
+      "examples": [
+        { "en": "He plays the drum kit in a local rock band.", "ru": "Он играет на ударной установке в местной рок-группе." },
+        { "en": "The drum kit takes up most of the small studio.", "ru": "Ударная установка занимает почти всю маленькую студию." }
+      ]
+    }
+  ]
+}

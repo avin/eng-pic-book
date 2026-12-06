@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-01-cliff",
+  "english": "cliff",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скала", "утёс", "обрыв"],
+      "meaning": "Высокий крутой или отвесный склон горы или берега, часто над морем или рекой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lighthouse stands on top of a high cliff.", "ru": "Маяк стоит на вершине высокой скалы." },
+        { "en": "Seabirds nest on the cliffs above the sea.", "ru": "Морские птицы гнездятся на утёсах над морем." },
+        { "en": "Be careful near the edge of the cliff.", "ru": "Будьте осторожны у края обрыва." }
+      ]
+    }
+  ]
+}

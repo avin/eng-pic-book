@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p027-04-eyelash",
+  "english": "eyelash",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ресница"],
+      "meaning": "Короткий волосок на краю века, который защищает глаз.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has long, dark eyelashes.", "ru": "У неё длинные тёмные ресницы." },
+        { "en": "A tiny eyelash fell into my eye.", "ru": "Мне в глаз попала крошечная ресничка." }
+      ]
+    }
+  ]
+}

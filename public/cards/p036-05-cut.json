@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-05-cut",
+  "english": "cut",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["порез"],
+      "meaning": "Рана на коже, полученная от острого предмета, например ножа или стекла.",
+      "inBook": true,
+      "examples": [
+        { "en": "He has a cut on his finger from the knife.", "ru": "У него порез на пальце от ножа." },
+        { "en": "Wash the cut with warm water and soap.", "ru": "Промойте порез тёплой водой с мылом." },
+        { "en": "The cut stopped bleeding after a few minutes.", "ru": "Порез перестал кровоточить через несколько минут." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["резать"],
+      "meaning": "Разделять что-то на части или ранить себя острым предметом.",
+      "examples": [
+        { "en": "Could you cut the cake into eight pieces?", "ru": "Можешь разрезать торт на восемь кусков?" },
+        { "en": "She cut her hair short last summer.", "ru": "Прошлым летом она подстригла волосы коротко." },
+        { "en": "Cut the onion into small pieces.", "ru": "Нарежьте лук мелкими кусочками." }
+      ]
+    }
+  ]
+}

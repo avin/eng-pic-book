@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p136-07-traffic-lights",
+  "english": "traffic lights",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["светофор"],
+      "meaning": "Устройство на перекрёстке с красным, жёлтым и зелёным сигналами, которое регулирует движение.",
+      "inBook": true,
+      "examples": [
+        { "en": "Stop when the traffic lights turn red.", "ru": "Остановитесь, когда светофор загорится красным." },
+        { "en": "The traffic lights were broken, so a policeman directed the cars.", "ru": "Светофор сломался, и движение регулировал полицейский." },
+        { "en": "Turn left just after the traffic lights.", "ru": "Поверните налево сразу за светофором." }
+      ]
+    }
+  ],
+  "note": "Обычно употребляется во множественном числе; единственное число — «traffic light»."
+}

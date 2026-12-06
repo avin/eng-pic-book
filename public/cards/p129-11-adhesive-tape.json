@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-11-adhesive-tape",
+  "english": "adhesive tape",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лейкопластырь", "клейкая лента"],
+      "meaning": "Лента с клеевым слоем, которой закрепляют повязку или что-нибудь склеивают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fix the dressing in place with adhesive tape.", "ru": "Закрепите повязку лейкопластырем." },
+        { "en": "She used adhesive tape to mend the torn box.", "ru": "Она заклеила порванную коробку клейкой лентой." },
+        { "en": "Tear off a strip of adhesive tape and stick it here.", "ru": "Оторвите полоску клейкой ленты и приклейте её сюда." }
+      ]
+    }
+  ]
+}

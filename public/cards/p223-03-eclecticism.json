@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-03-eclecticism",
+  "english": "eclecticism",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["эклектика", "эклектизм"],
+      "meaning": "Смешение разных стилей, идей или направлений в одном произведении или здании; также подбор вещей из самых разных источников.",
+      "inBook": true,
+      "examples": [
+        { "en": "The house shows eclecticism, with Gothic windows beside Greek columns.", "ru": "В доме видна эклектика: готические окна соседствуют с греческими колоннами." },
+        { "en": "Her wardrobe reflects a bold eclecticism of vintage and sportswear.", "ru": "Её гардероб отражает смелую эклектику: винтаж и спортивная одежда." }
+      ]
+    }
+  ]
+}

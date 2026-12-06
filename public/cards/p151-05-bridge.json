@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-05-bridge",
+  "english": "bridge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["капитанский мостик", "мостик"],
+      "meaning": "Специальная площадка на корабле, откуда капитан и офицеры управляют судном и следят за морем.",
+      "inBook": true,
+      "examples": [
+        { "en": "The captain gave his orders from the bridge.", "ru": "Капитан отдавал приказы с мостика." },
+        { "en": "The officer stood on the bridge, watching the sea.", "ru": "Офицер стоял на мостике и смотрел на море." },
+        { "en": "Visitors are not allowed on the bridge during the voyage.", "ru": "Во время рейса посетителям нельзя подниматься на мостик." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мост"],
+      "meaning": "Сооружение, которое соединяет два берега реки, дороги над ущельем или разные части города.",
+      "examples": [
+        { "en": "We walked across the old stone bridge over the river.", "ru": "Мы прошли по старому каменному мосту через реку." },
+        { "en": "The bridge was closed for repairs for three months.", "ru": "Мост закрыли на ремонт на три месяца." }
+      ]
+    }
+  ]
+}

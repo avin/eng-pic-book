@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-04-cook",
+  "english": "cook",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["повар"],
+      "meaning": "Человек, который готовит еду, обычно профессионально: в ресторане, кафе или столовой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cook prepared a lovely soup for lunch.", "ru": "Повар приготовил на обед вкусный суп." },
+        { "en": "Our school cook makes the best puddings.", "ru": "Повар в нашей школе готовит лучшие десерты." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["готовить", "варить", "жарить"],
+      "meaning": "Делать блюдо из продуктов, нагревая их: варить, жарить, запекать.",
+      "examples": [
+        { "en": "I'll cook pasta for dinner tonight.", "ru": "Сегодня на ужин я сварю пасту." },
+        { "en": "She cooked a roast chicken on Sunday.", "ru": "В воскресенье она запекла курицу." }
+      ]
+    }
+  ]
+}

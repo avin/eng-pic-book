@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-15-goal-area",
+  "english": "goal area",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вратарская площадка"],
+      "meaning": "Небольшая зона перед воротами, отмеченная белыми линиями; отсюда выполняют удар от ворот.",
+      "inBook": true,
+      "examples": [
+        { "en": "The goal kick was taken from inside the goal area.", "ru": "Удар от ворот был выполнен из вратарской площадки." },
+        { "en": "The striker had a clear shot inside the goal area.", "ru": "Нападающий был свободен для удара внутри вратарской площадки." }
+      ]
+    }
+  ]
+}

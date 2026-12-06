@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p221-01-industrial-estate",
+  "english": "industrial estate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["промышленная зона"],
+      "meaning": "Район города или за его чертой, где расположены заводы, склады и мастерские.",
+      "inBook": true,
+      "examples": [
+        { "en": "The factory is on the industrial estate outside town.", "ru": "Завод находится в промышленной зоне за городом." },
+        { "en": "Lorries leave the industrial estate every morning.", "ru": "Каждое утро грузовики выезжают из промышленной зоны." }
+      ]
+    }
+  ]
+}

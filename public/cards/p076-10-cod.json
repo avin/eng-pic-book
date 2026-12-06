@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p076-10-cod",
+  "english": "cod",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["треска"],
+      "meaning": "Морская рыба с белым нежным мясом, одна из самых распространённых в Британии. Её часто жарят в кляре.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fish and chips is often made with cod.", "ru": "Рыба с картошкой фри часто готовится из трески." },
+        { "en": "Cod was once the cheapest fish in the market.", "ru": "Когда-то треска была самой дешёвой рыбой на рынке." },
+        { "en": "Poach the cod gently in milk for ten minutes.", "ru": "Варите треску в молоке на медленном огне десять минут." }
+      ]
+    }
+  ]
+}

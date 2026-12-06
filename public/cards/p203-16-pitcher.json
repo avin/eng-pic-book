@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-16-pitcher",
+  "english": "pitcher",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["питчер", "подающий"],
+      "meaning": "Игрок защиты в бейсболе, который стоит на горке в центре поля и подаёт мяч отбивающему.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pitcher threw a fast ball over the plate.", "ru": "Питчер бросил быстрый мяч над базой." },
+        { "en": "The young pitcher struck out three batters in a row.", "ru": "Молодой питчер подряд выбил трёх отбивающих." },
+        { "en": "Every pitcher needs to warm up before the game.", "ru": "Каждому питчеру перед игрой нужна разминка." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кувшин"],
+      "meaning": "Большой сосуд с ручкой и носиком, из которого наливают воду, сок или молоко.",
+      "examples": [
+        { "en": "She poured lemonade from a large glass pitcher.", "ru": "Она налила лимонад из большого стеклянного кувшина." },
+        { "en": "There is a pitcher of water on the table.", "ru": "На столе стоит кувшин с водой." },
+        { "en": "Fill the pitcher with cold milk from the fridge.", "ru": "Наполни кувшин холодным молоком из холодильника." }
+      ]
+    }
+  ]
+}

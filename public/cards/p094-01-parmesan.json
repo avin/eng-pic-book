@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p094-01-parmesan",
+  "english": "parmesan",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пармезан"],
+      "meaning": "Твёрдый итальянский сыр с зернистой текстурой и насыщенным вкусом; обычно его натирают на тёрке.",
+      "inBook": true,
+      "examples": [
+        { "en": "She grated some parmesan over the spaghetti.", "ru": "Она натёрла пармезан на спагетти." },
+        { "en": "Parmesan is a hard Italian cheese with a nutty flavour.", "ru": "Пармезан — твёрдый итальянский сыр с ореховым вкусом." },
+        { "en": "Sprinkle a little parmesan on top before baking.", "ru": "Перед запеканием посыпьте сверху немного пармезана." }
+      ]
+    }
+  ]
+}

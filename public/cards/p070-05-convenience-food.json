@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-05-convenience-food",
+  "english": "convenience food",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["готовые блюда", "полуфабрикаты"],
+      "meaning": "Готовая еда, которую нужно только разогреть или быстро приготовить, например пицца в упаковке или лапша быстрого приготовления.",
+      "inBook": true,
+      "examples": [
+        { "en": "We rely on convenience food when we are busy.", "ru": "Когда мы заняты, мы едим готовые блюда." },
+        { "en": "Convenience food is quick but often high in salt.", "ru": "Готовые блюда быстрые, но часто содержат много соли." }
+      ]
+    }
+  ]
+}

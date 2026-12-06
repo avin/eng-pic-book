@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-10-staff",
+  "english": "staff",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нотный стан", "нотоносец"],
+      "meaning": "Набор из пяти горизонтальных линий, на которых записываются ноты.",
+      "inBook": true,
+      "examples": [
+        { "en": "The five lines of the staff are drawn in pencil.", "ru": "Пять линий нотного стана нарисованы карандашом." },
+        { "en": "Write the notes on the staff, not above it.", "ru": "Записывай ноты на нотном стане, а не над ним." },
+        { "en": "The composer drew a blank staff across the page.", "ru": "Композитор начертил на странице пустой нотный стан." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["персонал", "сотрудники"],
+      "meaning": "Все люди, которые работают в какой-либо организации, например в школе, больнице или отеле.",
+      "examples": [
+        { "en": "The school staff met in the hall before term started.", "ru": "Персонал школы собрался в зале перед началом учебного года." },
+        { "en": "Our hotel staff were very friendly and helpful.", "ru": "Персонал нашего отеля был очень дружелюбным и отзывчивым." },
+        { "en": "Ten members of staff work in this office.", "ru": "В этом офисе работают десять сотрудников." }
+      ]
+    }
+  ]
+}

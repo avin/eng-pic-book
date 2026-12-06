@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p035-11-blood-pressure-gauge",
+  "english": "blood pressure gauge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тонометр"],
+      "meaning": "Прибор для измерения давления крови: на руку надевают манжету, которую накачивают, а прибор показывает результат.",
+      "inBook": true,
+      "examples": [
+        { "en": "The nurse used a blood pressure gauge to check my pressure.", "ru": "Медсестра измерила мне давление тонометром." },
+        { "en": "Do you have a blood pressure gauge at home?", "ru": "У вас дома есть тонометр?" },
+        { "en": "The blood pressure gauge showed 120 over 80.", "ru": "Тонометр показал 120 на 80." }
+      ]
+    }
+  ]
+}

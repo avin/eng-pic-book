@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-06-target",
+  "english": "target",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мишень"],
+      "meaning": "Круглый щит с кольцами, в который стреляют из лука, винтовки или пистолета.",
+      "inBook": true,
+      "examples": [
+        { "en": "He aimed carefully and hit the centre of the target.", "ru": "Он тщательно прицелился и попал в центр мишени." },
+        { "en": "Most of the arrows landed close to the target.", "ru": "Большинство стрел легли близко к мишени." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цель", "задача"],
+      "meaning": "Результат, которого хотят добиться к определённому сроку, например количество продаж или сумма.",
+      "examples": [
+        { "en": "The company set a target of ten new shops this year.", "ru": "Компания поставила цель открыть в этом году десять новых магазинов." },
+        { "en": "We reached our sales target by December.", "ru": "Мы выполнили план продаж к декабрю." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "The project is on target.", "ru": "Проект идёт по плану." }
+  ]
+}

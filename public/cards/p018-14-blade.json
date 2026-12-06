@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-14-blade",
+  "english": "blade",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["диск", "пильный диск", "полотно"],
+      "meaning": "Режущая часть пилы: плоский диск или полотно с зубьями, которое заменяют, когда оно затупилось.",
+      "inBook": true,
+      "examples": [
+        { "en": "Replace the blade when its teeth become dull.", "ru": "Меняйте диск, когда его зубья затупятся." },
+        { "en": "Make sure the blade is locked before you change it.", "ru": "Убедитесь, что полотно зафиксировано, прежде чем его менять." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лезвие"],
+      "meaning": "Острая режущая кромка ножа, бритвы или ножниц.",
+      "examples": [
+        { "en": "The blade of this knife is very sharp, so keep it covered.", "ru": "Лезвие этого ножа очень острое, поэтому держите его закрытым." },
+        { "en": "Razor blades are cheaper if you buy them in packs.", "ru": "Лезвия для бритвы дешевле, если покупать их упаковками." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p067-04-gerbera",
+  "english": "gerbera",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гербера"],
+      "meaning": "Крупный яркий цветок, похожий на ромашку, на длинном стебле; часто используется в букетах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Gerberas come in bright orange, pink and yellow.", "ru": "Герберы бывают ярко-оранжевые, розовые и жёлтые." },
+        { "en": "The florist wrapped three gerberas in paper.", "ru": "Флорист завернул три герберы в бумагу." }
+      ]
+    }
+  ]
+}

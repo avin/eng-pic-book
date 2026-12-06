@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p096-04-creme-caramel",
+  "english": "crème caramel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крем-карамель"],
+      "meaning": "Нежный заварной десерт из молока, яиц и сахара с карамельным соусом сверху; его запекают в формочках.",
+      "inBook": true,
+      "examples": [
+        { "en": "Crème caramel is a classic French dessert.", "ru": "Крем-карамель — классический французский десерт." },
+        { "en": "I always order crème caramel when it's on the menu.", "ru": "Когда в меню есть крем-карамель, я всегда его заказываю." },
+        { "en": "Turn the crème caramel out carefully onto a plate.", "ru": "Аккуратно переверните крем-карамель на тарелку." }
+      ]
+    }
+  ]
+}

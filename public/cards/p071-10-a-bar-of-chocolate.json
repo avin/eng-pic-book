@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p071-10-a-bar-of-chocolate",
+  "english": "a bar of chocolate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плитка шоколада", "шоколадка"],
+      "meaning": "Плитка шоколада в обёртке из фольги и бумаги; её часто берут как перекус или подарок.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have a bar of chocolate after my run.", "ru": "После пробежки я съем плитку шоколада." },
+        { "en": "She broke the bar of chocolate into squares.", "ru": "Она разломала плитку шоколада на квадратики." },
+        { "en": "Could you pass me that bar of chocolate, please?", "ru": "Передай, пожалуйста, вон ту плитку шоколада." }
+      ]
+    }
+  ]
+}

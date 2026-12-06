@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-06-pluto",
+  "english": "Pluto",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Плутон"],
+      "meaning": "Карликовая планета на окраине Солнечной системы; раньше её считали девятой планетой.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pluto was once counted as the ninth planet.", "ru": "Раньше Плутон считали девятой планетой." },
+        { "en": "Pluto is smaller than the Earth's Moon.", "ru": "Плутон меньше Луны." },
+        { "en": "A spacecraft took the first close photos of Pluto.", "ru": "Космический аппарат сделал первые близкие снимки Плутона." }
+      ]
+    }
+  ]
+}

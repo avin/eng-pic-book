@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-05-crotchet",
+  "english": "crotchet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["четвертная нота", "четвертная"],
+      "meaning": "Нота, которая звучит одну долю; обозначается закрашенным овалом со штилем.",
+      "inBook": true,
+      "examples": [
+        { "en": "A crotchet gets one beat in four-four time.", "ru": "В размере 4/4 четвертная нота звучит одну долю." },
+        { "en": "The drummer played a steady line of crotchets.", "ru": "Барабанщик играл ровный ряд четвертных нот." },
+        { "en": "Each bar has four crotchets, so count out loud.", "ru": "В каждом такте по четыре четвертных ноты, так что считай вслух." }
+      ]
+    }
+  ],
+  "note": "В американской нотации её называют quarter note."
+}

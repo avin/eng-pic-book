@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-03-tweezers",
+  "english": "tweezers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пинцет"],
+      "meaning": "Маленький инструмент из двух соединённых металлических планок, которым захватывают и вытаскивают мелкие предметы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use the tweezers to pull out the splinter.", "ru": "Используйте пинцет, чтобы вытащить занозу." },
+        { "en": "I need a pair of tweezers to pick up the tiny screw.", "ru": "Мне нужен пинцет, чтобы поднять маленький винтик." },
+        { "en": "Her tweezers are in the bathroom cabinet.", "ru": "Её пинцет лежит в шкафчике в ванной." }
+      ]
+    }
+  ],
+  "note": "Употребляется во множественном числе; говорят a pair of tweezers."
+}

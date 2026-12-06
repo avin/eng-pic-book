@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-08-hand-towel",
+  "english": "hand towel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["полотенце для рук"],
+      "meaning": "Небольшое полотенце, которым вытирают руки после мытья; обычно висит у раковины.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is a clean hand towel by the sink.", "ru": "У раковины висит чистое полотенце для рук." },
+        { "en": "Dry your hands on the hand towel, not on your trousers.", "ru": "Вытирай руки полотенцем, а не о штаны." }
+      ]
+    }
+  ]
+}

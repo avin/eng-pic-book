@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-14-pear",
+  "english": "pear",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["груша"],
+      "meaning": "Сочный сладкий фрукт грушевидной формы с зелёной, жёлтой или красной кожурой.",
+      "inBook": true,
+      "examples": [
+        { "en": "A ripe pear gives slightly when you press the neck.", "ru": "Спелая груша немного поддаётся, если надавить у черешка." },
+        { "en": "She poached a pear in red wine for dessert.", "ru": "На десерт она отварила грушу в красном вине." },
+        { "en": "Pears are very juicy and sweeter than most apples.", "ru": "Груши очень сочные и слаще большинства яблок." }
+      ]
+    }
+  ]
+}

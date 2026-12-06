@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-12-ball",
+  "english": "ball",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подушечка пальца", "подушечка стопы"],
+      "meaning": "Мясистая часть ладони у основания большого пальца или мякоть стопы под пальцами.",
+      "inBook": true,
+      "examples": [
+        { "en": "She stood on the balls of her feet, ready to run.", "ru": "Она встала на подушечки стоп, готовая бежать." },
+        { "en": "He pressed the ball of his thumb into the dough.", "ru": "Он надавил подушечкой большого пальца на тесто." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мяч"],
+      "meaning": "Круглый предмет, которым играют в спортивные и детские игры.",
+      "examples": [
+        { "en": "The children kicked the ball across the park.", "ru": "Дети гоняли мяч по парку." },
+        { "en": "Throw me the ball, I'm free!", "ru": "Кинь мне мяч, я свободен!" }
+      ]
+    }
+  ]
+}

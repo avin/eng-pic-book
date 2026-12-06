@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-08-police-car",
+  "english": "police car",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["полицейская машина"],
+      "meaning": "Автомобиль полиции, обычно с мигалкой и сиреной, который используют для патрулирования и срочных вызовов.",
+      "inBook": true,
+      "examples": [
+        { "en": "A police car raced past us with its siren on.", "ru": "Полицейская машина промчалась мимо нас с включённой сиреной." },
+        { "en": "The children waved at the police car parked outside the school.", "ru": "Дети помахали полицейской машине, которая стояла у школы." }
+      ]
+    }
+  ]
+}

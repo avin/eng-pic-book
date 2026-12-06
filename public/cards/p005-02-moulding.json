@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p005-02-moulding",
+  "english": "moulding",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лепнина", "декоративный карниз"],
+      "meaning": "Декоративная полоса из гипса или дерева, которой украшают потолок или верх стены.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ceiling has white plaster moulding around the edges.", "ru": "По краям потолка идёт белая гипсовая лепнина." },
+        { "en": "They restored the old moulding in the hall.", "ru": "Они отреставрировали старую лепнину в холле." }
+      ]
+    }
+  ]
+}

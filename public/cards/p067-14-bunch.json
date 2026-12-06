@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p067-14-bunch",
+  "english": "bunch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пучок", "букет", "связка"],
+      "meaning": "Несколько цветов, веток, ягод или ключей, собранных вместе и связанных.",
+      "inBook": true,
+      "examples": [
+        { "en": "He handed her a bunch of tulips.", "ru": "Он вручил ей букет тюльпанов." },
+        { "en": "She bought a bunch of bananas at the market.", "ru": "Она купила на рынке связку бананов." }
+      ]
+    }
+  ]
+}

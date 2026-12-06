@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-06-meadow",
+  "english": "meadow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["луг"],
+      "meaning": "Открытый участок земли, покрытый травой и полевыми цветами, который обычно не распахивают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cows were grazing in the meadow.", "ru": "Коровы паслись на лугу." },
+        { "en": "We had a picnic in a meadow full of wild flowers.", "ru": "Мы устроили пикник на лугу, полном полевых цветов." },
+        { "en": "The grass in the meadow was ready to be cut.", "ru": "Трава на лугу была готова к косьбе." }
+      ]
+    }
+  ]
+}

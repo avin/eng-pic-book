@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-14-sting",
+  "english": "sting",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жало"],
+      "meaning": "Острый орган на конце брюшка некоторых насекомых, например пчёл и ос, которым они впрыскивают яд.",
+      "inBook": true,
+      "examples": [
+        { "en": "The wasp's sting hurt for hours.", "ru": "Жало осы болело несколько часов." },
+        { "en": "The bee left its sting in my hand.", "ru": "Пчела оставила жало у меня в руке." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["жалить", "ужалить"],
+      "meaning": "Наносить укол жалом или вызывать жгучую боль, касаясь чего-либо, например крапивы.",
+      "examples": [
+        { "en": "Be careful, a bee will sting if you swat it.", "ru": "Пчела ужалила меня в руку." },
+        { "en": "Nettles can sting if you touch them without gloves.", "ru": "Крапива может обжечь, если трогать её без перчаток." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "a sting in the tail", "ru": "неприятный сюрприз в конце" }
+  ]
+}

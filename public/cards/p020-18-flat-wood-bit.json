@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-18-flat-wood-bit",
+  "english": "flat wood bit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["«перо»", "перовое сверло"],
+      "meaning": "Плоское сверло с широкой лопастью на конце, которым быстро сверлят большие отверстия в дереве.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a flat wood bit to make a wide hole in the shelf.", "ru": "Используйте «перо», чтобы просверлить широкое отверстие в полке." },
+        { "en": "The flat wood bit leaves a rough edge inside the hole.", "ru": "«Перо» оставляет неровный край внутри отверстия." },
+        { "en": "Clamp the board before you start using the flat wood bit.", "ru": "Зажмите доску, прежде чем работать «пером»." }
+      ]
+    }
+  ]
+}

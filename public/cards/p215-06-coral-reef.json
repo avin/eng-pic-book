@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p215-06-coral-reef",
+  "english": "coral reef",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коралловый риф"],
+      "meaning": "Подводная гряда, которую строят скелеты коралловых полипов; такие рифы растут в тёплых мелких морях.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went snorkelling over a beautiful coral reef.", "ru": "Мы плавали с маской над красивым коралловым рифом." },
+        { "en": "The coral reef is home to thousands of fish.", "ru": "Коралловый риф служит домом для тысяч рыб." },
+        { "en": "Divers were careful not to touch the coral reef.", "ru": "Ныряльщики старались не касаться коралловый риф." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-10-badge",
+  "english": "badge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["значок", "полицейский значок"],
+      "meaning": "Небольшой металлический знак с эмблемой, который показывает, что человек служит в полиции или другой организации.",
+      "inBook": true,
+      "examples": [
+        { "en": "The officer showed us his badge before asking any questions.", "ru": "Офицер показал нам свой значок, прежде чем задавать вопросы." },
+        { "en": "She pinned a shiny badge to the front of her jacket.", "ru": "Она приколола блестящий значок к передней части куртки." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бейдж", "пропуск"],
+      "meaning": "Карточка или значок с именем, который носят на одежде на работе, на конференции или в офисе.",
+      "examples": [
+        { "en": "A name badge hung round her neck at the conference.", "ru": "На конференции у неё на шее висел бейдж с именем." },
+        { "en": "Visitors must wear a badge while they are in the building.", "ru": "Посетители должны носить пропуск, пока находятся в здании." }
+      ]
+    }
+  ]
+}

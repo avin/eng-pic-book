@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-08-pelican",
+  "english": "pelican",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пеликан"],
+      "meaning": "Крупная водоплавающая птица с огромным клювом; под клювом у неё растяжимый мешок, в котором она ловит и держит рыбу.",
+      "inBook": true,
+      "examples": [
+        { "en": "A pelican scooped up fish in its huge beak.", "ru": "Пеликан зачерпнул рыбу своим огромным клювом." },
+        { "en": "We watched the pelicans gliding over the harbour.", "ru": "Мы смотрели, как пеликаны парят над гаванью." },
+        { "en": "The pelican's pouch can hold more water than its stomach.", "ru": "В мешке пеликана помещается воды больше, чем в его желудке." }
+      ]
+    }
+  ]
+}

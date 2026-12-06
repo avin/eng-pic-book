@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-04-bunker",
+  "english": "bunker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бункер", "песчаная ловушка"],
+      "meaning": "В гольфе — углубление с песком на поле, из которого трудно выбить мяч.",
+      "inBook": true,
+      "examples": [
+        { "en": "His ball landed in the bunker behind the green.", "ru": "Его мяч упал в песчаную ловушку за грином." },
+        { "en": "It takes skill to get out of a bunker in one shot.", "ru": "Чтобы выбраться из песчаной ловушки одним ударом, нужно мастерство." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["угольный бункер", "силос"],
+      "meaning": "Большой закрытый ящик или ёмкость для хранения угля, зерна или других сыпучих материалов.",
+      "examples": [
+        { "en": "The coal was stored in a large bunker by the factory.", "ru": "Уголь хранился в большом бункере у фабрики." },
+        { "en": "The farmer filled the grain bunker before winter.", "ru": "Фермер заполнил зерновой бункер перед зимой." }
+      ]
+    }
+  ]
+}

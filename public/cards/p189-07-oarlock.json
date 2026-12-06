@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-07-oarlock",
+  "english": "oarlock",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["уключина"],
+      "meaning": "Скоба или гнездо на борту лодки, в котором во время гребли удерживается весло.",
+      "inBook": true,
+      "examples": [
+        { "en": "The oar slipped out of the oarlock and fell into the water.", "ru": "Весло выскочило из уключины и упало в воду." },
+        { "en": "Check that each oarlock is tight before you set off.", "ru": "Перед выходом проверьте, что каждая уключина надёжно закреплена." },
+        { "en": "The rowers fitted the oars into the oarlocks and pushed off.", "ru": "Гребцы вставили вёсла в уключины и оттолкнулись." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят «rowlock»; «oarlock» — американский вариант."
+}

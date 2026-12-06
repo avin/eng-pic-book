@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-05-uranus",
+  "english": "Uranus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Уран"],
+      "meaning": "Седьмая планета от Солнца, холодный ледяной гигант бело-голубого цвета, который вращается почти лёжа на боку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Uranus is a cold blue-green planet far from the Sun.", "ru": "Уран — холодная сине-зелёная планета, очень далеко от Солнца." },
+        { "en": "Uranus spins almost on its side.", "ru": "Уран вращается почти лёжа на боку." },
+        { "en": "It takes Uranus about eighty-four years to orbit the Sun.", "ru": "Уран обращается вокруг Солнца примерно восемьдесят четыре года." }
+      ]
+    }
+  ]
+}

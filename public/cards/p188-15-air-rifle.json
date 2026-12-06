@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-15-air-rifle",
+  "english": "air rifle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пневматическая винтовка"],
+      "meaning": "Винтовка, которая стреляет пульками или шариками с помощью сжатого воздуха, а не пороха.",
+      "inBook": true,
+      "examples": [
+        { "en": "He bought an air rifle for target practice in the garden.", "ru": "Он купил пневматическую винтовку, чтобы тренироваться в стрельбе по мишеням в саду." },
+        { "en": "Air rifle shooting is popular in school clubs.", "ru": "Стрельба из пневматической винтовки популярна в школьных кружках." }
+      ]
+    }
+  ]
+}

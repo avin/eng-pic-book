@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-10-grapes",
+  "english": "grapes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["виноград"],
+      "meaning": "Мелкие сладкие ягоды, которые растут гроздьями. Их едят свежими или сушат на изюм, а из некоторых сортов делают вино.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought a bunch of seedless grapes at the market.", "ru": "На рынке мы купили гроздь бессемянного винограда." },
+        { "en": "Frozen grapes make a refreshing summer snack.", "ru": "Замороженный виноград — освежающая летняя закуска." },
+        { "en": "She picked the ripest grapes from the vine.", "ru": "Она сорвала самые спелые ягоды с лозы." }
+      ]
+    }
+  ]
+}

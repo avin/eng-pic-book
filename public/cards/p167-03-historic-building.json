@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p167-03-historic-building",
+  "english": "historic building",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["памятник архитектуры", "историческое здание"],
+      "meaning": "Старое здание, которое считается ценным для истории или архитектуры и часто находится под охраной государства.",
+      "inBook": true,
+      "examples": [
+        { "en": "The town hall is a historic building dating from the 1800s.", "ru": "Ратуша — историческое здание, построенное в XIX веке." },
+        { "en": "Many historic buildings in the centre are protected by law.", "ru": "Многие исторические здания в центре защищены законом." }
+      ]
+    }
+  ]
+}

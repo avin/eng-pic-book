@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-13-sander",
+  "english": "sander",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шлифовальный станок", "шлифмашина"],
+      "meaning": "Электрический инструмент с вращающейся или вибрирующей подошвой, которым шлифуют поверхность дерева или металла наждачной бумагой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sander smooths the wooden table top in minutes.", "ru": "Шлифмашина выравнивает столешницу за несколько минут." },
+        { "en": "Use a sander before you paint the door.", "ru": "Прежде чем красить дверь, отшлифуйте её шлифмашиной." }
+      ]
+    }
+  ]
+}

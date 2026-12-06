@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p157-09-hall",
+  "english": "hall",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зал"],
+      "meaning": "Большое помещение в музее, театре, концертном или другом общественном здании, где проходят выставки и мероприятия.",
+      "inBook": true,
+      "examples": [
+        { "en": "The paintings hang in the main hall.", "ru": "Картины висят в главном зале." },
+        { "en": "The concert hall seats two thousand people.", "ru": "В концертном зале две тысячи мест." },
+        { "en": "The hall was quiet while visitors read the labels.", "ru": "В зале было тихо, пока посетители читали надписи." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["холл", "прихожая"],
+      "meaning": "Помещение сразу у входа в дом или здание, куда попадают первым делом, с которого расходятся коридоры и комнаты.",
+      "examples": [
+        { "en": "Wait for me in the hall, I'll be down in a minute.", "ru": "Подожди меня в холле, я спущусь через минуту." },
+        { "en": "Hang your coat on the hook in the hall.", "ru": "Повесь пальто на крючок в прихожей." },
+        { "en": "The hall was full of people waiting for the concert.", "ru": "В фойе было полно людей, ожидавших концерта." }
+      ]
+    }
+  ]
+}

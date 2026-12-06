@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-01-white-bread",
+  "english": "white bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["белый хлеб", "пшеничный хлеб"],
+      "meaning": "Хлеб из очищенной пшеничной муки. Он мягкий, с тонкой светлой коркой и содержит меньше клетчатки, чем цельнозерновой.",
+      "inBook": true,
+      "examples": [
+        { "en": "I usually buy a sliced white loaf for toast.", "ru": "Обычно я покупаю нарезной белый хлеб для тостов." },
+        { "en": "White bread is softer than wholemeal, but it has less fibre.", "ru": "Белый хлеб мягче цельнозернового, но в нём меньше клетчатки." },
+        { "en": "Many children prefer white bread to brown.", "ru": "Многие дети предпочитают белый хлеб чёрному." }
+      ]
+    }
+  ]
+}

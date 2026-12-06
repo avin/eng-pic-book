@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p193-05-dive-v",
+  "english": "dive (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["нырять", "прыгать в воду"],
+      "meaning": "Прыгнуть в воду головой вперёд и уйти под воду.",
+      "inBook": true,
+      "examples": [
+        { "en": "He dived into the pool and swam to the other end.", "ru": "Он нырнул в бассейн и поплыл к другому краю." },
+        { "en": "Don’t dive in the shallow end; it’s dangerous.", "ru": "Не ныряй на мелком конце, это опасно." },
+        { "en": "She dived off the springboard with perfect form.", "ru": "Она прыгнула с трамплина с идеальной техникой." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прыжок в воду"],
+      "meaning": "Прыжок головой вперёд в воду, обычно с трамплина, вышки или края бассейна.",
+      "examples": [
+        { "en": "Her dive was clean and hardly made a splash.", "ru": "Её прыжок был чистым, почти без брызг." },
+        { "en": "The coach gave us a tip on the start of each dive.", "ru": "Тренер дал нам совет по старту каждого прыжка." },
+        { "en": "He finished with a backward dive from the tower.", "ru": "Он закончил прыжком назад с вышки." }
+      ]
+    }
+  ]
+}

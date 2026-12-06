@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p077-06-mussel",
+  "english": "mussel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мидии", "мидия"],
+      "meaning": "Съедобный морской моллюск с тёмной двустворчатой раковиной; прикрепляется к камням и сваям. Его варят на пару или в вине.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered a bowl of steamed mussels with garlic.", "ru": "Мы заказали миску паровых мидий с чесноком." },
+        { "en": "Mussels are cheap and very quick to cook.", "ru": "Мидии дешёвые и очень быстро готовятся." },
+        { "en": "Scrub the shells and throw away any open mussels.", "ru": "Почистите раковины и выбросите мидии, которые открыты." }
+      ]
+    }
+  ]
+}

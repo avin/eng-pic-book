@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p219-06-hurricane",
+  "english": "hurricane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ураган"],
+      "meaning": "Очень сильная буря с ураганным ветром и проливным дождём. Возникает над тропическими морями и океанами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hurricane destroyed hundreds of houses along the coast.", "ru": "Ураган разрушил сотни домов на побережье." },
+        { "en": "Hurricanes usually form over warm tropical seas.", "ru": "Ураганы обычно формируются над тёплыми тропическими морями." }
+      ]
+    }
+  ]
+}

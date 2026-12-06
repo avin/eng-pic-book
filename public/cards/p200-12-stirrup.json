@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-12-stirrup",
+  "english": "stirrup",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стремя"],
+      "meaning": "Металлическая петля на ремне под седлом, в которую всадник вставляет ногу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put your foot firmly in the stirrup before you mount.", "ru": "Прочно упри ногу в стремя, прежде чем сесть в седло." },
+        { "en": "The stirrups need to be shorter for this rider.", "ru": "Стремена для этого всадника нужно укоротить." }
+      ]
+    }
+  ]
+}

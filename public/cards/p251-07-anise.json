@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-07-anise",
+  "english": "anise",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["анис"],
+      "meaning": "Пряное растение; его семена имеют сладковатый вкус лакрицы и их добавляют в выпечку и напитки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a pinch of anise to the biscuit mixture.", "ru": "Добавьте щепотку аниса в тесто для печенья." },
+        { "en": "Anise tastes a little like liquorice.", "ru": "Анис на вкус немного напоминает лакрицу." },
+        { "en": "She drank a cup of tea flavoured with anise.", "ru": "Она выпила чашку чая с ароматом аниса." }
+      ]
+    }
+  ],
+  "note": "Семена аниса в британском английском часто называют aniseed."
+}

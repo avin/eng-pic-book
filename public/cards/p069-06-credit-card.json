@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p069-06-credit-card",
+  "english": "credit card",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кредитная карта"],
+      "meaning": "Пластиковая карта, которой можно оплатить покупку деньгами, взятыми в долг у банка и потом возвращёнными с процентами.",
+      "inBook": true,
+      "examples": [
+        { "en": "Can I pay by credit card?", "ru": "Можно расплатиться кредитной картой?" },
+        { "en": "She paid for the shopping with her credit card.", "ru": "Она оплатила покупки кредитной картой." }
+      ]
+    }
+  ]
+}

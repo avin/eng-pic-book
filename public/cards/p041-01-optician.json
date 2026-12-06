@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-01-optician",
+  "english": "optician",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["оптик"],
+      "meaning": "Специалист, который проверяет зрение и подбирает очки и контактные линзы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The optician tested my eyes and said I need glasses.", "ru": "Оптик проверил мне зрение и сказал, что нужны очки." },
+        { "en": "I bought new contact lenses from the optician.", "ru": "Я купил новые контактные линзы у оптика." }
+      ]
+    }
+  ]
+}

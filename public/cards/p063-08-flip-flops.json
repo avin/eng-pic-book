@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p063-08-flip-flops",
+  "english": "flip-flops",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вьетнамки", "шлёпанцы"],
+      "meaning": "Лёгкие плоские летние шлёпанцы с перемычкой между большим и вторым пальцами.",
+      "inBook": true,
+      "examples": [
+        { "en": "We wore flip-flops on the beach.", "ru": "На пляже мы ходили в вьетнамках." },
+        { "en": "Don't forget your flip-flops for the pool.", "ru": "Не забудь шлёпанцы для бассейна." },
+        { "en": "The flip-flops made a loud slapping sound on the path.", "ru": "Шлёпанцы громко шлёпали по дорожке." }
+      ]
+    }
+  ]
+}

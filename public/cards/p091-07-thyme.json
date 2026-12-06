@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-07-thyme",
+  "english": "thyme",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тимьян"],
+      "meaning": "Ароматная травка с мелкими листьями на тонких веточках; её добавляют в мясо, рыбу, овощи и соусы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a sprig of thyme to the chicken.", "ru": "Добавьте к курице веточку тимьяна." },
+        { "en": "Thyme pairs well with roast lamb and potatoes.", "ru": "Тимьян хорошо сочетается с жареной бараниной и картофелем." },
+        { "en": "Strip the leaves from the thyme stalks before chopping.", "ru": "Перед нарезкой снимите листочки с веточек тимьяна." }
+      ]
+    }
+  ],
+  "note": "Произносится как time [taɪm]; «th» не читается."
+}

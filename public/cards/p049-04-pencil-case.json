@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-04-pencil-case",
+  "english": "pencil case",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пенал"],
+      "meaning": "Небольшая коробочка или мешочек для ручек, карандашей и ластика.",
+      "inBook": true,
+      "examples": [
+        { "en": "She keeps her pens in a pink pencil case.", "ru": "Она держит ручки в розовом пенале." },
+        { "en": "Did you pack your pencil case?", "ru": "Ты положил пенал в портфель?" },
+        { "en": "My pencil case is full of old sweet wrappers.", "ru": "Мой пенал полон старых фантиков." }
+      ]
+    }
+  ]
+}

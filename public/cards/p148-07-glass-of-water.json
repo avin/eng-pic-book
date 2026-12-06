@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p148-07-glass-of-water",
+  "english": "glass of water",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стакан воды"],
+      "meaning": "Стакан с питьевой водой. Часто так просят воду в ресторане, самолёте или в гостях.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could I have a glass of water, please?", "ru": "Можно стакан воды, пожалуйста?" },
+        { "en": "The flight attendant brought me a glass of water.", "ru": "Бортпроводница принесла мне стакан воды." },
+        { "en": "She drank a glass of water before the exam.", "ru": "Перед экзаменом она выпила стакан воды." }
+      ]
+    }
+  ]
+}

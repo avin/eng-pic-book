@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p112-01-starter",
+  "english": "starter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["закуска"],
+      "meaning": "Небольшое блюдо, которое подают в начале обеда или ужина, перед основным блюдом.",
+      "inBook": true,
+      "examples": [
+        { "en": "For my starter, I'd like the soup of the day.", "ru": "На закуску я возьму суп дня." },
+        { "en": "The starter came with warm bread and butter.", "ru": "Закуску подали с тёплым хлебом и маслом." },
+        { "en": "We shared a starter before ordering our main courses.", "ru": "Перед основными блюдами мы взяли одну закуску на двоих." }
+      ]
+    }
+  ],
+  "note": "В британском английском starter — первое блюдо меню. В американском для этого чаще говорят appetizer."
+}

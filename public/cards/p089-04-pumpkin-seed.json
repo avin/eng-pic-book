@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p089-04-pumpkin-seed",
+  "english": "pumpkin seed",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тыквенное семя", "тыквенные семечки"],
+      "meaning": "Плоское зелёное семя тыквы, очищенное от светлой скорлупы; его едят как закуску или добавляют в салаты и выпечку.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sprinkled pumpkin seeds over the salad.", "ru": "Она посыпала салат тыквенными семечками." },
+        { "en": "Pumpkin seeds are a good source of zinc.", "ru": "Тыквенные семечки — хороший источник цинка." },
+        { "en": "We toasted the pumpkin seeds in the oven.", "ru": "Мы поджарили тыквенные семечки в духовке." }
+      ]
+    }
+  ]
+}

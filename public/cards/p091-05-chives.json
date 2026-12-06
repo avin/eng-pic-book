@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-05-chives",
+  "english": "chives",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лук-резанец"],
+      "meaning": "Тонкая трубчатая зелень лука с мягким луковым вкусом; её нарезают и добавляют в салаты, яичницу и картофель.",
+      "inBook": true,
+      "examples": [
+        { "en": "Snip some fresh chives over the scrambled eggs.", "ru": "Нарежьте свежего лука-резанца над яичницей-болтуньей." },
+        { "en": "Chives add a mild onion flavour to salads.", "ru": "Лук-резанец придаёт салатам лёгкий луковый вкус." },
+        { "en": "Mix soured cream with chopped chives for the dip.", "ru": "Смешайте сметану с нарубленным луком-резанцем для соуса." }
+      ]
+    }
+  ]
+}

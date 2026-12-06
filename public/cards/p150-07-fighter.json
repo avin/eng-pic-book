@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-07-fighter",
+  "english": "fighter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["истребитель"],
+      "meaning": "Военный самолёт, быстрый и манёвренный, предназначенный для воздушного боя и защиты от других самолётов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fighter jets roared across the sky above the base.", "ru": "Истребители с рёвом пронеслись по небу над базой." },
+        { "en": "A fighter can fly much faster than a passenger jet.", "ru": "Истребитель может лететь гораздо быстрее пассажирского самолёта." },
+        { "en": "Two fighters escorted the bomber to the border.", "ru": "Два истребителя сопровождали бомбардировщик до границы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боец", "борец"],
+      "meaning": "Человек, который дерется или участвует в поединках, в том числе в спортивных соревнованиях по боксу и борьбе.",
+      "examples": [
+        { "en": "The young fighter won the match in the third round.", "ru": "Молодой боец выиграл поединок в третьем раунде." },
+        { "en": "He was a brave fighter for justice in his town.", "ru": "Он был смелым борцом за справедливость в своём городе." }
+      ]
+    }
+  ]
+}

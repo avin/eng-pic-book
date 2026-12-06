@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-11-aileron",
+  "english": "aileron",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["элерон"],
+      "meaning": "Подвижная часть на задней кромке крыла самолёта. С её помощью самолёт наклоняется и поворачивает.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pilot moved the ailerons to bank the plane to the right.", "ru": "Пилот отклонил элероны, чтобы накренить самолёт вправо." },
+        { "en": "Ailerons are on the back edge of each wing.", "ru": "Элероны находятся на задней кромке каждого крыла." },
+        { "en": "A stuck aileron can make the plane hard to control.", "ru": "Заклинивший элерон может сделать самолёт трудноуправляемым." }
+      ]
+    }
+  ]
+}

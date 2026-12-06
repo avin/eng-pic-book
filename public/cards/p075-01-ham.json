@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-01-ham",
+  "english": "ham",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["окорок", "ветчина"],
+      "meaning": "Задняя нога свиньи, солёная или копчёная, либо мясо из неё. Часто ветчину нарезают тонкими ломтиками для бутербродов.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had sliced ham and cheese for lunch.", "ru": "На обед у нас была нарезанная ветчина с сыром." },
+        { "en": "The butcher cured the ham for three weeks.", "ru": "Мясник три недели солил окорок." },
+        { "en": "Baked ham with honey glaze is our Christmas favourite.", "ru": "Запечённый окорок с медовой глазурью — наше любимое рождественское блюдо." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-03-business-deal",
+  "english": "business deal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сделка"],
+      "meaning": "Соглашение между двумя сторонами о покупке, продаже или другом деловом обмене. Обычно его обсуждают, а потом подписывают.",
+      "inBook": true,
+      "examples": [
+        { "en": "They closed a business deal worth two million pounds.", "ru": "Они заключили сделку на два миллиона фунтов." },
+        { "en": "The business deal fell through after the bank refused the loan.", "ru": "Сделка сорвалась, после того как банк отказал в кредите." },
+        { "en": "Negotiating a business deal takes patience and careful preparation.", "ru": "Переговоры о сделке требуют терпения и тщательной подготовки." }
+      ]
+    }
+  ]
+}

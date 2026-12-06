@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p027-07-lip",
+  "english": "lip",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["губа"],
+      "meaning": "Одна из двух подвижных мягких частей, окружающих рот.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bit her lower lip nervously.", "ru": "Она нервно прикусила нижнюю губу." },
+        { "en": "He licked the sugar off his top lip.", "ru": "Он слизнул сахар с верхней губы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["край"],
+      "meaning": "Закруглённый верхний край сосуда, например чашки или кувшина.",
+      "examples": [
+        { "en": "There is a small chip on the lip of the mug.", "ru": "На краю кружки есть маленький скол." },
+        { "en": "Pour carefully so the milk doesn’t spill over the lip.", "ru": "Лей осторожно, чтобы молоко не перелилось через край." }
+      ]
+    }
+  ]
+}

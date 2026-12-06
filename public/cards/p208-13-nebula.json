@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-13-nebula",
+  "english": "nebula",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "туманность"
+      ],
+      "meaning": "Облако газа и космической пыли; внутри туманностей рождаются новые звёзды.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The nebula glowed red in the photo from the telescope.",
+          "ru": "На снимке с телескопа туманность светилась красным."
+        },
+        {
+          "en": "New stars are born inside a nebula.",
+          "ru": "Новые звёзды рождаются внутри туманности."
+        },
+        {
+          "en": "The Orion Nebula is visible with binoculars.",
+          "ru": "Туманность Ориона видна в бинокль."
+        }
+      ]
+    }
+  ],
+  "note": "Множественное число: nebulae (формальное) или nebulas."
+}

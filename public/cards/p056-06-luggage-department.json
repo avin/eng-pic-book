@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p056-06-luggage-department",
+  "english": "luggage department",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отдел сумок"],
+      "meaning": "Отдел магазина, где продают чемоданы, дорожные сумки и рюкзаки.",
+      "inBook": true,
+      "examples": [
+        { "en": "I bought a new suitcase in the luggage department.", "ru": "Я купил новый чемодан в отделе сумок." },
+        { "en": "The luggage department has backpacks in every colour.", "ru": "В отделе сумок есть рюкзаки всех цветов." },
+        { "en": "Travel bags are on sale in the luggage department this week.", "ru": "На этой неделе дорожные сумки продаются со скидкой в отделе сумок." }
+      ]
+    }
+  ],
+  "note": "Luggage — это багаж и дорожные вещи, в основном чемоданы; в русском языке отдел часто называют «отделом чемоданов и сумок»."
+}

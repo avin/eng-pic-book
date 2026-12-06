@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p079-04-parsnip",
+  "english": "parsnip",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пастернак"],
+      "meaning": "Корнеплод, похожий на белую морковь, со сладковатым ореховым вкусом; его запекают или добавляют в супы и пюре.",
+      "inBook": true,
+      "examples": [
+        { "en": "Roast the parsnips with honey until they are golden.", "ru": "Запеките пастернак с мёдом до золотистого цвета." },
+        { "en": "Parsnip soup is smooth, creamy and warming.", "ru": "Суп из пастернака нежный, сливочный и согревающий." },
+        { "en": "Peel the parsnips and cut them into thick sticks.", "ru": "Очистите пастернак и нарежьте толстыми брусочками." }
+      ]
+    }
+  ]
+}

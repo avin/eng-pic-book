@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-12-handcuffs",
+  "english": "handcuffs",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["наручники"],
+      "meaning": "Два металлических кольца, соединённых цепочкой, которые надевают на запястья задержанного человека.",
+      "inBook": true,
+      "examples": [
+        { "en": "The officer put handcuffs on the suspect.", "ru": "Полицейский надел наручники на подозреваемого." },
+        { "en": "The handcuffs are kept in a pouch on his belt.", "ru": "Наручники хранятся в футляре на его ремне." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "to put someone in handcuffs", "ru": "надеть на кого-то наручники" }
+  ],
+  "note": "Обычно употребляется во множественном числе: «пара наручников» — a pair of handcuffs."
+}

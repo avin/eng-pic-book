@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-13-mulberry-tree",
+  "english": "mulberry tree",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шелковица", "тутовое дерево"],
+      "meaning": "Дерево с ягодами, похожими на ежевику, которые созревают летом. Его листьями кормят шелкопрядов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The mulberry tree dropped dark purple berries on the path.", "ru": "Шелковица роняла тёмно-фиолетовые ягоды на дорожку." },
+        { "en": "Silkworms feed on the leaves of the mulberry tree.", "ru": "Шелкопряды питаются листьями шелковицы." }
+      ]
+    }
+  ]
+}

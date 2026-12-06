@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-19-ligament",
+  "english": "ligament",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["связка"],
+      "meaning": "Прочная полоса соединительной ткани, которая удерживает кости сустава вместе.",
+      "inBook": true,
+      "examples": [
+        { "en": "She tore a ligament in her ankle playing tennis.", "ru": "Она порвала связку на лодыжке, играя в теннис." },
+        { "en": "Ligaments hold the bones of a joint together.", "ru": "Связки удерживают кости сустава вместе." },
+        { "en": "The injury took six weeks to heal because the ligament was badly stretched.", "ru": "Травма заживала шесть недель, потому что связка сильно растянулась." }
+      ]
+    }
+  ]
+}

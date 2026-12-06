@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p217-10-black-earth",
+  "english": "black earth",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["чернозёмы", "чернозём"],
+      "meaning": "Очень плодородные тёмные почвы степей с толстым слоем перегноя.",
+      "inBook": true,
+      "examples": [
+        { "en": "Black earth is some of the most fertile soil in the world.", "ru": "Чернозёмы — одни из самых плодородных почв в мире." },
+        { "en": "Deep black earth covers many of the wide steppe plains.", "ru": "Толстый слой чернозёма покрывает многие широкие степные равнины." },
+        { "en": "The farm grows sunflowers on rich black earth.", "ru": "На этой ферме выращивают подсолнечник на богатом чернозёме." }
+      ]
+    }
+  ]
+}

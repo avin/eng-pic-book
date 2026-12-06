@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p110-07-shot-glass",
+  "english": "shot glass",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стопка", "рюмка"],
+      "meaning": "Небольшой стаканчик для подачи крепкого спиртного одной порцией, обычно около 25–50 миллилитров.",
+      "inBook": true,
+      "examples": [
+        { "en": "He poured the tequila into a shot glass.", "ru": "Он налил текилу в стопку." },
+        { "en": "Each shot glass holds about thirty millilitres.", "ru": "В каждую стопку помещается около тридцати миллилитров." }
+      ]
+    }
+  ]
+}

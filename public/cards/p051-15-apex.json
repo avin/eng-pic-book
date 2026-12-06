@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-15-apex",
+  "english": "apex",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вершина"],
+      "meaning": "Верхняя точка фигуры или тела, в которой сходятся их стороны или грани; например, вершина конуса или треугольника.",
+      "inBook": true,
+      "examples": [
+        { "en": "The apex of the cone points straight up.", "ru": "Вершина конуса направлена прямо вверх." },
+        { "en": "Draw a line from the apex to the base.", "ru": "Проведите линию от вершины к основанию." },
+        { "en": "The apex of the triangle is at the top.", "ru": "Вершина треугольника находится наверху." }
+      ]
+    }
+  ]
+}

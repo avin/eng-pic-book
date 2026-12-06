@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-14-dill",
+  "english": "dill",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["укроп"],
+      "meaning": "Ароматная зелень с тонкими перистыми листьями; её добавляют к рыбе, огурцам, маринадам и соусам.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sprinkle chopped dill over the smoked salmon.", "ru": "Посыпьте копчёного лосося нарубленным укропом." },
+        { "en": "Pickled cucumbers taste better with dill.", "ru": "Маринованные огурцы вкуснее с укропом." },
+        { "en": "Add a handful of dill to the potato salad.", "ru": "Добавьте в картофельный салат горсть укропа." }
+      ]
+    }
+  ]
+}

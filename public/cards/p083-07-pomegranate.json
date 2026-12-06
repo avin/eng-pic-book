@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-07-pomegranate",
+  "english": "pomegranate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гранат"],
+      "meaning": "Крупный круглый плод с твёрдой кожурой и множеством сочных красных зёрен внутри.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pomegranate seeds look like small red jewels.", "ru": "Зёрна граната похожи на маленькие красные драгоценности." },
+        { "en": "She sprinkled pomegranate seeds over the salad.", "ru": "Она посыпала салат зёрнами граната." },
+        { "en": "He cut the pomegranate in half and ate the seeds.", "ru": "Он разрезал гранат пополам и съел зёрна." }
+      ]
+    }
+  ]
+}

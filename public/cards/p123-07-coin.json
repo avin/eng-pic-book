@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-07-coin",
+  "english": "coin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["монета"],
+      "meaning": "Небольшой металлический диск, который служит деньгами. Монеты бывают разного достоинства.",
+      "inBook": true,
+      "examples": [
+        { "en": "He found an old coin under the sofa.", "ru": "Он нашёл старую монету под диваном." },
+        { "en": "Put a coin in the slot to start the machine.", "ru": "Бросьте монету в щель, чтобы включить автомат." },
+        { "en": "The coin fell down the drain.", "ru": "Монета упала в сливное отверстие." }
+      ]
+    }
+  ]
+}

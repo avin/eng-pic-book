@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p089-01-white-rice",
+  "english": "white rice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["белый рис"],
+      "meaning": "Рис, с которого удалена наружная оболочка; он светлый, мягкий и быстро готовится.",
+      "inBook": true,
+      "examples": [
+        { "en": "I cooked white rice to go with the curry.", "ru": "Я сварил белый рис к карри." },
+        { "en": "White rice is easier to cook than brown rice.", "ru": "Белый рис готовить проще, чем коричневый." },
+        { "en": "Serve the chicken with white rice and salad.", "ru": "Подайте курицу с белым рисом и салатом." }
+      ]
+    }
+  ]
+}

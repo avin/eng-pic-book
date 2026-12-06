@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p092-10-fenugreek",
+  "english": "fenugreek",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шамбала"],
+      "meaning": "Пряное растение с мелкими жёлто-коричневыми семенами горьковатого вкуса; входит в смеси карри и используется в индийской кухне.",
+      "inBook": true,
+      "examples": [
+        { "en": "Toast the fenugreek seeds before you grind them.", "ru": "Слегка обжарьте семена шамбалы, прежде чем их молоть." },
+        { "en": "Fenugreek gives curries a slightly bitter taste.", "ru": "Шамбала придаёт карри слегка горький вкус." },
+        { "en": "Indian pickles often contain fenugreek.", "ru": "В индийских маринадах часто есть шамбала." }
+      ]
+    }
+  ]
+}

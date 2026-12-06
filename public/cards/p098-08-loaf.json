@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-08-loaf",
+  "english": "loaf",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["буханка", "батон"],
+      "meaning": "Готовый хлеб определённой формы, который продают целым. Например, буханка белого или чёрного хлеба.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could you pick up a loaf of bread on your way home?", "ru": "Не могли бы вы по дороге домой купить буханку хлеба?" },
+        { "en": "A warm loaf smells wonderful when it comes out of the oven.", "ru": "Тёплая буханка чудесно пахнет, когда её вынимают из духовки." },
+        { "en": "She sliced the loaf and put it in the bread bin.", "ru": "Она нарезала буханку и убрала её в хлебницу." }
+      ]
+    }
+  ]
+}

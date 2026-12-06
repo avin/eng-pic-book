@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p067-10-basket-of-flowers",
+  "english": "basket of flowers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["корзина цветов", "корзина с цветами"],
+      "meaning": "Корзина, наполненная цветами; её дарят в подарок или ставят в помещении как украшение.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sent me a basket of flowers when I was ill.", "ru": "Она прислала мне корзину цветов, когда я болел." },
+        { "en": "There is a basket of flowers on the reception desk.", "ru": "На стойке регистрации стоит корзина с цветами." }
+      ]
+    }
+  ]
+}

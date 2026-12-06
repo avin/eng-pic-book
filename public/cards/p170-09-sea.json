@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p170-09-sea",
+  "english": "sea",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["море"],
+      "meaning": "Большой солёный водоём, который меньше океана и часто находится у берега.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went swimming in the sea every morning.", "ru": "Каждое утро мы купались в море." },
+        { "en": "The sea was calm and blue all week.", "ru": "Всю неделю море было спокойным и синим." }
+      ]
+    }
+  ]
+}

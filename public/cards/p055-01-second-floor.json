@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p055-01-second-floor",
+  "english": "second floor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["второй этаж"],
+      "meaning": "Этаж здания, который находится над первым; на него обычно поднимаются по лестнице или на лифте.",
+      "inBook": true,
+      "examples": [
+        { "en": "The shoe department is on the second floor.", "ru": "Отдел обуви находится на втором этаже." },
+        { "en": "We took the lift up to the second floor.", "ru": "Мы поднялись на лифте на второй этаж." },
+        { "en": "Meet me on the second floor, by the café.", "ru": "Встретимся на втором этаже, у кафе." }
+      ]
+    }
+  ],
+  "note": "В британском английском нумерация этажей начинается с ground floor (уровень улицы); поэтому second floor — это третий этаж по счёту от земли."
+}

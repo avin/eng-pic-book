@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-01-appointment",
+  "english": "appointment",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "деловая встреча",
+        "приём",
+        "запись"
+      ],
+      "meaning": "Встреча, заранее назначенная на определённое время и место, например у врача, парикмахера или делового партнёра.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I have an appointment with the dentist at ten.",
+          "ru": "У меня приём у стоматолога в десять."
+        },
+        {
+          "en": "We arranged an appointment to see the manager next week.",
+          "ru": "Мы договорились о встрече с руководителем на следующей неделе."
+        },
+        {
+          "en": "Please cancel my appointment on Friday, I am not well.",
+          "ru": "Пожалуйста, отмените мою запись на пятницу, я плохо себя чувствую."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "make an appointment",
+      "ru": "записаться на приём"
+    }
+  ]
+}

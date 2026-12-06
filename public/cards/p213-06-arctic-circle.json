@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p213-06-arctic-circle",
+  "english": "Arctic circle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Северный полярный круг", "Полярный круг"],
+      "meaning": "Воображаемая параллель примерно на 66,5° северной широты; севернее неё бывают полярный день и полярная ночь.",
+      "inBook": true,
+      "examples": [
+        { "en": "Few people live north of the Arctic circle.", "ru": "Немногие люди живут к северу от Полярного круга." },
+        { "en": "In summer, the sun never sets above the Arctic circle.", "ru": "Летом за Полярным кругом солнце не заходит." },
+        { "en": "Northern Norway lies partly beyond the Arctic circle.", "ru": "Северная Норвегия частично лежит за Полярным кругом." }
+      ]
+    }
+  ]
+}

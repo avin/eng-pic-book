@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-03-hoop",
+  "english": "hoop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обруч"],
+      "meaning": "Круглое кольцо из пластика, дерева или металла, которым гимнастка выполняет упражнения: вращает, бросает или прыгает через него.",
+      "inBook": true,
+      "examples": [
+        { "en": "The gymnast twirled the hoop around her wrist.", "ru": "Гимнастка крутила обруч на запястье." },
+        { "en": "She practised jumping through the hoop every morning.", "ru": "Она каждое утро тренировалась прыгать через обруч." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баскетбольное кольцо", "кольцо"],
+      "meaning": "Металлическое кольцо с сеткой на щите, в которое в баскетболе забрасывают мяч.",
+      "examples": [
+        { "en": "He threw the ball straight through the hoop.", "ru": "Он забросил мяч прямо в кольцо." },
+        { "en": "The hoop was too high for the little boy to reach.", "ru": "Кольцо было слишком высоко, чтобы маленький мальчик мог до него дотянуться." }
+      ]
+    }
+  ]
+}

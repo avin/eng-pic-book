@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-10-parallelogram",
+  "english": "parallelogram",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["параллелограмм"],
+      "meaning": "Четырёхугольник, у которого противоположные стороны попарно параллельны.",
+      "inBook": true,
+      "examples": [
+        { "en": "A parallelogram has two pairs of parallel sides.", "ru": "У параллелограмма две пары параллельных сторон." },
+        { "en": "The shape on the board is a parallelogram, not a rectangle.", "ru": "Фигура на доске — параллелограмм, а не прямоугольник." },
+        { "en": "Draw a slanted parallelogram.", "ru": "Нарисуйте наклонный параллелограмм." }
+      ]
+    }
+  ]
+}

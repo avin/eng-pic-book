@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p131-05-criminal-record",
+  "english": "criminal record",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["криминальное досье", "судимость"],
+      "meaning": "Официальные сведения о прежних преступлениях и приговорах человека; их проверяют, например, при приёме на работу.",
+      "inBook": true,
+      "examples": [
+        { "en": "He has no criminal record, so he got the job.", "ru": "У него нет судимостей, поэтому он получил эту работу." },
+        { "en": "The judge read his criminal record before passing sentence.", "ru": "Судья изучил его криминальное досье, прежде чем вынести приговор." }
+      ]
+    }
+  ]
+}

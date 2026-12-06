@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-02-circumference",
+  "english": "circumference",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["окружность", "длина окружности"],
+      "meaning": "Длина замкнутой линии, которая ограничивает круг; расстояние вокруг круга.",
+      "inBook": true,
+      "examples": [
+        { "en": "What is the circumference of this circle?", "ru": "Какова длина окружности этого круга?" },
+        { "en": "The circumference of the wheel is about two metres.", "ru": "Окружность колеса составляет около двух метров." },
+        { "en": "We walked around the circumference of the lake.", "ru": "Мы обошли озеро по кругу." }
+      ]
+    }
+  ]
+}

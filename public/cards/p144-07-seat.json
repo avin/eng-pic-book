@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p144-07-seat",
+  "english": "seat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "сиденье"
+      ],
+      "meaning": "Часть стула, дивана или другого предмета, на которую садятся.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The seat of this chair is very comfortable.",
+          "ru": "Сиденье этого стула очень удобное."
+        },
+        {
+          "en": "Put a cushion on the seat.",
+          "ru": "Положи подушку на сиденье."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "место"
+      ],
+      "meaning": "Место, которое можно занять в транспорте, в зале или на мероприятии.",
+      "examples": [
+        {
+          "en": "Is this seat free?",
+          "ru": "Это место свободно?"
+        },
+        {
+          "en": "She booked a seat near the stage.",
+          "ru": "Она забронировала место рядом со сценой."
+        }
+      ]
+    }
+  ]
+}

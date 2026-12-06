@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-09-snout",
+  "english": "snout",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рыло", "морда"],
+      "meaning": "Вытянутая передняя часть головы животного с носом и ртом, например у свиньи, собаки или крокодила.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pig pushed its snout into the mud.", "ru": "Свинья сунула рыло в грязь." },
+        { "en": "The dog poked its snout under the kitchen door.", "ru": "Собака просунула морду под дверь кухни." }
+      ]
+    }
+  ]
+}

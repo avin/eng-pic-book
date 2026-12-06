@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-02-dung-fork",
+  "english": "dung fork",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вилы", "навозные вилы"],
+      "meaning": "Большие вилы с широкими прямыми зубьями, которыми убирают навоз и перекладывают солому; обычно используются на ферме или в саду с животными.",
+      "inBook": true,
+      "examples": [
+        { "en": "He lifted the muck onto the trailer with a dung fork.", "ru": "Он перекидывал навоз на прицеп вилами." },
+        { "en": "Keep the dung fork hanging on the shed wall.", "ru": "Держите вилы повешенными на стене сарая." },
+        { "en": "The dung fork is heavy but very useful on a farm.", "ru": "Вилы тяжёлые, но на ферме очень полезны." }
+      ]
+    }
+  ]
+}

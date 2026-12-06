@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p157-08-earphones",
+  "english": "earphones",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["наушники"],
+      "meaning": "Маленькие устройства, которые вставляют в уши или надевают на уши, чтобы слушать музыку, звук из телефона или аудиогид.",
+      "inBook": true,
+      "examples": [
+        { "en": "I left my earphones at home today.", "ru": "Сегодня я оставил наушники дома." },
+        { "en": "Please put on your earphones to hear the guide.", "ru": "Наденьте наушники, чтобы слышать экскурсовода." },
+        { "en": "These earphones are small and comfortable to wear.", "ru": "Эти наушники маленькие и удобно сидят в ухе." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p218-04-gale",
+  "english": "gale",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["буря", "сильный ветер"],
+      "meaning": "Очень сильный ветер, который может повредить дома и мешать судам; слабее шторма, но сильнее обычного ветра.",
+      "inBook": true,
+      "examples": [
+        { "en": "A gale blew the tiles off the roof last night.", "ru": "Прошлой ночью буря сорвала черепицу с крыши." },
+        { "en": "The ferry was cancelled because of the gale.", "ru": "Паром отменили из-за сильного ветра." },
+        { "en": "Branches were snapping in the gale.", "ru": "В бурю ломались ветки." }
+      ]
+    }
+  ]
+}

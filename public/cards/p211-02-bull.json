@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-02-bull",
+  "english": "Bull",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Телец"],
+      "meaning": "Второй знак зодиака, примерно с 20 апреля по 20 мая; люди, родившиеся в это время, тоже называются тельцами.",
+      "inBook": true,
+      "examples": [
+        { "en": "My sister is a Bull and very determined.", "ru": "Моя сестра Телец, и она очень целеустремлённая." },
+        { "en": "Bulls are said to be patient and reliable.", "ru": "Говорят, Тельцы терпеливые и надёжные." },
+        { "en": "What sign are you? I'm a Bull.", "ru": "Какой ты знак зодиака? Я Телец." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бык"],
+      "meaning": "Взрослый самец крупного домашнего скота, например коровы.",
+      "examples": [
+        { "en": "The farmer led the bull into the field.", "ru": "Фермер вывел быка в поле." },
+        { "en": "A bull can be dangerous when it is angry.", "ru": "Бык может быть опасен, когда он разозлён." },
+        { "en": "The bull charged at the red cloth.", "ru": "Бык бросился на красную тряпку." }
+      ]
+    }
+  ]
+}

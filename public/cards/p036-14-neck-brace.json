@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-14-neck-brace",
+  "english": "neck brace",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шейная шина", "фиксирующий воротник"],
+      "meaning": "Жёсткий воротник, который фиксирует шею и не даёт ей двигаться после травмы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The paramedics put a neck brace on him.", "ru": "Фельдшеры надели ему шейную шину." },
+        { "en": "She had to wear a neck brace for two weeks.", "ru": "Ей пришлось две недели носить фиксирующий воротник." },
+        { "en": "A neck brace keeps the spine still while it heals.", "ru": "Шейная шина держит позвоночник неподвижно, пока он восстанавливается." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p002-06-path",
+  "english": "path",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дорожка", "тропинка"],
+      "meaning": "Узкая дорожка для пешеходов, например в саду или через поле; ведёт от одного места к другому.",
+      "inBook": true,
+      "examples": [
+        { "en": "Follow the path through the trees to the lake.", "ru": "Идите по тропинке через деревья к озеру." },
+        { "en": "The garden path was lined with roses.", "ru": "Садовая дорожка была обсажена розами." },
+        { "en": "We walked along the muddy path to the farm.", "ru": "Мы шли по грязной тропинке к ферме." }
+      ]
+    }
+  ]
+}

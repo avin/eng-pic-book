@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p187-10-pair-skating",
+  "english": "pair skating",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парное фигурное катание", "парное катание"],
+      "meaning": "Вид фигурного катания, в котором мужчина и женщина выполняют программу вдвоём, с поддержками, прыжками и синхронными элементами.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pair skating requires perfect timing and trust between partners.", "ru": "Парное катание требует идеальной синхронности и доверия между партнёрами." },
+        { "en": "They won the gold medal in pair skating at the Olympics.", "ru": "Они выиграли золотую медаль в парном катании на Олимпиаде." },
+        { "en": "Pair skating is my favourite event to watch.", "ru": "Парное катание — мой любимый вид соревнований для просмотра." }
+      ]
+    }
+  ]
+}

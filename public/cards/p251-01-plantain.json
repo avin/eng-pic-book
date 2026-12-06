@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-01-plantain",
+  "english": "plantain",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подорожник"],
+      "meaning": "Низкое луговое растение с широкими листьями и колосками семян; раньше его листья прикладывали к ранкам.",
+      "inBook": true,
+      "examples": [
+        { "en": "Plantain grows on the edge of the path.", "ru": "Подорожник растёт у края тропинки." },
+        { "en": "My grandmother pressed a plantain leaf onto my cut.", "ru": "Бабушка приложила лист подорожника к моему порезу." },
+        { "en": "You can often find plantain in the lawn.", "ru": "Подорожник часто можно найти на газоне." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плантан", "банан-плантан"],
+      "meaning": "Крупный кулинарный банан с крахмалистой мякотью; его обычно жарят или варят, а сырым не едят.",
+      "examples": [
+        { "en": "We fried slices of plantain for dinner.", "ru": "На ужин мы пожарили ломтики плантана." },
+        { "en": "Plantain is usually cooked before it is eaten.", "ru": "Плантан обычно готовят, прежде чем есть." },
+        { "en": "Ripe plantain tastes sweet, like a dessert banana.", "ru": "Спелый плантан на вкус сладкий, как десертный банан." }
+      ]
+    }
+  ]
+}

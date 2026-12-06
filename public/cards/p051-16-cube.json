@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-16-cube",
+  "english": "cube",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куб"],
+      "meaning": "Геометрическое тело с шестью одинаковыми квадратными гранями.",
+      "inBook": true,
+      "examples": [
+        { "en": "A cube has six square faces of equal size.", "ru": "У куба шесть квадратных граней одинакового размера." },
+        { "en": "Calculate the volume of the cube.", "ru": "Вычислите объём куба." },
+        { "en": "The box is shaped like a perfect cube.", "ru": "Коробка имеет форму идеального куба." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кубик"],
+      "meaning": "Небольшой предмет кубической формы, например детская игрушка или кусочек льда.",
+      "examples": [
+        { "en": "The toddler stacked the wooden cubes into a tower.", "ru": "Малыш сложил деревянные кубики в башню." },
+        { "en": "Add two ice cubes to the glass.", "ru": "Добавьте в стакан два кубика льда." },
+        { "en": "Stir in the cheese, cut into small cubes.", "ru": "Добавьте сыр, нарезанный маленькими кубиками." }
+      ]
+    }
+  ]
+}

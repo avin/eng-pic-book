@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p238-07-swordfish",
+  "english": "swordfish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рыба-меч"],
+      "meaning": "Крупная морская рыба с длинным плоским клювом, похожим на меч; плавает в открытом океане и очень быстра.",
+      "inBook": true,
+      "examples": [
+        { "en": "A swordfish leapt out of the water near the boat.", "ru": "Рыба-меч выпрыгнула из воды рядом с лодкой." },
+        { "en": "The swordfish has a long, pointed bill.", "ru": "У рыбы-меча длинный заострённый клюв." },
+        { "en": "Fishermen caught a huge swordfish off the coast.", "ru": "Рыбаки поймали огромную рыбу-меч у берега." }
+      ]
+    }
+  ]
+}

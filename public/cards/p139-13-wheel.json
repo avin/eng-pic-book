@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-13-wheel",
+  "english": "wheel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колесо"],
+      "meaning": "Круглая деталь, на которой движется машина, велосипед или другой транспорт.",
+      "inBook": true,
+      "examples": [
+        { "en": "One of the car’s wheels had a flat tyre.", "ru": "У одного из колёс машины было спущено колесо." },
+        { "en": "The bicycle wheel needed new spokes.", "ru": "Велосипедному колесу нужны были новые спицы." },
+        { "en": "Check the wheel nuts after changing the wheel.", "ru": "После замены колеса проверьте гайки." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["руль", "штурвал"],
+      "meaning": "Руль машины или корабля; в выражении «at the wheel» означает «за рулём».",
+      "examples": [
+        { "en": "She has been at the wheel for ten hours.", "ru": "Она уже десять часов сидит за рулём." },
+        { "en": "He took the wheel after lunch.", "ru": "После обеда он сел за руль." },
+        { "en": "The captain stood at the wheel as the ship came into port.", "ru": "Капитан стоял у штурвала, когда корабль входил в порт." }
+      ]
+    }
+  ]
+}

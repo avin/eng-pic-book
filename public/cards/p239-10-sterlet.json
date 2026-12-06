@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-10-sterlet",
+  "english": "sterlet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стерлядь"],
+      "meaning": "Небольшая речная рыба семейства осетровых с длинным заострённым рылом; ценится за вкусное мясо.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sterlet is a small relative of the sturgeon.", "ru": "Стерлядь — небольшая родственница осетра." },
+        { "en": "Sterlet swims near the bottom of the river.", "ru": "Стерлядь плавает у самого дна реки." },
+        { "en": "Fishermen sold fresh sterlet at the market.", "ru": "Рыбаки продавали свежую стерлядь на рынке." }
+      ]
+    }
+  ]
+}

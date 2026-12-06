@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p229-08-wolf",
+  "english": "wolf",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["волк"],
+      "meaning": "Крупный дикий хищник из семейства собачьих, который живёт стаей и охотится на крупных животных.",
+      "inBook": true,
+      "examples": [
+        { "en": "A wolf howled somewhere in the dark forest.", "ru": "Где-то в тёмном лесу выл волк." },
+        { "en": "Wolves hunt together in packs.", "ru": "Волки охотятся вместе, стаями." },
+        { "en": "The grey wolf has thick fur to survive the winter.", "ru": "Серый волк имеет густой мех, чтобы пережить зиму." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["жадно глотать", "проглатывать"],
+      "meaning": "Есть очень быстро и жадно, почти не жуя. Употребляется в разговорной речи.",
+      "examples": [
+        { "en": "Don't wolf your dinner down, it's bad for your stomach.", "ru": "Не глотай ужин, это вредно для желудка." },
+        { "en": "He wolfed down three sandwiches in five minutes.", "ru": "Он за пять минут проглотил три бутерброда." },
+        { "en": "The kids wolfed their biscuits after football practice.", "ru": "Дети жадно съели печенье после тренировки по футболу." }
+      ]
+    }
+  ]
+}

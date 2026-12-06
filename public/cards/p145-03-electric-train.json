@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-03-electric-train",
+  "english": "electric train",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["электровоз", "электропоезд"],
+      "meaning": "Поезд, который работает на электричестве, получая его от проводов над путями или от третьего рельса.",
+      "inBook": true,
+      "examples": [
+        { "en": "The electric train was quieter and faster than the old diesel.", "ru": "Электричка была тише и быстрее старого дизельного поезда." },
+        { "en": "We caught the electric train to London from the suburbs.", "ru": "Мы сели на электричку до Лондона из пригорода." },
+        { "en": "The electric train accelerates quickly out of the station.", "ru": "Электропоезд быстро набирает скорость, отъезжая от станции." }
+      ]
+    }
+  ]
+}

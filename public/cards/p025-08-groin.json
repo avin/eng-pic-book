@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-08-groin",
+  "english": "groin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пах"],
+      "meaning": "Место сгиба между животом и внутренней стороной бедра, где проходят крупные сосуды и лимфоузлы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She pulled a muscle in her groin playing football.", "ru": "Она потянула мышцу в паху, играя в футбол." },
+        { "en": "He felt a sharp pain in his groin.", "ru": "Он почувствовал резкую боль в паху." },
+        { "en": "The doctor checked the swelling in the groin.", "ru": "Врач осмотрел опухоль в паху." }
+      ]
+    }
+  ]
+}

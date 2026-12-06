@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p131-06-prison-guard",
+  "english": "prison guard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тюремный охранник", "тюремные охранники"],
+      "meaning": "Сотрудник тюрьмы, который следит за заключёнными, открывает и закрывает камеры и поддерживает порядок.",
+      "inBook": true,
+      "examples": [
+        { "en": "The prison guard unlocked the cell door.", "ru": "Тюремный охранник открыл дверь камеры." },
+        { "en": "Prison guards check every visitor at the gate.", "ru": "Тюремные охранники проверяют каждого посетителя у ворот." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят prison officer, а guard употребляется реже."
+}

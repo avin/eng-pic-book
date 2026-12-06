@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p179-04-knee-support",
+  "english": "knee support",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["наколенник"],
+      "meaning": "Мягкая эластичная повязка, которую надевают на колено, чтобы защитить его и поддержать при игре или после травмы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wears a knee support when she plays volleyball.", "ru": "Она носит наколенник, когда играет в волейбол." },
+        { "en": "He bought a new knee support after his injury.", "ru": "После травмы он купил новый наколенник." },
+        { "en": "The coach checked that every player had a knee support.", "ru": "Тренер проверил, что у каждого игрока есть наколенник." }
+      ]
+    }
+  ]
+}

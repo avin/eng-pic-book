@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-11-finger-tab",
+  "english": "finger tab",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крага", "накладка на пальцы"],
+      "meaning": "Кожаная накладка, которую лучник надевает на пальцы, чтобы они не травмировались при натягивании тетивы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wears a leather finger tab to protect her fingers.", "ru": "Она носит кожаную накладку, чтобы защитить пальцы." },
+        { "en": "The finger tab had worn thin after years of use.", "ru": "Накладка истончилась от долгого использования." }
+      ]
+    }
+  ]
+}

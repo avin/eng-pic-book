@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-06-thermosphere",
+  "english": "thermosphere",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["термосфера"],
+      "meaning": "Слой атмосферы над мезосферой, где очень разреженный воздух сильно нагревается солнечным излучением.",
+      "inBook": true,
+      "examples": [
+        { "en": "The thermosphere lies above the mesosphere and below the exosphere.", "ru": "Термосфера лежит над мезосферой и под экзосферой." },
+        { "en": "Temperatures in the thermosphere can rise above one thousand degrees.", "ru": "Температура в термосфере может подниматься выше тысячи градусов." },
+        { "en": "The International Space Station orbits within the thermosphere.", "ru": "Международная космическая станция летает в термосфере." }
+      ]
+    }
+  ]
+}

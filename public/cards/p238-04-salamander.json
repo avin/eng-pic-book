@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p238-04-salamander",
+  "english": "salamander",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["саламандра"],
+      "meaning": "Земноводное с длинным хвостом и гладкой влажной кожей, похожее на ящерицу; живёт во влажных лесах и у воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "A salamander hid under a wet log.", "ru": "Саламандра пряталась под мокрым бревном." },
+        { "en": "The bright yellow salamander lives in damp forests.", "ru": "Ярко-жёлтая саламандра живёт во влажных лесах." },
+        { "en": "Salamanders lay their eggs in the water.", "ru": "Саламандры откладывают яйца в воду." }
+      ]
+    }
+  ]
+}

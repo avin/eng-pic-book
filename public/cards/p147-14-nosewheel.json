@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-14-nosewheel",
+  "english": "nosewheel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["носовое колесо"],
+      "meaning": "Колесо в передней части шасси самолёта. На земле с его помощью управляют направлением движения.",
+      "inBook": true,
+      "examples": [
+        { "en": "The nosewheel touched down gently on the runway.", "ru": "Носовое колесо мягко коснулось полосы." },
+        { "en": "The plane is steered on the ground with the nosewheel.", "ru": "На земле самолётом управляют с помощью носового колеса." },
+        { "en": "A bird hit the nosewheel during take-off.", "ru": "Во время взлёта птица ударилась о носовое колесо." }
+      ]
+    }
+  ]
+}

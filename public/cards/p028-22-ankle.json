@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-22-ankle",
+  "english": "ankle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "лодыжка"
+      ],
+      "meaning": "Сустав между ногой и стопой, с обеих сторон которого выступают косточки.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He sprained his ankle playing football.",
+          "ru": "Он растянул лодыжку, играя в футбол."
+        },
+        {
+          "en": "She wore boots that came up over the ankle.",
+          "ru": "Она носила сапоги, доходившие до лодыжки."
+        }
+      ]
+    }
+  ]
+}

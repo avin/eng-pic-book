@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p122-15-chequebook",
+  "english": "chequebook",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чековая книжка"],
+      "meaning": "Книжка с несколькими бланками чеков, которую банк выдаёт владельцу счёта.",
+      "inBook": true,
+      "examples": [
+        { "en": "I left my chequebook at home, so I paid by card.", "ru": "Я оставил чековую книжку дома, поэтому заплатил картой." },
+        { "en": "The bank sent me a new chequebook last week.", "ru": "На прошлой неделе банк прислал мне новую чековую книжку." },
+        { "en": "Always keep your chequebook in a safe place.", "ru": "Всегда храните чековую книжку в надёжном месте." }
+      ]
+    }
+  ],
+  "note": "В американском английском говорят «checkbook»."
+}

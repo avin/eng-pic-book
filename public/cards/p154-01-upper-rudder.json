@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-01-upper-rudder",
+  "english": "upper rudder",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перо вертикального руля"],
+      "meaning": "Вертикальный руль на подводной лодке, который поворачивает её влево и вправо.",
+      "inBook": true,
+      "examples": [
+        { "en": "The upper rudder turns the submarine to the left.", "ru": "Вертикальный руль поворачивает подводную лодку влево." },
+        { "en": "Check the upper rudder before the dive.", "ru": "Проверь вертикальный руль перед погружением." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p196-11-cross-counter",
+  "english": "cross-counter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боковой контрудар"],
+      "meaning": "Ответный прямой удар задней рукой, который боксёр наносит в ответ на атаку соперника, часто встречным движением.",
+      "inBook": true,
+      "examples": [
+        { "en": "He landed a cross-counter as his opponent came in.", "ru": "Он провёл контрудар, когда соперник пошёл вперёд." },
+        { "en": "A well-timed cross-counter ended the fight.", "ru": "Точно рассчитанный контрудар закончил бой." },
+        { "en": "She practised the cross-counter with a partner.", "ru": "Она тренировала контрудар вместе с партнёром." }
+      ]
+    }
+  ]
+}

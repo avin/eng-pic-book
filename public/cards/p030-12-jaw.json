@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-12-jaw",
+  "english": "jaw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "нижняя челюсть",
+        "челюсть"
+      ],
+      "meaning": "Кость, образующая нижнюю часть лица, в которой закреплены зубы.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He broke his jaw in a rugby match.",
+          "ru": "Он сломал челюсть во время матча по регби."
+        },
+        {
+          "en": "She clenched her jaw in anger.",
+          "ru": "Она от злости сжала челюсти."
+        }
+      ]
+    }
+  ]
+}

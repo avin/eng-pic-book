@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-10-judo",
+  "english": "judo",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дзюдо"],
+      "meaning": "Японское единоборство, в котором побеждают броском, удержанием или болевым приёмом.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has practised judo since she was seven.", "ru": "Она занимается дзюдо с семи лет." },
+        { "en": "Judo teaches discipline as well as self-defence.", "ru": "Дзюдо учит дисциплине и самообороне." },
+        { "en": "They are learning judo at the local sports centre.", "ru": "Они учатся дзюдо в местном спорткомплексе." }
+      ]
+    }
+  ]
+}

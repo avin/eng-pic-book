@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p246-08-maple",
+  "english": "maple",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клён"],
+      "meaning": "Лиственное дерево с лопастными листьями, которые осенью становятся ярко-красными или оранжевыми; из его сока делают кленовый сироп.",
+      "inBook": true,
+      "examples": [
+        { "en": "The maple leaves turned bright red in October.", "ru": "В октябре листья клёна стали ярко-красными." },
+        { "en": "Maple syrup is made from the sap of the tree.", "ru": "Кленовый сироп делают из сока этого дерева." },
+        { "en": "A maple grew in the corner of the park.", "ru": "В углу парка рос клён." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p015-10-wet-wipe",
+  "english": "wet wipe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["влажная салфетка", "влажные салфетки"],
+      "meaning": "Мягкая салфетка, пропитанная очищающим раствором; её используют для ухода за кожей ребёнка или для очистки рук и поверхностей.",
+      "inBook": true,
+      "examples": [
+        { "en": "I always carry wet wipes in my bag for the baby.", "ru": "Я всегда ношу в сумке влажные салфетки для малыша." },
+        { "en": "Use a wet wipe to clean his hands after lunch.", "ru": "После обеда протрите ему руки влажной салфеткой." },
+        { "en": "We have run out of wet wipes again.", "ru": "Влажные салфетки у нас опять закончились." }
+      ]
+    }
+  ]
+}

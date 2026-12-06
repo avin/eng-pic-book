@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p229-05-polar-bear",
+  "english": "polar bear",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["белый медведь"],
+      "meaning": "Крупный медведь с белым мехом, который живёт в Арктике и охотится в основном на тюленей.",
+      "inBook": true,
+      "examples": [
+        { "en": "Polar bears live on the sea ice in the Arctic.", "ru": "Белые медведи живут на морских льдах Арктики." },
+        { "en": "A polar bear can swim for many kilometres.", "ru": "Белый медведь может плыть много километров." },
+        { "en": "The hungry polar bear hunted seals near the coast.", "ru": "Голодный белый медведь охотился на тюленей у побережья." }
+      ]
+    }
+  ]
+}

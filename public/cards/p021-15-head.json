@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-15-head",
+  "english": "head",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шляпка гвоздя", "шляпка"],
+      "meaning": "Широкая верхняя часть гвоздя или винта, которая не даёт ему провалиться в материал и за которую его можно удержать.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hammer the nail until its head is flush with the wood.", "ru": "Забивайте гвоздь, пока его шляпка не окажется заподлицо с деревом." },
+        { "en": "The head of the screw is badly damaged.", "ru": "Головка винта сильно повреждена." },
+        { "en": "Hold the head of the nail with pliers.", "ru": "Придерживайте шляпку гвоздя плоскогубцами." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["голова"],
+      "meaning": "Верхняя часть тела человека, где находятся мозг, глаза и рот; также руководитель.",
+      "examples": [
+        { "en": "He hit his head on the low beam.", "ru": "Он ударился головой о низкую балку." },
+        { "en": "She is the head of the department.", "ru": "Она руководитель отдела." },
+        { "en": "Wear a hat to keep your head warm.", "ru": "Наденьте шапку, чтобы голова не мёрзла." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["направляться", "двигаться к"],
+      "meaning": "Идти или ехать в определённом направлении, двигаться к какому-либо месту.",
+      "examples": [
+        { "en": "We are heading home now.", "ru": "Мы сейчас направляемся домой." },
+        { "en": "The bus is heading for the station.", "ru": "Автобус едет к вокзалу." },
+        { "en": "She headed straight for the kitchen.", "ru": "Она направилась прямо на кухню." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "keep your head", "ru": "сохранять спокойствие" }
+  ]
+}

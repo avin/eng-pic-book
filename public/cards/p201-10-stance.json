@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-10-stance",
+  "english": "stance",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стойка", "позиция"],
+      "meaning": "Положение ног и корпуса игрока перед ударом по мячу. От стойки зависит точность и сила удара.",
+      "inBook": true,
+      "examples": [
+        { "en": "Keep a wide stance and bend your knees a little.", "ru": "Держите ноги широко и слегка согните колени." },
+        { "en": "Her stance looked relaxed, but she was very focused.", "ru": "Её стойка выглядела расслабленной, но она была очень сосредоточена." },
+        { "en": "Check your stance before you swing the club.", "ru": "Проверьте стойку, прежде чем замахнуться клюшкой." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["позиция", "точка зрения"],
+      "meaning": "Определённая позиция человека или организации по какому-либо вопросу. Обычно употребляется в официальном контексте.",
+      "examples": [
+        { "en": "The government took a firm stance on the issue.", "ru": "Правительство заняло твёрдую позицию по этому вопросу." },
+        { "en": "What is your stance on the new road?", "ru": "Какова ваша позиция по поводу новой дороги?" },
+        { "en": "The school has a strict stance on mobile phones.", "ru": "В школе очень строгое отношение к мобильным телефонам." }
+      ]
+    }
+  ]
+}

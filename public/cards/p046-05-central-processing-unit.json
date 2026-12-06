@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-05-central-processing-unit",
+  "english": "central processing unit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["системный блок", "центральный процессорный блок"],
+      "meaning": "Основной корпус компьютера, внутри которого находятся процессор, память и другие главные детали. К нему подключают монитор, клавиатуру и мышь.",
+      "inBook": true,
+      "examples": [
+        { "en": "The central processing unit is under my desk.", "ru": "Системный блок стоит у меня под столом." },
+        { "en": "Connect the monitor to the central processing unit.", "ru": "Подключите монитор к системному блоку." },
+        { "en": "The central processing unit has become very hot.", "ru": "Системный блок очень нагрелся." }
+      ]
+    }
+  ],
+  "note": "В разговоре обычно говорят CPU или просто «системник»."
+}

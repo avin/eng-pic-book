@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p092-08-cumin",
+  "english": "cumin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тмин римский", "кумин"],
+      "meaning": "Пряность из семян растения семейства зонтичных с тёплым, немного землистым вкусом; её используют в индийской, мексиканской и ближневосточной кухне.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fry the onions with a teaspoon of cumin.", "ru": "Обжарьте лук с чайной ложкой кумина." },
+        { "en": "Cumin seeds give chilli con carne its smoky taste.", "ru": "Семена тмина придают блюду чили кон карне дымный вкус." },
+        { "en": "Ground cumin is used in many Middle Eastern dishes.", "ru": "Молотый тмин используют во многих блюдах Ближнего Востока." }
+      ]
+    }
+  ]
+}

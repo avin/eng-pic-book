@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-20-dressed-chicken",
+  "english": "dressed chicken",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["потрошёная курица", "ощипанная курица"],
+      "meaning": "Курица, которую ощипали и выпотрошили, готовую к приготовлению. Её продают в магазине без перьев и внутренностей.",
+      "inBook": true,
+      "examples": [
+        { "en": "A dressed chicken is ready to roast, so you just need to season it.", "ru": "Потрошёная курица готова к запеканию, её достаточно только приправить." },
+        { "en": "I bought a dressed chicken from the market this morning.", "ru": "Сегодня утром я купил на рынке потрошёную курицу." },
+        { "en": "Check the dressed chicken for feathers before you cook it.", "ru": "Перед готовкой проверьте, не осталось ли перьев на потрошёной курице." }
+      ]
+    }
+  ]
+}

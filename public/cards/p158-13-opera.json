@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-13-opera",
+  "english": "opera",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["опера"],
+      "meaning": "Музыкальный спектакль, в котором почти все реплики поются под оркестр; обычно это серьёзное и драматическое представление.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went to the opera at the Royal Opera House.", "ru": "Мы ходили в оперу в Королевском оперном театре." },
+        { "en": "The soprano sang beautifully in the final act of the opera.", "ru": "Сопрано прекрасно пела в последнем акте оперы." },
+        { "en": "My grandmother loves Italian opera.", "ru": "Моя бабушка любит итальянскую оперу." }
+      ]
+    }
+  ]
+}

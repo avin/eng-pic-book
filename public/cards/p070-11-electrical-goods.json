@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-11-electrical-goods",
+  "english": "electrical goods",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["электротовары", "бытовая техника"],
+      "meaning": "Бытовые электроприборы и мелкая техника: чайники, тостеры, фены, лампы, наушники.",
+      "inBook": true,
+      "examples": [
+        { "en": "The electrical goods department sells kettles and toasters.", "ru": "В отделе электротоваров продают чайники и тостеры." },
+        { "en": "I bought a new hair dryer in the electrical goods section.", "ru": "Я купил новый фен в отделе электротоваров." },
+        { "en": "Electrical goods are often cheaper online than in this shop.", "ru": "Электротовары часто дешевле в интернете, чем в этом магазине." }
+      ]
+    }
+  ]
+}

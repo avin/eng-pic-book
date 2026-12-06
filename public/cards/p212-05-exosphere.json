@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-05-exosphere",
+  "english": "exosphere",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["экзосфера"],
+      "meaning": "Самый внешний слой атмосферы Земли, где воздух очень разрежён и постепенно переходит в космическое пространство.",
+      "inBook": true,
+      "examples": [
+        { "en": "The exosphere is the outermost layer of the atmosphere.", "ru": "Экзосфера — самый внешний слой атмосферы." },
+        { "en": "Satellites orbit within the exosphere, far above the clouds.", "ru": "Спутники летают в экзосфере, далеко над облаками." },
+        { "en": "Gases in the exosphere can drift off into space.", "ru": "Газы в экзосфере могут уходить в космос." }
+      ]
+    }
+  ]
+}

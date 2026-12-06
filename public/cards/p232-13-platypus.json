@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-13-platypus",
+  "english": "platypus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["утконос"],
+      "meaning": "Австралийское млекопитающее с утиным клювом и перепончатыми лапами, которое откладывает яйца.",
+      "inBook": true,
+      "examples": [
+        { "en": "The platypus lays eggs, even though it is a mammal.", "ru": "Утконос откладывает яйца, хотя он млекопитающее." },
+        { "en": "A platypus hunts for insects on the bottom of the river.", "ru": "Утконос ищет насекомых на дне реки." }
+      ]
+    }
+  ]
+}

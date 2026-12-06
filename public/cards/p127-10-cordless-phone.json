@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-10-cordless-phone",
+  "english": "cordless phone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["беспроводной телефон", "радиотелефон"],
+      "meaning": "Домашний телефон с трубкой без провода, которая работает на небольшом расстоянии от базы.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought a cordless phone so we can walk around the house.", "ru": "Мы купили беспроводной телефон, чтобы ходить по дому во время разговора." },
+        { "en": "The cordless phone needs charging overnight.", "ru": "Беспроводной телефон нужно заряжать на ночь." },
+        { "en": "I can’t find the cordless phone; I think it’s in the garden.", "ru": "Я не могу найти беспроводной телефон; кажется, он в саду." }
+      ]
+    }
+  ]
+}

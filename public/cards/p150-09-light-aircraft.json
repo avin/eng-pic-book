@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-09-light-aircraft",
+  "english": "light aircraft",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лёгкий самолёт", "легкомоторный самолёт"],
+      "meaning": "Небольшой самолёт с одним или двумя моторами, который перевозит несколько человек. Его используют для обучения пилотов, туризма и частных полётов.",
+      "inBook": true,
+      "examples": [
+        { "en": "A light aircraft can carry only four passengers.", "ru": "Лёгкий самолёт может перевозить всего четырёх пассажиров." },
+        { "en": "We hired a light aircraft for a sightseeing flight.", "ru": "Мы наняли лёгкий самолёт для экскурсионного полёта." },
+        { "en": "The flying club keeps two light aircraft at the airfield.", "ru": "Аэроклуб держит на аэродроме два лёгких самолёта." }
+      ]
+    }
+  ]
+}

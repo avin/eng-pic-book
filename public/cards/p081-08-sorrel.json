@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p081-08-sorrel",
+  "english": "sorrel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["щавель"],
+      "meaning": "Растение с кисловатыми зелёными листьями. Их добавляют в супы, соусы и салаты, чтобы придать блюду свежий кислый вкус.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sorrel leaves give the soup a sharp, lemony flavour.", "ru": "Листья щавеля придают супу резкий лимонный вкус." },
+        { "en": "Stir the chopped sorrel into the sauce just before serving.", "ru": "Добавьте нарезанный щавель в соус прямо перед подачей." },
+        { "en": "Sorrel grows wild in many British meadows.", "ru": "Щавель растёт в диком виде на многих британских лугах." }
+      ]
+    }
+  ]
+}

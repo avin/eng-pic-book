@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-10-ruler",
+  "english": "ruler",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["линейка"],
+      "meaning": "Плоская полоска с делениями, которой измеряют длину и проводят прямые линии.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a ruler to draw a straight line.", "ru": "Проведите прямую линию с помощью линейки." },
+        { "en": "The ruler is twenty centimetres long.", "ru": "Линейка длиной двадцать сантиметров." },
+        { "en": "I measured the pencil with a plastic ruler.", "ru": "Я измерил карандаш пластиковой линейкой." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["правитель", "монарх"],
+      "meaning": "Человек, который управляет страной, например король или королева.",
+      "examples": [
+        { "en": "The ruler of the kingdom lived in a huge palace.", "ru": "Правитель королевства жил в огромном дворце." },
+        { "en": "The young ruler was only twelve years old.", "ru": "Молодому правителю было всего двенадцать лет." },
+        { "en": "The people cheered when their ruler arrived.", "ru": "Люди приветствовали своего правителя, когда он прибыл." }
+      ]
+    }
+  ]
+}

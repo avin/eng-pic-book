@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p058-09-grocer-s",
+  "english": "grocer’s",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бакалея", "продуктовый магазин"],
+      "meaning": "Магазин, где продают продукты длительного хранения: крупы, консервы, чай, сахар, специи.",
+      "inBook": true,
+      "examples": [
+        { "en": "You can buy tea and tinned soup at the grocer’s.", "ru": "Чай и консервированный суп можно купить в бакалее." },
+        { "en": "The grocer’s on our street has been open for fifty years.", "ru": "Бакалея на нашей улице работает уже пятьдесят лет." },
+        { "en": "She works at the grocer’s on Saturdays.", "ru": "По субботам она работает в бакалее." }
+      ]
+    }
+  ]
+}

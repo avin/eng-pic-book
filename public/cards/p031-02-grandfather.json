@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-02-grandfather",
+  "english": "grandfather",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дедушка"],
+      "meaning": "Отец твоего отца или твоей матери.",
+      "inBook": true,
+      "examples": [
+        { "en": "My grandfather taught me to ride a bike.", "ru": "Дедушка научил меня кататься на велосипеде." },
+        { "en": "Her grandfather was a miner in Yorkshire.", "ru": "Её дедушка был шахтёром в Йоркшире." },
+        { "en": "We bought a birthday present for our grandfather.", "ru": "Мы купили подарок ко дню рождения нашему дедушке." }
+      ]
+    }
+  ],
+  "note": "В разговорной речи говорят granddad, grandad или grandpa."
+}

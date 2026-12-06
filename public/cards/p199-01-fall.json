@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p199-01-fall",
+  "english": "fall",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["падение"],
+      "meaning": "Резкое движение вниз, когда человек теряет опору и падает. В борьбе и дзюдо так называют момент, когда соперник оказывается на лопатках.",
+      "inBook": true,
+      "examples": [
+        { "en": "He broke his wrist in a fall from his bike.", "ru": "Он сломал запястье при падении с велосипеда." },
+        { "en": "The judge stopped the bout after a heavy fall.", "ru": "Судья остановил схватку после тяжёлого падения." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["падать", "упасть"],
+      "meaning": "Двигаться вниз под действием силы тяжести; терять равновесие и опускаться на землю.",
+      "examples": [
+        { "en": "Be careful, the glass might fall off the table.", "ru": "Осторожно, стакан может упасть со стола." },
+        { "en": "She slipped on the ice and fell over.", "ru": "Она поскользнулась на льду и упала." },
+        { "en": "Leaves fall from the trees in October.", "ru": "В октябре с деревьев опадают листья." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-17-triangle",
+  "english": "triangle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["треугольник"],
+      "meaning": "Многоугольник с тремя сторонами и тремя углами.",
+      "inBook": true,
+      "examples": [
+        { "en": "A triangle has three sides and three angles.", "ru": "У треугольника три стороны и три угла." },
+        { "en": "Draw an equilateral triangle with sides of five centimetres.", "ru": "Нарисуйте равносторонний треугольник со сторонами по пять сантиметров." },
+        { "en": "The sandwich was cut diagonally into two triangles.", "ru": "Сэндвич разрезали по диагонали на два треугольника." }
+      ]
+    }
+  ]
+}

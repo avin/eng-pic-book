@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-08-plaster",
+  "english": "plaster",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пластырь", "лейкопластырь"],
+      "meaning": "Небольшая полоска с клеем и подушечкой, которую наклеивают на порез или царапину.",
+      "inBook": true,
+      "examples": [
+        { "en": "I put a plaster on my finger.", "ru": "Я наклеил пластырь на палец." },
+        { "en": "The plaster came off in the shower.", "ru": "Пластырь отклеился, пока я мылся в душе." },
+        { "en": "Do you have a plaster for this blister?", "ru": "У вас есть пластырь для этого волдыря?" }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["штукатурка"],
+      "meaning": "Смесь, которой покрывают стены и потолки в доме, чтобы они стали ровными и гладкими.",
+      "examples": [
+        { "en": "The walls in the old house were covered in plaster.", "ru": "Стены в старом доме были покрыты штукатуркой." },
+        { "en": "A crack has appeared in the plaster on the ceiling.", "ru": "На штукатурке потолка появилась трещина." },
+        { "en": "They are repairing the plaster in the hallway.", "ru": "Они ремонтируют штукатурку в коридоре." }
+      ]
+    }
+  ]
+}

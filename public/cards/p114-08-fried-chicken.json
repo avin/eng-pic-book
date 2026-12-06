@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-08-fried-chicken",
+  "english": "fried chicken",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жареный цыплёнок", "жареная курица"],
+      "meaning": "Кусочки курицы, обжаренные во фритюре в хрустящей панировке.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered a bucket of fried chicken for the party.", "ru": "Мы заказали ведро жареной курицы на вечеринку." },
+        { "en": "The fried chicken was crunchy outside and juicy inside.", "ru": "Жареный цыплёнок был хрустящим снаружи и сочным внутри." },
+        { "en": "Fried chicken is often served with coleslaw and chips.", "ru": "Жареную курицу часто подают с салатом коулслоу и картофелем фри." }
+      ]
+    }
+  ]
+}

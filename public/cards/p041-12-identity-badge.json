@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-12-identity-badge",
+  "english": "identity badge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["значок", "бейдж", "пропуск"],
+      "meaning": "Карточка или значок с фотографией и именем, который показывает, кто вы и где работаете; его носят на одежде или на шнурке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Everyone in the office must wear an identity badge.", "ru": "Все в офисе должны носить бейдж." },
+        { "en": "The guard asked to see my identity badge before I went in.", "ru": "Охранник попросил показать мой пропуск, прежде чем я вошёл." },
+        { "en": "She clipped her identity badge to the pocket of her jacket.", "ru": "Она прикрепила бейдж к карману куртки." }
+      ]
+    }
+  ]
+}

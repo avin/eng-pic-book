@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-22-riding-crop",
+  "english": "riding crop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хлыст"],
+      "meaning": "Короткая плеть с рукоятью и кожаной петлёй на конце, которую всадник использует, чтобы подать лошади сигнал.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rider tapped the horse gently with her riding crop.", "ru": "Всадница легонько коснулась лошади своим хлыстом." },
+        { "en": "Hold the riding crop in your right hand.", "ru": "Держи хлыст в правой руке." }
+      ]
+    }
+  ]
+}

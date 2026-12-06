@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-03-teacup",
+  "english": "teacup",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чайная чашка", "чашка для чая"],
+      "meaning": "Чашка с ручкой, из которой пьют чай; обычно она меньше кружки и стоит на блюдце.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grandma served tea in her best china teacups.", "ru": "Бабушка подавала чай в своих лучших фарфоровых чашках." },
+        { "en": "The teacup was still warm in my hands.", "ru": "Чайная чашка была ещё тёплой в моих руках." },
+        { "en": "She placed the teacup carefully on its saucer.", "ru": "Она аккуратно поставила чашку на блюдце." }
+      ]
+    }
+  ]
+}

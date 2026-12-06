@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p218-07-lightning",
+  "english": "lightning",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["молния"],
+      "meaning": "Яркий электрический разряд между облаками или между облаком и землёй, который обычно сопровождается громом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Lightning struck a tree in the middle of the field.", "ru": "Молния ударила в дерево посреди поля." },
+        { "en": "We counted the seconds between the lightning and the thunder.", "ru": "Мы считали секунды между молнией и громом." },
+        { "en": "A flash of lightning lit up the whole sky.", "ru": "Вспышка молнии осветила всё небо." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p087-02-date",
+  "english": "date",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["финик"],
+      "meaning": "Сладкий сухой плод пальмы с большой твёрдой косточкой; обычно продаётся сушёным.",
+      "inBook": true,
+      "examples": [
+        { "en": "Dates are very sweet, so a few is enough.", "ru": "Финики очень сладкие, поэтому нескольких хватит." },
+        { "en": "She stuffed the dates with almonds.", "ru": "Она начинила финики миндалём." },
+        { "en": "We bought a box of dates for the trip.", "ru": "Мы купили коробку фиников в дорогу." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дата", "число"],
+      "meaning": "День, месяц и год, которыми обозначают, когда что-то произошло или произойдёт.",
+      "examples": [
+        { "en": "What is the date today?", "ru": "Какое сегодня число?" },
+        { "en": "Please write the date at the top of the page.", "ru": "Пожалуйста, напишите дату вверху страницы." },
+        { "en": "The date of the wedding has not been fixed yet.", "ru": "Дату свадьбы ещё не назначили." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свидание"],
+      "meaning": "Встреча двух людей, которые симпатизируют друг другу и хотят провести время вместе.",
+      "examples": [
+        { "en": "They have a date on Friday night.", "ru": "У них свидание в пятницу вечером." },
+        { "en": "How was your date last night?", "ru": "Как прошло твоё свидание вчера вечером?" },
+        { "en": "He asked her out on a date for Saturday.", "ru": "Он пригласил её на свидание в субботу." }
+      ]
+    }
+  ]
+}

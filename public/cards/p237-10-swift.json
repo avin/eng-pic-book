@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-10-swift",
+  "english": "swift",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стриж"],
+      "meaning": "Птица, похожая на ласточку, с длинными острыми крыльями; почти всю жизнь проводит в воздухе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Swifts screamed as they circled above the church tower.", "ru": "Стрижи с криком кружили над церковной башней." },
+        { "en": "Swifts can eat and even sleep while flying high in the sky.", "ru": "Стрижи умеют есть и даже спать на лету, высоко в небе." },
+        { "en": "We watched the swifts darting around the rooftops in June.", "ru": "В июне мы смотрели, как стрижи носятся над крышами." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["быстрый", "скорый"],
+      "meaning": "Очень быстрый, совершаемый за короткое время; обычно говорят о движении, ответе или решении.",
+      "examples": [
+        { "en": "The swift runner crossed the finish line first.", "ru": "Быстрый бегун первым пересёк финишную черту." },
+        { "en": "She gave a swift reply and left the room.", "ru": "Она быстро ответила и вышла из комнаты." },
+        { "en": "The police made a swift response to the call.", "ru": "Полиция быстро отреагировала на вызов." }
+      ]
+    }
+  ]
+}

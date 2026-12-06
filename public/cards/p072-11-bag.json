@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-11-bag",
+  "english": "bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пакет", "сумка"],
+      "meaning": "Мягкая ёмкость из бумаги, пластика или ткани, с ручками или без, для покупок и переноски вещей.",
+      "inBook": true,
+      "examples": [
+        { "en": "Do you need a bag for your shopping?", "ru": "Вам нужен пакет для покупок?" },
+        { "en": "She put the apples into a paper bag.", "ru": "Она положила яблоки в бумажный пакет." },
+        { "en": "The plastic bag split, and the oranges rolled everywhere.", "ru": "Пластиковый пакет порвался, и апельсины раскатились по полу." }
+      ]
+    }
+  ]
+}

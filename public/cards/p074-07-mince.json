@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p074-07-mince",
+  "english": "mince",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фарш"],
+      "meaning": "Мясо, пропущенное через мясорубку, — обычно говяжье, свиное или бараний фарш. Это то, из чего делают котлеты и соусы для пасты.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like half a kilo of beef mince, please.", "ru": "Пожалуйста, полкило говяжьего фарша." },
+        { "en": "She made a bolognese sauce with minced lamb.", "ru": "Она приготовила болоньезе с бараньим фаршем." },
+        { "en": "Mix the mince with breadcrumbs and an egg.", "ru": "Смешайте фарш с панировочными сухарями и яйцом." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["измельчать", "перемалывать"],
+      "meaning": "Пропускать через мясорубку или очень мелко рубить продукты, чтобы получилась однородная масса.",
+      "examples": [
+        { "en": "Mince the garlic finely before adding it to the pan.", "ru": "Мелко измельчите чеснок перед тем, как добавить его на сковороду." },
+        { "en": "He minced the onion for the stuffing.", "ru": "Он измельчил лук для начинки." },
+        { "en": "Ask the butcher to mince the beef twice.", "ru": "Попросите мясника дважды пропустить говядину через мясорубку." }
+      ]
+    }
+  ],
+  "note": "В британском английском mince — любой фарш; в американском чаще говорят ground beef."
+}

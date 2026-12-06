@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p096-10-eclair",
+  "english": "éclair",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["эклер"],
+      "meaning": "Продолговатое пирожное из заварного теста с кремом внутри и шоколадной глазурью сверху.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a chocolate éclair, please.", "ru": "Мне, пожалуйста, шоколадный эклер." },
+        { "en": "The éclair was filled with cream and topped with icing.", "ru": "Эклер был начинён кремом и покрыт глазурью." },
+        { "en": "She bit into the éclair and cream spilled out.", "ru": "Она откусила эклер, и из него вытек крем." }
+      ]
+    }
+  ]
+}

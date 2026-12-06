@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p111-03-plate",
+  "english": "plate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тарелка"],
+      "meaning": "Плоская посуда, на которую кладут еду. Бывают обеденные, десертные и маленькие закусочные тарелки.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put the cake on a small plate.", "ru": "Она положила пирог на маленькую тарелку." },
+        { "en": "Please don't leave your plate on the table.", "ru": "Пожалуйста, не оставляйте тарелку на столе." }
+      ]
+    }
+  ]
+}

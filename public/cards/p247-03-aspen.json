@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-03-aspen",
+  "english": "aspen",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["осина"],
+      "meaning": "Стройное дерево из семейства ив и тополей, листья которого дрожат даже от лёгкого ветра.",
+      "inBook": true,
+      "examples": [
+        { "en": "The aspen leaves trembled in the slight breeze.", "ru": "Листья осины дрожали от лёгкого ветерка." },
+        { "en": "Aspen wood is soft and light, so it is easy to carve.", "ru": "Осиновая древесина мягкая и лёгкая, её легко резать." }
+      ]
+    }
+  ]
+}

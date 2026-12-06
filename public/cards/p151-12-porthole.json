@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-12-porthole",
+  "english": "porthole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["иллюминатор"],
+      "meaning": "Круглое окно в борту корабля или в стене каюты, которое пропускает свет и позволяет смотреть на море.",
+      "inBook": true,
+      "examples": [
+        { "en": "She looked out through the porthole at the grey sea.", "ru": "Она смотрела в иллюминатор на серое море." },
+        { "en": "A seagull landed on the porthole and stared inside.", "ru": "Чайка села на иллюминатор и заглянула внутрь." },
+        { "en": "The porthole was open to let in some fresh air.", "ru": "Иллюминатор был открыт, чтобы впустить свежий воздух." }
+      ]
+    }
+  ]
+}

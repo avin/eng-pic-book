@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-12-telephone-box",
+  "english": "telephone box",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["телефонная будка"],
+      "meaning": "Небольшая застеклённая будка на улице, внутри которой стоит общественный телефон-автомат.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is a telephone box at the end of our street.", "ru": "В конце нашей улицы есть телефонная будка." },
+        { "en": "He ran to the telephone box to call the police.", "ru": "Он побежал к телефонной будке, чтобы позвонить в полицию." },
+        { "en": "Old red telephone boxes are now protected by law.", "ru": "Старые красные телефонные будки теперь охраняются законом." }
+      ]
+    }
+  ],
+  "note": "В американском английском говорят phone booth."
+}

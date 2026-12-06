@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-10-rococo",
+  "english": "rococo",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рококо"],
+      "meaning": "Стиль XVIII века, прежде всего во Франции: лёгкие изящные формы, завитки, раковины, нежные пастельные тона и позолота.",
+      "inBook": true,
+      "examples": [
+        { "en": "The palace ceiling is covered in rococo swirls and gold leaf.", "ru": "Потолок дворца покрыт завитками рококо и позолотой." },
+        { "en": "Rococo chairs have curved legs and delicate carving.", "ru": "У стульев рококо изогнутые ножки и тонкая резьба." }
+      ]
+    }
+  ],
+  "note": "Часто путают с барокко: рококо легче и изящнее, с более светлыми тонами и меньшей массивностью."
+}

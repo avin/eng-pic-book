@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p005-09-roller-blind",
+  "english": "roller blind",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["штора", "рулонная штора"],
+      "meaning": "Оконная штора из одного куска ткани, которая сворачивается в рулон наверху окна.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pull down the roller blind, please, the sun is in my eyes.", "ru": "Опусти штору, пожалуйста, солнце светит мне в глаза." },
+        { "en": "The roller blind is stuck halfway up the window.", "ru": "Штора застряла на половине окна." }
+      ]
+    }
+  ]
+}

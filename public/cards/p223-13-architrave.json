@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-13-architrave",
+  "english": "architrave",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["архитрав"],
+      "meaning": "Нижняя часть антаблемента в классической архитектуре: балка, которая лежит непосредственно на колоннах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The architrave rests directly on top of the Greek columns.", "ru": "Архитрав лежит прямо на верхушках греческих колонн." },
+        { "en": "A carved architrave runs along the top of the temple.", "ru": "Резной архитрав тянется по верху храма." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["наличник"],
+      "meaning": "Декоративная рама вокруг дверного или оконного проёма в доме. Так обычно говорят о внутренней отделке комнаты.",
+      "examples": [
+        { "en": "The carpenter fitted new architrave around the front door.", "ru": "Плотник установил новый наличник вокруг входной двери." },
+        { "en": "The white architrave matches the skirting boards in the hall.", "ru": "Белый наличник сочетается с плинтусами в холле." }
+      ]
+    }
+  ]
+}

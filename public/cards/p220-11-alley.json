@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p220-11-alley",
+  "english": "alley",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["переулок", "узкая улочка"],
+      "meaning": "Узкий проход между зданиями или между задними дворами домов, обычно в городе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The shop is at the end of a narrow alley.", "ru": "Магазин находится в конце узкого переулка." },
+        { "en": "Cats were sleeping in the alley behind the restaurant.", "ru": "Кошки спали в переулке за рестораном." }
+      ]
+    }
+  ]
+}

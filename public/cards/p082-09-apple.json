@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-09-apple",
+  "english": "apple",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["яблоко"],
+      "meaning": "Круглый фрукт с гладкой кожурой, обычно красной, зелёной или жёлтой, и хрустящей сочной мякотью.",
+      "inBook": true,
+      "examples": [
+        { "en": "She ate a crisp green apple at lunchtime.", "ru": "В обед она съела хрустящее зелёное яблоко." },
+        { "en": "Apple crumble with custard is a favourite pudding.", "ru": "Яблочный крамбл с заварным кремом — любимый десерт." },
+        { "en": "Core the apple and cut it into thin slices.", "ru": "Удалите сердцевину яблока и нарежьте его тонкими ломтиками." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p086-02-pistachio",
+  "english": "pistachio",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фисташка"],
+      "meaning": "Орех с зелёным ядром, мягким сладковатым вкусом и тонкой светлой скорлупой, которая раскрывается сама; его используют в сладостях и выпечке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pistachios are green inside and have a sweet flavour.", "ru": "Фисташки внутри зелёные и имеют сладковатый вкус." },
+        { "en": "She sprinkled chopped pistachios over the ice cream.", "ru": "Она посыпала мороженое измельчёнными фисташками." },
+        { "en": "Pistachio shells often split open on their own.", "ru": "Скорлупа фисташек часто раскрывается сама по себе." }
+      ]
+    }
+  ]
+}

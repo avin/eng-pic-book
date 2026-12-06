@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-09-wineglass",
+  "english": "wineglass",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бокал", "бокал для вина"],
+      "meaning": "Стеклянный бокал на ножке для вина; ножка помогает держать его, не касаясь чаши.",
+      "inBook": true,
+      "examples": [
+        { "en": "He filled two wineglasses with red wine.", "ru": "Он наполнил два бокала красным вином." },
+        { "en": "Be careful, the wineglass is very thin.", "ru": "Осторожно, бокал очень тонкий." },
+        { "en": "Hold the wineglass by the stem.", "ru": "Держите бокал за ножку." }
+      ]
+    }
+  ]
+}

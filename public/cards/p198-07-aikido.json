@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p198-07-aikido",
+  "english": "aikido",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["айкидо"],
+      "meaning": "Японское боевое искусство, в котором защищаются, используя силу нападающего, и обходятся броски и болевые захваты без ударов.",
+      "inBook": true,
+      "examples": [
+        { "en": "She practises aikido to stay calm under pressure.", "ru": "Она занимается айкидо, чтобы сохранять спокойствие в трудных ситуациях." },
+        { "en": "Aikido focuses on redirecting an attacker's force.", "ru": "Айкидо учит перенаправлять силу нападающего." },
+        { "en": "Aikido uses throws and joint locks rather than strikes.", "ru": "В айкидо используют броски и болевые захваты, а не удары." }
+      ]
+    }
+  ]
+}

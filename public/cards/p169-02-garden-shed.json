@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-02-garden-shed",
+  "english": "garden shed",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["садовая беседка", "садовый сарай"],
+      "meaning": "Небольшая постройка в саду, где хранят садовые инструменты, газонокосилку и разные вещи.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lawnmower is kept in the garden shed.", "ru": "Газонокосилка хранится в садовом сарае." },
+        { "en": "Dad painted the garden shed green last summer.", "ru": "Прошлым летом папа покрасил садовый сарай в зелёный цвет." }
+      ]
+    }
+  ]
+}

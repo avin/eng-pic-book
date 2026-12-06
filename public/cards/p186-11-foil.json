@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-11-foil",
+  "english": "foil",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рапира"],
+      "meaning": "Лёгкое фехтовальное оружие с гибким клинком; очко засчитывается за укол в туловище соперника.",
+      "inBook": true,
+      "examples": [
+        { "en": "She practised lunges with her foil every afternoon.", "ru": "Она каждый день после обеда тренировала выпады рапирой." },
+        { "en": "The tip of the foil must touch the target to score.", "ru": "Чтобы засчитать очко, кончик рапиры должен коснуться цели." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фольга"],
+      "meaning": "Очень тонкий лист металла, обычно алюминия, которым заворачивают продукты или запекают еду.",
+      "examples": [
+        { "en": "She wrapped the sandwich in kitchen foil.", "ru": "Она завернула бутерброд в фольгу." },
+        { "en": "The chocolate was wrapped in shiny silver foil.", "ru": "Шоколад был завёрнут в блестящую серебристую фольгу." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-06-quaver",
+  "english": "quaver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["восьмая нота", "восьмая"],
+      "meaning": "Нота вдвое короче четвертной, то есть половина доли; обозначается закрашенным овалом с одним флажком.",
+      "inBook": true,
+      "examples": [
+        { "en": "Two quavers fit into the time of one crotchet.", "ru": "Две восьмые укладываются в длительность одной четвертной." },
+        { "en": "The tune has a bouncy rhythm made of quavers.", "ru": "В мелодии весёлый ритм из восьмых нот." },
+        { "en": "Clap the quavers while I play the chords.", "ru": "Хлопай восьмые, пока я играю аккорды." }
+      ]
+    }
+  ],
+  "note": "В американской нотации её называют eighth note."
+}

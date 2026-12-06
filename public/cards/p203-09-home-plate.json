@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-09-home-plate",
+  "english": "home plate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["домашняя база", "хоум-плейт"],
+      "meaning": "Пятиугольная пластина на бейсбольном поле, у которой стоит отбивающий. Бегун должен коснуться её, чтобы заработать очко.",
+      "inBook": true,
+      "examples": [
+        { "en": "The runner slid safely into home plate and scored.", "ru": "Бегун благополучно доскользил до домашней базы и заработал очко." },
+        { "en": "The catcher stood behind home plate, waiting for the pitch.", "ru": "Кетчер стоял за домашней базой и ждал подачи." },
+        { "en": "The batter stepped up to home plate with his bat.", "ru": "Отбивающий встал у домашней базы с битой." }
+      ]
+    }
+  ]
+}

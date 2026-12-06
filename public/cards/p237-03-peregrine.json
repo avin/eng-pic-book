@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-03-peregrine",
+  "english": "peregrine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сапсан"],
+      "meaning": "Хищный сокол, одна из самых быстрых птиц; охотится, стремительно пикируя на добычу в воздухе.",
+      "inBook": true,
+      "examples": [
+        { "en": "A peregrine dived at great speed to catch a pigeon.", "ru": "Сапсан на большой скорости спикировал, чтобы поймать голубя." },
+        { "en": "Peregrines nest on cliffs and on tall city buildings.", "ru": "Сапсаны гнездятся на скалах и на высоких городских зданиях." },
+        { "en": "The peregrine is one of the fastest birds in the world.", "ru": "Сапсан — одна из самых быстрых птиц в мире." }
+      ]
+    }
+  ]
+}

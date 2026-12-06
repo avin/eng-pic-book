@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-14-bench",
+  "english": "bench",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скамья", "скамейка"],
+      "meaning": "Длинное сиденье для нескольких человек, обычно в парке или на улице.",
+      "inBook": true,
+      "examples": [
+        { "en": "We sat on a bench and fed the ducks.", "ru": "Мы сели на скамью и кормили уток." },
+        { "en": "Grandma likes to rest on the bench by the lake.", "ru": "Бабушка любит отдыхать на скамейке у озера." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["верстак"],
+      "meaning": "Прочный стол для работы с инструментами, например в мастерской или гараже.",
+      "examples": [
+        { "en": "He put the wood on the bench and started sawing.", "ru": "Он положил доску на верстак и начал пилить." },
+        { "en": "Dad keeps all his tools on a large bench in the garage.", "ru": "Папа хранит все инструменты на большом верстаке в гараже." }
+      ]
+    }
+  ]
+}

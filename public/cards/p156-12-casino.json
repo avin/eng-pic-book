@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-12-casino",
+  "english": "casino",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["казино"],
+      "meaning": "Заведение, где играют на деньги в карты, рулетку и другие азартные игры.",
+      "inBook": true,
+      "examples": [
+        { "en": "The casino is open all night.", "ru": "Казино открыто всю ночь." },
+        { "en": "He won a lot of money at the casino.", "ru": "Он выиграл в казино много денег." },
+        { "en": "The hotel has a restaurant and a small casino.", "ru": "В отеле есть ресторан и небольшое казино." }
+      ]
+    }
+  ]
+}

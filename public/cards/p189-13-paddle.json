@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-13-paddle",
+  "english": "paddle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["двухлопастное весло", "весло"],
+      "meaning": "Короткое весло для байдарки или каноэ, которым гребут, опуская лопасть в воду.",
+      "inBook": true,
+      "examples": [
+        { "en": "She held the paddle in both hands and dipped it in the water.", "ru": "Она держала весло обеими руками и опускала его в воду." },
+        { "en": "Always carry a spare paddle in case one gets lost.", "ru": "Всегда берите запасное весло на случай, если одно потеряется." },
+        { "en": "The blades of the paddle are made of lightweight plastic.", "ru": "Лопасти весла сделаны из лёгкого пластика." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["грести", "плескаться на мелководье"],
+      "meaning": "Двигаться по воде, загребая веслом или руками и ногами; о детях и взрослых — ходить по мелководью, обычно босиком.",
+      "examples": [
+        { "en": "We paddled the canoe upstream against the current.", "ru": "Мы гребли на каноэ против течения." },
+        { "en": "Children love to paddle in the shallow water at the beach.", "ru": "Дети любят плескаться на мелководье у пляжа." },
+        { "en": "He paddled his kayak round the bay all morning.", "ru": "Он весь день катался на байдарке по заливу." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-02-address",
+  "english": "address",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["адрес"],
+      "meaning": "Название улицы, номер дома и город, где живёт человек или находится организация.",
+      "inBook": true,
+      "examples": [
+        { "en": "What is your home address?", "ru": "Какой у вас домашний адрес?" },
+        { "en": "Write the address clearly on the parcel.", "ru": "Напишите адрес на посылке разборчиво." },
+        { "en": "The shop’s address is on the back of the leaflet.", "ru": "Адрес магазина указан на обороте листовки." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["обращаться", "адресовать"],
+      "meaning": "Говорить с кем-то, обращаясь к нему лично; также означает написать адрес на письме.",
+      "examples": [
+        { "en": "The teacher addressed the whole class in a calm voice.", "ru": "Учитель спокойно обратился ко всему классу." },
+        { "en": "She addressed the letter to her brother.", "ru": "Она адресовала письмо своему брату." },
+        { "en": "The mayor addressed the crowd from the steps.", "ru": "Мэр обратился к толпе со ступеней." }
+      ]
+    }
+  ]
+}

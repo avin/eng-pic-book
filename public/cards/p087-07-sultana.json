@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p087-07-sultana",
+  "english": "sultana",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кишмиш"],
+      "meaning": "Светлый сушёный виноград без косточек, сладкий и мягкий; его используют в выпечке, кексах и каше.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a handful of sultanas to the cake mix.", "ru": "Добавьте горсть кишмиша в смесь для кекса." },
+        { "en": "Sultanas are sweeter and paler than raisins.", "ru": "Кишмиш слаще и светлее изюма." },
+        { "en": "She sprinkled sultanas over her breakfast cereal.", "ru": "Она посыпала кишмишом свои хлопья на завтрак." }
+      ]
+    }
+  ]
+}

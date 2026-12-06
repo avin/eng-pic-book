@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-17-whale",
+  "english": "whale",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кит"],
+      "meaning": "Огромное морское млекопитающее, которое дышит воздухом через дыхало на голове; самые крупные из них — синие киты.",
+      "inBook": true,
+      "examples": [
+        { "en": "A whale surfaced beside the ship and blew a spray of water.", "ru": "Кит выплыл рядом с кораблём и выпустил фонтан воды." },
+        { "en": "Blue whales are the largest animals on Earth.", "ru": "Синие киты — самые крупные животные на Земле." },
+        { "en": "The children were amazed to see a whale off the coast.", "ru": "Дети были поражены, увидев кита у побережья." }
+      ]
+    }
+  ]
+}

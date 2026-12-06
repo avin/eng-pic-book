@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-10-bakery",
+  "english": "bakery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["булочная", "пекарня"],
+      "meaning": "Заведение, где пекут и продают хлеб, булочки и выпечку.",
+      "inBook": true,
+      "examples": [
+        { "en": "I picked up fresh rolls from the local bakery.", "ru": "Я взял свежие булочки в местной булочной." },
+        { "en": "The bakery on our street opens at six in the morning.", "ru": "Булочная на нашей улице открывается в шесть утра." },
+        { "en": "She works as a baker in a small bakery in Leeds.", "ru": "Она работает пекарем в небольшой пекарне в Лидсе." }
+      ]
+    }
+  ]
+}

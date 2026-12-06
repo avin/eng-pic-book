@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p106-07-coaster",
+  "english": "coaster",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подставка", "подставка под стакан"],
+      "meaning": "Небольшая подставка под стакан или кружку, чтобы не оставлять мокрых следов на столе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please put your glass on a coaster.", "ru": "Пожалуйста, ставьте стакан на подставку." },
+        { "en": "The pub brought our beers with paper coasters.", "ru": "В пабе принесли пиво с бумажными подставками." },
+        { "en": "Wooden coasters protect the table from water rings.", "ru": "Деревянные подставки защищают стол от мокрых кругов." }
+      ]
+    }
+  ]
+}

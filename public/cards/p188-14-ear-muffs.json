@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-14-ear-muffs",
+  "english": "ear muffs",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["наушники", "наушники-повязка"],
+      "meaning": "Мягкие или жёсткие чашки, которые закрывают уши: защищают от холода или от громкого шума.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore warm ear muffs to stop her ears from freezing.", "ru": "Она надела тёплые наушники, чтобы уши не замёрзли." },
+        { "en": "Shooters wear ear muffs to protect their hearing.", "ru": "Стрелки надевают наушники, чтобы защитить слух." },
+        { "en": "He pulled on his ear muffs before walking outside.", "ru": "Он надел наушники, прежде чем выйти на улицу." }
+      ]
+    }
+  ],
+  "note": "Не путать с наушниками-вкладышами, которые по-английски называются earphones или earbuds."
+}

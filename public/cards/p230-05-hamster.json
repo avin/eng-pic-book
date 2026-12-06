@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-05-hamster",
+  "english": "hamster",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хомяк"],
+      "meaning": "Маленький грызун с короткими ушами и хвостом, которого часто держат дома как питомца.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our hamster stores food in her cheek pouches.", "ru": "Наш хомяк прячет еду за щеками." },
+        { "en": "The hamster ran round and round on its wheel.", "ru": "Хомяк бегал по кругу в колесе." },
+        { "en": "Hamsters are nocturnal, so they sleep most of the day.", "ru": "Хомяки ведут ночной образ жизни и большую часть дня спят." }
+      ]
+    }
+  ]
+}

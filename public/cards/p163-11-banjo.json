@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p163-11-banjo",
+  "english": "banjo",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["банджо"],
+      "meaning": "Струнный инструмент с круглым корпусом, похожим на барабан, и длинным грифом; часто играют в народной и джазовой музыке.",
+      "inBook": true,
+      "examples": [
+        { "en": "He played the banjo at the village fair.", "ru": "Он играл на банджо на деревенской ярмарке." },
+        { "en": "The banjo has a round body that looks like a drum.", "ru": "У банджо круглый корпус, похожий на барабан." },
+        { "en": "My grandad still plays the banjo every Sunday.", "ru": "Мой дедушка до сих пор играет на банджо каждое воскресенье." }
+      ]
+    }
+  ]
+}

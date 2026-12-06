@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p116-02-scrambled-eggs",
+  "english": "scrambled eggs",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "омлет",
+        "яичница-болтунья"
+      ],
+      "meaning": "Яйца, взбитые с молоком и помешиваемые на сковороде до мягкой кремовой консистенции.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I'd like scrambled eggs on toast, please.",
+          "ru": "Яичницу-болтунью на тосте, пожалуйста."
+        },
+        {
+          "en": "She makes the creamiest scrambled eggs.",
+          "ru": "Она готовит самую нежную яичницу-болтунью."
+        },
+        {
+          "en": "We had scrambled eggs and smoked salmon for brunch.",
+          "ru": "На бранч у нас были яичница-болтунья и копчёный лосось."
+        }
+      ]
+    }
+  ],
+  "note": "Scrambled eggs — не то же, что omelette: это взбитые яйца, которые помешивают на сковороде, а не складывают пополам."
+}

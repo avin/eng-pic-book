@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p210-05-space-station",
+  "english": "space station",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["международная космическая станция (МКС)", "космическая станция"],
+      "meaning": "Большой космический аппарат на орбите Земли, где живут и работают космонавты и проводят научные эксперименты.",
+      "inBook": true,
+      "examples": [
+        { "en": "The crew lives on the space station for six months.", "ru": "Экипаж живёт на станции полгода." },
+        { "en": "The astronauts ate dinner together on the space station.", "ru": "Астронавты вместе ужинали на космической станции." },
+        { "en": "The space station orbits the Earth about every ninety minutes.", "ru": "Станция облетает Землю примерно каждые девяносто минут." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p079-09-celery",
+  "english": "celery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сельдерей", "стебель сельдерея"],
+      "meaning": "Овощ с длинными хрустящими зелёными стеблями и резким ароматом; его едят сырым, добавляют в супы и соусы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Chop the celery and onion for the soup.", "ru": "Нарежьте сельдерей и лук для супа." },
+        { "en": "A stick of celery is a low-calorie snack.", "ru": "Стебель сельдерея — низкокалорийная закуска." },
+        { "en": "The celery sticks were crunchy and fresh.", "ru": "Стебли сельдерея были хрустящими и свежими." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-09-waistcoat",
+  "english": "waistcoat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жилет"],
+      "meaning": "Безрукавка, которую носят поверх рубашки под пиджаком, например в костюме-тройке.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wore a grey waistcoat with his suit.", "ru": "С костюмом он носил серый жилет." },
+        { "en": "The buttons on the waistcoat were made of brass.", "ru": "Пуговицы на жилете были из латуни." },
+        { "en": "A waistcoat keeps you warm without a heavy coat.", "ru": "Жилет греет, и тяжёлое пальто не нужно." }
+      ]
+    }
+  ],
+  "note": "В британском английском waistcoat — жилет, а в американском это vest. В этой книге vest — майка."
+}

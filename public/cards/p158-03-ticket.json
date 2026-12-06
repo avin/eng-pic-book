@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-03-ticket",
+  "english": "ticket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["билет"],
+      "meaning": "Документ или карточка, которая дает право войти на спектакль, в кино, на транспорт или на другое мероприятие.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought two tickets for the evening performance.", "ru": "Мы купили два билета на вечерний спектакль." },
+        { "en": "Please show your ticket at the entrance.", "ru": "Пожалуйста, покажите билет у входа." },
+        { "en": "The tickets sold out within an hour.", "ru": "Билеты раскупили за час." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["штраф"],
+      "meaning": "Официальное уведомление о штрафе за нарушение правил, например за парковку или превышение скорости.",
+      "examples": [
+        { "en": "I got a parking ticket outside the shop.", "ru": "Возле магазина мне выписали штраф за парковку." },
+        { "en": "The police gave him a ticket for speeding.", "ru": "Полиция выписала ему штраф за превышение скорости." },
+        { "en": "You will get a ticket if you leave your car here.", "ru": "Если оставите машину здесь, вам выпишут штраф." }
+      ]
+    }
+  ]
+}

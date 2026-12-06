@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-10-ayurveda",
+  "english": "ayurveda",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аюрведа"],
+      "meaning": "Традиционная индийская система медицины, которая лечит с помощью трав, диеты, массажа и образа жизни.",
+      "inBook": true,
+      "examples": [
+        { "en": "He follows ayurveda and eats according to his body type.", "ru": "Он следует аюрведе и ест в соответствии с типом своего организма." },
+        { "en": "Ayurveda uses herbs and yoga to keep the body in balance.", "ru": "Аюрведа использует травы и йогу, чтобы поддерживать баланс организма." }
+      ]
+    }
+  ]
+}

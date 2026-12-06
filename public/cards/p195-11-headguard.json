@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p195-11-headguard",
+  "english": "headguard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шлем"],
+      "meaning": "Мягкий защитный шлем, который надевают на голову на тренировках и любительских боях, чтобы смягчить удары.",
+      "inBook": true,
+      "examples": [
+        { "en": "Young boxers must wear a headguard during training.", "ru": "Юные боксёры должны носить шлем на тренировках." },
+        { "en": "The referee checked that his headguard was fastened.", "ru": "Судья проверил, хорошо ли застёгнут его шлем." },
+        { "en": "The new headguard fits snugly around his ears.", "ru": "Новый шлем плотно облегает его уши." }
+      ]
+    }
+  ]
+}

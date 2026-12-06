@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-01-goose",
+  "english": "goose",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гусь"],
+      "meaning": "Крупная водоплавающая птица с длинной шеей; живёт стаями и громко гогочет.",
+      "inBook": true,
+      "examples": [
+        { "en": "The geese waddled across the village green.", "ru": "Гуси переваливались по деревенскому лугу." },
+        { "en": "We fed bread to the geese by the lake.", "ru": "Мы кормили гусей хлебом у озера." },
+        { "en": "A flock of geese flew south in a V shape.", "ru": "Стая гусей летела на юг клином." }
+      ]
+    }
+  ],
+  "note": "Множественное число — geese, а не gooses."
+}

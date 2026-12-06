@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-01-strapless",
+  "english": "strapless",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["без бретелек", "без лямок"],
+      "meaning": "О платье, топе или бюстгальтере: без бретелек или лямок, держится на груди и талии.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a strapless dress to the party.", "ru": "Она пришла на вечеринку в платье без бретелек." },
+        { "en": "This strapless bra stays up well.", "ru": "Этот бюстгальтер без бретелек хорошо держится." },
+        { "en": "A strapless top shows off the shoulders.", "ru": "Топ без бретелек открывает плечи." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p198-04-capoeira",
+  "english": "capoeira",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["капоэйра"],
+      "meaning": "Бразильское боевое искусство, которое сочетает приёмы борьбы, танца и акробатики и исполняется под музыку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The dancers played capoeira on the beach at sunset.", "ru": "На пляже на закате танцоры исполняли капоэйру." },
+        { "en": "Capoeira combines fighting moves with music and rhythm.", "ru": "Капоэйра сочетает боевые движения с музыкой и ритмом." },
+        { "en": "She learned capoeira while travelling in Brazil.", "ru": "Она научилась капоэйре во время поездки по Бразилии." }
+      ]
+    }
+  ]
+}

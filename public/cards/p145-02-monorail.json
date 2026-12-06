@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-02-monorail",
+  "english": "monorail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["монорельсовый поезд", "монорельс"],
+      "meaning": "Поезд, который движется по одной балке или одному рельсу, а не по двум рельсам, как обычная железная дорога.",
+      "inBook": true,
+      "examples": [
+        { "en": "The monorail takes visitors high above the theme park.", "ru": "Монорельс возит посетителей высоко над парком развлечений." },
+        { "en": "We rode the monorail from the airport to the hotel.", "ru": "Мы доехали на монорельсе из аэропорта до отеля." },
+        { "en": "A monorail runs on a single track above the street.", "ru": "Монорельс ходит по одной балке над улицей." }
+      ]
+    }
+  ]
+}

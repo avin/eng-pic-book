@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-12-shower",
+  "english": "shower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["душ"],
+      "meaning": "Устройство, из которого льётся вода на тело для мытья; также кабинка или место, где принимают душ.",
+      "inBook": true,
+      "examples": [
+        { "en": "The shower is broken, so we'll have a bath instead.", "ru": "Душ сломан, поэтому мы лучше примем ванну." },
+        { "en": "We have a new shower over the bath.", "ru": "Над ванной у нас теперь новый душ." },
+        { "en": "The shower in the hotel was powerful and hot.", "ru": "Душ в гостинице был сильным и горячим." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["принимать душ"],
+      "meaning": "Мыться под струями воды из душа.",
+      "examples": [
+        { "en": "I shower before work every morning.", "ru": "Каждое утро перед работой я принимаю душ." },
+        { "en": "Shower and change into clean clothes.", "ru": "Примите душ и переоденьтесь в чистую одежду." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ливень", "короткий дождь"],
+      "meaning": "Короткий, внезапный дождь, обычно без сильного ветра.",
+      "examples": [
+        { "en": "We got caught in a sudden shower on the way home.", "ru": "По дороге домой нас застал внезапный ливень." },
+        { "en": "Scattered showers are expected this afternoon.", "ru": "Во второй половине дня ожидаются местами небольшие дожди." }
+      ]
+    }
+  ]
+}

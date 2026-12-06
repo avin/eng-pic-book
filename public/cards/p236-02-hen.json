@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-02-hen",
+  "english": "hen",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["курица"],
+      "meaning": "Взрослая самка домашней курицы; несёт яйца и может высиживать цыплят.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hen laid a fresh egg in the straw this morning.", "ru": "Сегодня утром курица снесла свежее яйцо в соломе." },
+        { "en": "A hen was pecking at the grass by the barn.", "ru": "Курица клевала траву у сарая." },
+        { "en": "The farmer keeps six hens in the back garden.", "ru": "Фермер держит шесть кур на заднем дворе." }
+      ]
+    }
+  ]
+}

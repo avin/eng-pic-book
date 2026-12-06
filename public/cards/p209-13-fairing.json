@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-13-fairing",
+  "english": "fairing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["головной обтекатель"],
+      "meaning": "Защитный кожух на носу ракеты. Он защищает спутник во время полёта через плотные слои атмосферы и сбрасывается на большой высоте.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fairing protected the satellite during the launch.", "ru": "Головной обтекатель защищал спутник во время запуска." },
+        { "en": "The fairing split open and fell away at high altitude.", "ru": "На большой высоте головной обтекатель раскрылся и отделился." },
+        { "en": "Workers attached the fairing to the top of the rocket.", "ru": "Рабочие прикрепили головной обтекатель к верхней части ракеты." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обтекатель"],
+      "meaning": "Деталь, закрывающая части машины или мотоцикла, чтобы уменьшить сопротивление воздуха.",
+      "examples": [
+        { "en": "The motorbike's fairing is cracked after the crash.", "ru": "Обтекатель мотоцикла треснул после аварии." },
+        { "en": "A fairing reduces drag at high speed.", "ru": "Обтекатель уменьшает сопротивление воздуха на большой скорости." }
+      ]
+    }
+  ]
+}

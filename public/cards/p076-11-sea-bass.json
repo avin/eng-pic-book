@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p076-11-sea-bass",
+  "english": "sea bass",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["морской окунь"],
+      "meaning": "Морская рыба с нежным белым мясом и тонким вкусом. В ресторанах её часто подают целиком, запечённой или на гриле.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sea bass with fennel is a popular restaurant dish.", "ru": "Морской окунь с фенхелем — популярное блюдо в ресторанах." },
+        { "en": "The sea bass was grilled whole with herbs.", "ru": "Морского окуня жарили на гриле целиком, с травами." },
+        { "en": "Sea bass has a delicate flavour that suits light sauces.", "ru": "У морского окуня нежный вкус, который хорошо сочетается с лёгкими соусами." }
+      ]
+    }
+  ]
+}

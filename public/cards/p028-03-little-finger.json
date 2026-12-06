@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-03-little-finger",
+  "english": "little finger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мизинец"],
+      "meaning": "Самый маленький и короткий палец на руке.",
+      "inBook": true,
+      "examples": [
+        { "en": "She hooked her little finger around mine.", "ru": "Она зацепила свой мизинец за мой." },
+        { "en": "He broke his little finger playing football.", "ru": "Он сломал мизинец, играя в футбол." }
+      ]
+    }
+  ],
+  "note": "В американском английском то же самое чаще называют pinky."
+}

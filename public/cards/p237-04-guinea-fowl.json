@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-04-guinea-fowl",
+  "english": "guinea fowl",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цесарка"],
+      "meaning": "Птица родом из Африки с серым оперением в белых крапинках; её разводят на фермах ради мяса и яиц.",
+      "inBook": true,
+      "examples": [
+        { "en": "The guinea fowl scratched at the dust near the barn.", "ru": "Цесарка рылась в пыли у сарая." },
+        { "en": "We ate roast guinea fowl at a country restaurant.", "ru": "В загородном ресторане мы ели жареную цесарку." },
+        { "en": "Guinea fowl make a loud, harsh call when they are alarmed.", "ru": "Цесарки громко и резко кричат, когда чем-то встревожены." }
+      ]
+    }
+  ]
+}

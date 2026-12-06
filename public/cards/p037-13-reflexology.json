@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-13-reflexology",
+  "english": "reflexology",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рефлексология"],
+      "meaning": "Метод, при котором массируют определённые точки на стопах или ладонях, считая, что они связаны с органами тела.",
+      "inBook": true,
+      "examples": [
+        { "en": "She treated herself to a reflexology session after a long week.", "ru": "После тяжёлой недели она записалась на сеанс рефлексологии." },
+        { "en": "Reflexology focuses on pressure points in the feet.", "ru": "Рефлексология работает с точками давления на стопах." }
+      ]
+    }
+  ]
+}

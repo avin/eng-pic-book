@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p141-07-dashboard",
+  "english": "dashboard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["приборная панель", "торпедо"],
+      "meaning": "Панель перед водителем, где находятся приборы и индикаторы: спидометр, датчики, лампочки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The warning light on the dashboard came on.", "ru": "На приборной панели загорелась контрольная лампочка." },
+        { "en": "Put the parking ticket on the dashboard.", "ru": "Положите талон для парковки на приборную панель." },
+        { "en": "The dashboard lights up when you start the engine.", "ru": "Приборная панель загорается, когда вы заводите двигатель." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["панель управления", "дашборд"],
+      "meaning": "Экран или страница, где собраны главные показатели, например продаж или работы системы, чтобы видеть их сразу.",
+      "examples": [
+        { "en": "The sales dashboard shows the figures for each month.", "ru": "На панели продаж видны показатели за каждый месяц." },
+        { "en": "Open the dashboard to check the latest results.", "ru": "Откройте панель управления, чтобы посмотреть последние результаты." },
+        { "en": "Our team reviews the dashboard every Monday morning.", "ru": "Наша команда смотрит на дашборд каждый понедельник утром." }
+      ]
+    }
+  ]
+}

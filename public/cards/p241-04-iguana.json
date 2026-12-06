@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-04-iguana",
+  "english": "iguana",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["игуана"],
+      "meaning": "Крупная ящерица с гребнем вдоль спины; живёт в тропических лесах Америки и любит греться на солнце.",
+      "inBook": true,
+      "examples": [
+        { "en": "The iguana was sunbathing on a warm rock.", "ru": "Игуана грелась на солнце на тёплом камне." },
+        { "en": "Some iguanas can grow to more than a metre long.", "ru": "Некоторые игуаны вырастают больше метра в длину." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p034-11-asthma",
+  "english": "asthma",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["астма"],
+      "meaning": "Длительное заболевание лёгких: из-за него трудно дышать, появляются хрипы и стеснение в груди.",
+      "inBook": true,
+      "examples": [
+        { "en": "My brother has asthma, so he always carries an inhaler.", "ru": "У моего брата астма, поэтому он всегда носит с собой ингалятор." },
+        { "en": "Dust or cold air can trigger asthma.", "ru": "Пыль или холодный воздух могут вызвать приступ астмы." },
+        { "en": "Most children with asthma can play sport safely.", "ru": "Большинство детей с астмой могут безопасно заниматься спортом." }
+      ]
+    }
+  ]
+}

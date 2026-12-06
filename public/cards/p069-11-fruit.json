@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p069-11-fruit",
+  "english": "fruit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фрукты", "плоды"],
+      "meaning": "Сладкая съедобная часть растения с семенами, например яблоки, бананы или ягоды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Bananas and apples are my favourite fruit.", "ru": "Бананы и яблоки — мои любимые фрукты." },
+        { "en": "The tree is full of ripe fruit.", "ru": "Дерево полно спелых плодов." }
+      ]
+    }
+  ]
+}

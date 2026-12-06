@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-01-intercom",
+  "english": "intercom",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["домофон", "переговорное устройство"],
+      "meaning": "Устройство у входа в подъезд, с помощью которого можно поговорить с человеком у двери и открыть её.",
+      "inBook": true,
+      "examples": [
+        { "en": "Press the button on the intercom to call Mrs Brown.", "ru": "Нажмите кнопку домофона, чтобы позвонить миссис Браун." },
+        { "en": "Someone spoke to us through the intercom.", "ru": "Кто-то заговорил с нами через домофон." },
+        { "en": "The intercom at the entrance is broken again.", "ru": "Домофон у входа опять сломался." }
+      ]
+    }
+  ]
+}

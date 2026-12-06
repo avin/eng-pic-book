@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-13-can",
+  "english": "can",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["консервная банка", "банка"],
+      "meaning": "Металлическая герметичная банка для консервов, супов или напитков, которую открывают открывалкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "There's a can of beans in the cupboard.", "ru": "В шкафу стоит банка фасоли." },
+        { "en": "She opened a can of tuna for lunch.", "ru": "На обед она открыла банку тунца." },
+        { "en": "Put the empty cans in the recycling bin.", "ru": "Бросьте пустые банки в контейнер для переработки." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["мочь", "уметь"],
+      "meaning": "Модальный глагол: выражает способность, умение или возможность сделать что-то.",
+      "examples": [
+        { "en": "I can swim very well.", "ru": "Я умею очень хорошо плавать." },
+        { "en": "Can you pass the salt, please?", "ru": "Передай, пожалуйста, соль." },
+        { "en": "We can't come to the party tonight.", "ru": "Сегодня вечером мы не сможем прийти на вечеринку." }
+      ]
+    }
+  ]
+}

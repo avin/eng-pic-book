@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-05-catamaran",
+  "english": "catamaran",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["катамаран"],
+      "meaning": "Судно с двумя параллельными корпусами, соединёнными палубой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The catamaran glided over the calm water.", "ru": "Катамаран скользил по спокойной воде." },
+        { "en": "We went snorkelling from a catamaran.", "ru": "Мы ныряли с маской с катамарана." }
+      ]
+    }
+  ]
+}

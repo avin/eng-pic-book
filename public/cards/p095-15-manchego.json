@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-15-manchego",
+  "english": "manchego",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["манчего"],
+      "meaning": "Твёрдый испанский сыр из овечьего молока с ореховым вкусом; его часто подают с оливками и тапас.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered a plate of manchego with olives.", "ru": "Мы заказали тарелку манчего с оливками." },
+        { "en": "Manchego has a nutty taste and a firm texture.", "ru": "У манчего ореховый вкус и плотная текстура." },
+        { "en": "Serve the manchego with a spoonful of quince paste.", "ru": "Подайте манчего с ложкой айвового варенья." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p199-10-pin",
+  "english": "pin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["противник на лопатках", "захват на лопатках"],
+      "meaning": "В борьбе — положение, при котором соперника прижимают лопатками к ковру и удерживают; засчитывается как победа.",
+      "inBook": true,
+      "examples": [
+        { "en": "He won the match with a pin after two minutes.", "ru": "Он выиграл схватку, положив соперника на лопатки через две минуты." },
+        { "en": "The referee counted to three for the pin.", "ru": "Судья отсчитал три секунды за захват на лопатках." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["булавка", "шпилька"],
+      "meaning": "Тонкий металлический стержень с острым концом и головкой, которым скрепляют ткань или бумагу.",
+      "examples": [
+        { "en": "She fastened the badge to her coat with a pin.", "ru": "Она приколола значок к пальто булавкой." },
+        { "en": "Be careful, there is a pin on the floor.", "ru": "Осторожно, на полу лежит булавка." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["прикалывать", "пришпиливать"],
+      "meaning": "Скреплять или прикреплять что-либо булавкой, кнопкой или другим острым предметом.",
+      "examples": [
+        { "en": "Pin the notice to the board so everyone can see it.", "ru": "Приколи объявление к доске, чтобы все его видели." },
+        { "en": "He pinned the map to the wall.", "ru": "Он пришпилил карту к стене." }
+      ]
+    }
+  ]
+}

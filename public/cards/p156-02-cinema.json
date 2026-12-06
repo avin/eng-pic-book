@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-02-cinema",
+  "english": "cinema",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кинотеатр"],
+      "meaning": "Здание, где показывают фильмы для зрителей.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went to the cinema on Saturday night.", "ru": "В субботу вечером мы пошли в кинотеатр." },
+        { "en": "The cinema was showing a new comedy.", "ru": "В кинотеатре шла новая комедия." }
+      ]
+    }
+  ]
+}

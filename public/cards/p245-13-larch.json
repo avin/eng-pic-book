@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-13-larch",
+  "english": "larch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лиственница"],
+      "meaning": "Хвойное дерево, которое в отличие от большинства елей и сосен сбрасывает хвою на зиму; осенью хвоя желтеет.",
+      "inBook": true,
+      "examples": [
+        { "en": "The larch trees turned golden in October.", "ru": "В октябре лиственницы стали золотистыми." },
+        { "en": "Larch needles fall off in winter.", "ru": "Зимой хвоя лиственницы опадает." },
+        { "en": "We walked through a larch wood in the mountains.", "ru": "Мы прошлись по лиственничному лесу в горах." }
+      ]
+    }
+  ]
+}

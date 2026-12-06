@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-04-rooster",
+  "english": "rooster",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["петух"],
+      "meaning": "Взрослый самец домашней курицы с ярким гребнем; громко кукарекает, обычно на рассвете.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rooster crowed at dawn and woke the whole farm.", "ru": "Петух прокукарекал на рассвете и разбудил всю ферму." },
+        { "en": "A proud rooster strutted around the yard.", "ru": "По двору важно расхаживал гордый петух." },
+        { "en": "Our rooster starts crowing before the sun comes up.", "ru": "Наш петух начинает кукарекать ещё до восхода." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят cockerel; rooster — американский вариант."
+}

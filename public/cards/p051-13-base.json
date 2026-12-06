@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-13-base",
+  "english": "base",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["основание"],
+      "meaning": "Нижняя часть предмета, на которую он опирается. У геометрических тел — грань или фигура, от которой они поднимаются вверх.",
+      "inBook": true,
+      "examples": [
+        { "en": "The triangle has its base along the bottom.", "ru": "Основание треугольника находится внизу." },
+        { "en": "The base of the lamp is made of heavy glass.", "ru": "Основание лампы сделано из тяжёлого стекла." },
+        { "en": "Place the cone on its base so that it stands upright.", "ru": "Поставьте конус основанием вниз, чтобы он стоял ровно." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["основа", "база"],
+      "meaning": "Главная часть, на которой что-то держится; также место, откуда ведут работу или куда возвращаются.",
+      "examples": [
+        { "en": "Good grades are a strong base for university.", "ru": "Хорошие оценки — прочная основа для учёбы в университете." },
+        { "en": "The team returned to its base for the night.", "ru": "Команда вернулась на базу на ночь." },
+        { "en": "The sauce has a base of tomatoes and onions.", "ru": "В основе соуса — помидоры и лук." }
+      ]
+    }
+  ]
+}

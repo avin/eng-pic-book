@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p238-08-gill",
+  "english": "gill",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жабры"],
+      "meaning": "Органы дыхания рыб и других водных животных: через них они извлекают кислород из воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fish opened and closed its gills in the water.", "ru": "Рыба открывала и закрывала жабры в воде." },
+        { "en": "Fish breathe through their gills.", "ru": "Рыбы дышат жабрами." },
+        { "en": "Each gill is a thin, feathery organ.", "ru": "Каждая жабра — тонкий перистый орган." }
+      ]
+    }
+  ]
+}

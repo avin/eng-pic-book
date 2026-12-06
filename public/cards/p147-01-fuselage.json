@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-01-fuselage",
+  "english": "fuselage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фюзеляж"],
+      "meaning": "Корпус самолёта, в котором находятся салон, кабина и грузовой отсек. К нему крепятся крылья и хвост.",
+      "inBook": true,
+      "examples": [
+        { "en": "Passengers sit in the fuselage, behind the wings.", "ru": "Пассажиры сидят в фюзеляже, позади крыльев." },
+        { "en": "The fuselage was painted bright blue.", "ru": "Фюзеляж выкрасили в ярко-синий цвет." },
+        { "en": "Engineers inspected the fuselage for cracks.", "ru": "Инженеры проверили фюзеляж на трещины." }
+      ]
+    }
+  ]
+}

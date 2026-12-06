@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-04-crab",
+  "english": "Crab",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Рак"],
+      "meaning": "Четвёртый знак зодиака, примерно с 21 июня по 22 июля; люди, родившиеся в это время, тоже называются раками.",
+      "inBook": true,
+      "examples": [
+        { "en": "My mum is a Crab and loves the sea.", "ru": "Моя мама Рак, и она любит море." },
+        { "en": "Crabs are said to be caring and loyal.", "ru": "Говорят, Раки заботливые и верные." },
+        { "en": "Which sign is she? She's a Crab.", "ru": "Какой у неё знак? Она Рак." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["краб"],
+      "meaning": "Морское животное с твёрдым панцирем и парой больших клешней, которое ходит боком.",
+      "examples": [
+        { "en": "The crab walked sideways across the sand.", "ru": "Краб пошёл боком по песку." },
+        { "en": "The fisherman caught a large crab in his net.", "ru": "Рыбак поймал в сеть большого краба." },
+        { "en": "Crab is a popular dish in seaside restaurants.", "ru": "Крабы — популярное блюдо в прибрежных ресторанах." }
+      ]
+    }
+  ]
+}

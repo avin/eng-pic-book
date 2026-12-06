@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p090-04-broad-beans",
+  "english": "broad beans",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бобы"],
+      "meaning": "Крупные плоские бобы в толстых зелёных стручках; их едят варёными или добавляют в салаты и рагу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Broad beans are at their best in early summer.", "ru": "Бобы лучше всего в начале лета." },
+        { "en": "We took the broad beans out of their pods and cooked them with butter.", "ru": "Мы вылущили бобы из стручков и приготовили их с маслом." },
+        { "en": "Broad beans taste sweet when they are very young.", "ru": "Бобы сладкие, когда они очень молодые." }
+      ]
+    }
+  ]
+}

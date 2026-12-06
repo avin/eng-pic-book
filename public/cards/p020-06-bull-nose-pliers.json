@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-06-bull-nose-pliers",
+  "english": "bull-nose pliers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плоскогубцы"],
+      "meaning": "Плоскогубцы с широкими, закруглёнными губками, которыми удобно удерживать и сгибать детали.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grip the bolt firmly with the bull-nose pliers.", "ru": "Крепко зажмите болт плоскогубцами." },
+        { "en": "These bull-nose pliers have wide, rounded jaws.", "ru": "У этих плоскогубцев широкие закруглённые губки." },
+        { "en": "He bent the wire into a loop with his bull-nose pliers.", "ru": "Он согнул проволоку в петлю своими плоскогубцами." }
+      ]
+    }
+  ]
+}

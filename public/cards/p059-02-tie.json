@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-02-tie",
+  "english": "tie",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["галстук"],
+      "meaning": "Полоска ткани, которую завязывают под воротником рубашки; носят на работе и на торжественных случаях.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wears a tie to work every day.", "ru": "Он каждый день ходит на работу в галстуке." },
+        { "en": "She bought a silk tie for her father’s birthday.", "ru": "Она купила шёлковый галстук на день рождения отца." },
+        { "en": "Put on a tie if you want to look smart.", "ru": "Надень галстук, если хочешь выглядеть элегантно." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["завязывать", "привязывать"],
+      "meaning": "Завязывать узлом или бантом; прикреплять что-то верёвкой, шнурком или лентой.",
+      "examples": [
+        { "en": "Can you tie my shoelaces, please?", "ru": "Можешь завязать мне шнурки, пожалуйста?" },
+        { "en": "She tied the dog to a tree outside the shop.", "ru": "Она привязала собаку к дереву у магазина." },
+        { "en": "He tied a bow in the ribbon.", "ru": "Он завязал из ленты бант." }
+      ]
+    }
+  ]
+}

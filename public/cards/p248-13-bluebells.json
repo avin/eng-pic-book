@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-13-bluebells",
+  "english": "bluebells",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колокольчик", "пролеска"],
+      "meaning": "Весенний цветок с синими поникающими колокольчиками; часто растёт целыми полянами в лесах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The woods were carpeted with bluebells in April.", "ru": "В апреле лес был весь усыпан колокольчиками." },
+        { "en": "Please do not pick the bluebells; they are protected in some places.", "ru": "Пожалуйста, не срывайте пролески: в некоторых местах их охраняют." }
+      ]
+    }
+  ],
+  "note": "В Британии bluebells — обычно пролески, весенние лесные цветы. В Шотландии так называют колокольчик campanula, поэтому смысл зависит от места."
+}

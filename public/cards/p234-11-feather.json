@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-11-feather",
+  "english": "feather",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перо", "перышко"],
+      "meaning": "Лёгкий покров птицы, состоящий из стержня и мягких волосков; помогает птице летать и держать тепло.",
+      "inBook": true,
+      "examples": [
+        { "en": "A soft white feather floated down from the sky.", "ru": "С неба медленно опустилось мягкое белое перо." },
+        { "en": "The pillow was stuffed with goose feathers.", "ru": "Подушка была набита гусиными перьями." }
+      ]
+    }
+  ]
+}

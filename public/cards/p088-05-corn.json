@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p088-05-corn",
+  "english": "corn",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кукуруза"],
+      "meaning": "Растение с крупными жёлтыми зёрнами, собранными в початок; зёрна едят варёными или жареными, а также мелют в муку.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ate grilled corn on the cob at the barbecue.", "ru": "На барбекю мы ели кукурузу на початке, запечённую на гриле." },
+        { "en": "The farmer grows corn for animal feed.", "ru": "Фермер выращивает кукурузу на корм животным." },
+        { "en": "Popcorn is made from a special kind of corn.", "ru": "Попкорн делают из особого сорта кукурузы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мозоль"],
+      "meaning": "Твёрдый болезненный участок кожи, обычно на пальце ноги, который появляется от трения обуви.",
+      "examples": [
+        { "en": "The new shoes gave me a painful corn.", "ru": "Новые туфли натёрли мне болезненную мозоль." },
+        { "en": "She had a corn removed by the chiropodist.", "ru": "Подолог удалил ей мозоль." }
+      ]
+    }
+  ],
+  "note": "В британском английском corn часто означает зерновые культуры вообще; сладкую кукурузу называют sweetcorn."
+}

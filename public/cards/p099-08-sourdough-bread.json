@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p099-08-sourdough-bread",
+  "english": "sourdough bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хлеб на закваске", "заквасочный хлеб"],
+      "meaning": "Хлеб, приготовленный на натуральной закваске из диких дрожжей и молочнокислых бактерий. Он имеет кисловатый вкус и плотную хрустящую корку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sourdough bread takes longer to make than a normal loaf.", "ru": "Хлеб на закваске готовится дольше, чем обычная буханка." },
+        { "en": "The café serves sourdough toast with avocado.", "ru": "В кафе подают тост из хлеба на закваске с авокадо." },
+        { "en": "My neighbour bakes sourdough every Sunday.", "ru": "Мой сосед печёт хлеб на закваске каждое воскресенье." }
+      ]
+    }
+  ]
+}

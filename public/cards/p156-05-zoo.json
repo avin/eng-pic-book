@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-05-zoo",
+  "english": "zoo",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зоопарк"],
+      "meaning": "Место, где содержат диких животных, чтобы люди могли на них смотреть.",
+      "inBook": true,
+      "examples": [
+        { "en": "We saw giraffes at the zoo.", "ru": "В зоопарке мы видели жирафов." },
+        { "en": "The zoo opens at nine every morning.", "ru": "Зоопарк открывается каждое утро в девять." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-06-nectarine",
+  "english": "nectarine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нектарина"],
+      "meaning": "Сочный плод с гладкой кожицей без опушения и косточкой внутри; по виду напоминает персик.",
+      "inBook": true,
+      "examples": [
+        { "en": "A nectarine is like a peach, but with smooth skin.", "ru": "Нектарин похож на персик, но у него гладкая кожица." },
+        { "en": "I bought three nectarines for the picnic.", "ru": "Я купил три нектарина для пикника." },
+        { "en": "The nectarines were ripe and very sweet.", "ru": "Нектарины были спелые и очень сладкие." }
+      ]
+    }
+  ]
+}

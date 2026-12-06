@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-18-shoes",
+  "english": "shoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["туфли", "обувь"],
+      "meaning": "Обувь, которую надевают на ноги; здесь — женская обувь на невысоком или высоком каблуке.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought new black shoes for the wedding.", "ru": "Она купила новые чёрные туфли на свадьбу." },
+        { "en": "My shoes are too tight, so I need a bigger size.", "ru": "Туфли мне жмут, нужен размер побольше." },
+        { "en": "Take off your shoes before you come in.", "ru": "Сними обувь, прежде чем войти." }
+      ]
+    }
+  ]
+}

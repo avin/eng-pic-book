@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p235-09-black-grouse",
+  "english": "black grouse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тетерев"],
+      "meaning": "Крупная лесная птица; самцы чёрные, с ярко-красными бровями и белыми полосами под хвостом, живут на вересковых пустошах и в редколесье.",
+      "inBook": true,
+      "examples": [
+        { "en": "Black grouse gather at dawn to perform their courtship display.", "ru": "Тетерева собираются на рассвете, чтобы показать брачные танцы." },
+        { "en": "We saw a male black grouse on the moor.", "ru": "На пустоши мы увидели самца тетерева." },
+        { "en": "Black grouse have become rare in many parts of Britain.", "ru": "Тетеревов стало очень мало во многих районах Британии." }
+      ]
+    }
+  ]
+}

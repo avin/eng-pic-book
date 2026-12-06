@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-07-art-nouveau",
+  "english": "art nouveau",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["модерн"],
+      "meaning": "Стиль конца XIX – начала XX века с плавными, извилистыми линиями и растительным орнаментом: цветами, лозами, женскими фигурами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The old metro station has art nouveau ironwork shaped like vines.", "ru": "На старой станции метро кованые узоры в стиле модерн, похожие на вьюнки." },
+        { "en": "A framed art nouveau poster hangs in the hallway.", "ru": "В прихожей висит плакат в стиле модерн в рамке." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-01-temperature-gauge",
+  "english": "temperature gauge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["температурный индикатор", "указатель температуры"],
+      "meaning": "Шкала со стрелкой на приборной панели, которая показывает температуру двигателя.",
+      "inBook": true,
+      "examples": [
+        { "en": "Keep an eye on the temperature gauge on long drives.", "ru": "В долгих поездках следите за указателем температуры." },
+        { "en": "The needle on the temperature gauge rose quickly.", "ru": "Стрелка температурного индикатора быстро поднялась." },
+        { "en": "The red warning light means the temperature gauge is too high.", "ru": "Красная лампочка означает, что температура слишком высокая." }
+      ]
+    }
+  ]
+}

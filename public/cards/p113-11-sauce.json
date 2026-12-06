@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-11-sauce",
+  "english": "sauce",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["соус"],
+      "meaning": "Густая жидкость, которую подают к блюдам для вкуса, например кетчуп, майонез или соус барбекю.",
+      "inBook": true,
+      "examples": [
+        { "en": "Would you like barbecue or garlic sauce?", "ru": "Какой соус хотите: барбекю или чесночный?" },
+        { "en": "The pasta is served with a rich tomato sauce.", "ru": "Пасту подают с насыщенным томатным соусом." },
+        { "en": "Please put the sauce on the side.", "ru": "Соус, пожалуйста, подайте отдельно." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p074-06-sausages",
+  "english": "sausages",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колбаски", "сосиски"],
+      "meaning": "Фарш из мяса со специями, завёрнутый в тонкую оболочку; обычно его жарят или запекают.",
+      "inBook": true,
+      "examples": [
+        { "en": "We're having sausages and mash for dinner.", "ru": "На ужин у нас колбаски с картофельным пюре." },
+        { "en": "Put the sausages in the oven for twenty minutes.", "ru": "Поставьте колбаски в духовку на двадцать минут." },
+        { "en": "The kids ate three sausages each at the barbecue.", "ru": "На барбекю дети съели по три колбаски." }
+      ]
+    }
+  ]
+}

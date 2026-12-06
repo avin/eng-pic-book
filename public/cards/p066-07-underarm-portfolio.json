@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-07-underarm-portfolio",
+  "english": "underarm portfolio",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["папка", "папка-портфель"],
+      "meaning": "Плоская папка с застёжкой или ручкой, которую удобно держать под мышкой. В ней носят чертежи, рисунки и документы.",
+      "inBook": true,
+      "examples": [
+        { "en": "He tucked the underarm portfolio under his arm and walked in.", "ru": "Он зажал папку под мышкой и вошёл." },
+        { "en": "The designer carried her drawings in an underarm portfolio.", "ru": "Дизайнер носила свои рисунки в папке под мышкой." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-08-bass-clef",
+  "english": "bass clef",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["басовый ключ"],
+      "meaning": "Знак в начале нотного стана, который задаёт низкий регистр: так записывают партии низких инструментов и голоса.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bass clef is used for low instruments like the cello.", "ru": "Басовый ключ используется для низких инструментов, например виолончели." },
+        { "en": "Piano music has two staves: treble clef and bass clef.", "ru": "В фортепианных нотах два нотных стана: со скрипичным и басовым ключами." },
+        { "en": "He read the lower line in bass clef, not treble clef.", "ru": "Нижнюю строку он читал в басовом ключе, а не в скрипичном." }
+      ]
+    }
+  ]
+}

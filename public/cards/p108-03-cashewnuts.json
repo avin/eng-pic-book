@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-03-cashewnuts",
+  "english": "cashewnuts",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "кешью",
+        "орехи кешью"
+      ],
+      "meaning": "Мягкие орехи с нежным сливочным вкусом. Их едят жареными и солёными или добавляют в блюда.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I love cashew nuts with a cold beer.",
+          "ru": "Я люблю орехи кешью с холодным пивом."
+        },
+        {
+          "en": "The packet contains roasted and salted cashew nuts.",
+          "ru": "В пакете жареные и солёные орехи кешью."
+        }
+      ]
+    }
+  ],
+  "note": "Обычно пишут два слова: cashew nuts."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-14-piccolo",
+  "english": "piccolo",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пикколо"],
+      "meaning": "Маленькая флейта, которая звучит на октаву выше обычной поперечной флейты.",
+      "inBook": true,
+      "examples": [
+        { "en": "The piccolo plays the highest notes in the orchestra.", "ru": "Пикколо исполняет самые высокие ноты в оркестре." },
+        { "en": "She practised her piccolo before the concert.", "ru": "Перед концертом она репетировала на пикколо." },
+        { "en": "The shrill sound of the piccolo cut through the music.", "ru": "Пронзительный звук пикколо пробивался сквозь музыку." }
+      ]
+    }
+  ]
+}

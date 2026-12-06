@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p240-05-herring",
+  "english": "herring",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "сельдь"
+      ],
+      "meaning": "Небольшая морская рыба с жирным мясом. Её солят, маринуют или коптят, и она входит во многие традиционные блюда.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Pickled herring is a traditional snack in Scandinavia.",
+          "ru": "Маринованная сельдь — традиционная закуска в Скандинавии."
+        },
+        {
+          "en": "Herring was once so cheap that poor families ate it every day.",
+          "ru": "Когда-то сельдь была так дешева, что бедные семьи ели её каждый день."
+        },
+        {
+          "en": "Kippers are smoked herring, usually eaten for breakfast.",
+          "ru": "Кипперс — это копчёная сельдь, которую обычно едят на завтрак."
+        }
+      ]
+    }
+  ]
+}

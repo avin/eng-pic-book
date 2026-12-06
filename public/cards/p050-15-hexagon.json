@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-15-hexagon",
+  "english": "hexagon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шестиугольник"],
+      "meaning": "Многоугольник с шестью сторонами и шестью углами. Такую форму имеют, например, ячейки пчелиных сот и головки некоторых гаек.",
+      "inBook": true,
+      "examples": [
+        { "en": "A honeycomb cell is a perfect hexagon.", "ru": "Ячейка пчелиных сот — правильный шестиугольник." },
+        { "en": "Draw a hexagon with six equal sides.", "ru": "Нарисуйте шестиугольник с шестью равными сторонами." },
+        { "en": "The nut has a hexagon shape, so a spanner grips it.", "ru": "У гайки шестигранная форма, поэтому её удобно держать гаечным ключом." }
+      ]
+    }
+  ]
+}

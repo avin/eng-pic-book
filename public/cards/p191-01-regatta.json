@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-01-regatta",
+  "english": "regatta",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["регата"],
+      "meaning": "Соревнование яхт или лодок, в котором участники идут по одной трассе и приходят к финишу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hundreds of sailors took part in the regatta this weekend.", "ru": "В эти выходные в регате участвовали сотни яхтсменов." },
+        { "en": "The regatta starts at noon from the harbour.", "ru": "Регата начинается в полдень от гавани." },
+        { "en": "We watched the regatta from the cliffs above the bay.", "ru": "Мы смотрели регату со скал над заливом." }
+      ]
+    }
+  ]
+}

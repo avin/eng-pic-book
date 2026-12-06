@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p087-04-seedless-dried-apricots",
+  "english": "seedless dried apricots",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["курага"],
+      "meaning": "Сушёные абрикосы без косточек, мягкие и сладко-кислые; их едят как сухофрукт или добавляют в мюсли и выпечку.",
+      "inBook": true,
+      "examples": [
+        { "en": "I put seedless dried apricots in my muesli.", "ru": "Я кладу курагу в мюсли." },
+        { "en": "These seedless dried apricots are soft and very sweet.", "ru": "Эта курага мягкая и очень сладкая." },
+        { "en": "Chop the seedless dried apricots and add them to the cake mixture.", "ru": "Нарежьте курагу и добавьте её в тесто для пирога." }
+      ]
+    }
+  ]
+}

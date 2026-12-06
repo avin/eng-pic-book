@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-15-navel",
+  "english": "navel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пупок"],
+      "meaning": "Небольшое углубление на животе в месте, где когда-то крепился пуповинный канатик.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has a small ring in her navel.", "ru": "У неё в пупке маленькое колечко." },
+        { "en": "The doctor said my navel looked normal.", "ru": "Врач сказал, что мой пупок выглядит нормально." },
+        { "en": "He tickled the baby's navel and she giggled.", "ru": "Он пощекотал пупок малышки, и она захихикала." }
+      ]
+    }
+  ]
+}

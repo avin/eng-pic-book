@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-01-banana",
+  "english": "banana",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["банан"],
+      "meaning": "Длинный изогнутый фрукт с жёлтой кожурой и мягкой сладкой мякотью. Его едят свежим или добавляют в выпечку и десерты.",
+      "inBook": true,
+      "examples": [
+        { "en": "I eat a banana every morning with my cereal.", "ru": "Каждое утро я ем банан с хлопьями." },
+        { "en": "The bananas are going brown, so let's make a cake.", "ru": "Бананы темнеют, давай испечём пирог." },
+        { "en": "Peel the banana and slice it into rounds.", "ru": "Очистите банан и нарежьте его кружочками." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-08-soft-drink",
+  "english": "soft drink",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["безалкогольный напиток"],
+      "meaning": "Любой напиток без алкоголя: газировка, сок, лимонад или вода.",
+      "inBook": true,
+      "examples": [
+        { "en": "Would you like a soft drink with your meal?", "ru": "Хотите к обеду безалкогольный напиток?" },
+        { "en": "Cola is my favourite soft drink.", "ru": "Кола — мой любимый безалкогольный напиток." },
+        { "en": "A can of soft drink is cheaper at the supermarket.", "ru": "Банка безалкогольного напитка в супермаркете стоит дешевле." }
+      ]
+    }
+  ],
+  "note": "В британском английском soft drink — любой напиток без алкоголя, включая сок и воду."
+}

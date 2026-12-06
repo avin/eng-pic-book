@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p077-10-cuttlefish",
+  "english": "cuttlefish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["каракатица"],
+      "meaning": "Морской головоногий моллюск, родственник кальмара и осьминога; внутри тела есть плоская известковая пластина, а при опасности он выпускает чернила.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cuttlefish squirt ink when they feel threatened.", "ru": "Каракатицы выпускают чернила, когда чувствуют угрозу." },
+        { "en": "We bought fresh cuttlefish at the fish market.", "ru": "Мы купили свежую каракатицу на рыбном рынке." },
+        { "en": "The cuttlefish changed from brown to pale grey in seconds.", "ru": "Каракатица за секунды сменила коричневый цвет на бледно-серый." }
+      ]
+    }
+  ]
+}

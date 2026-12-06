@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p199-05-hold",
+  "english": "hold",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["захват", "хватка"],
+      "meaning": "Способ удерживать противника или предмет, при котором его крепко сжимают руками или ногами; в борьбе и дзюдо — приём захвата.",
+      "inBook": true,
+      "examples": [
+        { "en": "The wrestler broke free from his opponent's hold.", "ru": "Борец вырвался из захвата соперника." },
+        { "en": "Keep a firm hold on the rope while you climb.", "ru": "Крепко держись за верёвку, когда будешь лезть вверх." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["держать", "удерживать"],
+      "meaning": "Крепко держать что-либо в руках или сохранять в каком-то положении.",
+      "examples": [
+        { "en": "Please hold my bag while I find my keys.", "ru": "Подержи, пожалуйста, мою сумку, пока я найду ключи." },
+        { "en": "She held the baby gently in her arms.", "ru": "Она нежно держала ребёнка на руках." },
+        { "en": "Hold the door open for the others, please.", "ru": "Придержи, пожалуйста, дверь для остальных." }
+      ]
+    }
+  ]
+}

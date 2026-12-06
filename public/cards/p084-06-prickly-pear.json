@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p084-06-prickly-pear",
+  "english": "prickly pear",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фига кактусовая", "опунция"],
+      "meaning": "Плод кактуса опунции: овальный, часто красный или оранжевый, покрытый мелкими колючками; мякоть сладкая.",
+      "inBook": true,
+      "examples": [
+        { "en": "Prickly pears are covered in tiny spines.", "ru": "Плоды опунции покрыты мелкими колючками." },
+        { "en": "Peel the prickly pear carefully because of the spines.", "ru": "Очищайте опунцию аккуратно, из-за колючек." },
+        { "en": "We bought a prickly pear at the market in Spain.", "ru": "Мы купили опунцию на рынке в Испании." }
+      ]
+    }
+  ]
+}

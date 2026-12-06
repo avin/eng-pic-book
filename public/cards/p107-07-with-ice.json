@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-07-with-ice",
+  "english": "with ice",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["со льдом"],
+      "meaning": "Напиток подают с кубиками льда, чтобы он был холодным. Так часто заказывают крепкие напитки и безалкогольные коктейли.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have my gin and tonic with ice, please.", "ru": "Джин с тоником, пожалуйста, со льдом." },
+        { "en": "Would you like it with ice or without?", "ru": "Вам со льдом или без?" }
+      ]
+    }
+  ]
+}

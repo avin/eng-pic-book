@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-06-turn-v",
+  "english": "turn (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["точить", "вытачивать"],
+      "meaning": "Обрабатывать дерево или металл на токарном станке, придавая предмету нужную форму.",
+      "inBook": true,
+      "examples": [
+        { "en": "He turned a wooden bowl on the lathe.", "ru": "Он выточил деревянную миску на токарном станке." },
+        { "en": "The apprentice learned to turn chair legs.", "ru": "Ученик учился точить ножки для стульев." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["поворачивать", "повернуть"],
+      "meaning": "Двигать что-либо вокруг оси или менять направление движения.",
+      "examples": [
+        { "en": "Turn the key clockwise to lock the door.", "ru": "Поверните ключ по часовой стрелке, чтобы закрыть дверь." },
+        { "en": "Turn left at the second set of traffic lights.", "ru": "Поверните налево у второго светофора." }
+      ]
+    }
+  ]
+}

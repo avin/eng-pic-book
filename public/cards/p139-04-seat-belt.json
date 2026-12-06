@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-04-seat-belt",
+  "english": "seat belt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ремень безопасности"],
+      "meaning": "Ремень на сиденье машины или самолёта, которым пристёгиваются, чтобы не пострадать при резкой остановке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please fasten your seat belt before we start.", "ru": "Пожалуйста, пристегнитесь перед стартом." },
+        { "en": "She forgot to put on her seat belt.", "ru": "Она забыла пристегнуть ремень безопасности." },
+        { "en": "The seat belt saved his life in the accident.", "ru": "Ремень безопасности спас ему жизнь во время аварии." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p133-06-fireboat",
+  "english": "fireboat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пожарное судно", "пожарный катер"],
+      "meaning": "Судно или катер с пожарными насосами, который тушит пожары на воде, в гавани и у причалов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fireboat sprayed water on the burning ship.", "ru": "Пожарный катер направил струи воды на горящий корабль." },
+        { "en": "A fireboat was waiting in the harbour in case of trouble.", "ru": "Пожарное судно дежурило в гавани на случай беды." },
+        { "en": "The children waved at the red fireboat as it passed.", "ru": "Дети махали красному пожарному катеру, когда тот проплывал мимо." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p163-06-electric-guitar",
+  "english": "electric guitar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["электрогитара"],
+      "meaning": "Гитара, которая усиливается электричеством: звук идёт через кабель в усилитель.",
+      "inBook": true,
+      "examples": [
+        { "en": "He plugged his electric guitar into a small amp.", "ru": "Он подключил электрогитару к маленькому усилителю." },
+        { "en": "Electric guitars are much louder than acoustic ones.", "ru": "Электрогитары звучат гораздо громче акустических." },
+        { "en": "She bought her first electric guitar last summer.", "ru": "Прошлым летом она купила свою первую электрогитару." }
+      ]
+    }
+  ]
+}

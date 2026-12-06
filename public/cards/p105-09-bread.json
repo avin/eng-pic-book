@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-09-bread",
+  "english": "bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хлеб"],
+      "meaning": "Продукт из муки, воды и дрожжей, выпеченный в печи. Основная еда во многих странах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could you pass the bread, please?", "ru": "Передайте, пожалуйста, хлеб." },
+        { "en": "She baked a loaf of fresh bread this morning.", "ru": "Сегодня утром она испекла буханку свежего хлеба." },
+        { "en": "We bought a loaf of sliced white bread from the corner shop.", "ru": "Мы купили нарезной белый хлеб в магазине на углу." }
+      ]
+    }
+  ]
+}

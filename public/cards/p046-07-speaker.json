@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-07-speaker",
+  "english": "speaker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["динамик", "колонка"],
+      "meaning": "Устройство, которое превращает электрические сигналы в звук. Такие динамики подключают к компьютеру или ноутбуку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Connect the speakers to the laptop with a cable.", "ru": "Подключите динамики к ноутбуку кабелем." },
+        { "en": "The speaker on this laptop is very quiet.", "ru": "Динамик на этом ноутбуке очень тихий." },
+        { "en": "Turn the volume up on the speaker, please.", "ru": "Сделайте громче звук на динамике, пожалуйста." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["докладчик", "выступающий"],
+      "meaning": "Человек, который выступает с докладом или речью перед аудиторией.",
+      "examples": [
+        { "en": "A famous speaker is coming to talk about computers.", "ru": "Известный докладчик придёт рассказать о компьютерах." },
+        { "en": "The speaker answered questions after the lecture.", "ru": "Докладчик ответил на вопросы после лекции." }
+      ]
+    }
+  ]
+}

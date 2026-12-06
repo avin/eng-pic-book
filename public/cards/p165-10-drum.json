@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-10-drum",
+  "english": "drum",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["барабан"],
+      "meaning": "Ударный инструмент: корпус, натянутый мембраной, по которой бьют палочками или ладонями.",
+      "inBook": true,
+      "examples": [
+        { "en": "The parade started with the beat of a big drum.", "ru": "Парад начался под бой большого барабана." },
+        { "en": "The drummer hit the drum so hard that the stick broke.", "ru": "Барабанщик так сильно ударил по барабану, что палочка сломалась." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["барабанить", "стучать"],
+      "meaning": "Ритмично стучать пальцами или предметом по поверхности, часто от нетерпения или в задумчивости.",
+      "examples": [
+        { "en": "She drummed her fingers on the table while she waited.", "ru": "Она барабанила пальцами по столу, пока ждала." },
+        { "en": "Rain drummed against the windows all night.", "ru": "Дождь барабанил в окна всю ночь." }
+      ]
+    }
+  ]
+}

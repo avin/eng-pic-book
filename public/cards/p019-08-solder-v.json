@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-08-solder-v",
+  "english": "solder (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["паять", "припаивать"],
+      "meaning": "Соединять металлические детали или провода, расплавляя между ними припой паяльником.",
+      "inBook": true,
+      "examples": [
+        { "en": "Solder the wires before you wrap them in tape.", "ru": "Спаяйте провода, прежде чем обматывать их изолентой." },
+        { "en": "She soldered the broken connector onto the circuit board.", "ru": "Она припаяла сломанный разъём к плате." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["припой"],
+      "meaning": "Металлический сплав в виде проволоки или прутка, который плавят и которым соединяют детали при пайке.",
+      "examples": [
+        { "en": "Use a thin roll of solder for this small circuit.", "ru": "Для этой маленькой платы используйте тонкую проволоку припоя." },
+        { "en": "The solder did not melt properly, so the joint is weak.", "ru": "Припой не расплавился как следует, поэтому соединение слабое." }
+      ]
+    }
+  ]
+}

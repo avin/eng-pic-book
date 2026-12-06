@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-03-postal-code",
+  "english": "postal code",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["почтовый индекс"],
+      "meaning": "Набор цифр или букв, который помогает быстро найти нужный почтовый район и доставить письмо.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please include your postal code on the form.", "ru": "Пожалуйста, укажите почтовый индекс в анкете." },
+        { "en": "What is the postal code for this area?", "ru": "Какой почтовый индекс у этого района?" },
+        { "en": "I forgot the postal code, so the parcel was late.", "ru": "Я забыл указать почтовый индекс, поэтому посылка задержалась." }
+      ]
+    }
+  ],
+  "note": "В Великобритании чаще говорят postcode; postal code употребляется в официальных формах."
+}

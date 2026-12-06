@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-09-yolk",
+  "english": "yolk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["желток"],
+      "meaning": "Жёлтая середина яйца, богатая жиром и белком; её окружает белок.",
+      "inBook": true,
+      "examples": [
+        { "en": "Separate the yolk from the white carefully.", "ru": "Аккуратно отделите желток от белка." },
+        { "en": "The yolk was bright orange and runny.", "ru": "Желток был ярко-оранжевым и жидким." },
+        { "en": "Brush the pastry with beaten egg yolk.", "ru": "Смажьте тесто взбитым яичным желтком." }
+      ]
+    }
+  ]
+}

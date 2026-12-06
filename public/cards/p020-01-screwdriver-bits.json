@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-01-screwdriver-bits",
+  "english": "screwdriver bits",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["насадки для отвёртки"],
+      "meaning": "Сменные наконечники разной формы, которые вставляют в отвёртку или дрель, чтобы закручивать винты разных типов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The set includes twelve screwdriver bits.", "ru": "В комплект входят двенадцать насадок для отвёртки." },
+        { "en": "Choose the right screwdriver bits for each screw head.", "ru": "Выбирайте подходящие насадки для головки каждого винта." },
+        { "en": "The screwdriver bits fit neatly in the plastic case.", "ru": "Насадки для отвёртки аккуратно помещаются в пластиковом футляре." }
+      ]
+    }
+  ]
+}

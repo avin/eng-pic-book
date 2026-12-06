@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-08-small-glass-of-beer",
+  "english": "small glass of beer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["маленькая кружка пива", "небольшой бокал пива"],
+      "meaning": "Небольшая порция пива в стакане. В британских пабах пиво часто продают половинами пинты, это около 284 миллилитров.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have a small glass of beer, please.", "ru": "Мне маленький стакан пива, пожалуйста." },
+        { "en": "He ordered a small glass of beer and sat by the window.", "ru": "Он заказал маленький стакан пива и сел у окна." }
+      ]
+    }
+  ]
+}

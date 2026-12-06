@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-11-nipple",
+  "english": "nipple",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сосок"],
+      "meaning": "Небольшой выступ в центре груди у человека и млекопитающих, через который выделяется молоко.",
+      "inBook": true,
+      "examples": [
+        { "en": "He has a small mole near his nipple.", "ru": "У него родинка возле соска." },
+        { "en": "Her nipples were sore from breastfeeding.", "ru": "У неё болели соски от кормления грудью." },
+        { "en": "The cow's nipples are used for milking.", "ru": "Соски коровы используют для доения." }
+      ]
+    }
+  ],
+  "note": "В британском английском «nipple» — только часть тела. Соска для бутылочки называется «teat»."
+}

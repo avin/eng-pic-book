@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p006-11-mattress",
+  "english": "mattress",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["матрас"],
+      "meaning": "Плоская мягкая основа, которую кладут на кровать, чтобы на ней было удобно спать.",
+      "inBook": true,
+      "examples": [
+        { "en": "The mattress is too soft for my back.", "ru": "Матрас слишком мягкий для моей спины." },
+        { "en": "We need a new mattress for the spare bed.", "ru": "Нам нужен новый матрас для запасной кровати." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-06-perpendicular",
+  "english": "perpendicular",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["перпендикулярный"],
+      "meaning": "Образующий прямой угол с другой линией или поверхностью.",
+      "inBook": true,
+      "examples": [
+        { "en": "The wall is perpendicular to the floor.", "ru": "Стена перпендикулярна полу." },
+        { "en": "Draw a perpendicular line from point A to the base.", "ru": "Проведите перпендикулярную линию от точки A к основанию." },
+        { "en": "The two roads cross at perpendicular angles.", "ru": "Эти две дороги пересекаются под прямым углом." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перпендикуляр"],
+      "meaning": "Прямая, которая пересекает другую прямую или плоскость под прямым углом; также отрезок такой прямой.",
+      "examples": [
+        { "en": "Drop a perpendicular from the top corner to the base.", "ru": "Опустите перпендикуляр из верхнего угла на основание." },
+        { "en": "The height is the perpendicular from the apex.", "ru": "Высота — это перпендикуляр, опущенный из вершины." },
+        { "en": "Measure the perpendicular between the two parallel lines.", "ru": "Измерьте перпендикуляр между двумя параллельными прямыми." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "at right angles", "ru": "под прямым углом" }
+  ]
+}

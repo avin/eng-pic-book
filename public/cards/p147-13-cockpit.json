@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-13-cockpit",
+  "english": "cockpit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кабина пилота"],
+      "meaning": "Отсек в передней части самолёта, где сидят пилоты и находятся приборы управления.",
+      "inBook": true,
+      "examples": [
+        { "en": "The captain sat in the cockpit and checked the instruments.", "ru": "Командир сидел в кабине пилота и проверял приборы." },
+        { "en": "Only the crew are allowed into the cockpit.", "ru": "В кабину пилота пускают только экипаж." },
+        { "en": "The cockpit windows were covered in rain.", "ru": "Окна кабины были залиты дождём." }
+      ]
+    }
+  ]
+}

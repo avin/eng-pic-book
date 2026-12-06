@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-06-lace",
+  "english": "lace",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кружева"],
+      "meaning": "Ажурная ткань с узором из отверстий, которую используют для отделки одежды, в том числе свадебной.",
+      "inBook": true,
+      "examples": [
+        { "en": "The collar of her blouse was trimmed with white lace.", "ru": "Воротник её блузки был отделан белым кружевом." },
+        { "en": "She wore a black dress made of soft lace.", "ru": "Она была в чёрном платье из мягкого кружева." },
+        { "en": "Grandma gave me a handkerchief with a lace border.", "ru": "Бабушка подарила мне платок с кружевной каймой." }
+      ]
+    }
+  ]
+}

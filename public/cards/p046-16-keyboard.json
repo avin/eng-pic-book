@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-16-keyboard",
+  "english": "keyboard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клавиатура"],
+      "meaning": "Набор клавиш, на которые нажимают, чтобы вводить текст и команды в компьютер.",
+      "inBook": true,
+      "examples": [
+        { "en": "Type your password on the keyboard carefully.", "ru": "Аккуратно введите пароль с клавиатуры." },
+        { "en": "The keyboard is sticky after my cup of tea.", "ru": "Клавиатура стала липкой после моей чашки чая." },
+        { "en": "Buy a new keyboard with bigger keys.", "ru": "Купите новую клавиатуру с большими клавишами." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клавишный инструмент", "клавиши"],
+      "meaning": "Ряд клавиш музыкального инструмента, например пианино или синтезатора.",
+      "examples": [
+        { "en": "He plays the keyboard in a local band.", "ru": "Он играет на клавишных в местной группе." },
+        { "en": "The keyboard on this synthesizer has sixty-one keys.", "ru": "Клавиатура этого синтезатора имеет шестьдесят одну клавишу." },
+        { "en": "She bought an electronic keyboard for her son.", "ru": "Она купила электронное пианино для сына." }
+      ]
+    }
+  ]
+}

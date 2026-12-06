@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-11-girth",
+  "english": "girth",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подпруга"],
+      "meaning": "Широкий ремень, которым седло крепится к брюху лошади, чтобы оно не сползало.",
+      "inBook": true,
+      "examples": [
+        { "en": "Check the girth before you mount the horse.", "ru": "Проверь подпругу, прежде чем сесть на лошадь." },
+        { "en": "The girth was too loose, so the saddle slipped.", "ru": "Подпруга была слишком слабой, и седло съехало." }
+      ]
+    }
+  ]
+}

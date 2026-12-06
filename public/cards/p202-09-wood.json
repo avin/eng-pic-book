@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p202-09-wood",
+  "english": "wood",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["деревянная клюшка", "клюшка-вуд"],
+      "meaning": "Клюшка для гольфа с большой головкой, которой бьют по мячу с дальней дистанции. Раньше головки делали из дерева, отсюда название.",
+      "inBook": true,
+      "examples": [
+        { "en": "He hit the ball a long way with his driver, a type of wood.", "ru": "Он далеко отправил мяч драйвером, разновидностью вуда." },
+        { "en": "She took out her three wood to reach the green.", "ru": "Она достала трёхвуд, чтобы добить до грина." },
+        { "en": "A good wood can send the ball over two hundred metres.", "ru": "Хорошая деревянная клюшка может отправить мяч больше чем на двести метров." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["древесина", "лес", "роща"],
+      "meaning": "Материал, который получают из стволов деревьев, или небольшой лес.",
+      "examples": [
+        { "en": "The table is made of solid oak wood.", "ru": "Стол сделан из цельной дубовой древесины." },
+        { "en": "We went for a walk in the wood behind the house.", "ru": "Мы пошли прогуляться в роще за домом." },
+        { "en": "He chopped wood for the fire all morning.", "ru": "Он весь день колол дрова для костра." }
+      ]
+    }
+  ]
+}

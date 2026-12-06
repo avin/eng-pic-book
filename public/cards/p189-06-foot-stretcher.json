@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-06-foot-stretcher",
+  "english": "foot stretcher",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подножка", "упор для ног"],
+      "meaning": "Упор на дне гоночной лодки, в который гребец упирается ступнями во время гребка; обычно его можно регулировать по длине.",
+      "inBook": true,
+      "examples": [
+        { "en": "Rowers push hard against the foot stretchers with their feet.", "ru": "Гребцы сильно упираются ступнями в подножки." },
+        { "en": "Adjust the foot stretchers so that your legs are slightly bent.", "ru": "Отрегулируйте подножки так, чтобы ноги были слегка согнуты." },
+        { "en": "Make sure your feet are firmly fixed to the foot stretchers.", "ru": "Убедитесь, что ступни надёжно зафиксированы на подножках." }
+      ]
+    }
+  ]
+}

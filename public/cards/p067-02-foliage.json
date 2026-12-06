@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p067-02-foliage",
+  "english": "foliage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["листья", "листва", "зелень"],
+      "meaning": "Листья растений в целом, особенно зелёная листва, которой украшают букеты или сады.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bouquet was decorated with green foliage.", "ru": "Букет украсили зеленью." },
+        { "en": "In autumn the foliage on the trees turns red and gold.", "ru": "Осенью листва на деревьях становится красной и золотой." }
+      ]
+    }
+  ]
+}

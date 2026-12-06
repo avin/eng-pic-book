@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-03-kidney",
+  "english": "kidney",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["почка", "почки (как продукт)"],
+      "meaning": "Парный орган, который фильтрует кровь и выводит лишнюю жидкость. В кулинарии так называют почки животных, которые едят, например в пирогах.",
+      "inBook": true,
+      "examples": [
+        { "en": "My grandad loved steak and kidney pie.", "ru": "Мой дедушка обожал пирог со стейком и почками." },
+        { "en": "Lamb kidneys are cheap and very tasty when grilled.", "ru": "Бараньи почки дешёвые и очень вкусные на гриле." },
+        { "en": "The doctor said her kidneys were working well.", "ru": "Врач сказал, что её почки работают хорошо." }
+      ]
+    }
+  ]
+}

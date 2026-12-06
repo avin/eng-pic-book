@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-10-soup-spoon",
+  "english": "soup spoon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["столовая ложка", "ложка для супа"],
+      "meaning": "Большая овальная ложка для супа и других жидких блюд.",
+      "inBook": true,
+      "examples": [
+        { "en": "Eat the soup with a soup spoon.", "ru": "Ешьте суп суповой ложкой." },
+        { "en": "Use the big soup spoon to serve the broth.", "ru": "Большой суповой ложкой разлейте бульон." },
+        { "en": "There are six soup spoons in the drawer.", "ru": "В ящике лежат шесть суповых ложек." }
+      ]
+    }
+  ],
+  "note": "Не путать с tablespoon — мерной столовой ложкой для рецептов."
+}

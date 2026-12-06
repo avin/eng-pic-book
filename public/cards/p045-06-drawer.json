@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p045-06-drawer",
+  "english": "drawer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "ящик"
+      ],
+      "meaning": "Выдвижной ящик в мебели, в котором хранят вещи.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Put the spoons in the top drawer.",
+          "ru": "Положи ложки в верхний ящик."
+        },
+        {
+          "en": "The drawer is stuck and won't open.",
+          "ru": "Ящик застрял и не открывается."
+        }
+      ]
+    }
+  ]
+}

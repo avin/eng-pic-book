@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p141-02-headrest",
+  "english": "headrest",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подголовник"],
+      "meaning": "Мягкая часть в верхней части кресла или сиденья, на которую опирается голова; защищает шею при ударе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Adjust the headrest so that it supports your head.", "ru": "Отрегулируйте подголовник так, чтобы он поддерживал голову." },
+        { "en": "The baby’s head rested against the headrest.", "ru": "Голова малыша лежала на подголовнике." },
+        { "en": "He leaned back and put his head on the headrest.", "ru": "Он откинулся назад и положил голову на подголовник." }
+      ]
+    }
+  ]
+}

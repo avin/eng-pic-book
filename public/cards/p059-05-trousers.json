@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-05-trousers",
+  "english": "trousers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["брюки", "штаны"],
+      "meaning": "Длинная одежда для ног, которая закрывает их от пояса до щиколоток. Слово всегда употребляется во множественном числе.",
+      "inBook": true,
+      "examples": [
+        { "en": "These trousers are too long for me.", "ru": "Эти брюки мне слишком длинны." },
+        { "en": "He wore grey trousers and a white shirt.", "ru": "На нём были серые брюки и белая рубашка." },
+        { "en": "I need a new pair of trousers for school.", "ru": "Мне нужны новые брюки для школы." }
+      ]
+    }
+  ],
+  "note": "Trousers всегда во множественном числе: a pair of trousers, «пара брюк». В американском английском это pants."
+}

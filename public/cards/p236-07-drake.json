@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-07-drake",
+  "english": "drake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["селезень"],
+      "meaning": "Самец утки; у него яркое, пёстрое оперение, а у самки оно скромное, коричневое.",
+      "inBook": true,
+      "examples": [
+        { "en": "The drake has a shiny green head and a white ring around its neck.", "ru": "У селезня блестящая зелёная голова и белое кольцо на шее." },
+        { "en": "A drake floated beside the duck on the lake.", "ru": "Селезень плавал рядом с уткой по озеру." },
+        { "en": "The drake swam quickly towards the bread we threw in.", "ru": "Селезень быстро поплыл к хлебу, который мы бросили в воду." }
+      ]
+    }
+  ]
+}

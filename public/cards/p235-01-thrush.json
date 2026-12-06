@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p235-01-thrush",
+  "english": "thrush",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дрозд"],
+      "meaning": "Небольшая певчая птица с коричневой спиной и пятнистой грудкой; поёт громко и звонко, часто в садах и парках.",
+      "inBook": true,
+      "examples": [
+        { "en": "A song thrush was singing on top of the garden hedge.", "ru": "Песню дрозд пел на верхушке садовой изгороди." },
+        { "en": "We heard a thrush early in the morning.", "ru": "Рано утром мы услышали дрозда." },
+        { "en": "The thrush cracked a snail open on a stone.", "ru": "Дрозд разбил улитку о камень." }
+      ]
+    }
+  ]
+}

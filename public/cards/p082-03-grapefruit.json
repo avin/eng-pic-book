@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-03-grapefruit",
+  "english": "grapefruit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грейпфрут"],
+      "meaning": "Крупный цитрусовый фрукт с горьковато-кислым вкусом и жёлтой или розовой мякотью.",
+      "inBook": true,
+      "examples": [
+        { "en": "I cut a grapefruit in half and ate it with a spoon.", "ru": "Я разрезал грейпфрут пополам и ел его ложкой." },
+        { "en": "Pink grapefruit is sweeter than the yellow kind.", "ru": "Розовый грейпфрут слаще жёлтого." },
+        { "en": "Grapefruit juice can taste bitter, so add a little sugar.", "ru": "Грейпфрутовый сок может быть горьким, поэтому добавьте немного сахара." }
+      ]
+    }
+  ]
+}

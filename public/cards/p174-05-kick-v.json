@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p174-05-kick-v",
+  "english": "kick (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["бить по мячу"],
+      "meaning": "Ударять мяч ногой, например чтобы передать его партнёру или отправить вперёд.",
+      "inBook": true,
+      "examples": [
+        { "en": "Kick the ball to me!", "ru": "Пни мяч мне!" },
+        { "en": "He kicked the ball as hard as he could.", "ru": "Он ударил по мячу так сильно, как только мог." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["удар ногой", "пинок"],
+      "meaning": "Удар по чему-либо ногой; в футболе — удар по мячу.",
+      "examples": [
+        { "en": "That was a powerful kick from thirty metres.", "ru": "Это был мощный удар с тридцати метров." },
+        { "en": "She gave the stone a kick and walked on.", "ru": "Она пнула камень и пошла дальше." }
+      ]
+    }
+  ]
+}

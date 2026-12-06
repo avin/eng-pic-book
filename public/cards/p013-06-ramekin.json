@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-06-ramekin",
+  "english": "ramekin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["порционная формочка", "рамекин"],
+      "meaning": "Небольшая круглая керамическая или стеклянная формочка для запекания или подачи одной порции.",
+      "inBook": true,
+      "examples": [
+        { "en": "Bake the custard in individual ramekins.", "ru": "Запеките десерт в порционных формочках." },
+        { "en": "Butter each ramekin before you fill it.", "ru": "Смажьте каждую формочку маслом, прежде чем наполнить её." },
+        { "en": "The egg cooks in a ramekin in about ten minutes.", "ru": "Яйцо в формочке готовится минут десять." }
+      ]
+    }
+  ]
+}

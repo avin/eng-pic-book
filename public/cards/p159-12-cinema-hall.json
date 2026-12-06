@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p159-12-cinema-hall",
+  "english": "cinema hall",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кинотеатр", "кинозал"],
+      "meaning": "Помещение с рядами кресел, где показывают фильмы; зал кинотеатра.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cinema hall was full of excited children.", "ru": "Кинозал был полон взволнованных детей." },
+        { "en": "We sat near the back of the cinema hall.", "ru": "Мы сели ближе к задним рядам кинозала." },
+        { "en": "This cinema hall has three hundred seats.", "ru": "В этом кинозале триста мест." }
+      ]
+    }
+  ]
+}

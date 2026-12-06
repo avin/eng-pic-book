@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p149-12-reading-light",
+  "english": "reading light",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лампочка для чтения", "лампа для чтения"],
+      "meaning": "Небольшая направленная лампа над креслом в самолёте или поезде. Она светит только на своё место, чтобы можно было читать, не мешая соседям.",
+      "inBook": true,
+      "examples": [
+        { "en": "Switch on the reading light if you want to read.", "ru": "Включите лампочку для чтения, если хотите почитать." },
+        { "en": "The reading light above my seat does not work.", "ru": "Лампочка для чтения над моим креслом не работает." },
+        { "en": "She fell asleep with the reading light still on.", "ru": "Она уснула, оставив лампочку для чтения включённой." }
+      ]
+    }
+  ]
+}

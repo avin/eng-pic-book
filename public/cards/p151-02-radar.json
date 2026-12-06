@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-02-radar",
+  "english": "radar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["радар", "радиолокатор"],
+      "meaning": "Система, которая посылает радиоволны и по отражённому сигналу определяет положение кораблей, самолётов и других объектов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The radar showed a ship approaching through the fog.", "ru": "Радар показал, что сквозь туман приближается корабль." },
+        { "en": "Air traffic controllers watch the radar screen all day.", "ru": "Авиадиспетчеры весь день следят за экраном радара." },
+        { "en": "The storm was visible on the radar an hour before it hit.", "ru": "Шторм был виден на радаре за час до того, как обрушился на берег." }
+      ]
+    }
+  ]
+}

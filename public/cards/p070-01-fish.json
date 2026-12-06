@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-01-fish",
+  "english": "fish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рыба"],
+      "meaning": "Водное животное с плавниками и жабрами; также рыба как продукт питания.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fish in the river is very small.", "ru": "Рыба в реке очень мелкая." },
+        { "en": "We had grilled fish for dinner.", "ru": "На ужин у нас была рыба, приготовленная на гриле." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["ловить рыбу", "рыбачить"],
+      "meaning": "Ловить рыбу в реке, озере или море; заниматься рыбалкой ради удовольствия или еды.",
+      "examples": [
+        { "en": "My dad likes to fish on the lake at weekends.", "ru": "Папа любит ловить рыбу на озере по выходным." },
+        { "en": "They went fishing in the river all afternoon.", "ru": "Они весь день рыбачили на реке." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p252-08-russula",
+  "english": "russula",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сыроежка"],
+      "meaning": "Лесной гриб с хрупкой шляпкой самых разных цветов; его часто едят без варки, но он бывает и несъедобным.",
+      "inBook": true,
+      "examples": [
+        { "en": "A russula has a brittle cap in many bright colours.", "ru": "У сыроежки хрупкая шляпка самых ярких цветов." },
+        { "en": "We picked a basket full of russula in the forest.", "ru": "В лесу мы набрали полную корзину сыроежек." },
+        { "en": "Some russula are safe to eat, but others are not.", "ru": "Некоторые сыроежки съедобны, а некоторые нет." }
+      ]
+    }
+  ]
+}

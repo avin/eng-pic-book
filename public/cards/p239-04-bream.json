@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-04-bream",
+  "english": "bream",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лещ"],
+      "meaning": "Пресноводная рыба с высоким, сплюснутым с боков телом; водится в спокойных реках и озёрах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bream swam slowly along the river bottom.", "ru": "Лещ медленно плыл вдоль речного дна." },
+        { "en": "We caught a large bream near the bridge.", "ru": "Мы поймали крупного леща у моста." },
+        { "en": "Bream is a popular fish with anglers.", "ru": "Лещ — популярная рыба у рыбаков." }
+      ]
+    }
+  ]
+}

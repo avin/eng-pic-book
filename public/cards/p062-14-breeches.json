@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-14-breeches",
+  "english": "breeches",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бриджи"],
+      "meaning": "Брюки, которые доходят примерно до колена или чуть ниже; часто их носят для верховой езды.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore tan breeches and tall boots for riding.", "ru": "Для верховой езды она надела бежевые бриджи и высокие сапоги." },
+        { "en": "Old-fashioned breeches reached just below the knee.", "ru": "Старомодные бриджи доходили чуть ниже колена." },
+        { "en": "The gardener wore baggy breeches with big pockets.", "ru": "Садовник был в широких бриджах с большими карманами." }
+      ]
+    }
+  ]
+}

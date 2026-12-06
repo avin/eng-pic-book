@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-05-wallet",
+  "english": "wallet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["портмоне", "бумажник", "кошелёк"],
+      "meaning": "Плоский футляр для денег, банковских карт и документов, который обычно носят в кармане или в сумке. Часто он складывается пополам или вчетверо.",
+      "inBook": true,
+      "examples": [
+        { "en": "I put my bank card back into my wallet.", "ru": "Я убрал банковскую карту обратно в портмоне." },
+        { "en": "Someone stole his wallet on the train.", "ru": "В поезде у него украли бумажник." }
+      ]
+    }
+  ]
+}

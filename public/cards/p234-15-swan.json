@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-15-swan",
+  "english": "swan",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лебедь"],
+      "meaning": "Крупная водоплавающая птица с длинной изогнутой шеей и белым оперением.",
+      "inBook": true,
+      "examples": [
+        { "en": "A swan glided across the calm surface of the lake.", "ru": "Лебедь плыл по спокойной глади озера." },
+        { "en": "The swans on the river hissed at the ducks.", "ru": "Лебеди на реке шипели на уток." }
+      ]
+    }
+  ]
+}

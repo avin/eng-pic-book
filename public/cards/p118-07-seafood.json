@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p118-07-seafood",
+  "english": "seafood",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["морепродукты"],
+      "meaning": "Съедобные обитатели моря — рыба, креветки, мидии, кальмары и другие; обычно употребляется как собирательное слово и без множественного числа.",
+      "inBook": true,
+      "examples": [
+        { "en": "She ordered a seafood platter for two.", "ru": "Она заказала блюдо из морепродуктов на двоих." },
+        { "en": "I'm allergic to shellfish, so I avoid seafood.", "ru": "У меня аллергия на моллюсков, поэтому я не ем морепродукты." },
+        { "en": "The restaurant is famous for its fresh seafood.", "ru": "Ресторан славится свежими морепродуктами." }
+      ]
+    }
+  ]
+}

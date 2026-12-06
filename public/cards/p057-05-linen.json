@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-05-linen",
+  "english": "linen",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["постельное бельё"],
+      "meaning": "Простыни, наволочки, пододеяльники и другие текстильные вещи для постели; также отдел магазина, где их продают.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought new linen for the spare bedroom.", "ru": "Для запасной спальни мы купили новое постельное бельё." },
+        { "en": "Wash the linen on a hot cycle every week.", "ru": "Стирайте постельное бельё на горячем режиме каждую неделю." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["льняная ткань", "лён"],
+      "meaning": "Лёгкая и прочная ткань из волокон льна; из неё шьют одежду и постельное бельё.",
+      "examples": [
+        { "en": "She wore a white linen shirt on the beach.", "ru": "На пляже она была в белой льняной рубашке." },
+        { "en": "Linen creases easily, so iron it while it is still damp.", "ru": "Лён легко мнётся, поэтому гладьте его, пока он ещё влажный." }
+      ]
+    }
+  ]
+}

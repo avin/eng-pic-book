@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-04-launch-pad",
+  "english": "launch pad",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стартовая площадка"],
+      "meaning": "Специальная площадка, с которой стартуют ракеты; там ракету готовят, заправляют и подключают к системам.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rocket stood on the launch pad, ready for take-off.", "ru": "Ракета стояла на стартовой площадке, готовая к взлёту." },
+        { "en": "Workers moved the spacecraft to the launch pad at dawn.", "ru": "На рассвете рабочие перевезли космический корабль на стартовую площадку." },
+        { "en": "Thick smoke rose from the launch pad after the test.", "ru": "После испытания от стартовой площадки поднимался густой дым." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трамплин"],
+      "meaning": "Перенос: место или возможность, с которых что-то начинается и быстро развивается.",
+      "examples": [
+        { "en": "That job was a launch pad for her career.", "ru": "Эта работа стала трамплином для её карьеры." },
+        { "en": "The festival became a launch pad for new bands.", "ru": "Фестиваль стал трамплином для новых групп." }
+      ]
+    }
+  ]
+}

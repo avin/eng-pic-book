@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-02-skis",
+  "english": "skis",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лыжи"],
+      "meaning": "Длинные узкие пластины, которые крепят к ботинкам, чтобы скользить по снегу.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put on her skis and set off down the slope.", "ru": "Она надела лыжи и поехала с горы." },
+        { "en": "We carried our skis all the way to the top of the hill.", "ru": "Мы несли лыжи до самой вершины холма." }
+      ]
+    }
+  ]
+}

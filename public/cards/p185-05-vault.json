@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p185-05-vault",
+  "english": "vault",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["опорный прыжок"],
+      "meaning": "Прыжок в спортивной гимнастике через коня, при котором гимнаст опирается на руки; также само упражнение.",
+      "inBook": true,
+      "examples": [
+        { "en": "Her vault was the highest score of the day.", "ru": "Её опорный прыжок принёс самую высокую оценку за день." },
+        { "en": "The gymnast practised her vault for hours.", "ru": "Гимнастка часами отрабатывала опорный прыжок." },
+        { "en": "He performed a perfect vault in the final.", "ru": "В финале он выполнил безупречный опорный прыжок." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хранилище", "сейф"],
+      "meaning": "Прочное закрытое помещение в банке или музее, где хранят деньги и ценности.",
+      "examples": [
+        { "en": "The gold bars are kept in a vault under the bank.", "ru": "Слитки золота хранятся в хранилище под банком." },
+        { "en": "The museum's paintings are locked in a steel vault.", "ru": "Картины музея заперты в стальном хранилище." },
+        { "en": "The safe deposit boxes are inside the bank's vault.", "ru": "Банковские ячейки находятся внутри хранилища." }
+      ]
+    }
+  ]
+}

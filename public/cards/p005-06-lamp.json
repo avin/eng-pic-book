@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p005-06-lamp",
+  "english": "lamp",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["настольная лампа", "лампа"],
+      "meaning": "Светильник, который ставят на стол, тумбочку или полку, чтобы освещать место для работы или чтения.",
+      "inBook": true,
+      "examples": [
+        { "en": "He switched on the lamp on his desk.", "ru": "Он включил лампу на своём столе." },
+        { "en": "Please turn off the lamp before you go to sleep.", "ru": "Пожалуйста, выключи лампу, прежде чем ложиться спать." }
+      ]
+    }
+  ]
+}

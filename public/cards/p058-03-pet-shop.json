@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p058-03-pet-shop",
+  "english": "pet shop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зоомагазин"],
+      "meaning": "Магазин, где продают корм, клетки, аквариумы и другие товары для домашних животных.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought a bag of dog food from the pet shop.", "ru": "Мешок собачьего корма мы купили в зоомагазине." },
+        { "en": "The pet shop has a tank full of tropical fish.", "ru": "В зоомагазине есть аквариум с тропическими рыбками." },
+        { "en": "Ask at the pet shop about a cage for the hamster.", "ru": "Спросите в зоомагазине про клетку для хомяка." }
+      ]
+    }
+  ]
+}

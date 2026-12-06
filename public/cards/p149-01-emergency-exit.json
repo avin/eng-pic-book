@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p149-01-emergency-exit",
+  "english": "emergency exit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аварийный выход"],
+      "meaning": "Дополнительный выход из здания или транспорта, которым пользуются в экстренной ситуации.",
+      "inBook": true,
+      "examples": [
+        { "en": "Find the nearest emergency exit before the plane takes off.", "ru": "Найдите ближайший аварийный выход до взлёта самолёта." },
+        { "en": "The emergency exit is marked with a green sign.", "ru": "Аварийный выход обозначен зелёным знаком." },
+        { "en": "Do not block the emergency exit with your bag.", "ru": "Не загораживайте аварийный выход сумкой." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-10-backhand",
+  "english": "backhand",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["удар слева"],
+      "meaning": "В теннисе и сквоше удар по мячу тыльной стороной ракетки, когда мяч летит с той стороны, где ракетку не держат. У правши это удар слева.",
+      "inBook": true,
+      "examples": [
+        { "en": "Her backhand is much stronger than her forehand.", "ru": "Её удар слева намного сильнее, чем удар справа." },
+        { "en": "He lost the point with a weak backhand into the net.", "ru": "Он проиграл розыгрыш слабым ударом слева прямо в сетку." },
+        { "en": "Practise your backhand every day if you want to improve.", "ru": "Тренируй удар слева каждый день, если хочешь стать лучше." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-05-heron",
+  "english": "heron",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цапля"],
+      "meaning": "Длинноногая водная птица с длинной шеей и острым клювом; часами стоит неподвижно у воды и ловит рыбу.",
+      "inBook": true,
+      "examples": [
+        { "en": "A heron stood motionless at the edge of the pond.", "ru": "У края пруда неподвижно стояла цапля." },
+        { "en": "The heron stabbed a fish with its long, sharp beak.", "ru": "Цапля клюнула рыбу своим длинным острым клювом." },
+        { "en": "We saw a grey heron flying slowly over the river.", "ru": "Мы видели серую цаплю, медленно летящую над рекой." }
+      ]
+    }
+  ]
+}

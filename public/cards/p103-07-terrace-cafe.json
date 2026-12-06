@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p103-07-terrace-cafe",
+  "english": "terrace cafe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["уличное кафе", "кафе с террасой"],
+      "meaning": "Кафе с открытой площадкой на улице или на крыше, где можно сидеть на свежем воздухе.",
+      "inBook": true,
+      "examples": [
+        { "en": "They sat outside at a terrace cafe overlooking the square.", "ru": "Они сидели на улице в кафе с террасой с видом на площадь." },
+        { "en": "The terrace cafe serves excellent cakes and tea.", "ru": "В уличном кафе отличные пирожные и чай." },
+        { "en": "Let's meet at the terrace cafe by the river.", "ru": "Встретимся в уличном кафе у реки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p149-09-aisle",
+  "english": "aisle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "проход"
+      ],
+      "meaning": "Узкий проход между рядами полок, сидений или столов, например в магазине, библиотеке, театре или самолёте.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Walk down the aisle between the bookshelves.",
+          "ru": "Пройдите по проходу между книжными полками."
+        },
+        {
+          "en": "She sat on the aisle so she could leave quickly.",
+          "ru": "Она села у прохода, чтобы быстро выйти."
+        },
+        {
+          "en": "The bride walked slowly down the aisle.",
+          "ru": "Невеста медленно шла по проходу."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "walk down the aisle",
+      "ru": "пойти под венец, выйти замуж"
+    }
+  ]
+}

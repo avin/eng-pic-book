@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p187-05-finish",
+  "english": "finish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["финиш", "финишная черта"],
+      "meaning": "Конечная точка гонки или дистанции, где спортсмены пересекают линию и завершают заплыв, забег или катание.",
+      "inBook": true,
+      "examples": [
+        { "en": "The first skater crossed the finish in record time.", "ru": "Первый конькобежец пересёк финиш с рекордным временем." },
+        { "en": "Spectators cheered as the runners reached the finish.", "ru": "Зрители кричали, когда бегуны приблизились к финишу." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["заканчивать", "закончить"],
+      "meaning": "Доводить какое-либо дело, работу или действие до конца.",
+      "examples": [
+        { "en": "I will finish my homework before dinner.", "ru": "Я закончу домашнее задание до ужина." },
+        { "en": "Have you finished reading that book yet?", "ru": "Ты уже дочитал эту книгу?" }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Put the finishing touches on the poster.", "ru": "Сделать последние штрихи на плакате." }
+  ]
+}

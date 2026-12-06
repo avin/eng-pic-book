@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-16-deer",
+  "english": "deer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["олень"],
+      "meaning": "Стройное копытное животное, у самцов которого на голове ветвистые рога; живёт в лесах и парках.",
+      "inBook": true,
+      "examples": [
+        { "en": "A herd of deer grazed quietly in the park.", "ru": "Стадо оленей спокойно паслось в парке." },
+        { "en": "The deer lifted its head when it heard the car.", "ru": "Олень поднял голову, услышав машину." },
+        { "en": "We watched a deer cross the road at dusk.", "ru": "На закате мы видели, как олень перебегал дорогу." }
+      ]
+    }
+  ]
+}

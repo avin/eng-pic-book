@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-03-termite",
+  "english": "termite",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["термит"],
+      "meaning": "Насекомое, похожее на муравья, которое питается древесиной и строит большие гнёзда-холмы в жарких странах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Termites had eaten through the old wooden beams.", "ru": "Термиты прогрызли старые деревянные балки." },
+        { "en": "Termites can build huge mounds in hot countries.", "ru": "В жарких странах термиты строят огромные холмы." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-10-landing-gear",
+  "english": "landing gear",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шасси"],
+      "meaning": "Колёса и опоры самолёта, на которых он садится и катится по земле. В полёте шасси убирается.",
+      "inBook": true,
+      "examples": [
+        { "en": "The landing gear came down before the plane touched the runway.", "ru": "Шасси вышли до того, как самолёт коснулся полосы." },
+        { "en": "Pilots must check the landing gear before landing.", "ru": "Пилоты обязаны проверить шасси перед посадкой." },
+        { "en": "We felt a bump when the landing gear hit the ground.", "ru": "Мы почувствовали толчок, когда шасси коснулись земли." }
+      ]
+    }
+  ]
+}

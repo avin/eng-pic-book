@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-17-iced-tea",
+  "english": "iced tea",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чай со льдом", "холодный чай"],
+      "meaning": "Холодный чай со льдом, часто с лимоном и сахаром. Его пьют в жаркую погоду.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered two glasses of iced tea.", "ru": "Мы заказали два стакана чая со льдом." },
+        { "en": "Iced tea with lemon is perfect on a hot day.", "ru": "Чай со льдом и лимоном идеален в жаркий день." },
+        { "en": "Would you like your iced tea sweetened?", "ru": "Вы хотите чай со льдом с сахаром?" }
+      ]
+    }
+  ]
+}

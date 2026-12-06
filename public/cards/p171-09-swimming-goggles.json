@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p171-09-swimming-goggles",
+  "english": "swimming goggles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["очки для плавания"],
+      "meaning": "Очки с мягкой резиновой оправой, которые плотно прилегают к лицу и защищают глаза от воды и хлорки во время плавания.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put on her swimming goggles before diving into the pool.", "ru": "Она надела очки для плавания, прежде чем нырнуть в бассейн." },
+        { "en": "The goggles stopped the chlorine from stinging my eyes.", "ru": "Очки не дали хлорке щипать мне глаза." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-19-nave",
+  "english": "nave",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["неф"],
+      "meaning": "Центральная и самая длинная часть храма от входа до алтаря, где располагаются молящиеся.",
+      "inBook": true,
+      "examples": [
+        { "en": "The congregation sat in rows in the nave.", "ru": "Прихожане сидели рядами в нефе." },
+        { "en": "Huge stone columns line the nave of the cathedral.", "ru": "Огромные каменные колонны вытянулись вдоль нефа собора." }
+      ]
+    }
+  ]
+}

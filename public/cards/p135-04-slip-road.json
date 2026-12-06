@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-04-slip-road",
+  "english": "slip road",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["въезд на автостраду", "съезд с автострады"],
+      "meaning": "Короткая дорога, которая соединяет автостраду с другой дорогой и служит для въезда на неё или съезда с неё.",
+      "inBook": true,
+      "examples": [
+        { "en": "Join the motorway from the slip road on the left.", "ru": "Выезжайте на автостраду с въезда слева." },
+        { "en": "Use the slip road to leave the motorway at junction twelve.", "ru": "Съезжайте с автострады по съезду на двенадцатой развязке." },
+        { "en": "The slip road was busy with cars in the rush hour.", "ru": "В час пик на въезде было много машин." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-11-sidedeck",
+  "english": "sidedeck",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боковая палуба"],
+      "meaning": "Узкая полоса палубы вдоль борта яхты, по которой перемещается экипаж.",
+      "inBook": true,
+      "examples": [
+        { "en": "The crew leaned out over the sidedeck to keep the boat level.", "ru": "Экипаж свесился с боковой палубы, чтобы выровнять лодку." },
+        { "en": "Walk carefully along the sidedeck; it can be slippery.", "ru": "Идите по боковой палубе осторожно, она может быть скользкой." },
+        { "en": "Sailors clip their safety harnesses to the sidedeck.", "ru": "Моряки пристёгивают страховочные ремни к боковой палубе." }
+      ]
+    }
+  ]
+}

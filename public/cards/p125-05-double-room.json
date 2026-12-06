@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p125-05-double-room",
+  "english": "double room",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["номер на двоих", "двухместный номер"],
+      "meaning": "Номер в гостинице для двух человек, обычно с одной двуспальной кроватью.",
+      "inBook": true,
+      "examples": [
+        { "en": "We asked for a double room with a view of the sea.", "ru": "Мы попросили двухместный номер с видом на море." },
+        { "en": "A double room costs more than a single.", "ru": "Двухместный номер стоит дороже одноместного." },
+        { "en": "The double room has a large bed and a bathroom.", "ru": "В двухместном номере большая кровать и ванная комната." }
+      ]
+    }
+  ]
+}

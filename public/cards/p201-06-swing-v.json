@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-06-swing-v",
+  "english": "swing (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["выполнить свинг", "сделать замах"],
+      "meaning": "В гольфе — сделать замах клюшкой и ударить по мячу. Также о любом круговом движении руки или клюшки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Keep your head still when you swing the club.", "ru": "Держи голову неподвижно, когда делаешь замах клюшкой." },
+        { "en": "She swung hard and sent the ball far down the fairway.", "ru": "Она сильно замахнулась и отправила мяч далеко по фервею." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["качаться", "раскачиваться"],
+      "meaning": "Двигаться вперёд и назад или по дуге, подвешенным на чём-либо.",
+      "examples": [
+        { "en": "The children swung on the garden gate.", "ru": "Дети качались на садовой калитке." },
+        { "en": "The lamp swung gently in the wind.", "ru": "Лампа тихо раскачивалась на ветру." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["качели"],
+      "meaning": "Сиденье на верёвках или цепях, на котором качаются дети.",
+      "examples": [
+        { "en": "The swing in the park was painted bright red.", "ru": "Качели в парке были выкрашены в яркий красный цвет." },
+        { "en": "Push the swing gently so she does not fall.", "ru": "Слегка толкни качели, чтобы она не упала." }
+      ]
+    }
+  ]
+}

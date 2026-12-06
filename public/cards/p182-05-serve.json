@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-05-serve",
+  "english": "serve",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "подача"
+      ],
+      "meaning": "В волейболе и теннисе: первый удар, которым игрок начинает розыгрыш мяча, перебрасывая его через сетку.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Her serve was too fast for the other team to return.",
+          "ru": "Её подача была слишком быстрой, и соперники не смогли её принять."
+        },
+        {
+          "en": "He won the point with a powerful serve.",
+          "ru": "Он выиграл розыгрыш мощной подачей."
+        },
+        {
+          "en": "A good serve can change the whole game.",
+          "ru": "Хорошая подача может изменить весь ход игры."
+        }
+      ]
+    }
+  ]
+}

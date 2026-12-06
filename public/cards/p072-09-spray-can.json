@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-09-spray-can",
+  "english": "spray can",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аэрозольный баллон", "аэрозоль"],
+      "meaning": "Металлический или пластиковый баллон с распылителем, из которого под давлением выходит жидкость или краска.",
+      "inBook": true,
+      "examples": [
+        { "en": "She used a spray can of furniture polish on the table.", "ru": "Она протёрла стол аэрозолем для мебели." },
+        { "en": "The can of spray deodorant is almost empty.", "ru": "Баллон дезодоранта-спрея почти пустой." },
+        { "en": "He painted the wall with a black spray can.", "ru": "Он покрасил стену чёрной краской из аэрозольного баллона." }
+      ]
+    }
+  ]
+}

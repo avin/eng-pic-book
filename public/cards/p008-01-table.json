@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p008-01-table",
+  "english": "table",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стол"],
+      "meaning": "Мебель с плоской поверхностью на ножках, за которой едят, работают или играют.",
+      "inBook": true,
+      "examples": [
+        { "en": "Dinner is on the table.", "ru": "Ужин уже на столе." },
+        { "en": "We ate breakfast at the kitchen table.", "ru": "Мы завтракали за кухонным столом." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["таблица"],
+      "meaning": "Список данных, расположенных по строкам и столбцам, чтобы их было удобно сравнивать.",
+      "examples": [
+        { "en": "Look at the table of prices on page five.", "ru": "Посмотри таблицу цен на пятой странице." },
+        { "en": "Put the results into a table.", "ru": "Внеси результаты в таблицу." }
+      ]
+    }
+  ]
+}

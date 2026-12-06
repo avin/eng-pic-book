@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p034-02-nausea",
+  "english": "nausea",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тошнота"],
+      "meaning": "Неприятное ощущение в желудке, когда хочется вырвать; бывает, например, при болезни, в транспорте или при беременности.",
+      "inBook": true,
+      "examples": [
+        { "en": "He felt a wave of nausea on the boat.", "ru": "На лодке его накатила волна тошноты." },
+        { "en": "Nausea is a common side effect of this medicine.", "ru": "Тошнота — частый побочный эффект этого лекарства." },
+        { "en": "The smell of petrol filled her with nausea.", "ru": "Запах бензина вызвал у неё тошноту." }
+      ]
+    }
+  ]
+}

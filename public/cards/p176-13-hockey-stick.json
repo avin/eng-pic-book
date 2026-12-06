@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-13-hockey-stick",
+  "english": "hockey stick",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клюшка"],
+      "meaning": "Длинная клюшка с изогнутым концом, которой игроки в хоккей ведут и бьют шайбу или мяч.",
+      "inBook": true,
+      "examples": [
+        { "en": "He bought a new hockey stick last week.", "ru": "На прошлой неделе он купил новую хоккейную клюшку." },
+        { "en": "The goalkeeper dropped his hockey stick on the ice.", "ru": "Вратарь уронил клюшку на лёд." }
+      ]
+    }
+  ]
+}

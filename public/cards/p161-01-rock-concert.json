@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p161-01-rock-concert",
+  "english": "rock concert",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["рок-концерт"],
+      "meaning": "Концерт рок-музыки, обычно громкий, с электрогитарами и барабанами.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went to a rock concert at the stadium.", "ru": "Мы ходили на рок-концерт на стадионе." },
+        { "en": "The rock concert was loud and full of energy.", "ru": "Рок-концерт был громким и полным энергии." },
+        { "en": "Tickets for the rock concert sold out in an hour.", "ru": "Билеты на рок-концерт раскупили за час." }
+      ]
+    }
+  ]
+}

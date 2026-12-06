@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-10-waitress",
+  "english": "waitress",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["официантка"],
+      "meaning": "Женщина, которая обслуживает посетителей в кафе или ресторане: принимает заказ и приносит еду и напитки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The waitress brought us the menu and a jug of water.", "ru": "Официантка принесла нам меню и кувшин с водой." },
+        { "en": "Could you ask the waitress for the bill, please?", "ru": "Попросите, пожалуйста, официантку принести счёт." },
+        { "en": "She worked as a waitress during her summer holidays.", "ru": "Летом, на каникулах, она работала официанткой." }
+      ]
+    }
+  ]
+}

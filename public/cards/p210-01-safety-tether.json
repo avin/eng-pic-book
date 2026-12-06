@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p210-01-safety-tether",
+  "english": "safety tether",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["страховочный фал", "страховочный трос"],
+      "meaning": "Прочный трос, которым астронавт пристёгивается к кораблю или станции, чтобы не улететь в космос во время работы снаружи.",
+      "inBook": true,
+      "examples": [
+        { "en": "The astronaut clipped his safety tether to the handrail.", "ru": "Астронавт пристегнул страховочный фал к поручню." },
+        { "en": "Always keep your safety tether attached during a spacewalk.", "ru": "Во время выхода в открытый космос всегда держи страховочный фал пристёгнутым." },
+        { "en": "The safety tether snapped, and the tool floated away.", "ru": "Фал оборвался, и инструмент уплыл в космос." }
+      ]
+    }
+  ]
+}

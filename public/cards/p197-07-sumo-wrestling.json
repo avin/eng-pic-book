@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-07-sumo-wrestling",
+  "english": "sumo wrestling",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["борьба сумо"],
+      "meaning": "Японская борьба, в которой два борца очень большого веса пытаются вытолкнуть друг друга из круга или заставить соперника коснуться земли.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sumo wrestling is very popular in Japan.", "ru": "Борьба сумо очень популярна в Японии." },
+        { "en": "We watched a sumo wrestling tournament on television.", "ru": "Мы смотрели по телевизору турнир по борьбе сумо." },
+        { "en": "Sumo wrestling bouts are often over in seconds.", "ru": "Поединки в борьбе сумо часто заканчиваются за считаные секунды." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-06-coffee-machine",
+  "english": "coffee machine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кофемашина"],
+      "meaning": "Аппарат, который варит кофе из молотых зёрен или из капсул.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought a new coffee machine for the office.", "ru": "Она купила для офиса новую кофемашину." },
+        { "en": "Press this button on the coffee machine to make a latte.", "ru": "Нажмите эту кнопку на кофемашине, чтобы сделать латте." },
+        { "en": "The coffee machine has been broken since Monday.", "ru": "Кофемашина сломалась ещё в понедельник." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-07-sundial",
+  "english": "sundial",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["солнечные часы"],
+      "meaning": "Старинные часы без механизма: тень от стержня падает на циферблат и показывает время по солнцу.",
+      "inBook": true,
+      "examples": [
+        { "en": "The old sundial in the garden still shows the time correctly.", "ru": "Старые солнечные часы в саду до сих пор показывают точное время." },
+        { "en": "We could not read the sundial because it was cloudy.", "ru": "Мы не могли определить время по солнечным часам, потому что было облачно." }
+      ]
+    }
+  ]
+}

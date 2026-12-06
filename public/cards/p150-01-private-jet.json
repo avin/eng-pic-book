@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-01-private-jet",
+  "english": "private jet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["частный реактивный самолёт", "частный самолёт"],
+      "meaning": "Небольшой реактивный самолёт, который принадлежит одному человеку или компании и используется для личных или деловых поездок, а не для регулярных рейсов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The businessman flew to Paris on his private jet.", "ru": "Бизнесмен полетел в Париж на своём частном самолёте." },
+        { "en": "They hired a private jet for the weekend wedding.", "ru": "Они наняли частный самолёт на выходные, для свадьбы." },
+        { "en": "Only a few celebrities own a private jet.", "ru": "Частный реактивный самолёт есть лишь у немногих знаменитостей." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p125-09-laundry-service",
+  "english": "laundry service",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прачечная", "услуга стирки"],
+      "meaning": "Услуга гостиницы: стирка и глажка одежды гостей.",
+      "inBook": true,
+      "examples": [
+        { "en": "I sent my shirts to the laundry service.", "ru": "Я отдал рубашки в прачечную гостиницы." },
+        { "en": "Laundry service takes two days, so plan ahead.", "ru": "Стирка занимает два дня, так что планируйте заранее." },
+        { "en": "The laundry service returned my suit, freshly pressed.", "ru": "Из прачечной вернули мой костюм, свежевыглаженный." }
+      ]
+    }
+  ]
+}

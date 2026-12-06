@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-07-hacksaw",
+  "english": "hacksaw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ножовка по металлу"],
+      "meaning": "Ножовка с тонким полотном в натянутой рамке, которой пилят металл, трубы и пластик.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a hacksaw to cut through the steel bar.", "ru": "Перепилите стальной прут ножовкой по металлу." },
+        { "en": "The blade of the hacksaw snapped in the middle.", "ru": "Полотно ножовки по металлу сломалось посередине." },
+        { "en": "A fine-toothed hacksaw works best for thin metal.", "ru": "Для тонкого металла лучше всего подходит ножовка по металлу с мелкими зубьями." }
+      ]
+    }
+  ]
+}

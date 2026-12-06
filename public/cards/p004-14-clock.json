@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-14-clock",
+  "english": "clock",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["часы", "настенные часы"],
+      "meaning": "Прибор, который показывает время; в комнате обычно стоит на стене, на полке или на столе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The clock on the wall says it is half past nine.", "ru": "Часы на стене показывают половину десятого." },
+        { "en": "The clock struck midnight, and everyone cheered.", "ru": "Часы пробили полночь, и все радостно закричали «ура»." },
+        { "en": "We need to wind this clock every week.", "ru": "Эти часы нужно заводить каждую неделю." }
+      ]
+    }
+  ]
+}

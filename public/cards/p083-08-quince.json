@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-08-quince",
+  "english": "quince",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["айва"],
+      "meaning": "Твёрдый жёлто-зелёный плод, похожий на грушу или яблоко; сырым его почти не едят, а варят, пекут или делают из него варенье.",
+      "inBook": true,
+      "examples": [
+        { "en": "Quince jelly is lovely with cheese.", "ru": "Желе из айвы отлично сочетается с сыром." },
+        { "en": "Quinces are hard and need cooking before you eat them.", "ru": "Айва твёрдая, её нужно варить перед едой." },
+        { "en": "The quince tree at the bottom of the garden flowers in spring.", "ru": "Айва в конце сада цветёт весной." }
+      ]
+    }
+  ]
+}

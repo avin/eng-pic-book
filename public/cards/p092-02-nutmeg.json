@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p092-02-nutmeg",
+  "english": "nutmeg",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мускатный орех"],
+      "meaning": "Твёрдое коричневое семя тропического дерева; его натирают или молотят и добавляют в выпечку, соусы и картофельное пюре.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grate a little nutmeg over the apple pie.", "ru": "Натрите немного мускатного ореха на яблочный пирог." },
+        { "en": "Nutmeg gives the mashed potatoes a warm flavour.", "ru": "Мускатный орех придаёт картофельному пюре тёплый вкус." },
+        { "en": "Whole nutmeg keeps much longer than ground.", "ru": "Целый мускатный орех хранится гораздо дольше молотого." }
+      ]
+    }
+  ]
+}

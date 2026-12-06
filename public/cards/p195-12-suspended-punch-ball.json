@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p195-12-suspended-punch-ball",
+  "english": "suspended punch ball",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "подвесная боксёрская груша"
+      ],
+      "meaning": "Небольшой кожаный шар, который крепится резиновыми тягами к платформе или стене. Боксёр бьёт по нему, отрабатывая скорость, точность и чувство ритма.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He practises his speed on the suspended punch ball.",
+          "ru": "Он тренирует скорость на подвесной боксёрской груше."
+        },
+        {
+          "en": "The suspended punch ball bounced back quickly after every punch.",
+          "ru": "После каждого удара шар быстро возвращался назад."
+        },
+        {
+          "en": "This suspended punch ball helps a boxer keep good timing.",
+          "ru": "Эта подвесная груша помогает боксёру сохранять хорошее чувство времени."
+        }
+      ]
+    }
+  ]
+}

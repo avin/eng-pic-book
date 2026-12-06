@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p179-08-dig",
+  "english": "dig",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["приём подачи снизу", "приём мяча снизу"],
+      "meaning": "В волейболе: приём сильного мяча снизу, сцепленными руками, чтобы не дать ему упасть на площадку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Her dig saved the ball from hitting the floor.", "ru": "Её приём снизу спас мяч от падения на площадку." },
+        { "en": "That was a brilliant dig by our libero.", "ru": "Это был отличный приём снизу нашего либеро." },
+        { "en": "One good dig can turn the rally in your favour.", "ru": "Один хороший приём снизу может переломить розыгрыш в вашу пользу." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["раскопки"],
+      "meaning": "Работа по раскапыванию земли, чтобы найти древние предметы или следы прошлого.",
+      "examples": [
+        { "en": "The archaeologists made an exciting dig in the valley.", "ru": "Археологи провели интересные раскопки в долине." },
+        { "en": "We went on a dig to look for ancient pottery.", "ru": "Мы поехали на раскопки искать древнюю керамику." },
+        { "en": "The dig uncovered the walls of an old Roman town.", "ru": "Раскопки открыли стены древнего римского города." }
+      ]
+    }
+  ]
+}

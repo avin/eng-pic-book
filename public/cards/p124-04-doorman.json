@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p124-04-doorman",
+  "english": "doorman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["швейцар"],
+      "meaning": "Служащий у входа в гостиницу, ресторан или дом, который открывает двери и помогает гостям.",
+      "inBook": true,
+      "examples": [
+        { "en": "The doorman opened the heavy glass door for us.", "ru": "Швейцар открыл для нас тяжёлую стеклянную дверь." },
+        { "en": "A doorman in a grey uniform stood outside the hotel.", "ru": "Швейцар в сером мундире стоял у входа в гостиницу." },
+        { "en": "Tip the doorman when he carries your bags.", "ru": "Дайте швейцару чаевые, если он понесёт ваши сумки." }
+      ]
+    }
+  ]
+}

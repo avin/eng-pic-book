@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-06-burger",
+  "english": "burger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гамбургер", "бургер"],
+      "meaning": "Котлета из рубленого мяса в булочке. В разговорной речи так называют и всё блюдо целиком.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have a burger and chips, please.", "ru": "Мне, пожалуйста, бургер с картошкой фри." },
+        { "en": "The burger was overcooked and rather dry.", "ru": "Бургер был переварен и довольно сухой." },
+        { "en": "We ordered two burgers and a portion of onion rings.", "ru": "Мы заказали два бургера и порцию луковых колец." }
+      ]
+    }
+  ]
+}

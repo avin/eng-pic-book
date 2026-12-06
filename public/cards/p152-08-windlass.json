@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p152-08-windlass",
+  "english": "windlass",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["брашпиль"],
+      "meaning": "Лебёдка на носу судна для подъёма якоря и натяжения якорной цепи.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sailors used the windlass to raise the anchor.", "ru": "Матросы использовали брашпиль, чтобы поднять якорь." },
+        { "en": "The windlass groaned as the heavy chain came up.", "ru": "Брашпиль скрипел, когда тяжёлая цепь поднималась." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p071-02-liquorice",
+  "english": "liquorice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лакрица"],
+      "meaning": "Сладкое вещество из корня лакричного растения с характерным терпким вкусом; из него делают конфеты и напитки.",
+      "inBook": true,
+      "examples": [
+        { "en": "He likes black liquorice more than sweets.", "ru": "Он любит чёрную лакрицу больше, чем обычные конфеты." },
+        { "en": "Liquorice has a strong taste that some people dislike.", "ru": "У лакрицы сильный вкус, который некоторым не нравится." },
+        { "en": "The shop sells liquorice allsorts in a tin.", "ru": "В магазине продают ассорти из лакричных конфет в жестяной банке." }
+      ]
+    }
+  ],
+  "note": "В британском английском пишется liquorice, в американском — licorice."
+}

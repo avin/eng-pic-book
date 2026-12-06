@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-10-block-v",
+  "english": "block (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["блокировать", "перекрывать путь"],
+      "meaning": "В баскетболе: мешать броску соперника, поднимая руку или выпрыгивая ему навстречу.",
+      "inBook": true,
+      "examples": [
+        { "en": "He blocked the shot with his long arms.", "ru": "Он заблокировал бросок своими длинными руками." },
+        { "en": "The defender blocked her path to the basket.", "ru": "Защитник перекрыл ей путь к корзине." },
+        { "en": "Our centre blocked three shots in the first half.", "ru": "Наш центровой заблокировал три броска в первом тайме." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["перекрывать", "загораживать"],
+      "meaning": "Загораживать проход или дорогу так, что через них нельзя пройти или проехать.",
+      "examples": [
+        { "en": "Roadworks blocked the main road for a week.", "ru": "Дорожные работы перекрыли главную дорогу на неделю." },
+        { "en": "Someone parked a van and blocked the drive.", "ru": "Кто-то поставил фургон и загородил подъезд." },
+        { "en": "Fallen trees blocked the path after the storm.", "ru": "После бури упавшие деревья перегородили тропинку." }
+      ]
+    }
+  ]
+}

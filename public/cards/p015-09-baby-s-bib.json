@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p015-09-baby-s-bib",
+  "english": "baby's bib",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["слюнявчик", "нагрудник"],
+      "meaning": "Мягкая салфетка с завязками или застёжкой на шее, которую надевают ребёнку, чтобы защитить одежду от еды и слюны.",
+      "inBook": true,
+      "examples": [
+        { "en": "She tied a bib round the baby's neck before lunch.", "ru": "Перед обедом она завязала слюнявчик малышу на шее." },
+        { "en": "Wash the baby's bib after every meal, or it will stain.", "ru": "Стирайте слюнявчик малыша после каждой еды, иначе он запачкается." },
+        { "en": "The baby's bib is covered in banana.", "ru": "Слюнявчик малыша весь в банане." }
+      ]
+    }
+  ]
+}

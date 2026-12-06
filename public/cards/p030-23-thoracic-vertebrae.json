@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-23-thoracic-vertebrae",
+  "english": "thoracic vertebrae",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грудные позвонки"],
+      "meaning": "Двенадцать позвонков средней части позвоночника, к которым крепятся рёбра.",
+      "inBook": true,
+      "examples": [
+        { "en": "The thoracic vertebrae are attached to the ribs.", "ru": "К грудным позвонкам прикреплены рёбра." },
+        { "en": "Twelve thoracic vertebrae form the middle of the spine.", "ru": "Двенадцать грудных позвонков образуют среднюю часть позвоночника." },
+        { "en": "The pain she felt was in her thoracic vertebrae.", "ru": "Боль, которую она чувствовала, была в грудных позвонках." }
+      ]
+    }
+  ],
+  "note": "Единственное число — thoracic vertebra (грудной позвонок)."
+}

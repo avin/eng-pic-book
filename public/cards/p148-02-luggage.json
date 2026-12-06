@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p148-02-luggage",
+  "english": "luggage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "багаж"
+      ],
+      "meaning": "Чемоданы и сумки, которые человек берёт с собой в поездку.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Our luggage is still on the plane.",
+          "ru": "Наш багаж всё ещё в самолёте."
+        },
+        {
+          "en": "Please leave your luggage with the porter.",
+          "ru": "Пожалуйста, оставьте багаж у носильщика."
+        },
+        {
+          "en": "She packed her luggage the night before the trip.",
+          "ru": "Она собрала багаж накануне поездки."
+        }
+      ]
+    }
+  ],
+  "note": "Неисчисляемое слово: нельзя сказать «two luggages». Говорят «two pieces of luggage»."
+}

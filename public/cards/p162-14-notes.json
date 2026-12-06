@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-14-notes",
+  "english": "notes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ноты", "нотный текст"],
+      "meaning": "Нотная запись музыкального произведения, по которой его играют или поют.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sat down at the piano and opened her notes.", "ru": "Она села за пианино и открыла ноты." },
+        { "en": "I forgot my notes, so I played from memory.", "ru": "Я забыл ноты, поэтому играл по памяти." },
+        { "en": "The band's notes were written out by hand.", "ru": "Ноты группы были записаны от руки." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["конспект", "записи"],
+      "meaning": "Короткие записи, которые делают во время лекции или чтения, чтобы потом вспомнить главное.",
+      "examples": [
+        { "en": "Make sure you take notes during the lecture.", "ru": "Обязательно делай записи во время лекции." },
+        { "en": "I lent my notes to a friend who missed the class.", "ru": "Я дал свой конспект другу, который пропустил занятие." },
+        { "en": "Her notes were so detailed that I passed the exam.", "ru": "Её конспекты были такими подробными, что я сдал экзамен." }
+      ]
+    }
+  ]
+}

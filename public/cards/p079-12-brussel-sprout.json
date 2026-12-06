@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p079-12-brussel-sprout",
+  "english": "brussel sprout",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["брюссельская капуста"],
+      "meaning": "Маленькие круглые кочанчики капусты, растущие плотно друг к другу на толстом стебле; их обычно варят или жарят, особенно к рождественскому ужину.",
+      "inBook": true,
+      "examples": [
+        { "en": "Brussels sprouts are a traditional side dish at Christmas.", "ru": "Брюссельская капуста — традиционный гарнир к рождественскому ужину." },
+        { "en": "Cut a cross in the base of each Brussels sprout before boiling.", "ru": "Перед варкой сделайте крестообразный надрез у основания каждой брюссельской капусты." },
+        { "en": "He roasted Brussels sprouts with bacon and chestnuts.", "ru": "Он запёк брюссельскую капусту с беконом и каштанами." }
+      ]
+    }
+  ],
+  "note": "В книге написано brussel sprout; правильное написание — Brussels sprout(s)."
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-17-thigh",
+  "english": "thigh",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бедро"],
+      "meaning": "Верхняя часть ноги между коленом и тазом.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sat with her hands resting on her thighs.", "ru": "Она сидела, положив руки на бёдра." },
+        { "en": "He pulled a muscle in his thigh during the match.", "ru": "Во время матча он потянул мышцу бедра." }
+      ]
+    }
+  ]
+}

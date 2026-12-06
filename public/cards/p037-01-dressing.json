@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-01-dressing",
+  "english": "dressing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["повязка"],
+      "meaning": "Материал, которым закрывают рану, чтобы её защитить и не дать ей загрязниться.",
+      "inBook": true,
+      "examples": [
+        { "en": "The nurse changed the dressing on my wound.", "ru": "Медсестра сменила повязку на моей ране." },
+        { "en": "Keep the dressing clean and dry.", "ru": "Держите повязку чистой и сухой." },
+        { "en": "A large dressing covered his shoulder.", "ru": "Большая повязка закрывала его плечо." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["заправка", "соус"],
+      "meaning": "Жидкая смесь из масла, уксуса, специй или йогурта, которой поливают салат.",
+      "examples": [
+        { "en": "Add the dressing just before you serve the salad.", "ru": "Заправьте салат непосредственно перед подачей." },
+        { "en": "I like honey and mustard dressing on my salad.", "ru": "Я люблю заправку из мёда и горчицы для салата." },
+        { "en": "Could I have the dressing on the side, please?", "ru": "Можно заправку отдельно, пожалуйста?" }
+      ]
+    }
+  ]
+}

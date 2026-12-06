@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-08-leopard",
+  "english": "leopard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["леопард"],
+      "meaning": "Крупная пятнистая кошка из Африки и Азии, отлично умеющая лазать по деревьям.",
+      "inBook": true,
+      "examples": [
+        { "en": "The leopard dragged its prey up into a tree.", "ru": "Леопард затащил добычу на дерево." },
+        { "en": "Leopards hunt mostly at night and rest in trees by day.", "ru": "Леопарды охотятся в основном ночью, а днём отдыхают на деревьях." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p074-03-meat-hook",
+  "english": "meat hook",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мясной крюк", "крюк для мяса"],
+      "meaning": "Металлический крюк, на котором в мясной лавке подвешивают туши или большие куски мяса.",
+      "inBook": true,
+      "examples": [
+        { "en": "The carcass hung from a meat hook in the butcher's shop.", "ru": "В мясной лавке туша висела на мясном крюке." },
+        { "en": "He hung the joint of beef on a meat hook.", "ru": "Он повесил говяжий отруб на мясной крюк." },
+        { "en": "The old meat hooks are still in the cold room.", "ru": "Старые мясные крюки до сих пор висят в холодной комнате." }
+      ]
+    }
+  ]
+}

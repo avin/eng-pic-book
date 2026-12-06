@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p161-12-dancers",
+  "english": "dancers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["танцоры", "танцовщики"],
+      "meaning": "Люди, которые профессионально танцуют, обычно на сцене или в шоу.",
+      "inBook": true,
+      "examples": [
+        { "en": "The dancers moved gracefully across the stage.", "ru": "Танцоры грациозно двигались по сцене." },
+        { "en": "Several dancers performed in front of the audience.", "ru": "Перед публикой выступили несколько танцоров." },
+        { "en": "The dancers rehearsed for hours before the show.", "ru": "Перед шоу танцоры репетировали часами." }
+      ]
+    }
+  ]
+}

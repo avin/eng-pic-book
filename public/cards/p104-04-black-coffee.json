@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-04-black-coffee",
+  "english": "black coffee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чёрный кофе"],
+      "meaning": "Кофе без молока и сливок, крепкий и немного горький.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a black coffee, no sugar.", "ru": "Мне, пожалуйста, чёрный кофе без сахара." },
+        { "en": "He always orders black coffee after dinner.", "ru": "После ужина он всегда заказывает чёрный кофе." },
+        { "en": "Black coffee tastes bitter without any milk.", "ru": "Чёрный кофе без молока горчит." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p187-06-skater",
+  "english": "skater",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["конькобежец", "фигурист"],
+      "meaning": "Спортсмен, который катается на коньках: в скоростном беге — конькобежец, в фигурном катании — фигурист.",
+      "inBook": true,
+      "examples": [
+        { "en": "The skater glided smoothly across the ice.", "ru": "Конькобежец плавно скользил по льду." },
+        { "en": "She is an ambitious skater who trains every morning.", "ru": "Она амбициозная фигуристка, которая тренируется каждое утро." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скейтбордист", "роллер"],
+      "meaning": "Человек, который катается на скейтборде или роликах, часто для развлечения или трюков.",
+      "examples": [
+        { "en": "The skaters practised tricks at the local skate park.", "ru": "Скейтбордисты отрабатывали трюки в местном скейт-парке." },
+        { "en": "A group of skaters rolled down the hill together.", "ru": "Группа роллеров вместе съехала с холма." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p069-01-bar-code",
+  "english": "bar code",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["штрихкод", "штрих-код"],
+      "meaning": "Набор чёрных полос разной толщины на упаковке товара; кассир сканирует его, чтобы узнать цену.",
+      "inBook": true,
+      "examples": [
+        { "en": "Scan the bar code on the packet to check the price.", "ru": "Отсканируйте штрихкод на упаковке, чтобы проверить цену." },
+        { "en": "The bar code is printed on the back of the bottle.", "ru": "Штрихкод напечатан на задней стороне бутылки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-07-heater-controls",
+  "english": "heater controls",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["регулятор обогрева", "регуляторы отопления салона"],
+      "meaning": "Кнопки и ручки на панели автомобиля, которыми регулируют температуру и поток тёплого воздуха в салоне.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could you adjust the heater controls? It's freezing back here.", "ru": "Не могли бы вы отрегулировать обогрев? Сзади ужасно холодно." },
+        { "en": "The heater controls are next to the gear stick.", "ru": "Регуляторы обогрева находятся рядом с рычагом переключения передач." },
+        { "en": "He turned the heater controls to full to defrost the windscreen.", "ru": "Он выставил обогрев на максимум, чтобы разморозить лобовое стекло." }
+      ]
+    }
+  ]
+}

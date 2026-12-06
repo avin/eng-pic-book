@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p014-05-potty",
+  "english": "potty",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["горшок"],
+      "meaning": "Детский горшок, на который малыш садится, когда учится ходить в туалет.",
+      "inBook": true,
+      "examples": [
+        { "en": "The toddler sat on the potty and giggled.", "ru": "Малыш сел на горшок и захихикал." },
+        { "en": "We are trying to get him out of nappies and onto the potty.", "ru": "Мы пытаемся отучить его от подгузников и приучить к горшку." },
+        { "en": "Please wash the potty after every use.", "ru": "Пожалуйста, мойте горшок после каждого использования." }
+      ]
+    }
+  ]
+}

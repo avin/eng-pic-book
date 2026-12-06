@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p069-09-cereals",
+  "english": "cereals",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сухие завтраки", "хлопья", "злаки"],
+      "meaning": "Продукты из зерна, например овсяные или кукурузные хлопья, которые едят на завтрак с молоком.",
+      "inBook": true,
+      "examples": [
+        { "en": "I eat cereals with milk for breakfast.", "ru": "На завтрак я ем хлопья с молоком." },
+        { "en": "The cereals are on the top shelf.", "ru": "Сухие завтраки стоят на верхней полке." }
+      ]
+    }
+  ]
+}

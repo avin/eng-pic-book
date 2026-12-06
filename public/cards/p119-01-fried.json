@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-01-fried",
+  "english": "fried",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["жареный", "обжаренный"],
+      "meaning": "Приготовленный на сковороде или во фритюре, в масле или жире.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like fried eggs with bacon for breakfast.", "ru": "На завтрак я хочу яичницу с беконом." },
+        { "en": "Fried chicken is my favourite takeaway.", "ru": "Жареная курица — моя любимая еда на вынос." },
+        { "en": "The fried onions smelled wonderful in the kitchen.", "ru": "Жареный лук на кухне пах чудесно." }
+      ]
+    }
+  ]
+}

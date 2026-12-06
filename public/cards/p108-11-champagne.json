@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-11-champagne",
+  "english": "champagne",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "шампанское"
+      ],
+      "meaning": "Игристое белое или розовое вино, которое делают во французском регионе Шампань. Его обычно пьют на праздниках.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We celebrated with a glass of champagne.",
+          "ru": "Мы отпраздновали бокалом шампанского."
+        },
+        {
+          "en": "The bottle of champagne was cold and ready to open.",
+          "ru": "Бутылка шампанского была холодной и готова к открытию."
+        }
+      ]
+    }
+  ],
+  "note": "Настоящее champagne бывает только из одноимённого французского региона, остальное игристое вино называют sparkling wine."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-08-crew-hatch",
+  "english": "crew hatch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["люк кабины экипажа"],
+      "meaning": "Люк, через который экипаж входит в кабину космического корабля и выходит из неё.",
+      "inBook": true,
+      "examples": [
+        { "en": "The crew hatch closed with a loud click.", "ru": "Люк кабины экипажа закрылся с громким щелчком." },
+        { "en": "Astronauts climbed through the crew hatch before launch.", "ru": "Перед запуском астронавты пролезли через люк кабины экипажа." },
+        { "en": "Engineers checked the seal of the crew hatch.", "ru": "Инженеры проверили герметичность люка кабины экипажа." }
+      ]
+    }
+  ]
+}

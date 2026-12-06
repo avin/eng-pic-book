@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-06-stalk",
+  "english": "stalk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["черешок"],
+      "meaning": "Тонкая ножка, которая соединяет лист или плод с веткой или стеблем.",
+      "inBook": true,
+      "examples": [
+        { "en": "Snap off the leaf stalk close to the base.", "ru": "Отломи черешок листа у самого основания." },
+        { "en": "Cut the stalks off the cherries before you wash them.", "ru": "Перед мытьём отрежь черешки у вишен." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стебель"],
+      "meaning": "Главная стеблевая часть растения, на которой крепятся листья и цветы.",
+      "examples": [
+        { "en": "The tall stalk of the sunflower bent in the wind.", "ru": "Высокий стебель подсолнуха гнулся на ветру." },
+        { "en": "Each wheat stalk carries dozens of grains.", "ru": "Каждый стебель пшеницы несёт десятки зёрен." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["красться", "выслеживать"],
+      "meaning": "Тихо и осторожно подкрадываться к кому-то или чему-то, чтобы напасть или наблюдать.",
+      "examples": [
+        { "en": "The cat stalked the bird across the garden.", "ru": "Кошка крадучись подбиралась к птице через сад." },
+        { "en": "The hunter stalked the deer for hours.", "ru": "Охотник несколько часов выслеживал оленя." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-10-liquid-dispenser",
+  "english": "liquid dispenser",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пульверизатор", "дозатор"],
+      "meaning": "Бутылка или ёмкость с помпой или распылителем для жидкого мыла, моющих средств и других жидкостей.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please refill the liquid dispenser by the sink.", "ru": "Пожалуйста, долейте жидкое мыло в дозатор у раковины." },
+        { "en": "The soap comes in a liquid dispenser with a pump.", "ru": "Мыло продаётся в дозаторе с помпой." },
+        { "en": "She pressed the liquid dispenser and rubbed her hands.", "ru": "Она нажала на дозатор и растёрла руки." }
+      ]
+    }
+  ]
+}

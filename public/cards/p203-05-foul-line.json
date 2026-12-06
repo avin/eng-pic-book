@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-05-foul-line",
+  "english": "foul line",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["линия фола", "штрафная линия"],
+      "meaning": "Белая линия, которая ограничивает игровое поле в бейсболе. Мяч, упавший за неё, считается фолом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ball went just outside the foul line, so it was a foul ball.", "ru": "Мяч улетел чуть за линию фола, поэтому это был фол." },
+        { "en": "The umpire stood near the foul line to watch the ball.", "ru": "Судья встал у линии фола, чтобы следить за мячом." },
+        { "en": "Draw the foul line in white paint before the game.", "ru": "Перед игрой нарисуйте линию фола белой краской." }
+      ]
+    }
+  ]
+}

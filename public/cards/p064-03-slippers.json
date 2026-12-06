@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p064-03-slippers",
+  "english": "slippers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["домашние тапочки", "тапочки"],
+      "meaning": "Мягкая лёгкая обувь, которую надевают дома, чтобы ногам было тепло и удобно. На улицу в них не выходят.",
+      "inBook": true,
+      "examples": [
+        { "en": "I put on my warm slippers as soon as I get home.", "ru": "Как только я прихожу домой, надеваю тёплые тапочки." },
+        { "en": "Dad was sitting by the fire in his old slippers.", "ru": "Папа сидел у камина в старых тапочках." }
+      ]
+    }
+  ]
+}

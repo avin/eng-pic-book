@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-11-piranha",
+  "english": "piranha",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пиранья"],
+      "meaning": "Небольшая, но очень агрессивная хищная рыба с острыми зубами; живёт в реках Южной Америки.",
+      "inBook": true,
+      "examples": [
+        { "en": "A piranha can strip the flesh from a bone in seconds.", "ru": "Пиранья может за несколько секунд очистить кость от мяса." },
+        { "en": "Piranhas live in the rivers of South America.", "ru": "Пираньи живут в реках Южной Америки." },
+        { "en": "The aquarium had a tank full of piranhas.", "ru": "В аквариуме был бак, полный пираний." }
+      ]
+    }
+  ]
+}

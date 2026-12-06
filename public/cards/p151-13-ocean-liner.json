@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-13-ocean-liner",
+  "english": "ocean liner",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["океанский лайнер", "пассажирский лайнер"],
+      "meaning": "Большой пассажирский корабль, который регулярно перевозит людей через океан между континентами.",
+      "inBook": true,
+      "examples": [
+        { "en": "They sailed to New York on an ocean liner.", "ru": "Они плыли в Нью-Йорк на океанском лайнере." },
+        { "en": "The ocean liner carried over two thousand passengers.", "ru": "Океанский лайнер вмещал больше двух тысяч пассажиров." },
+        { "en": "My grandfather worked as a waiter on an ocean liner.", "ru": "Мой дедушка работал официантом на океанском лайнере." }
+      ]
+    }
+  ]
+}

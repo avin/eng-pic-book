@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-06-baboon",
+  "english": "baboon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["павиан"],
+      "meaning": "Крупная наземная обезьяна с вытянутой мордой; живёт большими стаями в Африке и Аравии.",
+      "inBook": true,
+      "examples": [
+        { "en": "A baboon sat on the rock and watched the tourists.", "ru": "Павиан сидел на скале и наблюдал за туристами." },
+        { "en": "Baboons live in large troops on the African savannah.", "ru": "Павианы живут большими стаями в африканской саванне." },
+        { "en": "The baboon grabbed a banana from our picnic basket.", "ru": "Павиан схватил банан из нашей корзины для пикника." }
+      ]
+    }
+  ]
+}

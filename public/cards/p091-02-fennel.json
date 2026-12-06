@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-02-fennel",
+  "english": "fennel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "фенхель"
+      ],
+      "meaning": "Овощ с сочной светлой луковицей и перистыми листьями, который пахнет анисом. Его едят сырым в салатах или запекают.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Thinly slice the fennel and add it to the salad.",
+          "ru": "Тонко нарежьте фенхель и добавьте в салат."
+        },
+        {
+          "en": "Fennel has a faint taste of aniseed.",
+          "ru": "У фенхеля слабый вкус, похожий на анис."
+        },
+        {
+          "en": "Roast the fennel bulbs with olive oil until golden.",
+          "ru": "Запеките луковицы фенхеля с оливковым маслом до золотистого цвета."
+        }
+      ]
+    }
+  ]
+}

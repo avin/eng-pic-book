@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-03-venus",
+  "english": "Venus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Венера"],
+      "meaning": "Вторая планета от Солнца, очень яркая и горячая; её видно на вечернем или утреннем небе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Venus is the brightest planet in the night sky.", "ru": "Венера — самая яркая планета на ночном небе." },
+        { "en": "Venus is hidden behind thick clouds.", "ru": "Венеру скрывает толстый слой облаков." },
+        { "en": "After sunset we could see Venus low above the hills.", "ru": "После заката над холмами была видна Венера." }
+      ]
+    }
+  ]
+}

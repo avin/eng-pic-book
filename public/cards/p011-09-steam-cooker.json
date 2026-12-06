@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-09-steam-cooker",
+  "english": "steam cooker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пароварка"],
+      "meaning": "Кухонный прибор для приготовления еды на пару: вода внизу кипит, а пар поднимается через решётчатые корзины.",
+      "inBook": true,
+      "examples": [
+        { "en": "I cook vegetables in the steam cooker every evening.", "ru": "Я готовлю овощи в пароварке каждый вечер." },
+        { "en": "Fish cooks very well in a steam cooker.", "ru": "Рыба очень хорошо готовится в пароварке." },
+        { "en": "The steam cooker has three baskets that stack on top.", "ru": "У пароварки три корзины, которые ставятся одна на другую." }
+      ]
+    }
+  ]
+}

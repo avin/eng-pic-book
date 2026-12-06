@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p184-11-javelin",
+  "english": "javelin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["метание копья"],
+      "meaning": "Вид лёгкой атлетики: спортсмен разбегается и бросает длинное копьё как можно дальше.",
+      "inBook": true,
+      "examples": [
+        { "en": "The javelin event is held in the afternoon.", "ru": "Метание копья проводится во второй половине дня." },
+        { "en": "She won the javelin with a brilliant final throw.", "ru": "Она выиграла метание копья блестящим последним броском." },
+        { "en": "He has trained in the javelin since he was twelve.", "ru": "Он занимается метанием копья с двенадцати лет." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["копьё", "дротик"],
+      "meaning": "Длинный лёгкий снаряд с острым наконечником, который бросают в спорте или на охоте.",
+      "examples": [
+        { "en": "The javelin landed point first in the grass.", "ru": "Копьё упало острием вниз в траву." },
+        { "en": "The warrior threw his javelin at the enemy.", "ru": "Воин метнул копьё в противника." },
+        { "en": "The athlete picked up the javelin and stepped to the line.", "ru": "Спортсмен поднял копьё и подошёл к линии броска." }
+      ]
+    }
+  ]
+}

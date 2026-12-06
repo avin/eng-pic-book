@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p146-08-seat",
+  "english": "seat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["место"],
+      "meaning": "Место, на котором сидит пассажир в транспорте, в зале или за столом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Is this seat taken?", "ru": "Это место занято?" },
+        { "en": "I'd like a seat by the window, please.", "ru": "Пожалуйста, место у окна." },
+        { "en": "All the seats on the train were booked.", "ru": "Все места в поезде были заняты." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сиденье", "стул"],
+      "meaning": "Предмет, на котором сидят, например сиденье в машине или стул.",
+      "examples": [
+        { "en": "The car seat is covered in soft leather.", "ru": "Сиденье машины обито мягкой кожей." },
+        { "en": "She pulled the seat forward to reach the pedals.", "ru": "Она передвинула сиденье вперёд, чтобы достать до педалей." }
+      ]
+    }
+  ]
+}

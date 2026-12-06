@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-14-aurora",
+  "english": "aurora",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["полярное сияние"],
+      "meaning": "Яркое свечение в небе над полюсами, которое возникает, когда заряженные частицы Солнца сталкиваются с верхними слоями атмосферы.",
+      "inBook": true,
+      "examples": [
+        { "en": "We saw the aurora dancing green across the night sky.", "ru": "Мы видели, как полярное сияние зелёным светом переливалось на ночном небе." },
+        { "en": "The aurora is best seen in winter, far from city lights.", "ru": "Полярное сияние лучше всего видно зимой, вдали от городских огней." },
+        { "en": "Tourists travel to Norway to watch the aurora.", "ru": "Туристы едут в Норвегию, чтобы увидеть полярное сияние." }
+      ]
+    }
+  ]
+}

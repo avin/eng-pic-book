@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-07-gibbon",
+  "english": "gibbon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гиббон"],
+      "meaning": "Небольшая обезьяна без хвоста с очень длинными руками; живёт на деревьях в тропических лесах Азии и хорошо раскачивается на ветках.",
+      "inBook": true,
+      "examples": [
+        { "en": "The gibbon swung quickly from branch to branch.", "ru": "Гиббон быстро перелетал с ветки на ветку." },
+        { "en": "Gibbons have very long arms and rarely come down to the ground.", "ru": "У гиббонов очень длинные руки, и они редко спускаются на землю." },
+        { "en": "A gibbon's loud song echoed through the rainforest.", "ru": "Громкое пение гиббона разносилось по тропическому лесу." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-12-knife",
+  "english": "knife",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нож"],
+      "meaning": "Режущий инструмент с лезвием и ручкой; на столе им режут еду, а на кухне готовят.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cut the bread with a sharp knife.", "ru": "Режьте хлеб острым ножом." },
+        { "en": "Please pass me the butter knife.", "ru": "Передайте мне, пожалуйста, нож для масла." },
+        { "en": "Keep the knives in a wooden block.", "ru": "Ножи храните в деревянной подставке." }
+      ]
+    }
+  ]
+}

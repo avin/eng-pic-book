@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-03-bonnet",
+  "english": "bonnet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["капот"],
+      "meaning": "Крышка в передней части машины, которая закрывает двигатель; её открывают для проверки мотора.",
+      "inBook": true,
+      "examples": [
+        { "en": "He lifted the bonnet to look at the engine.", "ru": "Он поднял капот, чтобы посмотреть на двигатель." },
+        { "en": "Smoke was coming out from under the bonnet.", "ru": "Из-под капота шёл дым." },
+        { "en": "Close the bonnet firmly before you drive off.", "ru": "Перед отъездом плотно закройте капот." }
+      ]
+    }
+  ],
+  "note": "В американском английском говорят hood."
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-07-butterfly",
+  "english": "butterfly",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бабочка"],
+      "meaning": "Насекомое с большими цветными крыльями; летает днём и в начале жизни бывает гусеницей.",
+      "inBook": true,
+      "examples": [
+        { "en": "A butterfly landed on the purple flowers.", "ru": "Бабочка села на фиолетовые цветы." },
+        { "en": "Butterflies have bright, colourful wings.", "ru": "У бабочек яркие, разноцветные крылья." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "have butterflies in your stomach", "ru": "испытывать волнение, «бабочки в животе»" }
+  ]
+}

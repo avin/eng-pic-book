@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p194-05-water-polo-goals",
+  "english": "water polo goals",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ворота"],
+      "meaning": "Ворота на концах бассейна, в которые команды забрасывают мяч и которые защищает вратарь.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ball bounced off the water polo goals.", "ru": "Мяч отскочил от ворот для водного поло." },
+        { "en": "Each team defends its own goals at the end of the pool.", "ru": "Каждая команда защищает свои ворота на своём конце бассейна." },
+        { "en": "The water polo goals are fixed to the side of the pool.", "ru": "Ворота для водного поло крепятся к бортику бассейна." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p074-05-bacon",
+  "english": "bacon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["корейка", "бекон"],
+      "meaning": "Солёное и копчёное свиное мясо, обычно из спинки или боков, которое нарезают тонкими ломтиками и жарят.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like two rashers of bacon with my eggs.", "ru": "Мне два ломтика бекона к яичнице, пожалуйста." },
+        { "en": "The bacon was crispy at the edges.", "ru": "Края бекона были хрустящими." },
+        { "en": "We had bacon sandwiches for breakfast.", "ru": "На завтрак мы ели сэндвичи с беконом." }
+      ]
+    }
+  ],
+  "note": "Ломтик бекона в британском английском называют rasher; streaky bacon — это грудинка, back bacon — корейка."
+}

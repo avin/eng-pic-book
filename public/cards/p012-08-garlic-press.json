@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-08-garlic-press",
+  "english": "garlic press",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чесночница", "давилка для чеснока"],
+      "meaning": "Кухонный инструмент, которым выдавливают дольки чеснока через мелкие отверстия в кашицу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Crush the garlic with a garlic press.", "ru": "Раздавите чеснок чесночницей." },
+        { "en": "Wash the garlic press straight after you use it.", "ru": "Промойте чесночницу сразу после использования." },
+        { "en": "This garlic press is much quicker than chopping by hand.", "ru": "Эта чесночница гораздо быстрее, чем резать чеснок вручную." }
+      ]
+    }
+  ]
+}

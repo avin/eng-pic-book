@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p122-03-cashier",
+  "english": "cashier",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "кассир"
+      ],
+      "meaning": "Человек, который работает на кассе: сканирует товары, принимает оплату и выдаёт сдачу.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The cashier scanned each item and put it in a bag.",
+          "ru": "Кассир просканировал каждый товар и положил его в пакет."
+        },
+        {
+          "en": "Ask the cashier for a receipt, please.",
+          "ru": "Попросите кассира дать вам чек, пожалуйста."
+        }
+      ]
+    }
+  ]
+}

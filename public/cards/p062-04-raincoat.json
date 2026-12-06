@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-04-raincoat",
+  "english": "raincoat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "плащ",
+        "дождевик"
+      ],
+      "meaning": "Верхняя одежда из водонепроницаемой ткани, которую надевают в дождь.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Put your raincoat on, it is pouring outside.",
+          "ru": "Надень плащ, на улице льёт как из ведра."
+        },
+        {
+          "en": "Her raincoat was wet after the walk.",
+          "ru": "После прогулки её плащ промок."
+        },
+        {
+          "en": "He hung the raincoat on the door to dry.",
+          "ru": "Он повесил плащ на дверь сушиться."
+        }
+      ]
+    }
+  ]
+}

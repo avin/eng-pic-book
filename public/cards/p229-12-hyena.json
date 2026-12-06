@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p229-12-hyena",
+  "english": "hyena",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гиена"],
+      "meaning": "Хищное млекопитающее с сильными челюстями и покатой спиной; живёт в Африке и Азии и часто питается остатками добычи.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hyenas hunt together in large groups called clans.", "ru": "Гиены охотятся вместе большими группами, которые называют кланами." },
+        { "en": "The hyena's loud cry echoed across the dry plain.", "ru": "Громкий крик гиены разносился по сухой равнине." },
+        { "en": "A hyena will scavenge for food when it cannot hunt.", "ru": "Гиена ищет пищу среди остатков, если не может охотиться." }
+      ]
+    }
+  ]
+}

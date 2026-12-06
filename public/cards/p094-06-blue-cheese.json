@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p094-06-blue-cheese",
+  "english": "blue cheese",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["сыр блю", "сыр с голубой плесенью"],
+      "meaning": "Сыр с голубыми или зелёными прожилками плесени; у него резкий, острый вкус.",
+      "inBook": true,
+      "examples": [
+        { "en": "I don't like blue cheese; it's far too strong for me.", "ru": "Я не люблю сыр блю: он для меня слишком острый." },
+        { "en": "Crumble some blue cheese over the salad.", "ru": "Раскрошите сыр блю на салат." },
+        { "en": "Stilton is a famous British blue cheese.", "ru": "Стилтон — знаменитый британский сыр с голубой плесенью." }
+      ]
+    }
+  ]
+}

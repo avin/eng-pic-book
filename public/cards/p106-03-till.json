@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p106-03-till",
+  "english": "till",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["касса"],
+      "meaning": "Устройство для хранения денег и подсчёта покупок в магазине или баре; также ящик в нём.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cashier counted the money in the till.", "ru": "Кассир пересчитал деньги в кассе." },
+        { "en": "Please take your receipt from the till.", "ru": "Пожалуйста, возьмите чек у кассы." },
+        { "en": "Someone had left the till open after closing.", "ru": "Кто-то оставил кассу открытой после закрытия." }
+      ]
+    },
+    {
+      "partOfSpeech": "preposition",
+      "translations": ["до"],
+      "meaning": "Разговорный вариант слова until: указывает, до какого времени или места что-то продолжается. В письменной речи чаще используют until.",
+      "examples": [
+        { "en": "The shop is open from nine till five.", "ru": "Магазин открыт с девяти до пяти." },
+        { "en": "I'll be at work till six every day.", "ru": "Я каждый день работаю до шести." },
+        { "en": "Can we stay at the party till Sunday?", "ru": "Можно нам остаться на вечеринке до воскресенья?" }
+      ]
+    }
+  ]
+}

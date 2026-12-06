@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-16-roofrack",
+  "english": "roofrack",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["верхний багажник", "багажник на крыше"],
+      "meaning": "Решётка или рама на крыше машины для перевозки вещей, например велосипедов, лыж или сумок.",
+      "inBook": true,
+      "examples": [
+        { "en": "We strapped the bikes to the roof rack.", "ru": "Мы закрепили велосипеды на верхнем багажнике." },
+        { "en": "The skis went on the roof rack for our trip to the mountains.", "ru": "Для поездки в горы лыжи поставили на багажник на крыше." },
+        { "en": "Tie the bags tightly to the roof rack before you set off.", "ru": "Перед отъездом плотно привяжите сумки к верхнему багажнику." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p122-10-cheque",
+  "english": "cheque",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чек"],
+      "meaning": "Письменный приказ банку выплатить указанную сумму с вашего счёта. Чеками расплачиваются за покупки или переводят деньги.",
+      "inBook": true,
+      "examples": [
+        { "en": "I paid the builder by cheque.", "ru": "Я расплатился с мастером чеком." },
+        { "en": "Please make the cheque out to me.", "ru": "Пожалуйста, выпишите чек на моё имя." },
+        { "en": "The cheque bounced because there was no money in the account.", "ru": "Чек вернули, потому что на счёте не было денег." }
+      ]
+    }
+  ]
+}

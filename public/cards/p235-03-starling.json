@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p235-03-starling",
+  "english": "starling",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скворец"],
+      "meaning": "Птица с чёрным блестящим оперением и светлыми пятнышками; собирается большими стаями и хорошо умеет подражать звукам.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hundreds of starlings gathered on the telephone wires.", "ru": "Сотни скворцов собрались на телефонных проводах." },
+        { "en": "A starling can copy the sounds of other birds.", "ru": "Скворец умеет подражать голосам других птиц." },
+        { "en": "The starlings flew in a huge swirling flock over the field.", "ru": "Скворцы кружили над полем огромной стаей." }
+      ]
+    }
+  ]
+}

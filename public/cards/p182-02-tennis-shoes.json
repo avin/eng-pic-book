@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-02-tennis-shoes",
+  "english": "tennis shoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["теннисные кроссовки", "кроссовки для тенниса"],
+      "meaning": "Спортивная обувь с мягкой подошвой и хорошим сцеплением, которую надевают для игры в теннис.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore her tennis shoes to the court.", "ru": "Она пришла на корт в теннисных кроссовках." },
+        { "en": "These tennis shoes give good grip on the hard court.", "ru": "Эти теннисные кроссовки хорошо держат на твёрдом корте." },
+        { "en": "I need new tennis shoes because my old pair has worn soles.", "ru": "Мне нужны новые теннисные кроссовки, потому что у старых стёрлись подошвы." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят trainers или plimsolls; tennis shoes — скорее американский вариант."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-03-boat",
+  "english": "boat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лодка", "судно"],
+      "meaning": "Небольшое плавучее средство, которое движется на вёслах, под парусом или с мотором; в отличие от большого корабля, обычно меньше по размеру.",
+      "inBook": true,
+      "examples": [
+        { "en": "We hired a small boat and rowed out onto the lake.", "ru": "Мы взяли напрокат небольшую лодку и поплыли на вёслах по озеру." },
+        { "en": "The fishermen returned to the harbour in their boat.", "ru": "Рыбаки вернулись в гавань на своей лодке." },
+        { "en": "A sailing boat was moored at the pier.", "ru": "У пирса была пришвартована парусная лодка." }
+      ]
+    }
+  ]
+}

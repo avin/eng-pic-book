@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-07-pelvis",
+  "english": "pelvis",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["таз", "тазовая кость"],
+      "meaning": "Костное кольцо в нижней части туловища, которое соединяет позвоночник с ногами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pelvis supports the spine and the weight of the upper body.", "ru": "Таз поддерживает позвоночник и вес верхней части тела." },
+        { "en": "She injured her pelvis when she fell off her horse.", "ru": "Она повредила таз, упав с лошади." }
+      ]
+    }
+  ]
+}

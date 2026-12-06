@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-20-puppet-show",
+  "english": "puppet show",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кукольный театр", "кукольный спектакль"],
+      "meaning": "Представление, в котором актёры-кукловоды управляют куклами на небольшой сцене, часто для детей.",
+      "inBook": true,
+      "examples": [
+        { "en": "We took the kids to a puppet show on Sunday.", "ru": "В воскресенье мы повели детей в кукольный театр." },
+        { "en": "The puppet show was full of funny songs.", "ru": "В кукольном спектакле было много смешных песен." },
+        { "en": "The puppeteers performed their show behind a small curtain.", "ru": "Кукловоды показывали спектакль за маленьким занавесом." }
+      ]
+    }
+  ]
+}

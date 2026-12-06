@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-09-fur",
+  "english": "fur",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мех"],
+      "meaning": "Густой мягкий покров из волос на теле млекопитающих, который их согревает и защищает; также материал из такого покрова для одежды.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rabbit's fur was soft and grey.", "ru": "Мех у кролика был мягкий и серый." },
+        { "en": "She wore a long coat trimmed with white fur.", "ru": "Она была в длинном пальто, отделанном белым мехом." },
+        { "en": "Polar bears have thick fur to keep them warm.", "ru": "У белых медведей густой мех, чтобы им было тепло." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["накипь"],
+      "meaning": "Известковый налёт, который образуется внутри чайника или труб от жёсткой воды.",
+      "examples": [
+        { "en": "There's a lot of fur inside the kettle, so let's descale it.", "ru": "Внутри чайника много накипи, давай его почистим." },
+        { "en": "The pipes are furred up and need cleaning.", "ru": "Трубы заросли накипью, их нужно прочистить." },
+        { "en": "Pour vinegar into the kettle to remove the fur.", "ru": "Залейте в чайник уксус, чтобы убрать накипь." }
+      ]
+    }
+  ],
+  "note": "Значение «накипь» разговорное, характерно для британского английского."
+}

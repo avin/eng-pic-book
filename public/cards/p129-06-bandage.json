@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-06-bandage",
+  "english": "bandage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бинт", "повязка"],
+      "meaning": "Полоса ткани или бинта, которой обматывают рану, ушиб или растяжение.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wrap the bandage twice around her ankle.", "ru": "Обмотайте бинт вокруг её лодыжки дважды." },
+        { "en": "The bandage came off in the bath.", "ru": "Бинт слетел, когда я принимал ванну." },
+        { "en": "He had a white bandage on his knee.", "ru": "На колене у него была белая повязка." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["перевязывать", "забинтовать"],
+      "meaning": "Обернуть рану или поражённое место бинтом.",
+      "examples": [
+        { "en": "The nurse bandaged my hand after the cut.", "ru": "Медсестра перевязала мне руку после пореза." },
+        { "en": "She bandaged the dog’s paw carefully.", "ru": "Она аккуратно перевязала собаке лапу." },
+        { "en": "Bandage the wound before it starts bleeding again.", "ru": "Перевяжите рану, пока она снова не начала кровоточить." }
+      ]
+    }
+  ]
+}

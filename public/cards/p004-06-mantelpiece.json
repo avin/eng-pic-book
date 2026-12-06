@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-06-mantelpiece",
+  "english": "mantelpiece",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["каминная полка", "полка над камином"],
+      "meaning": "Полка над камином, на которую обычно ставят часы, вазы, открытки или фотографии.",
+      "inBook": true,
+      "examples": [
+        { "en": "Photographs were arranged along the mantelpiece.", "ru": "Фотографии были расставлены вдоль каминной полки." },
+        { "en": "She put the Christmas cards on the mantelpiece.", "ru": "Она поставила рождественские открытки на каминную полку." },
+        { "en": "The clock on the mantelpiece had stopped.", "ru": "Часы на каминной полке остановились." }
+      ]
+    }
+  ]
+}

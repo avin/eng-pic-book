@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p117-12-curry",
+  "english": "curry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карри"],
+      "meaning": "Блюдо из мяса, рыбы или овощей в пряном соусе с куркумой, имбирём и другими специями; обычно его подают с рисом.",
+      "inBook": true,
+      "examples": [
+        { "en": "I fancy a chicken curry tonight.", "ru": "Сегодня вечером хочется курицы карри." },
+        { "en": "The curry was very hot, so I ordered a glass of water.", "ru": "Карри было очень острым, поэтому я заказал стакан воды." },
+        { "en": "Let's get a takeaway curry on Friday.", "ru": "Давай в пятницу закажем карри навынос." }
+      ]
+    }
+  ]
+}

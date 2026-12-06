@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p032-03-husband",
+  "english": "husband",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["муж"],
+      "meaning": "Мужчина, который состоит в браке с женщиной.",
+      "inBook": true,
+      "examples": [
+        { "en": "Her husband is a builder in Newcastle.", "ru": "Её муж — строитель в Ньюкасле." },
+        { "en": "My husband makes tea every morning before work.", "ru": "Мой муж каждое утро заваривает чай перед работой." },
+        { "en": "They have been husband and wife for thirty years.", "ru": "Они муж и жена уже тридцать лет." }
+      ]
+    }
+  ]
+}

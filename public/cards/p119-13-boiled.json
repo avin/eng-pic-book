@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-13-boiled",
+  "english": "boiled",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["отварной", "варёный"],
+      "meaning": "Сваренный в кипящей воде; чаще всего так говорят об овощах, картофеле, яйцах и мясе.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a boiled egg with toast soldiers, please.", "ru": "Мне, пожалуйста, варёное яйцо с тостами-«солдатиками»." },
+        { "en": "Boiled potatoes with butter and parsley are simple and tasty.", "ru": "Отварной картофель с маслом и петрушкой — простой и вкусный." },
+        { "en": "The boiled ham was served cold with mustard.", "ru": "Варёную ветчину подали холодной с горчицей." }
+      ]
+    }
+  ]
+}

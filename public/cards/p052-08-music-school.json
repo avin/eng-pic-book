@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p052-08-music-school",
+  "english": "music school",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["музыкальная школа"],
+      "meaning": "Учебное заведение, где учат игре на инструментах, пению и музыкальной теории.",
+      "inBook": true,
+      "examples": [
+        { "en": "Her son goes to music school on Saturday mornings.", "ru": "Её сын ходит в музыкальную школу по субботам утром." },
+        { "en": "The music school has a concert hall and six practice rooms.", "ru": "В музыкальной школе есть концертный зал и шесть классов для занятий." },
+        { "en": "I attended music school for seven years as a child.", "ru": "В детстве я семь лет учился в музыкальной школе." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-01-rubber",
+  "english": "rubber",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ластик"],
+      "meaning": "Кусочек мягкой резины, которым стирают написанное или нарисованное карандашом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Can I borrow your rubber, please?", "ru": "Можно одолжить твой ластик?" },
+        { "en": "She rubbed out the mistake with a rubber.", "ru": "Она стёрла ошибку ластиком." },
+        { "en": "My rubber has fallen under the desk.", "ru": "Мой ластик упал под парту." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["резина", "каучук"],
+      "meaning": "Эластичный материал, из которого делают шины, перчатки и резиновые изделия.",
+      "examples": [
+        { "en": "The tyres are made of rubber.", "ru": "Шины сделаны из резины." },
+        { "en": "Wear rubber gloves when you wash the dishes.", "ru": "Надевайте резиновые перчатки, когда моете посуду." },
+        { "en": "This ball is made of soft rubber.", "ru": "Этот мяч сделан из мягкой резины." }
+      ]
+    }
+  ],
+  "note": "В американском английском ластик называют eraser; слово rubber там в разговоре означает презерватив."
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-20-goalpost",
+  "english": "goalpost",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["штанга"],
+      "meaning": "Вертикальная стойка ворот; мяч, ударившийся о неё, может отскочить обратно в поле.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ball hit the goalpost and bounced away.", "ru": "Мяч ударился о штангу и отскочил." },
+        { "en": "Each goal has two goalposts and a crossbar.", "ru": "У каждых ворот есть две штанги и перекладина." }
+      ]
+    }
+  ]
+}

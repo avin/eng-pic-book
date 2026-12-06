@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p240-03-ray",
+  "english": "ray",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скат"],
+      "meaning": "Морская рыба с плоским телом и широкими плавниками, похожими на крылья; обычно лежит на дне и прячется в песке.",
+      "inBook": true,
+      "examples": [
+        { "en": "A ray glided along the sandy seabed.", "ru": "Скат скользил вдоль песчаного дна." },
+        { "en": "Rays have flat bodies and long, thin tails.", "ru": "У скатов плоское тело и длинный тонкий хвост." },
+        { "en": "The stingray hid under the sand.", "ru": "Хвостокол прятался под песком." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["луч"],
+      "meaning": "Тонкий пучок света, идущий от источника в одном направлении.",
+      "examples": [
+        { "en": "A ray of sunlight came through the window.", "ru": "Луч солнца проник в окно." },
+        { "en": "A laser ray cut through the metal sheet.", "ru": "Лазерный луч разрезал металлический лист." }
+      ]
+    }
+  ]
+}

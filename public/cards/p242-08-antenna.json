@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-08-antenna",
+  "english": "antenna",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["усик"],
+      "meaning": "Тонкий подвижный отросток на голове насекомого; им насекомое чувствует запахи и касания.",
+      "inBook": true,
+      "examples": [
+        { "en": "The beetle waved its antennae in the air.", "ru": "Жук помахивал усиками в воздухе." },
+        { "en": "Insects use their antennae to smell food.", "ru": "Насекомые используют усики, чтобы чуять пищу." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["антенна"],
+      "meaning": "Устройство для приёма и передачи радио- и телесигналов, например на крыше дома или машины.",
+      "examples": [
+        { "en": "The television antenna is on the roof.", "ru": "Телевизионная антенна стоит на крыше." },
+        { "en": "Our car has a short metal antenna.", "ru": "На нашей машине короткая металлическая антенна." }
+      ]
+    }
+  ],
+  "note": "Во множественном числе у насекомых пишется antennae; для техники обычно используют antennas."
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-04-keyboard",
+  "english": "keyboard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["синтезатор", "клавишные"],
+      "meaning": "Музыкальный инструмент с рядом клавиш, на котором играют пальцами; обычно это электронный синтезатор.",
+      "inBook": true,
+      "examples": [
+        { "en": "She plays keyboard in the school band.", "ru": "Она играет на клавишных в школьной группе." },
+        { "en": "The keyboard has sixty-one keys and a built-in speaker.", "ru": "У синтезатора шестьдесят одна клавиша и встроенный динамик." },
+        { "en": "He bought a cheap keyboard to practise at home.", "ru": "Он купил недорогой синтезатор, чтобы заниматься дома." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клавиатура"],
+      "meaning": "Панель с кнопками-клавишами, которыми вводят буквы и цифры в компьютер, ноутбук или телефон.",
+      "examples": [
+        { "en": "Press the space bar on the keyboard to continue.", "ru": "Нажми пробел на клавиатуре, чтобы продолжить." },
+        { "en": "One key on my laptop keyboard keeps sticking.", "ru": "Одна клавиша на клавиатуре моего ноутбука постоянно залипает." },
+        { "en": "She typed the message quickly on her keyboard.", "ru": "Она быстро набрала сообщение на клавиатуре." }
+      ]
+    }
+  ]
+}

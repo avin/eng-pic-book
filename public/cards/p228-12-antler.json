@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-12-antler",
+  "english": "antler",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рог", "ветвистый рог"],
+      "meaning": "Ветвистый костный рог оленя, лося или северного оленя; самцы сбрасывают его каждый год и отращивают новый.",
+      "inBook": true,
+      "examples": [
+        { "en": "The stag's antlers were huge and branched in many directions.", "ru": "Рога оленя были огромными и ветвистыми." },
+        { "en": "Each spring the deer shed their antlers and grow new ones.", "ru": "Каждую весну олени сбрасывают рога и отращивают новые." },
+        { "en": "We found an old antler lying in the forest.", "ru": "В лесу мы нашли старый сброшенный рог." }
+      ]
+    }
+  ],
+  "note": "Antler — ветвистый рог оленьих; у быков и коз рог называется horn."
+}

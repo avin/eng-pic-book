@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p214-05-rapids",
+  "english": "rapids",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пороги", "быстрины"],
+      "meaning": "Участок реки с быстрым течением и каменистым дном, где вода сильно бурлит и пенится.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rafts shot through the rapids at high speed.", "ru": "Плоты на большой скорости пролетели через пороги." },
+        { "en": "Kayakers love the rapids on the upper river.", "ru": "Любители каякинга любят пороги на верхнем течении реки." },
+        { "en": "In the rapids, the water becomes white and noisy.", "ru": "В порогах вода становится белой и шумной." }
+      ]
+    }
+  ]
+}

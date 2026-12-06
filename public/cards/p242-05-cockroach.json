@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-05-cockroach",
+  "english": "cockroach",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["таракан"],
+      "meaning": "Коричнево-чёрное насекомое с плоским телом и длинными усиками; живёт в тёплых и грязных местах и часто бывает вредителем в домах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A cockroach ran across the kitchen floor.", "ru": "Таракан пробежал по полу кухни." },
+        { "en": "Cockroaches are very hard to get rid of.", "ru": "От тараканов очень трудно избавиться." }
+      ]
+    }
+  ]
+}

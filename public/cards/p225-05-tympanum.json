@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-05-tympanum",
+  "english": "tympanum",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тимпан"],
+      "meaning": "Поле над дверью храма между перемычкой и аркой, часто украшенное рельефом или скульптурой на библейские сюжеты.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tympanum above the door shows scenes from the Bible.", "ru": "Тимпан над дверью показывает сцены из Библии." },
+        { "en": "Carved figures fill the tympanum of the old abbey.", "ru": "Резные фигуры заполняют тимпан старого аббатства." }
+      ]
+    }
+  ]
+}

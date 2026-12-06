@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-14-birthday-cake",
+  "english": "birthday cake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["именинный торт", "торт на день рождения"],
+      "meaning": "Торт, который подают на празднике дня рождения. Его часто украшают надписью и свечами.",
+      "inBook": true,
+      "examples": [
+        { "en": "My sister baked a chocolate birthday cake for Dad.", "ru": "Моя сестра испекла для папы шоколадный именинный торт." },
+        { "en": "The birthday cake had my name written on it in icing.", "ru": "На именинном торте было моё имя, написанное глазурью." },
+        { "en": "We sang 'Happy Birthday' before we cut the cake.", "ru": "Мы спели «Happy Birthday» перед тем, как разрезали торт." }
+      ]
+    }
+  ]
+}

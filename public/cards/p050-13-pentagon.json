@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-13-pentagon",
+  "english": "pentagon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пятиугольник"],
+      "meaning": "Многоугольник с пятью сторонами и пятью углами.",
+      "inBook": true,
+      "examples": [
+        { "en": "A pentagon has five sides and five angles.", "ru": "У пятиугольника пять сторон и пять углов." },
+        { "en": "The stone path forms a pentagon in the garden.", "ru": "Каменная дорожка в саду образует пятиугольник." },
+        { "en": "Count the corners of the pentagon.", "ru": "Посчитайте углы пятиугольника." }
+      ]
+    }
+  ]
+}

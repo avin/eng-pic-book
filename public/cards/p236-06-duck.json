@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-06-duck",
+  "english": "duck",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["утка"],
+      "meaning": "Водоплавающая птица с плоским клювом и перепончатыми лапами; плавает по прудам и озёрам.",
+      "inBook": true,
+      "examples": [
+        { "en": "Ducks swam in circles on the village pond.", "ru": "Утки плавали кругами по деревенскому пруду." },
+        { "en": "We fed bread to the ducks in the park.", "ru": "В парке мы кормили уток хлебом." },
+        { "en": "The duck has a brown body and a yellow beak.", "ru": "У утки коричневое тело и жёлтый клюв." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["пригнуться", "уклониться", "нырнуть"],
+      "meaning": "Быстро наклонить голову или тело вниз, чтобы избежать удара или чтобы не быть замеченным.",
+      "examples": [
+        { "en": "He ducked under the low branch just in time.", "ru": "Он вовремя пригнулся под низкой веткой." },
+        { "en": "Duck! The ball is coming straight towards you.", "ru": "Пригнись! Мяч летит прямо в тебя." },
+        { "en": "She ducked behind the wall when the car drove past.", "ru": "Она спряталась за стеной, когда мимо проехала машина." }
+      ]
+    }
+  ]
+}

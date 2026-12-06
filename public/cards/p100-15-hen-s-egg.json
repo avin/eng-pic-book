@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-15-hen-s-egg",
+  "english": "hen’s egg",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куриное яйцо"],
+      "meaning": "Яйцо курицы — самое обычное яйцо, которое продают в магазинах и используют в готовке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Crack the hen’s egg into a small bowl first.", "ru": "Сначала разбейте куриное яйцо в маленькую миску." },
+        { "en": "Most recipes call for a hen’s egg, not a duck egg.", "ru": "Большинство рецептов требуют куриное яйцо, а не утиное." },
+        { "en": "A hen’s egg contains around six grams of protein.", "ru": "В курином яйце около шести граммов белка." }
+      ]
+    }
+  ]
+}

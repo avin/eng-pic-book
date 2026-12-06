@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-01-cocktail-shaker",
+  "english": "cocktail shaker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шейкер", "коктейльный шейкер"],
+      "meaning": "Металлический сосуд с крышкой, в котором смешивают коктейли, встряхивая напитки со льдом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bartender shook the cocktail shaker for a minute.", "ru": "Бармен минуту встряхивал коктейльный шейкер." },
+        { "en": "Put the ice and the spirits into the cocktail shaker.", "ru": "Положите лёд и спиртное в коктейльный шейкер." },
+        { "en": "Use a cocktail shaker to mix the drink well.", "ru": "Используйте коктейльный шейкер, чтобы хорошо смешать напиток." }
+      ]
+    }
+  ]
+}

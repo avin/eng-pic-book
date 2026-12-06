@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-06-pear-tree",
+  "english": "pear tree",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["груша"],
+      "meaning": "Фруктовое дерево с сочными грушами. Весной оно покрыто белыми цветами.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is an old pear tree next to the shed.", "ru": "Рядом с сараем растёт старая груша." },
+        { "en": "We picked pears from the pear tree in September.", "ru": "В сентябре мы собрали груши с дерева." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-07-needle-nose-pliers",
+  "english": "needle-nose pliers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пассатижи"],
+      "meaning": "Тонкие плоскогубцы с длинными сужающимися губками для захвата мелких деталей и проводов в труднодоступных местах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use needle-nose pliers to pull out the small pin.", "ru": "Достаньте маленький штифт пассатижами." },
+        { "en": "The electrician reached into the box with his needle-nose pliers.", "ru": "Электрик залез в коробку своими пассатижами." },
+        { "en": "These needle-nose pliers are great for fiddly jobs.", "ru": "Эти пассатижи отлично подходят для мелкой работы." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-02-centre-circle",
+  "english": "centre circle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["центральный круг"],
+      "meaning": "Круг в середине футбольного поля, в центре которого ставят мяч перед началом игры и после гола.",
+      "inBook": true,
+      "examples": [
+        { "en": "Both teams lined up around the centre circle before kick-off.", "ru": "Обе команды выстроились вокруг центрального круга перед началом матча." },
+        { "en": "The captains met in the centre circle for the coin toss.", "ru": "Капитаны встретились в центральном круге для жеребьёвки." }
+      ]
+    }
+  ]
+}

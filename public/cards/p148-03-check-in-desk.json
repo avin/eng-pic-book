@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p148-03-check-in-desk",
+  "english": "check-in desk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стойка регистрации"],
+      "meaning": "Стойка в аэропорту, где пассажиры сдают багаж и получают посадочный талон.",
+      "inBook": true,
+      "examples": [
+        { "en": "Go to the check-in desk to drop off your bags.", "ru": "Подойдите к стойке регистрации, чтобы сдать багаж." },
+        { "en": "The check-in desk opens two hours before departure.", "ru": "Стойка регистрации открывается за два часа до вылета." },
+        { "en": "There was a long queue at the check-in desk.", "ru": "У стойки регистрации стояла длинная очередь." }
+      ]
+    }
+  ]
+}

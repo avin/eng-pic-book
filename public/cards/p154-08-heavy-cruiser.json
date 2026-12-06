@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-08-heavy-cruiser",
+  "english": "heavy cruiser",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ракетный крейсер", "тяжёлый крейсер"],
+      "meaning": "Большой военный корабль, вооружённый ракетами и артиллерией, который защищает флот.",
+      "inBook": true,
+      "examples": [
+        { "en": "The heavy cruiser escorted the convoy across the ocean.", "ru": "Ракетный крейсер сопровождал конвой через океан." },
+        { "en": "A heavy cruiser sailed at the head of the fleet.", "ru": "Тяжёлый крейсер шёл во главе флота." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-11-bumper",
+  "english": "bumper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бампер"],
+      "meaning": "Защитная деталь спереди и сзади машины, которая смягчает удар при столкновении.",
+      "inBook": true,
+      "examples": [
+        { "en": "The car had a dent in the bumper.", "ru": "На бампере машины была вмятина." },
+        { "en": "He scraped the bumper against the wall while parking.", "ru": "Паркуясь, он поцарапал бампер о стену." },
+        { "en": "The front bumper was damaged in the accident.", "ru": "Передний бампер повредился в аварии." }
+      ]
+    }
+  ]
+}

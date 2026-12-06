@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p184-06-high-jump",
+  "english": "high jump",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прыжок в высоту"],
+      "meaning": "Вид лёгкой атлетики: спортсмен прыгает через планку, которую постепенно поднимают выше.",
+      "inBook": true,
+      "examples": [
+        { "en": "She cleared two metres in the high jump.", "ru": "Она взяла два метра в прыжках в высоту." },
+        { "en": "He practises the high jump every Wednesday.", "ru": "Он тренируется в прыжках в высоту по средам." },
+        { "en": "The high jump competition starts at nine o'clock.", "ru": "Соревнования по прыжкам в высоту начнутся в девять часов." }
+      ]
+    }
+  ]
+}

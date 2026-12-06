@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p087-01-fig",
+  "english": "fig",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["инжир", "инжирный плод"],
+      "meaning": "Грушевидный сладкий плод с мягкой мякотью и множеством мелких семян; бывает свежим или сушёным.",
+      "inBook": true,
+      "examples": [
+        { "en": "She ate a fresh fig with some goat's cheese.", "ru": "Она съела свежий инжир с козьим сыром." },
+        { "en": "Dried figs make a healthy snack.", "ru": "Сушёный инжир — полезная закуска." },
+        { "en": "The fig tree in our garden gave lots of fruit this year.", "ru": "Инжирное дерево в нашем саду в этом году дало много плодов." }
+      ]
+    }
+  ]
+}

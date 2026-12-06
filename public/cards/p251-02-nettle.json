@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-02-nettle",
+  "english": "nettle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крапива"],
+      "meaning": "Растение с зубчатыми листьями, покрытыми жгучими волосками, которые больно обжигают кожу.",
+      "inBook": true,
+      "examples": [
+        { "en": "I stung my hand on a nettle while I was weeding.", "ru": "Пока полола, я обжёг руку о крапиву." },
+        { "en": "Nettles grow thickly beside the old shed.", "ru": "Крапива густо растёт возле старого сарая." },
+        { "en": "Nettle soup is surprisingly tasty in spring.", "ru": "Весной суп из крапивы на удивление вкусный." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "grasp the nettle", "ru": "смело взяться за трудное дело" }
+  ]
+}

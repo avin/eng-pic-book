@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-16-walkway",
+  "english": "walkway",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трап"],
+      "meaning": "Подвижный переход или лестница, по которой пассажиры проходят из здания аэропорта в самолёт.",
+      "inBook": true,
+      "examples": [
+        { "en": "Passengers walked along the walkway to board the plane.", "ru": "Пассажиры прошли по трапу, чтобы сесть в самолёт." },
+        { "en": "The walkway connects the terminal to the aircraft.", "ru": "Переход соединяет терминал с самолётом." },
+        { "en": "Stay behind the yellow line until the walkway is attached.", "ru": "Стойте за жёлтой линией, пока не подсоединят трап." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пешеходная дорожка", "галерея"],
+      "meaning": "Пешеходная дорожка или крытый переход, соединяющий здания или части территории.",
+      "examples": [
+        { "en": "A covered walkway links the station to the shopping centre.", "ru": "Крытая галерея соединяет вокзал с торговым центром." },
+        { "en": "Stroll along the riverside walkway on a sunny day.", "ru": "В солнечный день прогуляйтесь по дорожке вдоль реки." }
+      ]
+    }
+  ]
+}

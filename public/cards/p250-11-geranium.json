@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-11-geranium",
+  "english": "geranium",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["герань"],
+      "meaning": "Комнатное или садовое растение с круглыми листьями и яркими соцветиями, которое выращивают в горшках и ящиках.",
+      "inBook": true,
+      "examples": [
+        { "en": "She keeps a red geranium on the kitchen windowsill.", "ru": "На подоконнике на кухне у неё стоит красная герань." },
+        { "en": "Geraniums are easy to grow in window boxes.", "ru": "Герань легко вырастить в ящиках на окнах." },
+        { "en": "The pink geraniums were in full bloom by June.", "ru": "К июню розовая герань полностью распустилась." }
+      ]
+    }
+  ],
+  "note": "В британском английском geranium обычно означает пеларгонию, комнатную герань; настоящая герань называется cranesbill."
+}

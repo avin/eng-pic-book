@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-09-note",
+  "english": "note",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нота", "звук"],
+      "meaning": "Один музыкальный звук определённой высоты; так же называют его запись на нотном стане.",
+      "inBook": true,
+      "examples": [
+        { "en": "The singer hit a high note at the end of the song.", "ru": "В конце песни певица взяла высокую ноту." },
+        { "en": "Each note on the page has a different pitch.", "ru": "Каждая нота на странице имеет свою высоту звука." },
+        { "en": "He kept playing the same note again and again.", "ru": "Он снова и снова играл одну и ту же ноту." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["записка", "заметка"],
+      "meaning": "Короткое письмо или запись, которую оставляют, чтобы передать информацию или не забыть что-то.",
+      "examples": [
+        { "en": "She left a note on the fridge saying she would be late.", "ru": "Она оставила записку на холодильнике: что опоздает." },
+        { "en": "I made a note of the dentist's address on my phone.", "ru": "Я записал адрес стоматолога в телефон." },
+        { "en": "Please send me a short note to confirm the time.", "ru": "Пожалуйста, пришли мне короткую записку, чтобы подтвердить время." }
+      ]
+    }
+  ]
+}

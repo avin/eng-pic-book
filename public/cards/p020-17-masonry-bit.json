@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-17-masonry-bit",
+  "english": "masonry bit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сверло по камню"],
+      "meaning": "Сверло с твёрдым наконечником, которым сверлят кирпич, бетон и камень.",
+      "inBook": true,
+      "examples": [
+        { "en": "You need a masonry bit to drill into brick.", "ru": "Чтобы сверлить кирпич, нужно сверло по камню." },
+        { "en": "The masonry bit broke halfway through the concrete wall.", "ru": "Сверло по камню сломалось на полпути через бетонную стену." },
+        { "en": "Use a masonry bit with the hammer setting on the drill.", "ru": "Используйте сверло по камню с режимом удара на дрели." }
+      ]
+    }
+  ]
+}

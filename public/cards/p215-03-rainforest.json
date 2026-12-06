@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p215-03-rainforest",
+  "english": "rainforest",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тропический лес"],
+      "meaning": "Густой лес во влажном жарком климате с обильными дождями и очень богатым разнообразием растений и животных.",
+      "inBook": true,
+      "examples": [
+        { "en": "Thousands of species of animals live in the rainforest.", "ru": "В тропическом лесу живут тысячи видов животных." },
+        { "en": "It rains almost every afternoon in the rainforest.", "ru": "В тропическом лесу почти каждый день после полудня идёт дождь." },
+        { "en": "Scientists are worried that the rainforest is being cut down.", "ru": "Учёные обеспокоены тем, что тропический лес вырубают." }
+      ]
+    }
+  ]
+}

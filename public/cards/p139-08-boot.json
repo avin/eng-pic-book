@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-08-boot",
+  "english": "boot",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["багажник"],
+      "meaning": "Отсек в задней части машины для сумок и вещей, закрывается крышкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the shopping in the boot.", "ru": "Положите покупки в багажник." },
+        { "en": "The spare wheel is kept under the floor of the boot.", "ru": "Запасное колесо лежит под полом багажника." },
+        { "en": "He opened the boot and took out the suitcases.", "ru": "Он открыл багажник и вынул чемоданы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ботинок", "сапог"],
+      "meaning": "Обувь, которая закрывает ногу выше щиколотки; её носят зимой, в дождь или для работы.",
+      "examples": [
+        { "en": "She wore a pair of brown leather boots.", "ru": "На ней были коричневые кожаные ботинки." },
+        { "en": "I need new boots for the winter.", "ru": "Мне нужны новые зимние ботинки." },
+        { "en": "Wellington boots are good for walking in the mud.", "ru": "Резиновые сапоги хороши для прогулок по грязи." }
+      ]
+    }
+  ]
+}

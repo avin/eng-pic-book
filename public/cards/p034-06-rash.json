@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p034-06-rash",
+  "english": "rash",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сыпь"],
+      "meaning": "Красные пятна или мелкие пузырьки на коже, которые появляются при аллергии, инфекции и других болезнях.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has a red rash on her arms.", "ru": "У неё красная сыпь на руках." },
+        { "en": "The doctor said the rash was caused by an allergy.", "ru": "Врач сказал, что сыпь вызвана аллергией." },
+        { "en": "Calamine lotion helps soothe an itchy rash.", "ru": "Каламиновый лосьон помогает успокоить зудящую сыпь." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["опрометчивый", "необдуманный"],
+      "meaning": "Сделанный поспешно, без достаточного размышления; так говорят о решении или поступке.",
+      "examples": [
+        { "en": "It was a rash decision to quit my job without a plan.", "ru": "Уволиться без всякого плана было опрометчивым решением." },
+        { "en": "Don't make rash promises you can't keep.", "ru": "Не давай необдуманных обещаний, которые не сможешь выполнить." },
+        { "en": "He was rash to lend his car to a stranger.", "ru": "Он поступил опрометчиво, одолжив машину незнакомцу." }
+      ]
+    }
+  ]
+}

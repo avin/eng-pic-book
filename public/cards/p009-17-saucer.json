@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-17-saucer",
+  "english": "saucer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["блюдце"],
+      "meaning": "Маленькая плоская тарелочка, на которую ставят чашку; она ловит капли и делает чашку устойчивее.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put the cup back on its saucer.", "ru": "Она поставила чашку обратно на блюдце." },
+        { "en": "Tea spilled into the saucer.", "ru": "Чай пролился на блюдце." },
+        { "en": "The cups and saucers match the teapot.", "ru": "Чашки с блюдцами подходят к заварочному чайнику." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-01-umpire",
+  "english": "umpire",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["судья"],
+      "meaning": "В теннисе: судья, который сидит на вышке у сетки, объявляет счёт и решает спорные розыгрыши по правилам.",
+      "inBook": true,
+      "examples": [
+        { "en": "The umpire called the score from his high chair.", "ru": "Судья объявлял счёт с высокого кресла." },
+        { "en": "The umpire decided that the ball was out.", "ru": "Судья решил, что мяч вылетел за линию." },
+        { "en": "Players must accept the umpire's decision.", "ru": "Игроки должны принимать решение судьи." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-10-balcony",
+  "english": "balcony",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "балкон"
+      ],
+      "meaning": "Открытая площадка, которая выступает из стены дома на уровне этажа и огорожена перилами.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We had breakfast on the balcony in the sun.",
+          "ru": "Мы завтракали на балконе на солнце."
+        },
+        {
+          "en": "The flat has a small balcony facing the park.",
+          "ru": "В квартире есть маленький балкон с видом на парк."
+        },
+        {
+          "en": "Hang the washing on the balcony to dry.",
+          "ru": "Повесьте бельё сушиться на балконе."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "ярус",
+        "балкон"
+      ],
+      "meaning": "В театре: верхний ярус мест над партером и ложами, высоко над сценой.",
+      "examples": [
+        {
+          "en": "Our seats were in the balcony, right at the top.",
+          "ru": "Наши места были на балконе, в самом верху."
+        },
+        {
+          "en": "The balcony gives a great view of the whole stage.",
+          "ru": "С балкона отлично видна вся сцена."
+        },
+        {
+          "en": "Students can buy cheaper tickets for the balcony.",
+          "ru": "Студенты могут купить более дешёвые билеты на балкон."
+        }
+      ]
+    }
+  ],
+  "note": "В британских театрах ярусы чаще называют circle и upper circle; balcony в театре больше американское слово."
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-19-puppy",
+  "english": "puppy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["щенок"],
+      "meaning": "Маленькая молодая собака, которая ещё растёт и учится новому.",
+      "inBook": true,
+      "examples": [
+        { "en": "The puppy chewed my new shoes again.", "ru": "Щенок опять изжевал мои новые ботинки." },
+        { "en": "We are bringing home a puppy next week.", "ru": "На следующей неделе мы приносим домой щенка." },
+        { "en": "The puppy wagged its tail and ran to greet us.", "ru": "Щенок завилял хвостом и побежал нас встречать." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "They were just having puppy love at fifteen.", "ru": "В пятнадцать лет у них была просто детская влюблённость." }
+  ]
+}

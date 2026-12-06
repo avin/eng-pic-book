@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-04-grater",
+  "english": "grater",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тёрка"],
+      "meaning": "Кухонный инструмент с режущими отверстиями, которым измельчают сыр, овощи или цедру в стружку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grate the cheese on the fine side of the grater.", "ru": "Натрите сыр на мелкой стороне тёрки." },
+        { "en": "She used a grater to make lemon zest.", "ru": "Она натёрла лимонную цедру на тёрке." },
+        { "en": "This grater is very sharp, so be careful with your fingers.", "ru": "Эта тёрка очень острая, поэтому будьте осторожны с пальцами." }
+      ]
+    }
+  ]
+}

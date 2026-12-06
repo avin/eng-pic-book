@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-08-button-accordion",
+  "english": "button accordion",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баян", "кнопочный аккордеон"],
+      "meaning": "Небольшой аккордеон с кнопками вместо клавиш на правой стороне; часто играют на нём народную музыку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Her grandfather played the button accordion at weddings.", "ru": "Её дедушка играл на баяне на свадьбах." },
+        { "en": "On a button accordion, the buttons are on the right-hand side.", "ru": "На баяне кнопки расположены с правой стороны." },
+        { "en": "The folk band needed a button accordion for their set.", "ru": "Фолк-группе для выступления нужен был баян." }
+      ]
+    }
+  ]
+}

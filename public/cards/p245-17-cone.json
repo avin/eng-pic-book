@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-17-cone",
+  "english": "cone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шишка"],
+      "meaning": "Плод хвойных деревьев, состоящий из деревянистых чешуек, между которыми лежат семена.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pine cones fell from the tree in the wind.", "ru": "От ветра с сосны посыпались шишки." },
+        { "en": "The squirrel collected a cone for its winter store.", "ru": "Белка собрала шишку в запас на зиму." },
+        { "en": "A spruce cone is smaller than a pine cone.", "ru": "Еловая шишка меньше сосновой." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["конус"],
+      "meaning": "Геометрическая фигура или предмет с круглым основанием, который сужается к острой вершине.",
+      "examples": [
+        { "en": "A cone has a round base and a point at the top.", "ru": "У конуса круглое основание и острая вершина." },
+        { "en": "The workers placed an orange cone on the road.", "ru": "Рабочие поставили на дорогу оранжевый конус." },
+        { "en": "Pour the sand into the cone to make a pile.", "ru": "Насыпь песок в конус, чтобы сделать горку." }
+      ]
+    }
+  ]
+}

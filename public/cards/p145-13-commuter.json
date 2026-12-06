@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-13-commuter",
+  "english": "commuter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пассажир пригородного поезда", "пассажир"],
+      "meaning": "Человек, который каждый день ездит на работу или с работы на поезде из пригорода или из другого города.",
+      "inBook": true,
+      "examples": [
+        { "en": "Commuters crowded onto the platform at half past eight.", "ru": "Пассажиры, добирающиеся на работу, толпились на перроне в половине девятого." },
+        { "en": "She is a commuter who travels to London every day.", "ru": "Она ездит на работу в Лондон каждый день." },
+        { "en": "Most commuters read or sleep on the train.", "ru": "Большинство пригородных пассажиров читают или дремлют в поезде." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-06-organ",
+  "english": "organ",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["орган"],
+      "meaning": "Большой духовой клавишный инструмент, в котором звук создаётся воздухом из труб; обычно стоит в церкви или концертном зале.",
+      "inBook": true,
+      "examples": [
+        { "en": "The church organ filled the whole building with sound.", "ru": "Церковный орган наполнил звуком всё здание." },
+        { "en": "He practised the organ every morning before school.", "ru": "Он каждое утро занимался на органе перед школой." },
+        { "en": "The organ has several keyboards and many pedals.", "ru": "У органа несколько клавиатур и много педалей." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["орган"],
+      "meaning": "Часть живого организма, которая выполняет определённую функцию, например сердце или печень.",
+      "examples": [
+        { "en": "The heart is the most important organ in the body.", "ru": "Сердце — самый важный орган в организме." },
+        { "en": "Smoking can damage many organs at once.", "ru": "Курение может сразу повредить многие органы." },
+        { "en": "The doctor checked each organ during the scan.", "ru": "Врач проверил каждый орган во время сканирования." }
+      ]
+    }
+  ]
+}

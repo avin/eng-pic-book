@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-08-flare",
+  "english": "flare",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сигнальная ракета", "сигнал"],
+      "meaning": "Сигнальная ракета или огонь, которые подают, чтобы попросить о помощи на воде, в горах или на дороге.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sailors fired a red flare to attract the rescue team.", "ru": "Моряки выпустили красную сигнальную ракету, чтобы привлечь спасателей." },
+        { "en": "Keep a flare in your boat for emergencies.", "ru": "Держите сигнальную ракету в лодке на случай чрезвычайной ситуации." },
+        { "en": "The flare lit up the dark sky above the lake.", "ru": "Ракета осветила тёмное небо над озером." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["вспыхивать", "разгораться"],
+      "meaning": "Внезапно ярко загореться или резко усилиться — о пламени, гневе или споре.",
+      "examples": [
+        { "en": "The match flared for a second and then went out.", "ru": "Спичка вспыхнула на секунду и погасла." },
+        { "en": "Tempers flared when the referee made the decision.", "ru": "Страсти накалились, когда судья принял решение." },
+        { "en": "The fire flared up when the wind changed direction.", "ru": "Огонь вспыхнул сильнее, когда ветер сменил направление." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-03-curry-powder",
+  "english": "curry powder",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["порошок карри"],
+      "meaning": "Смесь молотых пряностей, например куркумы, кориандра и кумина, из которой готовят карри; состав у разных производителей отличается.",
+      "inBook": true,
+      "examples": [
+        { "en": "Stir a spoonful of curry powder into the onions.", "ru": "Добавьте ложку порошка карри к луку и перемешайте." },
+        { "en": "Curry powder is a mix of several different spices.", "ru": "Порошок карри — смесь нескольких разных специй." },
+        { "en": "Fry the chicken in oil with a little curry powder.", "ru": "Обжарьте курицу на масле с небольшим количеством порошка карри." }
+      ]
+    }
+  ]
+}

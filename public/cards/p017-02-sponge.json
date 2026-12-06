@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-02-sponge",
+  "english": "sponge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "губка"
+      ],
+      "meaning": "Мягкий пористый материал, которым моют тело или протирают поверхности; для купания ребёнка берут мягкую губку.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Wash the baby gently with a soft sponge.",
+          "ru": "Мягкой губкой аккуратно мойте малыша."
+        },
+        {
+          "en": "Squeeze the sponge out before you put it down.",
+          "ru": "Отожмите губку, прежде чем её положить."
+        },
+        {
+          "en": "This sponge soaks up water really well.",
+          "ru": "Эта губка очень хорошо впитывает воду."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "бисквит"
+      ],
+      "meaning": "Лёгкий пышный пирог из яиц, муки и сахара; в Британии его часто делают с прослойкой джема или крема.",
+      "examples": [
+        {
+          "en": "We baked a Victoria sponge for the party.",
+          "ru": "Мы испекли бисквит «Виктория» к вечеринке."
+        },
+        {
+          "en": "The sponge was light and fluffy in the middle.",
+          "ru": "Бисквит получился лёгким и пышным."
+        }
+      ]
+    }
+  ]
+}

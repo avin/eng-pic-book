@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p141-06-gearstick",
+  "english": "gearstick",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рычаг переключения передач", "рычаг КПП"],
+      "meaning": "Рычаг в салоне автомобиля, которым водитель переключает передачи.",
+      "inBook": true,
+      "examples": [
+        { "en": "She moved the gearstick into second gear.", "ru": "Она переключила рычаг на вторую передачу." },
+        { "en": "Hold the gearstick gently when you change gear.", "ru": "Когда переключаете передачу, держите рычаг мягко." },
+        { "en": "The gearstick was stiff because the car was cold.", "ru": "Рычаг был туго ходить, потому что машина остыла." }
+      ]
+    }
+  ],
+  "note": "В американском английском говорят gearshift или stick shift."
+}

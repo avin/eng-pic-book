@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-02-backpack",
+  "english": "backpack",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рюкзак"],
+      "meaning": "Сумка на двух лямках, которую носят за спиной. Её удобно использовать для учёбы, походов и поездок.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children carried heavy backpacks full of books.", "ru": "Дети несли тяжёлые рюкзаки, полные книг." },
+        { "en": "He put a water bottle into his backpack.", "ru": "Он положил бутылку с водой в рюкзак." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["путешествовать с рюкзаком"],
+      "meaning": "Путешествовать с лёгким рюкзаком, обычно недорого и без жёсткого плана, часто на поездах или автобусах.",
+      "examples": [
+        { "en": "We backpacked around Asia after university.", "ru": "После университета мы путешествовали по Азии с рюкзаками." },
+        { "en": "She is backpacking through Europe this summer.", "ru": "Этим летом она путешествует по Европе с рюкзаком." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p055-03-first-floor",
+  "english": "first floor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["первый этаж"],
+      "meaning": "Этаж, который находится сразу над уровнем улицы (ground floor).",
+      "inBook": true,
+      "examples": [
+        { "en": "The children's department is on the first floor.", "ru": "Детский отдел находится на первом этаже." },
+        { "en": "Her office is on the first floor, above the bank.", "ru": "Её офис на первом этаже, над банком." },
+        { "en": "We had lunch in the restaurant on the first floor.", "ru": "Мы обедали в ресторане на первом этаже." }
+      ]
+    }
+  ],
+  "note": "В британском английском first floor — это этаж над уровнем улицы, то есть то, что в американском английском называют second floor."
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-11-ostrich",
+  "english": "ostrich",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["страус"],
+      "meaning": "Самая крупная птица в мире с длинной шеей и длинными ногами; не умеет летать, но очень быстро бегает.",
+      "inBook": true,
+      "examples": [
+        { "en": "An ostrich can run faster than a horse.", "ru": "Страус может бегать быстрее лошади." },
+        { "en": "The ostrich lifted its long neck to look over the fence.", "ru": "Страус поднял длинную шею, чтобы посмотреть поверх забора." },
+        { "en": "Ostriches lay the largest eggs of any living bird.", "ru": "Страусы откладывают самые крупные яйца среди всех живых птиц." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "bury your head in the sand", "ru": "прятать голову в песок, закрывать глаза на проблему" }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-02-section",
+  "english": "section",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["разрез"],
+      "meaning": "Изображение или поверхность, которые показывают, как устроен предмет внутри, если его рассечь по прямой линии.",
+      "inBook": true,
+      "examples": [
+        { "en": "The diagram shows a section through the Earth.", "ru": "На схеме показан разрез Земли." },
+        { "en": "Look at the section to see the layers inside.", "ru": "Посмотри на разрез, чтобы увидеть слои внутри." },
+        { "en": "The drawing is a section of the house.", "ru": "Рисунок — разрез дома." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["раздел", "отдел"],
+      "meaning": "Отдельная часть чего-либо: раздел книги или газеты, отдел магазина, часть отчёта.",
+      "examples": [
+        { "en": "Read the business section of the newspaper.", "ru": "Прочитай раздел о бизнесе в газете." },
+        { "en": "The shop has a section for children's books.", "ru": "В магазине есть отдел детских книг." },
+        { "en": "This section of the report is about costs.", "ru": "Этот раздел отчёта посвящён расходам." }
+      ]
+    }
+  ]
+}

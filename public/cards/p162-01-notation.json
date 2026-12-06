@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-01-notation",
+  "english": "notation",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нотная запись"],
+      "meaning": "Система условных знаков, которыми записывают музыку на нотном стане.",
+      "inBook": true,
+      "examples": [
+        { "en": "Music students learn notation before they can read a score.", "ru": "Студенты-музыканты изучают нотную запись, прежде чем научатся читать партитуру." },
+        { "en": "Her teacher explained the notation for each rhythm on the board.", "ru": "Учительница объяснила на доске нотную запись каждого ритма." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["система обозначений"],
+      "meaning": "Любая система условных знаков и символов, например в математике, химии или инструкциях.",
+      "examples": [
+        { "en": "Chemists use a special notation for molecular structures.", "ru": "Химики используют особую систему обозначений для строения молекул." },
+        { "en": "The notation in this manual is explained on the first page.", "ru": "Система обозначений в этом руководстве объясняется на первой странице." }
+      ]
+    }
+  ]
+}

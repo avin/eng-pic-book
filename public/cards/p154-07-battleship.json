@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-07-battleship",
+  "english": "battleship",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["военный корабль", "линкор"],
+      "meaning": "Большой, тяжело бронированный военный корабль с крупными орудиями.",
+      "inBook": true,
+      "examples": [
+        { "en": "The battleship fired its huge guns at the enemy fleet.", "ru": "Линкор выстрелил из крупных орудий по вражескому флоту." },
+        { "en": "The old battleship is now a museum in the harbour.", "ru": "Старый линкор теперь музей в гавани." }
+      ]
+    }
+  ]
+}

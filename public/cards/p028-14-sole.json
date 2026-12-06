@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-14-sole",
+  "english": "sole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подошва"],
+      "meaning": "Нижняя часть стопы или обуви, которой человек ступает на землю.",
+      "inBook": true,
+      "examples": [
+        { "en": "The soles of my feet are sore after the long hike.", "ru": "После долгого похода у меня болят подошвы ног." },
+        { "en": "The sole of this shoe has worn thin.", "ru": "Подошва этой туфли сильно стёрлась." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["камбала"],
+      "meaning": "Морская рыба с плоским телом; её часто готовят в ресторанах.",
+      "examples": [
+        { "en": "We ordered grilled sole with lemon butter.", "ru": "Мы заказали жареную камбалу с лимонным маслом." },
+        { "en": "Dover sole is a popular dish in London restaurants.", "ru": "Дуврская камбала — популярное блюдо в лондонских ресторанах." }
+      ]
+    }
+  ]
+}

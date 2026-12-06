@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-10-chamber",
+  "english": "chamber",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["камера", "полость"],
+      "meaning": "Замкнутое внутреннее пространство в чём-либо, например скрытая полость в горной породе или отдельная часть сердца.",
+      "inBook": true,
+      "examples": [
+        { "en": "Magma collects in a chamber deep under the volcano.", "ru": "Магма скапливается в камере глубоко под вулканом." },
+        { "en": "The heart has four chambers.", "ru": "У сердца четыре камеры." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["палата", "зал заседаний"],
+      "meaning": "Отдельная часть законодательного органа, например палата парламента; также зал, где она заседает.",
+      "examples": [
+        { "en": "Members of the chamber voted on the new law.", "ru": "Члены палаты проголосовали за новый закон." },
+        { "en": "The debate took place in the main chamber.", "ru": "Дебаты прошли в главном зале заседаний." }
+      ]
+    }
+  ]
+}

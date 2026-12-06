@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-18-breast",
+  "english": "breast",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грудка", "грудное мясо"],
+      "meaning": "Грудная часть птицы: самое постное и мясистое мясо. Его часто продают отдельно, без кожи и костей.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a chicken breast, skinless, please.", "ru": "Мне, пожалуйста, куриную грудку без кожи." },
+        { "en": "Cook the duck breast for about six minutes.", "ru": "Готовьте утиную грудку около шести минут." },
+        { "en": "Slice the turkey breast thinly for sandwiches.", "ru": "Нарежьте индюшачью грудку тонкими ломтиками для бутербродов." }
+      ]
+    }
+  ]
+}

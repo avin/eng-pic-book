@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p210-06-satellite",
+  "english": "satellite",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спутник"],
+      "meaning": "Искусственный аппарат, запущенный в космос и вращающийся вокруг Земли или другой планеты; спутники передают связь, погоду и снимки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The satellite sends photos of the weather back to Earth.", "ru": "Спутник передаёт на Землю снимки погоды." },
+        { "en": "Scientists launched a new satellite last year.", "ru": "В прошлом году учёные запустили новый спутник." },
+        { "en": "Our television signal comes from a satellite.", "ru": "Сигнал нашего телевизора приходит со спутника." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["естественный спутник", "спутник планеты"],
+      "meaning": "Небесное тело, которое вращается вокруг планеты; например, Луна является спутником Земли.",
+      "examples": [
+        { "en": "The Moon is the Earth's only natural satellite.", "ru": "Луна — единственный естественный спутник Земли." },
+        { "en": "Jupiter has many satellites.", "ru": "У Юпитера много спутников." },
+        { "en": "Mars has two small satellites.", "ru": "У Марса два маленьких спутника." }
+      ]
+    }
+  ]
+}

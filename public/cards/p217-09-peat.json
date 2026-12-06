@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p217-09-peat",
+  "english": "peat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["торф"],
+      "meaning": "Бурая масса из полуразложившихся растений, которая накапливается во влажных болотах; используется как топливо и удобрение.",
+      "inBook": true,
+      "examples": [
+        { "en": "Peat bogs store huge amounts of carbon.", "ru": "Торфяные болота накапливают огромное количество углерода." },
+        { "en": "Gardeners mix peat into the soil to improve it.", "ru": "Садоводы добавляют торф в почву, чтобы её улучшить." },
+        { "en": "Long ago, people cut peat and burned it for heat.", "ru": "Давным-давно люди резали торф и жгли его для тепла." }
+      ]
+    }
+  ]
+}

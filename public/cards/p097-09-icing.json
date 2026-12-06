@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-09-icing",
+  "english": "icing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "сахарная глазурь",
+        "глазурь"
+      ],
+      "meaning": "Густая сладкая масса из сахарной пудры с маслом или водой. Ею покрывают и украшают торты и печенье.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Spread the icing evenly over the top of the cake.",
+          "ru": "Равномерно распределите глазурь по верху торта."
+        },
+        {
+          "en": "The children loved the bright icing on the biscuits.",
+          "ru": "Детям понравилась яркая глазурь на печенье."
+        },
+        {
+          "en": "She piped white icing onto the cupcakes.",
+          "ru": "Она выдавила белую глазурь на капкейки."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "It's a lovely holiday, and the trip to the lake was the icing on the cake.",
+      "ru": "Отпуск был чудесный, а поездка на озеро стала изюминкой."
+    },
+    {
+      "en": "Sift the icing sugar before you mix it.",
+      "ru": "Просейте сахарную пудру перед смешиванием."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p187-01-long-track-skating",
+  "english": "long-track skating",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["классический бег на коньках", "конькобежный спорт"],
+      "meaning": "Вид конькобежного спорта на большом овальном треке длиной 400 метров, где спортсмены соревнуются на время или по очереди.",
+      "inBook": true,
+      "examples": [
+        { "en": "He has competed in long-track skating since he was ten.", "ru": "Он участвует в соревнованиях по классическому бегу на коньках с десяти лет." },
+        { "en": "Long-track skating takes place on a bigger oval than short track.", "ru": "Классический бег на коньках проходит на более большом овале, чем шорт-трек." }
+      ]
+    }
+  ]
+}

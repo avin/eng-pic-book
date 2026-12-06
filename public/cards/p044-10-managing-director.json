@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-10-managing-director",
+  "english": "managing director",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["генеральный директор", "управляющий директор"],
+      "meaning": "Высший руководитель компании, который отвечает за её общее управление. В британских компаниях так обычно называют должность, которую в США называют CEO.",
+      "inBook": true,
+      "examples": [
+        { "en": "The managing director will announce the results on Monday.", "ru": "Генеральный директор объявит результаты в понедельник." },
+        { "en": "She was promoted to managing director last year.", "ru": "В прошлом году её повысили до генерального директора." },
+        { "en": "The managing director signed the contract in front of the board.", "ru": "Генеральный директор подписал контракт в присутствии совета директоров." }
+      ]
+    }
+  ],
+  "note": "В Великобритании говорят managing director, в США для того же поста чаще используют CEO."
+}

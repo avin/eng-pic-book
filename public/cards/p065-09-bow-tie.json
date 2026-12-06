@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-09-bow-tie",
+  "english": "bow tie",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["галстук-бабочка"],
+      "meaning": "Короткий галстук в форме банта, который завязывают на шее. Его обычно носят с формальным костюмом на торжественные мероприятия.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wore a black bow tie to the concert.", "ru": "На концерт он надел чёрный галстук-бабочку." },
+        { "en": "The waiters all wore white shirts and bow ties.", "ru": "Все официанты были в белых рубашках и галстуках-бабочках." }
+      ]
+    }
+  ]
+}

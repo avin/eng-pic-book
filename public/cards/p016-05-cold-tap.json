@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-05-cold-tap",
+  "english": "cold tap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кран холодной воды"],
+      "meaning": "Кран, из которого течёт холодная вода.",
+      "inBook": true,
+      "examples": [
+        { "en": "Turn on the cold tap to cool the bath water down.", "ru": "Откройте кран холодной воды, чтобы остудить воду в ванне." },
+        { "en": "The cold tap in the kitchen is dripping again.", "ru": "Кран холодной воды на кухне снова капает." },
+        { "en": "Be careful, the cold tap is stiff and hard to turn.", "ru": "Осторожно, кран холодной воды туго открывается." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p096-02-sorbet",
+  "english": "sorbet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шербет", "фруктовый сорбет"],
+      "meaning": "Замороженный фруктовый десерт без молока и сливок, обычно из фруктового пюре, воды и сахара.",
+      "inBook": true,
+      "examples": [
+        { "en": "Lemon sorbet is a refreshing dessert after a heavy meal.", "ru": "Лимонный сорбет — освежающий десерт после сытного обеда." },
+        { "en": "We had raspberry sorbet on a hot afternoon.", "ru": "В жаркий день после обеда мы ели малиновый сорбет." },
+        { "en": "Sorbet contains fruit and sugar, but no dairy.", "ru": "В сорбете есть фрукты и сахар, но нет молочных продуктов." }
+      ]
+    }
+  ],
+  "note": "Русский «шербет» — это другое лакомство; английский sorbet ближе к фруктовому льду или сорбету."
+}

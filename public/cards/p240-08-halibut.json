@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p240-08-halibut",
+  "english": "halibut",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "палтус"
+      ],
+      "meaning": "Крупная плоская морская рыба с плотным белым мясом. Её мясо хорошо держит форму при готовке.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Halibut is a large flat fish with firm white flesh.",
+          "ru": "Палтус — крупная плоская рыба с плотным белым мясом."
+        },
+        {
+          "en": "We had grilled halibut with lemon and herbs.",
+          "ru": "Мы ели палтуса на гриле с лимоном и зеленью."
+        },
+        {
+          "en": "Halibut steaks need only a few minutes in the pan.",
+          "ru": "Стейкам из палтуса достаточно нескольких минут на сковороде."
+        }
+      ]
+    }
+  ]
+}

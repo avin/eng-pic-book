@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-15-skirt",
+  "english": "skirt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["юбка"],
+      "meaning": "Предмет одежды, который обхватывает талию и опускается вниз, не разделяясь на штанины.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a short pleated skirt to school.", "ru": "Она ходила в школу в короткой юбке в складку." },
+        { "en": "This skirt is too long for me.", "ru": "Эта юбка мне слишком длинная." },
+        { "en": "He bought a denim skirt for the summer.", "ru": "Он купил джинсовую юбку на лето." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["огибать", "обходить стороной"],
+      "meaning": "Идти или ехать вдоль края чего-либо, обходя его; в переносном смысле — избегать темы.",
+      "examples": [
+        { "en": "The path skirts the edge of the forest.", "ru": "Тропинка огибает край леса." },
+        { "en": "He skirted the question and changed the subject.", "ru": "Он уклонился от вопроса и сменил тему." }
+      ]
+    }
+  ]
+}

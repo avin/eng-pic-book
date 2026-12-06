@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-12-wheelbarrow",
+  "english": "wheelbarrow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["садовая тачка", "тачка"],
+      "meaning": "Ручная тележка с одним колесом спереди и двумя ручками сзади; ею перевозят землю, песок и мусор по саду.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pushed the soil across the garden in a wheelbarrow.", "ru": "Он перевёз землю через сад на тачке." },
+        { "en": "The wheelbarrow is full of autumn leaves.", "ru": "Тачка полна осенних листьев." },
+        { "en": "Keep the wheelbarrow in the shed when it rains.", "ru": "Когда идёт дождь, держите тачку в сарае." }
+      ]
+    }
+  ]
+}

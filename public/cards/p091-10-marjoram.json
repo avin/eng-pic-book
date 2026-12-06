@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-10-marjoram",
+  "english": "marjoram",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["майоран"],
+      "meaning": "Пряное растение, близкое к душице, с мягким сладковатым ароматом; его добавляют в мясные и овощные блюда.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sprinkle dried marjoram over the tomato sauce.", "ru": "Посыпьте томатный соус сушёным майораном." },
+        { "en": "Marjoram works well with lamb and mushrooms.", "ru": "Майоран хорошо сочетается с бараниной и грибами." },
+        { "en": "Fresh marjoram smells sweet and slightly peppery.", "ru": "Листья пахнут сладко и слегка перечно." }
+      ]
+    }
+  ]
+}

@@ -12,6 +12,8 @@ const MAX_SCALE = 8;
 const ZOOM_SPEED = 0.002;
 /** How far the pointer must move before a press becomes a drag rather than a click. */
 const DRAG_THRESHOLD = 4;
+/** How long a still press on a `[data-hold]` element must last to count as a hold. */
+const HOLD_MS = 250;
 
 function clamp(value: number, min: number, max: number) {
   return Math.min(max, Math.max(min, value));
@@ -20,11 +22,15 @@ function clamp(value: number, min: number, max: number) {
 /**
  * Figma-style navigation: the wheel zooms around the cursor and a left-button drag pans.
  * A press that does not move past DRAG_THRESHOLD stays an ordinary click.
+ * Holding still on a `[data-hold]` element for HOLD_MS calls `onHold` with that element
+ * instead: that press no longer pans and its click is swallowed.
  *
  * `viewportRef` goes on a positioned element that fills the screen,
  * `contentRef` on its child that receives the transform (with transform-origin at its centre).
  */
-export function usePanZoom() {
+export function usePanZoom(onHold?: (target: HTMLElement) => void) {
+  const onHoldRef = useRef(onHold);
+  onHoldRef.current = onHold;
   const viewportRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
   const viewRef = useRef<View>(IDENTITY);
@@ -65,8 +71,14 @@ export function usePanZoom() {
     const viewport = viewportRef.current;
     if (!viewport) return;
 
-    let press: { id: number; x: number; y: number; start: View; moved: boolean } | null = null;
+    let press: { id: number; x: number; y: number; start: View; moved: boolean; held: boolean } | null = null;
+    let holdTimer: ReturnType<typeof setTimeout> | undefined;
     let suppressClick = false;
+
+    function cancelHold() {
+      clearTimeout(holdTimer);
+      holdTimer = undefined;
+    }
 
     function onWheel(event: WheelEvent) {
       const content = contentRef.current;
@@ -94,16 +106,29 @@ export function usePanZoom() {
 
     function onPointerDown(event: PointerEvent) {
       if (event.button !== 0 || !event.isPrimary) return;
-      press = { id: event.pointerId, x: event.clientX, y: event.clientY, start: viewRef.current, moved: false };
+      const current = { id: event.pointerId, x: event.clientX, y: event.clientY, start: viewRef.current,
+        moved: false, held: false };
+      press = current;
+      cancelHold();
+      const target = event.target instanceof Element ? event.target.closest<HTMLElement>("[data-hold]") : null;
+      if (target) {
+        holdTimer = setTimeout(() => {
+          holdTimer = undefined;
+          if (press !== current || current.moved) return;
+          current.held = true;
+          onHoldRef.current?.(target);
+        }, HOLD_MS);
+      }
     }
 
     function onPointerMove(event: PointerEvent) {
-      if (!press || event.pointerId !== press.id || !viewport) return;
+      if (!press || event.pointerId !== press.id || !viewport || press.held) return;
       const dx = event.clientX - press.x;
       const dy = event.clientY - press.y;
       if (!press.moved) {
         if (Math.hypot(dx, dy) < DRAG_THRESHOLD) return;
         press.moved = true;
+        cancelHold();
         viewport.setPointerCapture(press.id);
         window.getSelection()?.removeAllRanges();
         setDragging(true);
@@ -113,11 +138,12 @@ export function usePanZoom() {
 
     function onPointerEnd(event: PointerEvent) {
       if (!press || event.pointerId !== press.id) return;
-      if (press.moved) {
-        // The click that follows a drag must not reveal an answer.
+      cancelHold();
+      if (press.moved || press.held) {
+        // The click that follows a drag or a hold must not reveal or speak an answer.
         suppressClick = true;
         setTimeout(() => { suppressClick = false; }, 0);
-        setDragging(false);
+        if (press.moved) setDragging(false);
       }
       press = null;
     }
@@ -136,6 +162,7 @@ export function usePanZoom() {
     viewport.addEventListener("pointercancel", onPointerEnd);
     viewport.addEventListener("click", onClickCapture, true);
     return () => {
+      cancelHold();
       viewport.removeEventListener("wheel", onWheel);
       viewport.removeEventListener("pointerdown", onPointerDown);
       viewport.removeEventListener("pointermove", onPointerMove);

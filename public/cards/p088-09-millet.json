@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p088-09-millet",
+  "english": "millet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пшено"],
+      "meaning": "Крупа из очищенных зёрен проса жёлтого цвета с мягким вкусом; её варят на воде или молоке и добавляют в супы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Mum makes millet porridge for breakfast.", "ru": "Мама варит пшённую кашу на завтрак." },
+        { "en": "Millet is a yellow grain with a mild taste.", "ru": "Пшено — жёлтая крупа с мягким вкусом." },
+        { "en": "Add a cup of millet to the soup.", "ru": "Добавьте стакан пшена в суп." }
+      ]
+    }
+  ]
+}

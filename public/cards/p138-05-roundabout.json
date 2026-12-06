@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p138-05-roundabout",
+  "english": "roundabout",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["круговое движение", "кольцевая развязка"],
+      "meaning": "Площадь или перекрёсток, где машины объезжают центральный островок по кругу; на нём есть съезды на нужные улицы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Take the second exit at the roundabout.", "ru": "На круговом движении поверните на второй съезд." },
+        { "en": "There is a roundabout at the end of our street.", "ru": "В конце нашей улицы есть круговое движение." },
+        { "en": "Always give way to traffic already on the roundabout.", "ru": "Всегда уступайте дорогу машинам, которые уже едут по кругу." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карусель"],
+      "meaning": "Аттракцион в парке или на ярмарке: платформа с лошадками и другими фигурами, которая вращается по кругу.",
+      "examples": [
+        { "en": "The children rode on the roundabout at the fair.", "ru": "Дети катались на карусели на ярмарке." },
+        { "en": "We spun round and round on the roundabout until we felt dizzy.", "ru": "Мы кружились на карусели, пока не закружилась голова." }
+      ]
+    }
+  ]
+}

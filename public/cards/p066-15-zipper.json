@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-15-zipper",
+  "english": "zipper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["молния"],
+      "meaning": "Застёжка из двух рядов зубцов, которые сцепляются бегунком; есть на одежде, сумках и чемоданах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Be careful not to catch the zipper on your coat.", "ru": "Осторожно, не защемите молнию пальто." },
+        { "en": "The bag has a small zipper pocket for keys.", "ru": "У сумки есть маленький карман на молнии для ключей." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят zip; слово zipper больше характерно для американского варианта."
+}

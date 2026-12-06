@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p185-02-asymmetric-bars",
+  "english": "asymmetric bars",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["разновысокие брусья"],
+      "meaning": "Снаряд спортивной гимнастики: два бруса разной высоты, на которых выполняют упражнения на опоре и в висе.",
+      "inBook": true,
+      "examples": [
+        { "en": "She swings from one bar to the other on the asymmetric bars.", "ru": "На разновысоких брусьях она переходит с одного бруса на другой." },
+        { "en": "The asymmetric bars are harder than the parallel bars.", "ru": "Разновысокие брусья сложнее параллельных." },
+        { "en": "He practised on the asymmetric bars for two hours.", "ru": "Он тренировался на разновысоких брусьях два часа." }
+      ]
+    }
+  ]
+}

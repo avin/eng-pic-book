@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p096-12-short-cake",
+  "english": "short cake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["песочное пирожное"],
+      "meaning": "Пирожное из рассыпчатого песочного теста, обычно с фруктами и сливками.",
+      "inBook": true,
+      "examples": [
+        { "en": "Strawberry shortcake is a classic summer dessert.", "ru": "Клубничный шорткейк — классический летний десерт." },
+        { "en": "The shortcake was crumbly and buttery.", "ru": "Песочное пирожное было рассыпчатым и маслянистым." },
+        { "en": "We ate shortcake with fresh cream on Sunday.", "ru": "В воскресенье мы ели песочное пирожное со свежими сливками." }
+      ]
+    }
+  ]
+}

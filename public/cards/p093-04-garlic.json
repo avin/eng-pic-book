@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-04-garlic",
+  "english": "garlic",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "чеснок"
+      ],
+      "meaning": "Луковичное растение, головка которого делится на зубчики; имеет резкий запах и вкус, его добавляют в блюда как приправу.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Crush two cloves of garlic into the sauce.",
+          "ru": "Раздавите два зубчика чеснока в соус."
+        },
+        {
+          "en": "Fry the onions and garlic in a little oil.",
+          "ru": "Обжарьте лук и чеснок в небольшом количестве масла."
+        },
+        {
+          "en": "Garlic bread is a popular side with spaghetti.",
+          "ru": "Чесночный хлеб — популярный гарнир к спагетти."
+        }
+      ]
+    }
+  ]
+}

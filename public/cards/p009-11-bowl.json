@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-11-bowl",
+  "english": "bowl",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["глубокая тарелка", "миска"],
+      "meaning": "Глубокая посуда без ручек, в которую кладут суп, кашу, салат или другую еду.",
+      "inBook": true,
+      "examples": [
+        { "en": "She filled a bowl with cereal and milk.", "ru": "Она наполнила миску хлопьями с молоком." },
+        { "en": "Mix the eggs in a large glass bowl.", "ru": "Смешайте яйца в большой стеклянной миске." },
+        { "en": "The dog's water bowl is empty.", "ru": "Миска с водой для собаки пуста." }
+      ]
+    }
+  ]
+}

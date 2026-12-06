@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-09-flamingo",
+  "english": "flamingo",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фламинго"],
+      "meaning": "Розовая водоплавающая птица с очень длинными ногами и изогнутой шеей; живёт большими стаями на мелких солёных озёрах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Flamingos stood on one leg in the shallow lake.", "ru": "Фламинго стояли на одной ноге в мелком озере." },
+        { "en": "The pink flamingos looked beautiful against the blue water.", "ru": "Розовые фламинго красиво смотрелись на фоне синей воды." },
+        { "en": "Flamingos get their pink colour from the shrimps they eat.", "ru": "Розовый цвет фламинго получают от креветок, которыми они питаются." }
+      ]
+    }
+  ]
+}

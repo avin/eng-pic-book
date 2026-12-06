@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-13-security-bit",
+  "english": "security bit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["защитная насадка"],
+      "meaning": "Насадка особой формы для отвёртки, которой завинчивают и откручивают винты с защитной головкой; обычной отвёрткой их не открыть.",
+      "inBook": true,
+      "examples": [
+        { "en": "You need a security bit to open this cover.", "ru": "Чтобы открыть эту крышку, нужна защитная насадка." },
+        { "en": "The screws are fixed with a security bit, so nobody can remove them easily.", "ru": "Винты закреплены защитными насадками, поэтому их никто не сможет легко открутить." },
+        { "en": "The security bit fits only one type of screw.", "ru": "Защитная насадка подходит только к одному типу винтов." }
+      ]
+    }
+  ]
+}

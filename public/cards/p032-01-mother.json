@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p032-01-mother",
+  "english": "mother",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мать", "мама"],
+      "meaning": "Женщина, которая родила ребёнка или воспитывает его.",
+      "inBook": true,
+      "examples": [
+        { "en": "My mother makes the best roast dinner on Sundays.", "ru": "Моя мама готовит лучший воскресный обед." },
+        { "en": "Her mother works as a nurse at the hospital.", "ru": "Её мать работает медсестрой в больнице." },
+        { "en": "The baby cried until its mother picked it up.", "ru": "Ребёнок плакал, пока мать не взяла его на руки." }
+      ]
+    }
+  ],
+  "note": "В британском английском разговорно говорят mum, в американском — mom."
+}

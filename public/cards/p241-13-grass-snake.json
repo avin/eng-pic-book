@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-13-grass-snake",
+  "english": "grass snake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["уж"],
+      "meaning": "Безядовитая змея с жёлтыми пятнами у головы; часто живёт около воды и охотится на лягушек.",
+      "inBook": true,
+      "examples": [
+        { "en": "A grass snake slipped into the pond.", "ru": "Уж скользнул в пруд." },
+        { "en": "Grass snakes often hunt for frogs near water.", "ru": "Ужи часто охотятся на лягушек у воды." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-15-metacarpal",
+  "english": "metacarpal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пястная кость", "пясть"],
+      "meaning": "Одна из пяти длинных костей кисти между запястьем и пальцами.",
+      "inBook": true,
+      "examples": [
+        { "en": "He broke a metacarpal when he punched the wall.", "ru": "Он сломал пястную кость, ударив кулаком по стене." },
+        { "en": "The metacarpals form the palm of the hand.", "ru": "Пястные кости образуют ладонь." }
+      ]
+    }
+  ]
+}

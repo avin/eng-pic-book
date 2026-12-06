@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p159-01-movie-ticket",
+  "english": "movie ticket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "билет в кино"
+      ],
+      "meaning": "Билет на сеанс в кинотеатре, который дает право войти на фильм в определённое время.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I bought a movie ticket online for the evening show.",
+          "ru": "Я купил билет в кино онлайн на вечерний сеанс."
+        },
+        {
+          "en": "Keep your movie ticket until the film has ended.",
+          "ru": "Сохраните билет в кино до конца фильма."
+        },
+        {
+          "en": "A movie ticket costs less on weekday afternoons.",
+          "ru": "Билет в кино стоит дешевле в будние дни днём."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят cinema ticket и film вместо movie."
+}

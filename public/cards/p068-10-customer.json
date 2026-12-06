@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p068-10-customer",
+  "english": "customer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "покупатель",
+        "клиент"
+      ],
+      "meaning": "Человек, который покупает товары или пользуется услугами в магазине, банке или другом заведении.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The customer asked for a refund on the broken kettle.",
+          "ru": "Покупатель попросил вернуть деньги за сломанный чайник."
+        },
+        {
+          "en": "A customer came in and asked about the new phones.",
+          "ru": "Вошёл покупатель и спросил о новых телефонах."
+        },
+        {
+          "en": "The shop assistant helped the customer choose a jacket.",
+          "ru": "Продавец помог покупателю выбрать куртку."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-15-canoe",
+  "english": "canoe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["каноэ"],
+      "meaning": "Лёгкая узкая открытая лодка с заострёнными концами, которой гребут веслом.",
+      "inBook": true,
+      "examples": [
+        { "en": "We paddled the canoe down the river for three hours.", "ru": "Мы плыли вниз по реке на каноэ три часа." },
+        { "en": "The canoe is light enough for two people to carry.", "ru": "Каноэ достаточно лёгкое, чтобы его могли нести два человека." },
+        { "en": "Never stand up in a canoe unless you are very experienced.", "ru": "Никогда не вставайте в каноэ, если у вас нет большого опыта." }
+      ]
+    }
+  ]
+}

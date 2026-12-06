@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p152-04-anchor",
+  "english": "anchor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["якорь"],
+      "meaning": "Тяжёлое металлическое приспособление на цепи или канате. Его опускают на дно, чтобы судно оставалось на месте и не дрейфовало.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ship dropped its anchor in the calm bay.", "ru": "Корабль бросил якорь в спокойной бухте." },
+        { "en": "Heavy chains held the anchor firmly on the sea bed.", "ru": "Тяжёлые цепи прочно удерживали якорь на морском дне." },
+        { "en": "The rusty anchor was hauled up onto the deck.", "ru": "Ржавый якорь подняли на палубу." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["бросать якорь", "стоять на якоре"],
+      "meaning": "Опускать якорь, чтобы судно удерживалось на месте; также о судне, которое стоит на якоре.",
+      "examples": [
+        { "en": "We anchored near the island for the night.", "ru": "Мы встали на якорь у острова на ночь." },
+        { "en": "The fishing boats anchored in the harbour all winter.", "ru": "Рыбацкие лодки всю зиму стояли на якоре в гавани." }
+      ]
+    }
+  ]
+}

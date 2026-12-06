@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-08-thyme",
+  "english": "thyme",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чабрец", "тимьян"],
+      "meaning": "Душистая пряная трава с маленькими листочками; её добавляют в мясо, соусы и супы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sprinkle a little thyme over the roast chicken.", "ru": "Посыпьте жареную курицу немного чабреца." },
+        { "en": "Thyme is a popular herb in French cooking.", "ru": "Тимьян очень популярен во французской кухне." },
+        { "en": "The bees were busy on the wild thyme.", "ru": "Пчёлы деловито кружили над диким тимьяном." }
+      ]
+    }
+  ]
+}

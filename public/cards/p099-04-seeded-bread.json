@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p099-04-seeded-bread",
+  "english": "seeded bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хлеб с семенами", "хлеб с зёрнами"],
+      "meaning": "Хлеб, в тесто или на корку которого добавлены семена подсолнечника, тыквы, кунжута или льна.",
+      "inBook": true,
+      "examples": [
+        { "en": "I like seeded bread with a little butter and honey.", "ru": "Я люблю хлеб с семенами с маслом и мёдом." },
+        { "en": "The seeded loaf is crunchy on the outside.", "ru": "Буханка с семенами снаружи хрустящая." },
+        { "en": "Sunflower seeds give this seeded bread a nutty taste.", "ru": "Семена подсолнечника придают этому хлебу с семенами ореховый вкус." }
+      ]
+    }
+  ]
+}

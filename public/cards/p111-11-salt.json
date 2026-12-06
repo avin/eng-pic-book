@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p111-11-salt",
+  "english": "salt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["соль"],
+      "meaning": "Белый кристаллический порошок с солёным вкусом. Его добавляют в пищу, чтобы сделать её вкуснее.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a pinch of salt to the boiling water.", "ru": "Добавьте щепотку соли в кипящую воду." },
+        { "en": "Pass me the salt, please.", "ru": "Передайте мне соль, пожалуйста." },
+        { "en": "Sea salt tastes milder than ordinary table salt.", "ru": "Морская соль на вкус мягче обычной поваренной соли." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["солить", "посолить"],
+      "meaning": "Добавлять соль в продукт, чтобы сделать его солёнее или сохранить.",
+      "examples": [
+        { "en": "Always salt the water before you add the pasta.", "ru": "Всегда солите воду перед тем, как добавлять пасту." },
+        { "en": "They salted the cod to preserve it for the winter.", "ru": "Они засолили треску, чтобы сохранить её на зиму." },
+        { "en": "Don't salt the soup until you have tasted it.", "ru": "Не солите суп, пока не попробуете его." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "take it with a pinch of salt", "ru": "относиться к этому с недоверием" }
+  ]
+}

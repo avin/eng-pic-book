@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-03-twins",
+  "english": "Twins",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Близнецы"],
+      "meaning": "Третий знак зодиака, примерно с 21 мая по 20 июня; люди, родившиеся в это время, тоже называются близнецами.",
+      "inBook": true,
+      "examples": [
+        { "en": "Twins are said to be clever and talkative.", "ru": "Говорят, Близнецы умные и общительные." },
+        { "en": "My best friend is a Twins, born in June.", "ru": "Мой лучший друг Близнец, он родился в июне." },
+        { "en": "Are you a Twins or a Crab?", "ru": "Ты Близнец или Рак?" }
+      ]
+    }
+  ]
+}

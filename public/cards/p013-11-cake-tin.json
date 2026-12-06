@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-11-cake-tin",
+  "english": "cake tin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["форма для торта", "форма для выпечки"],
+      "meaning": "Металлическая форма, в которой пекут торт или бисквит; обычно круглая, с невысокими стенками.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grease the cake tin before you pour in the batter.", "ru": "Смажьте форму для торта маслом, прежде чем налить тесто." },
+        { "en": "The sponge rose well in the cake tin.", "ru": "Бисквит хорошо поднялся в форме." },
+        { "en": "Line the base of the cake tin with baking paper.", "ru": "Застелите дно формы для торта пекарской бумагой." }
+      ]
+    }
+  ],
+  "note": "В британском английском cake tin, в американском — cake pan."
+}

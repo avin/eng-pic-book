@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-09-lion",
+  "english": "lion",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "Лев"
+      ],
+      "meaning": "Пятый знак зодиака, примерно с 23 июля по 22 августа; люди, родившиеся в это время, тоже называются львами.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "My cousin is a Lion, born in August.",
+          "ru": "Мой двоюродный брат Лев, он родился в августе."
+        },
+        {
+          "en": "Lions are said to be confident and generous.",
+          "ru": "Говорят, Львы уверенные и щедрые."
+        },
+        {
+          "en": "You seem very confident. Are you a Lion?",
+          "ru": "Ты выглядишь очень уверенно. Ты Лев?"
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "лев"
+      ],
+      "meaning": "Крупная хищная кошка, которая живёт в Африке и Азии; у самца густая грива.",
+      "examples": [
+        {
+          "en": "The lion roared loudly at night.",
+          "ru": "Ночью лев громко зарычал."
+        },
+        {
+          "en": "Lions live in groups called prides.",
+          "ru": "Львы живут группами, которые называются прайдами."
+        },
+        {
+          "en": "The male lion has a thick mane.",
+          "ru": "У самца льва густая грива."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p149-06-window",
+  "english": "window",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["иллюминатор"],
+      "meaning": "Небольшое окно в корпусе самолёта или корабля, через которое смотрят наружу. В самолёте его ещё называют «окном» у места пассажира.",
+      "inBook": true,
+      "examples": [
+        { "en": "Can I have a seat by the window, please?", "ru": "Можно мне место у иллюминатора, пожалуйста?" },
+        { "en": "She looked out of the window at the clouds below.", "ru": "Она посмотрела в иллюминатор на облака внизу." },
+        { "en": "The little window was too small to climb through.", "ru": "Маленький иллюминатор был слишком мал, чтобы в него вылезти." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["окно"],
+      "meaning": "Проём в стене дома или в другом здании, закрытый стеклом; через него проходит свет и видно улицу.",
+      "examples": [
+        { "en": "Please close the window, it is getting cold.", "ru": "Закройте, пожалуйста, окно, становится холодно." },
+        { "en": "We cleaned every window in the flat before the party.", "ru": "Перед вечеринкой мы помыли все окна в квартире." }
+      ]
+    }
+  ]
+}

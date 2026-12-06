@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p195-04-trainer",
+  "english": "trainer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тренер"],
+      "meaning": "Человек, который учит спортсмена технике и готовит его к соревнованиям.",
+      "inBook": true,
+      "examples": [
+        { "en": "My trainer makes me run five kilometres every morning.", "ru": "Мой тренер заставляет меня пробегать пять километров каждое утро." },
+        { "en": "The boxer listened carefully to his trainer between rounds.", "ru": "Боксёр внимательно слушал своего тренера между раундами." },
+        { "en": "She hired a personal trainer to get fit.", "ru": "Она наняла персонального тренера, чтобы привести себя в форму." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кроссовки"],
+      "meaning": "В британском английском так называют спортивную обувь, в которой бегают и ходят; обычно употребляется во множественном числе.",
+      "examples": [
+        { "en": "I need a new pair of trainers for running.", "ru": "Мне нужна новая пара кроссовок для бега." },
+        { "en": "She wore white trainers with her jeans.", "ru": "Она носила белые кроссовки с джинсами." },
+        { "en": "Take your trainers off before you come in.", "ru": "Сними кроссовки, прежде чем войти." }
+      ]
+    }
+  ],
+  "note": "В британском английском «trainers» во множественном числе — это кроссовки, а не тренер."
+}

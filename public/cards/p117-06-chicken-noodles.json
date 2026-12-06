@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p117-06-chicken-noodles",
+  "english": "chicken noodles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куриная лапша", "лапша с курицей"],
+      "meaning": "Суп из куриного бульона с лапшой и кусочками курицы; его часто едят, когда болеют.",
+      "inBook": true,
+      "examples": [
+        { "en": "Chicken noodles are good when you have a cold.", "ru": "Куриная лапша полезна, когда ты простужен." },
+        { "en": "The restaurant serves chicken noodles in a spicy broth.", "ru": "В ресторане подают куриную лапшу в остром бульоне." },
+        { "en": "I made chicken noodles for the children last night.", "ru": "Вчера вечером я приготовил детям куриную лапшу." }
+      ]
+    }
+  ]
+}

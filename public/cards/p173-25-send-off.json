@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-25-send-off",
+  "english": "send off",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["удаление с поля", "удалить с поля"],
+      "meaning": "Решение судьи удалить игрока с поля за серьёзное нарушение правил; обычно сопровождается красной карточкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The striker was sent off for a violent tackle.", "ru": "Нападающего удалили с поля за грубый подкат." },
+        { "en": "Two players were sent off in the second half.", "ru": "Во втором тайме с поля удалили двух игроков." }
+      ]
+    }
+  ]
+}

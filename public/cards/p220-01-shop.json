@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p220-01-shop",
+  "english": "shop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["магазин"],
+      "meaning": "Помещение, где покупатели выбирают и покупают товары. В британском английском shop — самое обычное слово для магазина.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bakery is the best shop on our street.", "ru": "Пекарня — лучший магазин на нашей улице." },
+        { "en": "She works in a clothes shop in the town centre.", "ru": "Она работает в магазине одежды в центре города." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["ходить по магазинам", "покупать"],
+      "meaning": "Ходить по магазинам и покупать товары.",
+      "examples": [
+        { "en": "We usually shop on Saturday mornings.", "ru": "Обычно мы ходим по магазинам в субботу утром." },
+        { "en": "Mum loves to shop for bargains in the sales.", "ru": "Мама любит охотиться за выгодными покупками на распродажах." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "go shopping", "ru": "ходить по магазинам" }
+  ],
+  "note": "В британском английском shop — обычное слово для магазина; в американском чаще говорят store."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-13-soloist",
+  "english": "soloist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["солист"],
+      "meaning": "Музыкант или певец, который исполняет главную партию в концерте или спектакле, один или вместе с оркестром.",
+      "inBook": true,
+      "examples": [
+        { "en": "The soloist played a difficult piece on the piano.", "ru": "Солист исполнил сложное произведение на фортепиано." },
+        { "en": "The orchestra accompanied the soloist beautifully.", "ru": "Оркестр прекрасно аккомпанировал солисту." },
+        { "en": "She was chosen as the soloist for the concert.", "ru": "Её выбрали солисткой на концерт." }
+      ]
+    }
+  ]
+}

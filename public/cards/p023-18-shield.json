@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-18-shield",
+  "english": "shield",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["щиток", "защитный щиток"],
+      "meaning": "Защитная пластина или экран, которые закрывают глаза, лицо или руки от летящих частиц и повреждений.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wear the safety shield over your face when you cut wood.", "ru": "Надевайте защитный щиток на лицо, когда пилите дерево." },
+        { "en": "The shield protects your eyes from flying grass.", "ru": "Щиток защищает глаза от летящей травы." },
+        { "en": "The welder's shield is made of dark glass.", "ru": "Щиток сварщика сделан из тёмного стекла." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["защищать", "укрывать"],
+      "meaning": "Закрывать или оберегать кого-то или что-то от опасности, солнца, ветра или посторонних взглядов.",
+      "examples": [
+        { "en": "Put your hand over your eyes to shield them from the sun.", "ru": "Приложите руку ко лбу, чтобы защитить глаза от солнца." },
+        { "en": "A thick hedge shields the garden from the wind.", "ru": "Густая живая изгородь защищает сад от ветра." },
+        { "en": "She shielded the baby from the rain with her coat.", "ru": "Она укрыла ребёнка от дождя своим пальто." }
+      ]
+    }
+  ]
+}

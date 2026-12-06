@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p215-02-hill",
+  "english": "hill",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["холм"],
+      "meaning": "Природное возвышение на земле, ниже горы и с более пологими склонами.",
+      "inBook": true,
+      "examples": [
+        { "en": "We walked up the hill to see the view.", "ru": "Мы поднялись на холм, чтобы посмотреть на вид." },
+        { "en": "The church stands on top of a small hill.", "ru": "Церковь стоит на вершине небольшого холма." },
+        { "en": "Sheep were grazing on the green hill.", "ru": "Овцы паслись на зелёном холме." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "over the hill", "ru": "уже не в лучшей форме" }
+  ]
+}

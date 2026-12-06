@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-19-drink",
+  "english": "drink",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["напиток"],
+      "meaning": "Жидкость, которую пьют: вода, сок, чай, кофе или газированный напиток.",
+      "inBook": true,
+      "examples": [
+        { "en": "Would you like a cold drink?", "ru": "Хочешь холодный напиток?" },
+        { "en": "The café sells hot drinks and snacks.", "ru": "В кафе продают горячие напитки и закуски." },
+        { "en": "She ordered a fizzy drink with her lunch.", "ru": "За обедом она заказала газированный напиток." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["пить"],
+      "meaning": "Глотать жидкость, чтобы утолить жажду или выпить что-то за едой.",
+      "examples": [
+        { "en": "I drink a glass of water every morning.", "ru": "Каждое утро я выпиваю стакан воды." },
+        { "en": "Please don't drink the water from the bottle.", "ru": "Пожалуйста, не пей воду из этой бутылки." },
+        { "en": "The children always drink orange juice at parties.", "ru": "Дети всегда пьют апельсиновый сок на вечеринках." }
+      ]
+    }
+  ]
+}

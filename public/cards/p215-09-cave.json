@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p215-09-cave",
+  "english": "cave",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пещера"],
+      "meaning": "Естественная пустота в скале или под землёй, достаточно большая, чтобы в неё можно было войти.",
+      "inBook": true,
+      "examples": [
+        { "en": "Bats sleep in a dark cave near the coast.", "ru": "Летучие мыши спят в тёмной пещере у побережья." },
+        { "en": "We explored a cave in the hills.", "ru": "Мы исследовали пещеру в холмах." },
+        { "en": "The guide turned on a torch inside the cave.", "ru": "Гид включил фонарик внутри пещеры." }
+      ]
+    }
+  ]
+}

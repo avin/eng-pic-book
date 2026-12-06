@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p122-12-leaflet",
+  "english": "leaflet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["буклет", "листовка"],
+      "meaning": "Небольшая печатная брошюра из одного или нескольких листов с информацией или рекламой. Её раздают или кладут на стойку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bank gave me a leaflet about savings accounts.", "ru": "Банк дал мне буклет о сберегательных счетах." },
+        { "en": "There were leaflets about local events on the table.", "ru": "На столе лежали листовки о местных мероприятиях." },
+        { "en": "Read the leaflet carefully before you take the medicine.", "ru": "Внимательно прочитайте листок-вкладыш перед приёмом лекарства." }
+      ]
+    }
+  ]
+}

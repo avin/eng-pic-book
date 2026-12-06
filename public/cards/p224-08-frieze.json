@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p224-08-frieze",
+  "english": "frieze",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фриз"],
+      "meaning": "Горизонтальная полоса с рельефом, росписью или резьбой под карнизом или в верхней части стены.",
+      "inBook": true,
+      "examples": [
+        { "en": "A carved frieze runs around the top of the temple wall.", "ru": "Резной фриз тянется по верху стены храма." },
+        { "en": "The dining room has a painted frieze of birds and flowers.", "ru": "В столовой расписной фриз с птицами и цветами." }
+      ]
+    }
+  ]
+}

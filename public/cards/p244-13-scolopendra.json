@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-13-scolopendra",
+  "english": "scolopendra",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сколопендра"],
+      "meaning": "Крупная хищная многоножка с плоским телом и множеством пар ног; имеет ядовитые когти, укус которых очень болезненный.",
+      "inBook": true,
+      "examples": [
+        { "en": "A scolopendra hid under a stone in the desert.", "ru": "Сколопендра пряталась под камнем в пустыне." },
+        { "en": "Scolopendras are fast predators with a painful bite.", "ru": "Сколопендры — быстрые хищники с болезненным укусом." },
+        { "en": "Never pick up a scolopendra with your bare hands.", "ru": "Никогда не берите сколопендру голыми руками." }
+      ]
+    }
+  ]
+}

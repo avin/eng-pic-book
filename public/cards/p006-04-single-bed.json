@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p006-04-single-bed",
+  "english": "single bed",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["односпальная кровать"],
+      "meaning": "Кровать, рассчитанная на одного человека.",
+      "inBook": true,
+      "examples": [
+        { "en": "The single bed is too narrow for two people.", "ru": "Односпальная кровать слишком узкая для двоих." },
+        { "en": "We bought a single bed for the spare room.", "ru": "Мы купили односпальную кровать для свободной комнаты." }
+      ]
+    }
+  ]
+}

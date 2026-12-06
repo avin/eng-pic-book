@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-05-swamp",
+  "english": "swamp",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["болото"],
+      "meaning": "Влажный участок земли, поросший травой и кустарником, где вода почти не движется и стоит на поверхности.",
+      "inBook": true,
+      "examples": [
+        { "en": "Mosquitoes breed in the swamp after the rain.", "ru": "После дождя в болоте выводятся комары." },
+        { "en": "We sank into the swamp up to our knees.", "ru": "Мы провалились в болото по колени." },
+        { "en": "Herons wade through the shallow swamp.", "ru": "Цапли бродят по мелкому болоту." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["завалить", "затопить"],
+      "meaning": "Перен. сильно загрузить кого-либо работой или делами; чаще используется в пассивной форме (be swamped).",
+      "examples": [
+        { "en": "I am swamped with work this week.", "ru": "На этой неделе я завален работой." },
+        { "en": "The office was swamped with calls after the news.", "ru": "После новости офис завалили звонками." }
+      ]
+    }
+  ]
+}

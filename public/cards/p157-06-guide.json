@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p157-06-guide",
+  "english": "guide",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["экскурсовод", "гид"],
+      "meaning": "Человек, который показывает посетителям музей, город или достопримечательности и рассказывает о них.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our guide spoke three languages and knew every painting.", "ru": "Наш экскурсовод говорил на трёх языках и знал каждую картину." },
+        { "en": "The guide led us through the old town.", "ru": "Экскурсовод провёл нас по старому городу." },
+        { "en": "The museum guide answered all our questions.", "ru": "Гид музея ответил на все наши вопросы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["путеводитель"],
+      "meaning": "Книга или буклет с описанием города, музея или маршрута, с картами и советами для туристов.",
+      "examples": [
+        { "en": "I bought a guide to the city before our trip.", "ru": "Перед поездкой я купил путеводитель по городу." },
+        { "en": "The guide has maps and tips for every neighbourhood.", "ru": "В путеводителе есть карты и советы по каждому району." },
+        { "en": "Flick through the guide to find the best restaurants.", "ru": "Пролистайте путеводитель, чтобы найти лучшие рестораны." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["вести", "направлять"],
+      "meaning": "Показывать кому-то дорогу или помогать разобраться в чём-то, идя впереди или объясняя шаг за шагом.",
+      "examples": [
+        { "en": "She guided the tourists safely across the busy street.", "ru": "Она провела туристов через оживлённую улицу." },
+        { "en": "Can you guide me to the nearest station, please?", "ru": "Не подскажете, как пройти до ближайшей станции?" },
+        { "en": "The teacher guided the students through the experiment.", "ru": "Учитель помог ученикам провести эксперимент." }
+      ]
+    }
+  ]
+}

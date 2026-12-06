@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-01-flower",
+  "english": "flower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цветок"],
+      "meaning": "Часть растения, обычно яркая и душистая, из которой развиваются семена или плоды.",
+      "inBook": true,
+      "examples": [
+        { "en": "She picked a red flower from the garden.", "ru": "Она сорвала красный цветок в саду." },
+        { "en": "Bees visit every flower in the meadow.", "ru": "Пчёлы садятся на каждый цветок на лугу." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["цвести", "зацветать"],
+      "meaning": "Распускаться и давать цветы; о растении — зацветать.",
+      "examples": [
+        { "en": "The roses start to flower in June.", "ru": "Розы начинают цвести в июне." },
+        { "en": "The cherry trees flowered early this spring.", "ru": "Вишни в этом году зацвели рано." }
+      ]
+    }
+  ]
+}

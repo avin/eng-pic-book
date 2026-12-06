@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p233-09-macaque",
+  "english": "macaque",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["макака"],
+      "meaning": "Обезьяна среднего размера с густой шерстью, которая живёт большими группами в лесах Азии.",
+      "inBook": true,
+      "examples": [
+        { "en": "A macaque sat on a rock and cracked a nut.", "ru": "Макака сидела на камне и грызла орех." },
+        { "en": "Macaques live in large groups in the mountain forests.", "ru": "Макаки живут большими группами в горных лесах." }
+      ]
+    }
+  ]
+}

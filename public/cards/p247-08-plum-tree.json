@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-08-plum-tree",
+  "english": "plum tree",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["слива"],
+      "meaning": "Фруктовое дерево с сочными сливами. Весной оно стоит в белом или розовом цвету.",
+      "inBook": true,
+      "examples": [
+        { "en": "The plum tree by the fence is covered in blossom.", "ru": "Сливовое дерево у забора стоит в цвету." },
+        { "en": "Wasps love the plums that fall from the plum tree.", "ru": "Осы любят сливы, которые падают с дерева." }
+      ]
+    }
+  ]
+}

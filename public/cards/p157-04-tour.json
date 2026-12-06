@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p157-04-tour",
+  "english": "tour",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["экскурсия"],
+      "meaning": "Осмотр здания, города или достопримечательности в сопровождении гида, который рассказывает об увиденном.",
+      "inBook": true,
+      "examples": [
+        { "en": "We joined a guided tour of the old castle.", "ru": "Мы присоединились к экскурсии по старому замку." },
+        { "en": "The tour lasts about two hours and ends in the garden.", "ru": "Экскурсия длится около двух часов и заканчивается в саду." },
+        { "en": "Our guide gave a fascinating tour of the museum.", "ru": "Наш гид провёл увлекательную экскурсию по музею." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гастроли", "турне"],
+      "meaning": "Поездка артистов, музыкантов или спортсменов по разным городам с выступлениями или матчами.",
+      "examples": [
+        { "en": "The band is on tour in Europe this autumn.", "ru": "Этой осенью группа гастролирует по Европе." },
+        { "en": "They went on a world tour after the album came out.", "ru": "После выхода альбома они отправились в мировое турне." },
+        { "en": "The orchestra's tour included twelve cities.", "ru": "В гастрольный маршрут оркестра вошли двенадцать городов." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p199-07-block",
+  "english": "block",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["блок"],
+      "meaning": "Защитное движение, при котором руку или ногу ставят на пути удара, чтобы его отразить; в боевых искусствах — один из основных приёмов защиты.",
+      "inBook": true,
+      "examples": [
+        { "en": "Her block stopped the kick before it reached her.", "ru": "Её блок остановил удар ногой, не дав ему достичь цели." },
+        { "en": "Practise your block until it becomes automatic.", "ru": "Отрабатывай блок, пока он не станет автоматическим." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кубик", "блок"],
+      "meaning": "Брусок или кубик из дерева, пластика или камня, например детская игрушка для строительства; также крупный кусок строительного материала.",
+      "examples": [
+        { "en": "The toddler built a tower with wooden blocks.", "ru": "Малыш построил башню из деревянных кубиков." },
+        { "en": "The house was made of concrete blocks.", "ru": "Дом был построен из бетонных блоков." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["блокировать", "перекрывать"],
+      "meaning": "Мешать движению, проходу или действию, загораживая путь или препятствуя чему-либо.",
+      "examples": [
+        { "en": "A lorry blocked the road for an hour.", "ru": "Грузовик перекрыл дорогу на целый час." },
+        { "en": "Someone has blocked the drain with leaves.", "ru": "Кто-то забил сток листьями." }
+      ]
+    }
+  ]
+}

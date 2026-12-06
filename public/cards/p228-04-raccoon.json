@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-04-raccoon",
+  "english": "raccoon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["енот"],
+      "meaning": "Небольшое млекопитающее с полосатым хвостом и тёмной «маской» вокруг глаз; ведёт ночной образ жизни и обитает в Северной Америке.",
+      "inBook": true,
+      "examples": [
+        { "en": "A raccoon raided the bin and scattered rubbish everywhere.", "ru": "Енот залез в мусорный бак и разбросал мусор по всему двору." },
+        { "en": "The raccoon has black markings around its eyes like a mask.", "ru": "У енота вокруг глаз тёмные пятна, похожие на маску." },
+        { "en": "We saw a raccoon washing its food in the stream.", "ru": "Мы видели, как енот полоскал свою еду в ручье." }
+      ]
+    }
+  ]
+}

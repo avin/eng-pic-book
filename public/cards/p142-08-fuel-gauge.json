@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-08-fuel-gauge",
+  "english": "fuel gauge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["топливный индикатор", "указатель уровня топлива"],
+      "meaning": "Прибор на приборной панели, который показывает, сколько топлива осталось в баке.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fuel gauge shows that we need petrol soon.", "ru": "Указатель топлива показывает, что скоро нужно заправиться." },
+        { "en": "The fuel gauge was stuck on empty, so we stopped for petrol.", "ru": "Указатель топлива застрял на нуле, поэтому мы остановились заправиться." },
+        { "en": "Keep an eye on the fuel gauge on long motorway journeys.", "ru": "В долгих поездках по автостраде следите за указателем топлива." }
+      ]
+    }
+  ]
+}

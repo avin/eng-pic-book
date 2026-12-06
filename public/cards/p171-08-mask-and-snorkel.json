@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p171-08-mask-and-snorkel",
+  "english": "mask and snorkel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["маска и трубка"],
+      "meaning": "Маска, закрывающая глаза и нос, и трубка для дыхания, когда лицо находится в воде. Нужны для подводного наблюдения.",
+      "inBook": true,
+      "examples": [
+        { "en": "We put on our mask and snorkel to look at the fish.", "ru": "Мы надели маску и трубку, чтобы посмотреть на рыб." },
+        { "en": "The mask and snorkel fit me perfectly this year.", "ru": "В этом году маска и трубка подошли мне идеально." }
+      ]
+    }
+  ]
+}

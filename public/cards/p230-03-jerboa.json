@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-03-jerboa",
+  "english": "jerboa",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тушканчик"],
+      "meaning": "Маленький грызун пустынь с очень длинными задними лапами и хвостом, который передвигается прыжками.",
+      "inBook": true,
+      "examples": [
+        { "en": "Jerboas hop across the desert on their long back legs.", "ru": "Тушканчики прыгают по пустыне на длинных задних лапах." },
+        { "en": "The little jerboa escaped the owl by jumping away.", "ru": "Маленький тушканчик спасся от совы, отпрыгнув в сторону." },
+        { "en": "Jerboas get almost all their water from the food they eat.", "ru": "Тушканчики получают почти всю воду из пищи." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-10-cordless-perforator",
+  "english": "cordless perforator",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перфоратор"],
+      "meaning": "Мощный аккумуляторный инструмент для сверления бетона и кирпича; работает без провода.",
+      "inBook": true,
+      "examples": [
+        { "en": "With this cordless perforator you can drill concrete without a cable.", "ru": "Этим перфоратором можно сверлить бетон, не привязываясь к розетке." },
+        { "en": "Wear ear defenders when you use a cordless perforator.", "ru": "Надевайте наушники, когда работаете с перфоратором." }
+      ]
+    }
+  ]
+}

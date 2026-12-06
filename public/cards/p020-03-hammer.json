@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-03-hammer",
+  "english": "hammer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["молоток"],
+      "meaning": "Ручной инструмент с тяжёлой головкой на рукоятке, которым забивают гвозди и бьют по предметам.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use the hammer to knock the nail in.", "ru": "Забейте гвоздь молотком." },
+        { "en": "He picked up a heavy hammer from the bench.", "ru": "Он взял с верстака тяжёлый молоток." },
+        { "en": "Every good toolbox should have a hammer.", "ru": "В каждом хорошем ящике для инструментов должен быть молоток." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["забивать молотком", "колотить"],
+      "meaning": "Ударять по чему-либо молотком, например чтобы загнать гвоздь. Также — громко и настойчиво стучать.",
+      "examples": [
+        { "en": "She hammered the nail into the wooden post.", "ru": "Она забила гвоздь в деревянный столб." },
+        { "en": "Somebody was hammering on the front door.", "ru": "Кто-то колотил во входную дверь." },
+        { "en": "He hammered the metal flat until it was smooth.", "ru": "Он выбивал металл молотком, пока тот не стал гладким." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p056-05-shoe-shop",
+  "english": "shoe shop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обувной магазин"],
+      "meaning": "Магазин, в котором продают обувь всех видов: для работы, спорта и повседневной носки.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went to the shoe shop to buy new trainers.", "ru": "Мы пошли в обувной магазин, чтобы купить новые кроссовки." },
+        { "en": "The shoe shop has a sale on winter boots.", "ru": "В обувном магазине распродажа зимних сапог." },
+        { "en": "Can you wait for me outside the shoe shop?", "ru": "Подождёшь меня возле обувного магазина?" }
+      ]
+    }
+  ]
+}

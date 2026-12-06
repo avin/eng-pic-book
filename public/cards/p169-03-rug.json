@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-03-rug",
+  "english": "rug",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плед"],
+      "meaning": "Тёплое покрывало, которое берут на улицу или накидывают на себя, когда холодно.",
+      "inBook": true,
+      "examples": [
+        { "en": "Bring a rug, it can get chilly on the grass.", "ru": "Возьми плед: на траве может стать прохладно." },
+        { "en": "She wrapped herself in a rug on the sofa.", "ru": "Она укуталась в плед на диване." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ковёр", "коврик"],
+      "meaning": "Небольшой ковёр, который кладут на пол в комнате или у входа.",
+      "examples": [
+        { "en": "There is a colourful rug in the middle of the living room.", "ru": "Посреди гостиной лежит яркий ковёр." },
+        { "en": "Wipe your feet on the rug before you come in.", "ru": "Вытри ноги о коврик, прежде чем войти." }
+      ]
+    }
+  ]
+}

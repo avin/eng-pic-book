@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-02-gauze",
+  "english": "gauze",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["марлевый бинт", "марля"],
+      "meaning": "Тонкая редкая ткань из хлопка, которой перевязывают раны; пропускает воздух и впитывает кровь.",
+      "inBook": true,
+      "examples": [
+        { "en": "The nurse wrapped the cut in sterile gauze.", "ru": "Медсестра обернула порез стерильной марлей." },
+        { "en": "Press some gauze on the wound to stop the bleeding.", "ru": "Прижмите марлю к ране, чтобы остановить кровотечение." },
+        { "en": "Gauze lets air reach the wound.", "ru": "Марля пропускает воздух к ране." }
+      ]
+    }
+  ]
+}

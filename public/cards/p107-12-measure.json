@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-12-measure",
+  "english": "measure",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мерка", "мерный стаканчик"],
+      "meaning": "Небольшой сосуд с делениями, которым бармен отмеряет точную порцию алкоголя при приготовлении коктейля.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pour the gin into the measure first, then into the shaker.", "ru": "Сначала налейте джин в мерку, потом в шейкер." },
+        { "en": "Every bartender needs a measure to keep drinks consistent.", "ru": "Каждому бармену нужна мерка, чтобы напитки получались одинаковыми." }
+      ]
+    }
+  ]
+}

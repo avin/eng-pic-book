@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-13-price-list",
+  "english": "price list",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прейскурант", "прайс-лист"],
+      "meaning": "Список товаров или услуг с их ценами, например в ресторане или магазине.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could I see the price list, please?", "ru": "Можно посмотреть прайс-лист, пожалуйста?" },
+        { "en": "The price list is displayed above the counter.", "ru": "Прайс-лист висит над прилавком." },
+        { "en": "Please check the price list before you order.", "ru": "Пожалуйста, посмотрите прайс-лист, прежде чем заказывать." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-01-classical-music-concert",
+  "english": "classical music concert",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["концерт классической музыки"],
+      "meaning": "Концерт, на котором исполняют произведения классической музыки, обычно в концертном зале или соборе.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went to a classical music concert in the cathedral.", "ru": "Мы ходили на концерт классической музыки в соборе." },
+        { "en": "The orchestra played at a classical music concert last night.", "ru": "Вчера вечером оркестр выступал на концерте классической музыки." },
+        { "en": "She enjoys classical music concerts more than pop.", "ru": "Ей больше нравятся концерты классической музыки, чем поп-концерты." }
+      ]
+    }
+  ]
+}

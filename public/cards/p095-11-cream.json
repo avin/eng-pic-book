@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-11-cream",
+  "english": "cream",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сливки"],
+      "meaning": "Жирная часть молока, которая собирается сверху; её добавляют в кофе, супы и десерты.",
+      "inBook": true,
+      "examples": [
+        { "en": "Would you like cream in your coffee?", "ru": "Хотите сливки в кофе?" },
+        { "en": "Pour the cream into the soup and stir gently.", "ru": "Влейте сливки в суп и аккуратно помешайте." },
+        { "en": "The milk had a thick layer of cream on top.", "ru": "Сверху на молоке был толстый слой сливок." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крем"],
+      "meaning": "Густая мягкая масса, которую наносят на кожу или используют как начинку и украшение для блюд.",
+      "examples": [
+        { "en": "Put sun cream on before you go to the beach.", "ru": "Наденьте солнцезащитный крем перед походом на пляж." },
+        { "en": "Rub a little hand cream into your skin at night.", "ru": "Втирайте немного крема для рук в кожу на ночь." }
+      ]
+    }
+  ]
+}

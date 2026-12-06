@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-02-fish-burger",
+  "english": "fish burger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гамбургер с рыбой", "рыбный гамбургер"],
+      "meaning": "Булочка с рыбной котлетой в хрустящей панировке и соусом.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have a fish burger with tartare sauce.", "ru": "Я возьму рыбный гамбургер с соусом тартар." },
+        { "en": "The fish burger was crispy on the outside and soft inside.", "ru": "Рыбный гамбургер был хрустящим снаружи и мягким внутри." },
+        { "en": "My daughter ordered a fish burger instead of beef.", "ru": "Дочь заказала рыбный гамбургер вместо говяжьего." }
+      ]
+    }
+  ]
+}

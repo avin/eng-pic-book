@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p079-10-broccoli",
+  "english": "broccoli",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["брокколи"],
+      "meaning": "Овощ с плотными зелёными соцветиями на толстых стеблях; его варят на пару, отваривают или обжаривают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Steam the broccoli for five minutes until tender.", "ru": "Приготовьте брокколи на пару пять минут, до мягкости." },
+        { "en": "Broccoli and cheese bake is a family favourite.", "ru": "Запеканка с брокколи и сыром — любимое блюдо семьи." },
+        { "en": "She picked the florets off the broccoli stalk.", "ru": "Она отделила соцветия от стебля брокколи." }
+      ]
+    }
+  ]
+}

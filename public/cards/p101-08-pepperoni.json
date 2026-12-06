@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p101-08-pepperoni",
+  "english": "pepperoni",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пеперони"],
+      "meaning": "Острая копчёная колбаса из свинины и говядины с паприкой; чаще всего её кладут как начинку для пиццы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pepperoni is the most popular pizza topping.", "ru": "Пеперони — самая популярная начинка для пиццы." },
+        { "en": "He ordered a large pizza with extra pepperoni.", "ru": "Он заказал большую пиццу с дополнительной пеперони." },
+        { "en": "Pepperoni curls up when it is baked.", "ru": "Пеперони скручивается, когда его запекают." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-11-deodorant",
+  "english": "deodorant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дезодорант"],
+      "meaning": "Средство, которое наносят на кожу подмышек, чтобы не чувствовать неприятного запаха пота.",
+      "inBook": true,
+      "examples": [
+        { "en": "Apply deodorant after your shower, not before.", "ru": "Наносите дезодорант после душа, а не до." },
+        { "en": "I always keep a spare deodorant in my bag.", "ru": "Я всегда ношу в сумке запасной дезодорант." }
+      ]
+    }
+  ]
+}

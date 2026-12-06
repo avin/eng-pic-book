@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-07-boiled-egg",
+  "english": "boiled egg",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["варёное яйцо"],
+      "meaning": "Яйцо, сваренное в скорлупе в кипящей воде; его едят всмятку или вкрутую, часто на завтрак.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a boiled egg with toast, please.", "ru": "Мне, пожалуйста, варёное яйцо с тостами." },
+        { "en": "The boiled egg was still runny in the middle.", "ru": "Варёное яйцо внутри ещё было жидким." },
+        { "en": "He peeled the boiled egg and sprinkled it with salt.", "ru": "Он очистил варёное яйцо и посыпал его солью." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-10-goat",
+  "english": "Goat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Козерог"],
+      "meaning": "Десятый знак зодиака, примерно с 22 декабря по 19 января; люди, родившиеся в это время, тоже называются козерогами.",
+      "inBook": true,
+      "examples": [
+        { "en": "My grandfather is a Goat; he is very hardworking.", "ru": "Мой дедушка Козерог, он очень трудолюбивый." },
+        { "en": "Goats are said to be disciplined and patient.", "ru": "Говорят, Козероги дисциплинированные и терпеливые." },
+        { "en": "Her birthday is in January, so she is a Goat.", "ru": "Её день рождения в январе, поэтому она Козерог." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коза", "козёл"],
+      "meaning": "Домашнее животное с рогами и бородкой, которое разводят ради молока, шерсти и мяса.",
+      "examples": [
+        { "en": "The farmer milks the goat every morning.", "ru": "Фермер каждое утро доит козу." },
+        { "en": "The goat climbed onto the roof of the shed.", "ru": "Коза забралась на крышу сарая." },
+        { "en": "Goats eat almost anything, including leaves and bark.", "ru": "Козы едят почти всё, в том числе листья и кору." }
+      ]
+    }
+  ]
+}

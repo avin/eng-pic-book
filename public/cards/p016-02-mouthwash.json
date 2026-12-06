@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-02-mouthwash",
+  "english": "mouthwash",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["эликсир для зубов", "ополаскиватель для рта"],
+      "meaning": "Жидкость, которой полощут рот, чтобы освежить дыхание и уменьшить количество бактерий после чистки зубов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Rinse with mouthwash for thirty seconds after brushing.", "ru": "После чистки зубов прополощите рот эликсиром в течение тридцати секунд." },
+        { "en": "This mouthwash leaves a strong minty taste.", "ru": "Этот эликсир оставляет сильный мятный вкус." },
+        { "en": "The dentist recommended an alcohol-free mouthwash.", "ru": "Стоматолог посоветовал безалкогольный ополаскиватель для рта." }
+      ]
+    }
+  ]
+}

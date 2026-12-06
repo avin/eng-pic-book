@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p080-10-pumpkin",
+  "english": "pumpkin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тыква обыкновенная", "тыква"],
+      "meaning": "Крупная круглая тыква с плотной оранжевой кожурой. Её используют для супов и пирогов, а на Хэллоуин из неё вырезают фонари.",
+      "inBook": true,
+      "examples": [
+        { "en": "We carved a pumpkin into a lantern for Halloween.", "ru": "На Хэллоуин мы вырезали из тыквы фонарь." },
+        { "en": "Pumpkin soup is a classic autumn dish in Britain.", "ru": "Тыквенный суп — классическое осеннее блюдо в Британии." },
+        { "en": "She added a slice of pumpkin to the stew.", "ru": "Она добавила в рагу кусочек тыквы." }
+      ]
+    }
+  ]
+}

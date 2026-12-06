@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-02-road-markings",
+  "english": "road markings",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дорожная разметка"],
+      "meaning": "Линии, стрелки и символы, нанесённые краской на проезжую часть, которые показывают правила движения.",
+      "inBook": true,
+      "examples": [
+        { "en": "The road markings show where you can park.", "ru": "Дорожная разметка показывает, где можно парковаться." },
+        { "en": "Fresh road markings were painted on the new road.", "ru": "На новой дороге нанесли свежую разметку." },
+        { "en": "Always follow the road markings at a junction.", "ru": "На перекрёстке всегда следуйте дорожной разметке." }
+      ]
+    }
+  ]
+}

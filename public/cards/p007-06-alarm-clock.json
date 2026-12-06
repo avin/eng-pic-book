@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p007-06-alarm-clock",
+  "english": "alarm clock",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["будильник"],
+      "meaning": "Часы, которые звонят в заданное время, чтобы разбудить человека.",
+      "inBook": true,
+      "examples": [
+        { "en": "The alarm clock woke me up at seven.", "ru": "Будильник разбудил меня в семь." },
+        { "en": "Set the alarm clock for half past six.", "ru": "Поставь будильник на половину седьмого." }
+      ]
+    }
+  ]
+}

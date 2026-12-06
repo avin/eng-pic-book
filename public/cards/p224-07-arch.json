@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p224-07-arch",
+  "english": "arch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["арка"],
+      "meaning": "Изогнутая конструкция над проёмом, дверью или мостом, которая опирается на опоры и держит вес над собой.",
+      "inBook": true,
+      "examples": [
+        { "en": "We walked through the stone arch into the old garden.", "ru": "Мы прошли через каменную арку в старый сад." },
+        { "en": "The bridge has three arches over the river.", "ru": "Над рекой мост с тремя арками." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["выгибать", "выгибаться"],
+      "meaning": "Делать что-либо дугообразным или выгибать часть тела, например спину или брови.",
+      "examples": [
+        { "en": "The cat arched its back when the dog came close.", "ru": "Кошка выгнула спину, когда к ней подошла собака." },
+        { "en": "He arched his eyebrows in surprise at the news.", "ru": "Он удивлённо вскинул брови, услышав новость." }
+      ]
+    }
+  ]
+}

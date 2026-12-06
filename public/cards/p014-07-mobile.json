@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p014-07-mobile",
+  "english": "mobile",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["музыкальная каруселька", "мобиль"],
+      "meaning": "Игрушка из подвешенных фигурок над детской кроваткой, которая медленно вращается и иногда играет музыку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The baby stared at the colourful mobile above her cot.", "ru": "Малышка смотрела на яркий мобиль над своей кроваткой." },
+        { "en": "The mobile plays a lullaby when you wind it up.", "ru": "Каруселька играет колыбельную, если её завести." },
+        { "en": "Hang the mobile high enough that he cannot reach it.", "ru": "Повесьте мобиль так высоко, чтобы малыш до него не дотягивался." }
+      ]
+    }
+  ]
+}

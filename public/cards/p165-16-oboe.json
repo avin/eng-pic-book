@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-16-oboe",
+  "english": "oboe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гобой"],
+      "meaning": "Деревянный духовой инструмент с двойной тростью и резким, пронзительным звуком; оркестр настраивают по его ноте.",
+      "inBook": true,
+      "examples": [
+        { "en": "The oboe plays the note the whole orchestra tunes to.", "ru": "Гобой берёт ту ноту, по которой настраивается весь оркестр." },
+        { "en": "She needed a new reed for her oboe before the concert.", "ru": "Перед концертом ей нужна была новая трость для гобоя." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p088-02-oats",
+  "english": "oats",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["овёс"],
+      "meaning": "Злаковое растение с зёрнами, которые используют для еды и корма для лошадей и скота.",
+      "inBook": true,
+      "examples": [
+        { "en": "Oats grow well in cool, wet climates.", "ru": "Овёс хорошо растёт в прохладном и влажном климате." },
+        { "en": "The horse ate a bucket of oats.", "ru": "Лошадь съела ведро овса." },
+        { "en": "Farmers sowed oats in the spring.", "ru": "Фермеры посеяли овёс весной." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["овсянка", "овсяные хлопья"],
+      "meaning": "Овсяные зёрна, очищенные и приплюснутые; их заваривают или варят на молоке и воде на завтрак.",
+      "examples": [
+        { "en": "I have oats with milk every morning.", "ru": "Каждое утро я ем овсянку на молоке." },
+        { "en": "Add a handful of oats to the flapjacks.", "ru": "Добавьте горсть овсяных хлопьев в овсяное печенье." },
+        { "en": "Oats are a good start to the day.", "ru": "Овсянка — хорошее начало дня." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p166-07-itinerary",
+  "english": "itinerary",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["маршрут", "план поездки"],
+      "meaning": "Подробный план поездки: какие места посетить и в каком порядке и когда. Чаще о путешествии в целом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our itinerary includes three museums and a boat trip.", "ru": "В наш маршрут входят три музея и поездка на лодке." },
+        { "en": "Please send me the final itinerary before we leave.", "ru": "Пожалуйста, пришлите мне окончательный план поездки до нашего отъезда." }
+      ]
+    }
+  ]
+}

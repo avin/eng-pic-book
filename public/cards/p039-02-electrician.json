@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-02-electrician",
+  "english": "electrician",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["электрик"],
+      "meaning": "Специалист, который устанавливает и ремонтирует электропроводку, розетки и электроприборы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The electrician fixed the faulty wiring in the kitchen.", "ru": "Электрик исправил неисправную проводку на кухне." },
+        { "en": "We need an electrician to check the fuse box.", "ru": "Нам нужен электрик, чтобы проверить электрощиток." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p063-04-walking-boots",
+  "english": "walking boots",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ботинки походные", "ботинки для похода"],
+      "meaning": "Прочные ботинки с толстой подошвой и высоким голенищем для прогулок по горам и пересечённой местности.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought new walking boots for the mountain trip.", "ru": "Мы купили новые походные ботинки для поездки в горы." },
+        { "en": "Good walking boots keep your feet dry in the rain.", "ru": "Хорошие походные ботинки не дают ногам промокнуть под дождём." },
+        { "en": "Break in your walking boots before the hike.", "ru": "Разносите походные ботинки до похода." }
+      ]
+    }
+  ]
+}

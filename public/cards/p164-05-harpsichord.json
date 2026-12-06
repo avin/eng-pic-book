@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-05-harpsichord",
+  "english": "harpsichord",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клавесин"],
+      "meaning": "Старинный клавишный инструмент, в котором струны щипаются, а не ударяются молоточками; звук резкий и яркий.",
+      "inBook": true,
+      "examples": [
+        { "en": "The harpsichord has a sharp, bright sound.", "ru": "Клавесин звучит резко и ярко." },
+        { "en": "Music for the harpsichord was very popular in Baroque times.", "ru": "Музыка для клавесина была очень популярна в эпоху барокко." },
+        { "en": "Plucked strings produce the sound of a harpsichord.", "ru": "Звук клавесина создают щипаемые струны." }
+      ]
+    }
+  ]
+}

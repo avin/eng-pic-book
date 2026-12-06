@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-11-decoration",
+  "english": "decoration",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["украшение", "декор"],
+      "meaning": "То, чем что-то украшают. На торте это могут быть сахарные фигурки, цукаты или ягоды; в доме — гирлянды, шары и т. п.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cake had a sugar flower as its only decoration.", "ru": "Единственным украшением торта был сахарный цветок." },
+        { "en": "We hung paper decorations across the room for the party.", "ru": "Мы развесили бумажные украшения по комнате к празднику." },
+        { "en": "Christmas decorations are already on sale in the shops.", "ru": "Рождественские украшения уже продаются в магазинах." }
+      ]
+    }
+  ]
+}

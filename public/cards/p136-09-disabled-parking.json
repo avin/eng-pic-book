@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p136-09-disabled-parking",
+  "english": "disabled parking",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парковка для инвалидов", "парковка для людей с ограниченными возможностями"],
+      "meaning": "Места для парковки, которые предназначены для водителей с инвалидностью и обычно отмечены синим знаком.",
+      "inBook": true,
+      "examples": [
+        { "en": "You need a blue badge to use the disabled parking spaces.", "ru": "Чтобы парковаться на местах для инвалидов, нужен синий значок." },
+        { "en": "The disabled parking spaces are next to the entrance.", "ru": "Места для инвалидов находятся рядом со входом." },
+        { "en": "Someone parked in the disabled parking and blocked the ramp.", "ru": "Кто-то припарковался на месте для инвалидов и заблокировал пандус." }
+      ]
+    }
+  ]
+}

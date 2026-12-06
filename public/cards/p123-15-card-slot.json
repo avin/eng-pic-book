@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-15-card-slot",
+  "english": "card slot",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прорезь для карточки", "слот для карты"],
+      "meaning": "Узкая щель в банкомате или терминале, куда вставляют банковскую карту.",
+      "inBook": true,
+      "examples": [
+        { "en": "Insert your card into the slot with the chip facing up.", "ru": "Вставьте карту в прорезь чипом вверх." },
+        { "en": "The card slot is blocked by something.", "ru": "Прорезь для карты чем-то заблокирована." },
+        { "en": "Pull the card out of the slot when the machine beeps.", "ru": "Вытащите карту из прорези, когда автомат подаст сигнал." }
+      ]
+    }
+  ]
+}

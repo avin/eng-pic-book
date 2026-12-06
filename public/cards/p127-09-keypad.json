@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-09-keypad",
+  "english": "keypad",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клавиатура", "кнопочная панель"],
+      "meaning": "Небольшая панель с цифровыми кнопками на телефоне, замке или другом устройстве.",
+      "inBook": true,
+      "examples": [
+        { "en": "Enter the code on the keypad to open the door.", "ru": "Введите код на кнопочной панели, чтобы открыть дверь." },
+        { "en": "She pressed the keypad with her thumb.", "ru": "Она нажала на кнопки большим пальцем." },
+        { "en": "The buttons on my old phone’s keypad are hard to press.", "ru": "Кнопки на клавиатуре моего старого телефона тяжело нажимать." }
+      ]
+    }
+  ]
+}

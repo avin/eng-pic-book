@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p116-14-fresh-fruit",
+  "english": "fresh fruit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свежие фрукты"],
+      "meaning": "Фрукты в натуральном виде, не консервированные и не сушёные; их едят сырыми, как есть.",
+      "inBook": true,
+      "examples": [
+        { "en": "We served fresh fruit with yoghurt for dessert.", "ru": "На десерт мы подали свежие фрукты с йогуртом." },
+        { "en": "Eat plenty of fresh fruit and vegetables every day.", "ru": "Ешьте каждый день побольше свежих фруктов и овощей." },
+        { "en": "The market stall sells fresh fruit from local farms.", "ru": "Ларёк на рынке продаёт свежие фрукты с местных ферм." }
+      ]
+    }
+  ]
+}

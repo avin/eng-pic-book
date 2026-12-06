@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-04-pharmacist",
+  "english": "pharmacist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фармацевт", "провизор"],
+      "meaning": "Специалист, который готовит и выдаёт лекарства в аптеке и консультирует покупателей о них.",
+      "inBook": true,
+      "examples": [
+        { "en": "Ask the pharmacist if these tablets are safe with coffee.", "ru": "Спросите фармацевта, безопасны ли эти таблетки с кофе." },
+        { "en": "The pharmacist gave me some cough syrup.", "ru": "Фармацевт дал мне сироп от кашля." }
+      ]
+    }
+  ]
+}

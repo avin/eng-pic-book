@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-12-pet-food",
+  "english": "pet food",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["корм для животных", "корм для домашних питомцев"],
+      "meaning": "Готовый корм для домашних животных, чаще всего для кошек и собак, в банках, пакетиках или больших мешках.",
+      "inBook": true,
+      "examples": [
+        { "en": "We need to buy more pet food; the cat's bowl is empty.", "ru": "Нужно купить ещё корма для животных: миска кошки пуста." },
+        { "en": "The pet food is on the bottom shelf, next to the cat litter.", "ru": "Собачий корм стоит на нижней полке." },
+        { "en": "She always buys pet food in large bags.", "ru": "Она всегда покупает корм для питомцев в больших мешках." }
+      ]
+    }
+  ]
+}

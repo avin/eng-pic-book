@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-04-tomato-juice",
+  "english": "tomato juice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["томатный сок"],
+      "meaning": "Сок из помидоров, обычно солёный и густой. Его пьют отдельно или используют в коктейлях.",
+      "inBook": true,
+      "examples": [
+        { "en": "A Bloody Mary is made with vodka and tomato juice.", "ru": "Кровавую Мэри готовят с водкой и томатным соком." },
+        { "en": "Would you like tomato juice with a pinch of salt?", "ru": "Хотите томатный сок с щепоткой соли?" },
+        { "en": "The tomato juice was thick and very salty.", "ru": "Томатный сок был густым и очень солёным." }
+      ]
+    }
+  ]
+}

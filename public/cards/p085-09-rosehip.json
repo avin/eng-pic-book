@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p085-09-rosehip",
+  "english": "rosehip",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шиповник", "плод шиповника"],
+      "meaning": "Маленький красный плод дикой розы, богатый витамином С; его используют для чая, сиропов и варенья.",
+      "inBook": true,
+      "examples": [
+        { "en": "Rosehip tea is full of vitamin C.", "ru": "Чай из шиповника богат витамином С." },
+        { "en": "Rosehips are small red fruits that grow on wild roses.", "ru": "Плоды шиповника — маленькие красные ягоды, которые растут на диких розах." },
+        { "en": "She picked rosehips in the autumn to make syrup.", "ru": "Осенью она собрала шиповник, чтобы сделать сироп." }
+      ]
+    }
+  ]
+}

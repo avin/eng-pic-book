@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p221-09-castle",
+  "english": "castle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "замок"
+      ],
+      "meaning": "Укреплённое здание средневековых времён с высокими стенами, башнями и рвом; жилище знатного владельца.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We visited a medieval castle on the hill.",
+          "ru": "Мы посетили средневековый замок на холме."
+        },
+        {
+          "en": "The castle walls are more than five hundred years old.",
+          "ru": "Стенам замка больше пятисот лет."
+        }
+      ]
+    }
+  ]
+}

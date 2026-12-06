@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-03-double",
+  "english": "double",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["двойная", "двойной"],
+      "meaning": "О порции спиртного в баре, которая вдвое больше стандартной (около 50 мл). Противоположность — single.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have a double gin with lots of ice.", "ru": "Мне, пожалуйста, двойной джин с большим количеством льда." },
+        { "en": "A double measure costs a little more than a single.", "ru": "Двойная порция стоит немного дороже одинарной." },
+        { "en": "Make it a double, I've had a long day.", "ru": "Сделайте двойную, у меня был длинный день." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["удваивать", "удвоить"],
+      "meaning": "Сделать вдвое больше по количеству, размеру или стоимости.",
+      "examples": [
+        { "en": "Prices have doubled in the last five years.", "ru": "За последние пять лет цены удвоились." },
+        { "en": "We need to double the number of tables.", "ru": "Нам нужно удвоить количество столиков." },
+        { "en": "The café doubled its profits after the refurbishment.", "ru": "После ремонта кафе удвоило прибыль." }
+      ]
+    }
+  ]
+}

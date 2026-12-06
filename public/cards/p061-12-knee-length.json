@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-12-knee-length",
+  "english": "knee-length",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["до колена"],
+      "meaning": "О юбке, платье или пальто: доходящие до колен.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a knee-length skirt to the office.", "ru": "Она пришла в офис в юбке до колена." },
+        { "en": "A knee-length coat keeps you warm in winter.", "ru": "Пальто до колена хорошо греет зимой." },
+        { "en": "The dress is knee-length and very elegant.", "ru": "Платье до колена и очень элегантное." }
+      ]
+    }
+  ]
+}

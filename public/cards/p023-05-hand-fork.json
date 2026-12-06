@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-05-hand-fork",
+  "english": "hand fork",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["садовая вилка", "вилка"],
+      "meaning": "Небольшая садовая вилка с короткой ручкой; ею рыхлят землю и сажают цветы в узких местах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a hand fork to loosen the soil around the weeds.", "ru": "Используйте садовую вилку, чтобы разрыхлить землю вокруг сорняков." },
+        { "en": "She planted the bulbs with a small hand fork.", "ru": "Она посадила луковицы маленькой садовой вилкой." },
+        { "en": "Put the hand fork back in the tool box.", "ru": "Положите садовую вилку обратно в ящик с инструментами." }
+      ]
+    }
+  ]
+}

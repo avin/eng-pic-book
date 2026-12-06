@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p032-08-nephew",
+  "english": "nephew",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["племянник"],
+      "meaning": "Сын твоего брата или сестры.",
+      "inBook": true,
+      "examples": [
+        { "en": "My nephew loves football and plays every weekend.", "ru": "Мой племянник любит футбол и играет каждые выходные." },
+        { "en": "We are taking our nephew to the zoo tomorrow.", "ru": "Завтра мы повезём нашего племянника в зоопарк." },
+        { "en": "He is teaching his nephew how to ride a bike.", "ru": "Он учит своего племянника кататься на велосипеде." }
+      ]
+    }
+  ]
+}

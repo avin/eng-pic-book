@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-11-double",
+  "english": "double",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парная игра", "парный разряд"],
+      "meaning": "В теннисе и других играх: игра, в которой с каждой стороны играют по два человека, а не один.",
+      "inBook": true,
+      "examples": [
+        { "en": "We play doubles every Sunday at the club.", "ru": "Каждое воскресенье мы играем в парный разряд в клубе." },
+        { "en": "They won the doubles title at the tournament.", "ru": "Они выиграли титул в парном разряде на турнире." },
+        { "en": "The doubles match starts after the men's singles.", "ru": "Парный матч начнётся после одиночных игр мужчин." }
+      ]
+    }
+  ],
+  "note": "Обычно говорят во множественном числе: doubles."
+}

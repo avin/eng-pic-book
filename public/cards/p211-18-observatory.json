@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-18-observatory",
+  "english": "observatory",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обсерватория"],
+      "meaning": "Здание с телескопами и другими приборами для наблюдения за небом и изучения звёзд и планет.",
+      "inBook": true,
+      "examples": [
+        { "en": "The students visited the observatory on a clear night.", "ru": "В ясную ночь студенты посетили обсерваторию." },
+        { "en": "The observatory is on top of the hill.", "ru": "Обсерватория находится на вершине холма." },
+        { "en": "Astronomers work in the observatory at night.", "ru": "Астрономы работают в обсерватории по ночам." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-01-fork",
+  "english": "fork",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вилка"],
+      "meaning": "Столовый прибор с зубцами на конце, которым накалывают и подносят ко рту еду.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use the fork on the left and the knife on the right.", "ru": "Пользуйтесь вилкой слева и ножом справа." },
+        { "en": "He stabbed a potato with his fork.", "ru": "Он наколол картофелину вилкой." },
+        { "en": "Put the forks in the top drawer.", "ru": "Положите вилки в верхний ящик." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["развилка"],
+      "meaning": "Место, где дорога, река или тропа делятся на две части.",
+      "examples": [
+        { "en": "Turn left at the fork in the road.", "ru": "На развилке поверните налево." },
+        { "en": "We camped near the fork where the river splits.", "ru": "Мы разбили лагерь возле развилки, где река разделяется." },
+        { "en": "The path forks just past the church.", "ru": "Тропа раздваивается сразу за церковью." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "to fork out for a new car", "ru": "раскошелиться на новую машину" }
+  ]
+}

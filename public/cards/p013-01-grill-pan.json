@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-01-grill-pan",
+  "english": "grill pan",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сковорода для гриля", "сковорода-гриль"],
+      "meaning": "Сковорода с рифлёным дном, на которой готовят мясо или овощи с полосками, как на гриле.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cook the steaks in a hot grill pan.", "ru": "Жарьте стейки на горячей сковороде-гриль." },
+        { "en": "The grill pan leaves nice stripes on the courgettes.", "ru": "Сковорода-гриль оставляет красивые полоски на цуккини." },
+        { "en": "Let the grill pan heat up for two minutes first.", "ru": "Сначала дайте сковороде-гриль прогреться две минуты." }
+      ]
+    }
+  ]
+}

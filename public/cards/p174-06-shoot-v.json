@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p174-06-shoot-v",
+  "english": "shoot (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["бить по воротам"],
+      "meaning": "Ударять по мячу с намерением забить гол.",
+      "inBook": true,
+      "examples": [
+        { "en": "He shot from thirty metres and scored.", "ru": "Он ударил с тридцати метров и забил." },
+        { "en": "Don't be afraid to shoot when you have space.", "ru": "Не бойся бить по воротам, когда есть место." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["стрелять"],
+      "meaning": "Выпускать пулю или стрелу из оружия.",
+      "examples": [
+        { "en": "The hunter shot a rabbit in the field.", "ru": "Охотник подстрелил кролика в поле." },
+        { "en": "Don't shoot until I give the signal.", "ru": "Не стреляй, пока я не дам сигнал." }
+      ]
+    }
+  ]
+}

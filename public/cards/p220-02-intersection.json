@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p220-02-intersection",
+  "english": "intersection",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перекрёсток"],
+      "meaning": "Место, где пересекаются две или больше дорог.",
+      "inBook": true,
+      "examples": [
+        { "en": "Turn left at the next intersection.", "ru": "На следующем перекрёстке поверните налево." },
+        { "en": "There was a bad accident at the busy intersection.", "ru": "На оживлённом перекрёстке произошла серьёзная авария." }
+      ]
+    }
+  ]
+}

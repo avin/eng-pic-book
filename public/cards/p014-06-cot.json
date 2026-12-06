@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p014-06-cot",
+  "english": "cot",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кроватка", "детская кроватка"],
+      "meaning": "Невысокая детская кроватка с решётчатыми бортиками, в которой спит маленький ребёнок.",
+      "inBook": true,
+      "examples": [
+        { "en": "The baby is asleep in her cot.", "ru": "Малышка спит в своей кроватке." },
+        { "en": "We moved the cot into the spare room.", "ru": "Мы перенесли детскую кроватку в свободную комнату." },
+        { "en": "Never put toys in the cot with a sleeping baby.", "ru": "Никогда не кладите игрушки в кроватку, где спит малыш." }
+      ]
+    }
+  ]
+}

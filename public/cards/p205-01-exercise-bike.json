@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p205-01-exercise-bike",
+  "english": "exercise bike",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["велотренажёр"],
+      "meaning": "Стационарный велосипед для занятий дома или в спортзале: на нём крутят педали, не двигаясь с места.",
+      "inBook": true,
+      "examples": [
+        { "en": "She rides the exercise bike for twenty minutes every morning.", "ru": "Она каждое утро занимается на велотренажёре по двадцать минут." },
+        { "en": "The old exercise bike in the corner is covered in dust.", "ru": "Старый велотренажёр в углу покрыт пылью." }
+      ]
+    }
+  ]
+}
