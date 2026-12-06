@@ -120,7 +120,7 @@ function Answer({
         <div className="answer answer--revealed" style={{ ...position(label), fontSize: CAPTION_FONT_SIZE }}>
           <span className="caption-content" style={answer.style ?? captionAlignment(label)}>
             <span>
-              <strong lang="en" className="answer__english" title="Клик — озвучить, удержание — карточка слова"
+              <strong lang="en" className="answer__english"
                 data-hold data-word-id={label.wordId} onClick={say}>{word.english}</strong>
               {ipa && !separateIpa && <> <span lang="und-fonipa">{ipa}</span></>}
             </span>
