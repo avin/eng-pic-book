@@ -137,17 +137,49 @@ interface ReaderProps {
   words: Record<string, Word>;
 }
 
+/** Reads the page index from a URL hash such as `#15` (the reader's 1-based page number). */
+function pageIndexFromHash(pageCount: number): number | null {
+  const match = /^#(\d+)$/.exec(window.location.hash);
+  if (!match) return null;
+  const index = Number(match[1]) - 1;
+  return index >= 0 && index < pageCount ? index : null;
+}
+
+function pageHash(index: number) {
+  return `#${index + 1}`;
+}
+
 export function Reader({ pages, words }: ReaderProps) {
-  const [pageIndex, setPageIndex] = useState(0);
+  const [pageIndex, setPageIndex] = useState(() => pageIndexFromHash(pages.length) ?? 0);
   const [revealed, setRevealed] = useState<Set<number>>(() => new Set());
   const page = pages[pageIndex];
   const hasPrevious = pageIndex > 0;
   const hasNext = pageIndex < pages.length - 1;
 
+  // The URL hash is the source of truth: openPage only changes the hash,
+  // and this listener shows the page it names (also on Back/Forward).
+  useEffect(() => {
+    function showPageFromHash() {
+      const index = pageIndexFromHash(pages.length);
+      if (index === null) {
+        history.replaceState(null, "", pageHash(0));
+        setPageIndex(0);
+      } else {
+        setPageIndex(index);
+      }
+      setRevealed(new Set());
+      window.scrollTo(0, 0);
+    }
+
+    if (pageIndexFromHash(pages.length) === null) {
+      history.replaceState(null, "", pageHash(0));
+    }
+    window.addEventListener("hashchange", showPageFromHash);
+    return () => window.removeEventListener("hashchange", showPageFromHash);
+  }, [pages.length]);
+
   function openPage(index: number) {
-    setPageIndex(index);
-    setRevealed(new Set());
-    window.scrollTo(0, 0);
+    window.location.hash = pageHash(index);
   }
 
   useEffect(() => {
