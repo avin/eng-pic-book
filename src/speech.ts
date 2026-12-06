@@ -8,7 +8,7 @@ export interface Settings {
 }
 
 const STORAGE_KEY = "eng-pic-book:settings";
-const DEFAULT_SETTINGS: Settings = { speakOnReveal: false, voiceURI: null };
+const DEFAULT_SETTINGS: Settings = { speakOnReveal: true, voiceURI: null };
 
 function loadSettings(): Settings {
   try {
@@ -42,8 +42,30 @@ function isEnglish(voice: SpeechSynthesisVoice) {
   return voice.lang.toLowerCase().startsWith("en");
 }
 
+function isBritish(voice: SpeechSynthesisVoice) {
+  return voice.lang.replace("_", "-").toLowerCase() === "en-gb";
+}
+
+/** Google voices (Chrome) and Microsoft online "Natural" voices (Edge) sound better than local ones. */
+function isHighQuality(voice: SpeechSynthesisVoice) {
+  return /google/i.test(voice.name) || (/microsoft/i.test(voice.name) && /online/i.test(voice.name));
+}
+
 /**
- * English voices, British ones first since the book's transcriptions are British.
+ * Lower is better: British high-quality voices, then other British voices,
+ * then other high-quality English voices, then the rest.
+ */
+function voiceRank(voice: SpeechSynthesisVoice) {
+  return (isBritish(voice) ? 0 : 2) + (isHighQuality(voice) ? 0 : 1);
+}
+
+function byPreference(a: SpeechSynthesisVoice, b: SpeechSynthesisVoice) {
+  // Within a rank the browser's own order stands: "first" means the browser's first.
+  return voiceRank(a) - voiceRank(b) || a.lang.localeCompare(b.lang);
+}
+
+/**
+ * English voices, best first (see voiceRank): the book's transcriptions are British.
  * Browsers load voices asynchronously, so the list fills in after `voiceschanged`.
  */
 export function useEnglishVoices() {
@@ -53,8 +75,7 @@ export function useEnglishVoices() {
     if (!synth) return;
     function update() {
       const english = synth!.getVoices().filter(isEnglish);
-      english.sort((a, b) => Number(b.lang === "en-GB") - Number(a.lang === "en-GB")
-        || a.lang.localeCompare(b.lang) || a.name.localeCompare(b.name));
+      english.sort(byPreference);
       setVoices(english);
     }
     update();
@@ -68,8 +89,7 @@ export function useEnglishVoices() {
 function findVoice(voiceURI: string | null) {
   const voices = synth?.getVoices() ?? [];
   return voices.find((voice) => voice.voiceURI === voiceURI)
-    ?? voices.find((voice) => voice.lang === "en-GB")
-    ?? voices.find(isEnglish);
+    ?? voices.filter(isEnglish).sort(byPreference)[0];
 }
 
 /** Drops grammar notes such as "(v)" that should not be read aloud. */
