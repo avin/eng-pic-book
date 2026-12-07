@@ -193,7 +193,7 @@ export function Reader({ pages, words }: ReaderProps) {
   // Runs after placeAtStart, so the found word is brought into view on the new page.
   useLayoutEffect(() => {
     if (!highlight) return;
-    const target = contentRef.current?.querySelector("[data-search-target]");
+    const target = contentRef.current?.querySelector<HTMLElement>("[data-search-target]");
     if (target) bringIntoView(target);
   }, [highlight, bringIntoView, contentRef]);
 

@@ -69,21 +69,31 @@ export function usePanZoom(onHold?: (target: HTMLElement) => void) {
     });
   }, [setView]);
 
-  /** Keeps the zoom level and pans just enough to bring `element` (inside the content) into view. */
-  const bringIntoView = useCallback((element: Element) => {
+  /**
+   * Keeps the zoom level and pans just enough to bring `element` into view.
+   * `element` must be a positioned child of the content. Its place is computed from layout
+   * offsets and the latest view rather than measured on screen: right after placeAtStart
+   * the rendered transform still shows the previous view.
+   */
+  const bringIntoView = useCallback((element: HTMLElement) => {
     const viewport = viewportRef.current;
-    if (!viewport) return;
-    const target = element.getBoundingClientRect();
-    const frame = viewport.getBoundingClientRect();
-    const margin = 8;
-    function shift(start: number, end: number, frameStart: number, frameEnd: number) {
-      if (start >= frameStart + margin && end <= frameEnd - margin) return 0;
-      // Not fully in view: centre it.
-      return (frameStart + frameEnd) / 2 - (start + end) / 2;
-    }
+    const content = contentRef.current;
+    if (!viewport || !content) return;
     const current = viewRef.current;
-    const dx = shift(target.left, target.right, frame.left, frame.right);
-    const dy = shift(target.top, target.bottom, frame.top, frame.bottom);
+    const margin = 8;
+    function shift(offset: number, size: number, contentOffset: number, contentSize: number,
+      viewportSize: number, pan: number) {
+      // Viewport coordinates of the element under the current view (scaled around the content's centre).
+      const start = contentOffset + contentSize / 2 + pan + (offset - contentSize / 2) * current.scale;
+      const end = start + size * current.scale;
+      if (start >= margin && end <= viewportSize - margin) return 0;
+      // Not fully in view: centre it.
+      return viewportSize / 2 - (start + end) / 2;
+    }
+    const dx = shift(element.offsetLeft, element.offsetWidth, content.offsetLeft, content.offsetWidth,
+      viewport.clientWidth, current.x);
+    const dy = shift(element.offsetTop, element.offsetHeight, content.offsetTop, content.offsetHeight,
+      viewport.clientHeight, current.y);
     if (dx || dy) setView({ ...current, x: current.x + dx, y: current.y + dy });
   }, [setView]);
 
