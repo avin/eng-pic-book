@@ -22,7 +22,7 @@ export function SpeakerIcon({ className = "card__speaker" }: { className?: strin
 function Spoken({ example, voice }: { example: Example; voice: Voice }) {
   return (
     <li>
-      <button type="button" className="card__example" title="Озвучить"
+      <button type="button" className="card__example"
         onClick={() => speak(example.en, voice)}>
         <SpeakerIcon />
         <span lang="en" className="card__en">{example.en}</span>
@@ -63,7 +63,7 @@ export function WordCardDialog({
   return (
     <Modal open={loaded && word !== undefined} onClose={onClose} className="card"
       title={word && (
-        <button type="button" lang="en" className="card__word" title="Озвучить"
+        <button type="button" lang="en" className="card__word"
           onClick={() => speak(word.english, voice)}>
           {word.english} <SpeakerIcon />
         </button>

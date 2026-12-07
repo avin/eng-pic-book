@@ -190,8 +190,7 @@ export function SearchDialog({
           }}>
           {results.map((entry) => (
             <li key={`${entry.place.pageIndex}:${entry.place.labelIndex}`} className="search__result">
-              <button type="button" className="search__go" onClick={() => goTo(entry.place)}
-                title="Перейти на страницу">
+              <button type="button" className="search__go" onClick={() => goTo(entry.place)}>
                 <span className="search__words">
                   <strong lang="en">{entry.word.english}</strong>
                   <span className="search__russian">{entry.word.russian}</span>
