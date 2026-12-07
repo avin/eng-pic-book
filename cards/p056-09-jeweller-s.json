@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p056-09-jeweller-s",
+  "english": "jeweller’s",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ювелирный магазин"],
+      "meaning": "Магазин, где продают украшения из золота и серебра, часы и драгоценные камни; там же могут починить часы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought a silver necklace at the jeweller's.", "ru": "Она купила серебряное ожерелье в ювелирном магазине." },
+        { "en": "The jeweller's is closed on Sundays.", "ru": "Ювелирный магазин по воскресеньям закрыт." },
+        { "en": "Dad took his watch to the jeweller's to have it repaired.", "ru": "Папа отнёс часы в ювелирный магазин, чтобы их починить." }
+      ]
+    }
+  ]
+}

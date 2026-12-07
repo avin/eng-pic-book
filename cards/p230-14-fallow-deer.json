@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-14-fallow-deer",
+  "english": "fallow deer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лань", "пятнистый олень"],
+      "meaning": "Среднего размера олень, летом с белыми пятнами на светло-коричневом меху; у самцов широкие плоские рога.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fallow deer graze quietly in the park at dawn.", "ru": "На рассвете лани тихо пасутся в парке." },
+        { "en": "The male fallow deer has broad, flat antlers.", "ru": "У самца лани широкие плоские рога." },
+        { "en": "Herds of fallow deer roam across the old estate.", "ru": "Стада ланей бродят по старому поместью." }
+      ]
+    }
+  ]
+}

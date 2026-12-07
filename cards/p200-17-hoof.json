@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-17-hoof",
+  "english": "hoof",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["копыто"],
+      "meaning": "Твёрдая роговая оболочка на ноге копытных животных, например лошади, коровы или оленя.",
+      "inBook": true,
+      "examples": [
+        { "en": "The farrier checked each hoof before shoeing the horse.", "ru": "Кузнец осмотрел каждое копыто, прежде чем подковать лошадь." },
+        { "en": "Clean the hooves every day to keep them healthy.", "ru": "Чисти копыта каждый день, чтобы они оставались здоровыми." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "on the hoof", "ru": "без подготовки, на ходу" }
+  ]
+}

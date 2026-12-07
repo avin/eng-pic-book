@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-10-slice",
+  "english": "slice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ломтик", "кусочек"],
+      "meaning": "Тонкий кусок, отрезанный от чего-либо целого, например от хлеба, сыра или мяса.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put a slice of cheese on the bread.", "ru": "Положите ломтик сыра на хлеб." },
+        { "en": "She cut a thin slice of cake for me.", "ru": "Она отрезала мне тонкий кусочек торта." },
+        { "en": "He ate three slices of toast with marmalade.", "ru": "Он съел три ломтика тоста с мармеладом." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["нарезать ломтиками", "резать тонко"],
+      "meaning": "Резать продукт тонкими кусочками, ломтиками. Обычно так режут хлеб, овощи, колбасу или сыр.",
+      "examples": [
+        { "en": "Slice the tomatoes and put them on the salad.", "ru": "Нарежьте помидоры ломтиками и положите в салат." },
+        { "en": "He sliced the bread for the toast.", "ru": "Он нарезал хлеб для тостов." },
+        { "en": "Slice the ham as thinly as you can.", "ru": "Нарежьте ветчину как можно тоньше." }
+      ]
+    }
+  ]
+}

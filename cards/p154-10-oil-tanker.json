@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-10-oil-tanker",
+  "english": "oil tanker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["танкер", "нефтеналивное судно"],
+      "meaning": "Судно для перевозки нефти или других жидких грузов в больших количествах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The oil tanker sailed slowly into the harbour.", "ru": "Танкер медленно вошёл в гавань." },
+        { "en": "A huge oil tanker ran aground near the coast.", "ru": "Огромный танкер сел на мель у побережья." }
+      ]
+    }
+  ]
+}

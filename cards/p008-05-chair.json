@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p008-05-chair",
+  "english": "chair",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стул"],
+      "meaning": "Мебель для одного человека со спинкой и сиденьем, на которой сидят.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please take a seat on that chair.", "ru": "Пожалуйста, садитесь на тот стул." },
+        { "en": "He pulled out a chair for her.", "ru": "Он отодвинул для неё стул." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["вести собрание", "председательствовать"],
+      "meaning": "Руководить собранием или заседанием, следить за порядком обсуждения.",
+      "examples": [
+        { "en": "Who will chair the meeting tomorrow?", "ru": "Кто будет вести завтрашнее собрание?" },
+        { "en": "She chairs the board of directors.", "ru": "Она возглавляет совет директоров." }
+      ]
+    }
+  ]
+}

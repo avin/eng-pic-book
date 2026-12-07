@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p170-02-beach-bag",
+  "english": "beach bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пляжная сумка"],
+      "meaning": "Большая сумка для вещей на пляж: полотенце, крем от солнца, вода и закуски.",
+      "inBook": true,
+      "examples": [
+        { "en": "She packed a towel, water and sun cream in her beach bag.", "ru": "Она положила в пляжную сумку полотенце, воду и солнцезащитный крем." },
+        { "en": "Don't forget to take your beach bag with the snacks.", "ru": "Не забудь взять пляжную сумку с закусками." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-16-green-tea",
+  "english": "green tea",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зелёный чай"],
+      "meaning": "Чай из неферментированных листьев. Настой светло-зелёного цвета с мягким, немного травянистым вкусом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Green tea is often served without milk.", "ru": "Зелёный чай часто подают без молока." },
+        { "en": "She drinks a cup of green tea every morning.", "ru": "Она каждое утро пьёт чашку зелёного чая." },
+        { "en": "This green tea tastes fresh and a little grassy.", "ru": "Этот зелёный чай на вкус свежий и немного травянистый." }
+      ]
+    }
+  ]
+}

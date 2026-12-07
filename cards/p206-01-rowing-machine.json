@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p206-01-rowing-machine",
+  "english": "rowing machine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гребной тренажёр"],
+      "meaning": "Тренажёр, который имитирует гребок на лодке: сидя, тянут рукоятку к себе, нагружая спину, руки и ноги.",
+      "inBook": true,
+      "examples": [
+        { "en": "I row for fifteen minutes on the rowing machine.", "ru": "Я гребу на гребном тренажёре пятнадцать минут." },
+        { "en": "The rowing machine is great for your back and legs.", "ru": "Гребной тренажёр отлично нагружает спину и ноги." },
+        { "en": "Keep your back straight when you pull the handle on the rowing machine.", "ru": "Держи спину прямо, когда тянешь рукоятку гребного тренажёра." }
+      ]
+    }
+  ]
+}

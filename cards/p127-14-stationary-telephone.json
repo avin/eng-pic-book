@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-14-stationary-telephone",
+  "english": "stationary telephone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["телефон", "стационарный телефон"],
+      "meaning": "Обычный телефон, подключённый к проводной линии в доме или офисе, в отличие от мобильного.",
+      "inBook": true,
+      "examples": [
+        { "en": "The stationary telephone in the hall rings every evening.", "ru": "Стационарный телефон в прихожей звонит каждый вечер." },
+        { "en": "Most people now use a mobile phone instead of a stationary telephone.", "ru": "Сейчас большинство пользуется мобильным телефоном вместо стационарного." },
+        { "en": "Is there a stationary telephone in the office?", "ru": "В офисе есть стационарный телефон?" }
+      ]
+    }
+  ],
+  "note": "В разговорной речи чаще говорят landline."
+}

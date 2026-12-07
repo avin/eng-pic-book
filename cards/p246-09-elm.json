@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p246-09-elm",
+  "english": "elm",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вяз"],
+      "meaning": "Лиственное дерево с широкой кроной и зубчатыми листьями; раньше его часто сажали в парках и вдоль дорог в Англии.",
+      "inBook": true,
+      "examples": [
+        { "en": "An old elm stood in the middle of the village green.", "ru": "Посреди деревенской лужайки стоял старый вяз." },
+        { "en": "Dutch elm disease killed many trees in Britain.", "ru": "Голландская болезнь вязов погубила много деревьев в Британии." },
+        { "en": "The elm's branches shaded the wooden bench.", "ru": "Ветви вяза укрывали деревянную скамейку тенью." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p238-14-goldfish",
+  "english": "goldfish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["золотая рыбка"],
+      "meaning": "Небольшая декоративная рыбка оранжевого цвета, которую держат в аквариуме или в пруду.",
+      "inBook": true,
+      "examples": [
+        { "en": "The goldfish swam around the bowl all day.", "ru": "Золотая рыбка весь день плавала по аквариуму." },
+        { "en": "We won a goldfish at the summer fair.", "ru": "Мы выиграли золотую рыбку на летней ярмарке." },
+        { "en": "Goldfish can live for many years.", "ru": "Золотые рыбки могут прожить много лет." }
+      ]
+    }
+  ]
+}

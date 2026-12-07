@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-05-puck",
+  "english": "puck",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шайба"],
+      "meaning": "Плоский резиновый диск, которым играют в хоккей. Его гоняют клюшками по льду и забрасывают в ворота.",
+      "inBook": true,
+      "examples": [
+        { "en": "The puck slid across the ice into the net.", "ru": "Шайба скользнула по льду в ворота." },
+        { "en": "The referee dropped the puck to start the game.", "ru": "Судья бросил шайбу, чтобы начать игру." }
+      ]
+    }
+  ]
+}

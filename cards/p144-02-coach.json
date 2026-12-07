@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p144-02-coach",
+  "english": "coach",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["междугородный автобус", "автобус дальнего следования"],
+      "meaning": "Комфортабельный автобус для поездок между городами и за границу; багаж обычно лежит в отсеке снизу.",
+      "inBook": true,
+      "examples": [
+        { "en": "We travelled to Scotland by coach overnight.", "ru": "Мы ночью доехали до Шотландии на междугороднем автобусе." },
+        { "en": "The coach has comfortable seats and a toilet on board.", "ru": "В междугородном автобусе удобные сиденья и туалет." },
+        { "en": "A coach ticket is often cheaper than a train ticket.", "ru": "Билет на междугородный автобус часто дешевле билета на поезд." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["тренировать", "готовить"],
+      "meaning": "Учить спортсменов или команду, давать советы и помогать улучшить результат, например перед экзаменом или соревнованием.",
+      "examples": [
+        { "en": "She coaches the under-twelves football team on Saturdays.", "ru": "По субботам она тренирует футбольную команду до двенадцати лет." },
+        { "en": "He coached me for the driving test, and I passed.", "ru": "Он готовил меня к экзамену на права, и я его сдал." },
+        { "en": "The teacher coached the students through their presentations.", "ru": "Учитель помогал ученикам подготовить презентации." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вагон"],
+      "meaning": "Пассажирский вагон поезда, особенно в британском английском; в значении «вагон» говорят coach, а не carriage.",
+      "examples": [
+        { "en": "We had seats in the first-class coach near the front.", "ru": "У нас были места в вагоне первого класса ближе к голове поезда." },
+        { "en": "The quiet coach is at the end of the train.", "ru": "Вагон тишины находится в конце поезда." },
+        { "en": "The train has eight coaches and a buffet car.", "ru": "В поезде восемь вагонов и вагон-ресторан." }
+      ]
+    }
+  ]
+}

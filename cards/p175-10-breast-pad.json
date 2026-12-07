@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p175-10-breast-pad",
+  "english": "breast pad",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нагрудник"],
+      "meaning": "Мягкая защитная накладка, которую надевают на грудь и спину под форму, чтобы смягчать удары шайбой или клюшкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The player's breast pad protected his chest from the hard puck.", "ru": "Нагрудник защитил грудь игрока от жёсткой шайбы." },
+        { "en": "He checked that his breast pad was fastened properly before the game.", "ru": "Перед игрой он проверил, хорошо ли застёгнут нагрудник." }
+      ]
+    }
+  ]
+}

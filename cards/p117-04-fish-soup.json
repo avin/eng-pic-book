@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p117-04-fish-soup",
+  "english": "fish soup",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рыбный суп", "уха"],
+      "meaning": "Суп с рыбой, часто с овощами и картофелем; его варят на рыбном бульоне.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fish soup was full of cod and fresh prawns.", "ru": "В рыбном супе было много трески и свежих креветок." },
+        { "en": "I'd like a bowl of fish soup with crusty bread.", "ru": "Мне тарелку рыбного супа с хрустящим хлебом." },
+        { "en": "Fish soup is a popular dish in coastal villages.", "ru": "Рыбный суп — популярное блюдо в прибрежных деревнях." }
+      ]
+    }
+  ]
+}

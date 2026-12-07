@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-07-neptune",
+  "english": "Neptune",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Нептун"],
+      "meaning": "Самая далёкая от Солнца планета Солнечной системы, ледяной гигант с очень сильными ветрами.",
+      "inBook": true,
+      "examples": [
+        { "en": "Neptune is the farthest planet from the Sun.", "ru": "Нептун — самая далёкая от Солнца планета." },
+        { "en": "Winds on Neptune can blow faster than the speed of sound.", "ru": "Ветры на Нептуне могут дуть быстрее скорости звука." },
+        { "en": "Neptune is too far away to see without a telescope.", "ru": "Нептун слишком далеко, чтобы увидеть его без телескопа." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-15-lamb",
+  "english": "lamb",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ягнёнок"],
+      "meaning": "Молодая овца, детёныш овцы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lamb followed its mother across the meadow.", "ru": "Ягнёнок следовал за мамой по лугу." },
+        { "en": "A lamb was born in the barn early this morning.", "ru": "Сегодня рано утром в хлеву родился ягнёнок." },
+        { "en": "The little lamb bleated for its mother.", "ru": "Маленький ягнёнок блеял, зовя маму." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баранина"],
+      "meaning": "Мясо молодой овцы или ягнёнка, которое едят в пищу.",
+      "examples": [
+        { "en": "Roast lamb with mint sauce is a Sunday favourite.", "ru": "Жареная баранина с мятным соусом — любимое воскресное блюдо." },
+        { "en": "We bought a leg of lamb for the family dinner.", "ru": "Мы купили баранью ногу на семейный ужин." },
+        { "en": "Lamb chops are quick to cook on a hot grill.", "ru": "Бараньи отбивные быстро готовятся на горячем гриле." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["ягниться"],
+      "meaning": "О бараньих овцах: рожать ягнят. Употребляется в сельском хозяйстве.",
+      "examples": [
+        { "en": "The ewes lambed early this year because of the warm spring.", "ru": "В этом году овцы ягнились рано из-за тёплой весны." },
+        { "en": "Our neighbour's sheep lamb in March every year.", "ru": "Овцы нашего соседа ягнятся каждый год в марте." },
+        { "en": "Most of our flock will lamb in April.", "ru": "Большая часть нашего стада ягнится в апреле." }
+      ]
+    }
+  ]
+}

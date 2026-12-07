@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p202-06-golf-shoe",
+  "english": "golf shoe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обувь для гольфа", "туфля для гольфа"],
+      "meaning": "Спортивная обувь с шипами или мягкими грипами на подошве, которая помогает не скользить на траве во время игры в гольф.",
+      "inBook": true,
+      "examples": [
+        { "en": "He bought a new pair of golf shoes for the summer season.", "ru": "Он купил новую пару обуви для гольфа на летний сезон." },
+        { "en": "Golf shoes help you keep your footing on wet grass.", "ru": "Обувь для гольфа помогает не поскользнуться на мокрой траве." },
+        { "en": "You need to wear golf shoes on most clubs' courses.", "ru": "На полях большинства клубов обязательно нужно играть в обуви для гольфа." }
+      ]
+    }
+  ]
+}

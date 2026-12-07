@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p140-01-small-car",
+  "english": "small car",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["малолитражка", "маленький автомобиль"],
+      "meaning": "Небольшой легковой автомобиль, экономичный и удобный в городе.",
+      "inBook": true,
+      "examples": [
+        { "en": "A small car is easier to park in the city.", "ru": "Маленькую машину легче припарковать в городе." },
+        { "en": "They bought a small car because it uses less petrol.", "ru": "Они купили маленькую машину, потому что она экономит бензин." },
+        { "en": "My first car was a small car with a tiny engine.", "ru": "Моя первая машина была маленькой, с крошечным мотором." }
+      ]
+    }
+  ]
+}

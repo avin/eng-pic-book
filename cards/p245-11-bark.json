@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-11-bark",
+  "english": "bark",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кора"],
+      "meaning": "Наружный слой ствола и веток дерева; защищает дерево от повреждений и холода.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bark of the birch tree is white and papery.", "ru": "Кора берёзы белая и тонкая, как бумага." },
+        { "en": "Someone had carved initials into the bark.", "ru": "Кто-то вырезал инициалы на коре." },
+        { "en": "Beetles had made tiny holes in the bark.", "ru": "Жуки сделали крошечные дырочки в коре." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["лаять"],
+      "meaning": "Издавать короткие громкие звуки; так говорят о собаке.",
+      "examples": [
+        { "en": "The dog started to bark at the postman.", "ru": "Собака начала лаять на почтальона." },
+        { "en": "Don't bark at strangers, Max!", "ru": "Макс, не лай на незнакомцев!" },
+        { "en": "Our neighbour's dog barks all night.", "ru": "Собака соседа лает всю ночь." }
+      ]
+    }
+  ]
+}

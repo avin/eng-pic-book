@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p079-07-spinach",
+  "english": "spinach",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шпинат"],
+      "meaning": "Листовой зелёный овощ с мягкими листьями; его едят сырым в салатах или быстро обжаривают и варят.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wilt the spinach in a hot pan with garlic.", "ru": "Быстро обжарьте шпинат с чесноком на горячей сковороде." },
+        { "en": "Baby spinach leaves make a light and lovely salad.", "ru": "Молодые листья шпината делают лёгкий и приятный салат." },
+        { "en": "Popeye ate spinach to become strong.", "ru": "Попай ел шпинат, чтобы стать сильным." }
+      ]
+    }
+  ]
+}

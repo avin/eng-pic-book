@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-09-crocus",
+  "english": "crocus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крокус", "шафран"],
+      "meaning": "Небольшой весенний цветок с чашеобразными соцветиями; вырастает из луковицы и часто появляется ещё по снегу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Purple crocuses pushed up through the snow in February.", "ru": "В феврале сквозь снег пробивались фиолетовые крокусы." },
+        { "en": "The crocus opens its petals only in sunshine.", "ru": "Крокус раскрывает лепестки только на солнце." }
+      ]
+    }
+  ]
+}

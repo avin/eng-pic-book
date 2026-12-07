@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-06-stamp",
+  "english": "stamp",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["марка", "почтовая марка"],
+      "meaning": "Маленькая наклейка с рисунком, которую платят за отправку письма или открытки.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need a first-class stamp for this letter.", "ru": "Мне нужна марка первого класса для этого письма." },
+        { "en": "The stamp has a picture of the Queen on it.", "ru": "На марке изображена королева." },
+        { "en": "She collects stamps from all over the world.", "ru": "Она собирает марки со всего мира." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["топать", "топнуть"],
+      "meaning": "С силой опустить ногу на пол, обычно от злости или нетерпения.",
+      "examples": [
+        { "en": "He stamped his foot in anger and left the room.", "ru": "Он в гневе топнул ногой и вышел из комнаты." },
+        { "en": "Please don’t stamp on the stairs, the neighbours are asleep.", "ru": "Пожалуйста, не топайте по лестнице, соседи спят." },
+        { "en": "The little girl stamped through the puddles.", "ru": "Маленькая девочка топала по лужам." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "stamp out", "ru": "искоренять, пресекать" }
+  ]
+}

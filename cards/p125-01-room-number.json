@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p125-01-room-number",
+  "english": "room number",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["номер комнаты"],
+      "meaning": "Номер, по которому различают комнаты в гостинице, доме или офисе.",
+      "inBook": true,
+      "examples": [
+        { "en": "What is your room number, please?", "ru": "Какой у вас номер комнаты, пожалуйста?" },
+        { "en": "The room number is written on the key card.", "ru": "Номер комнаты написан на ключ-карте." },
+        { "en": "Room number twelve is on the second floor.", "ru": "Комната номер двенадцать находится на втором этаже." }
+      ]
+    }
+  ]
+}

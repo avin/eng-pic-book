@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-13-hairdresser",
+  "english": "hairdresser",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парикмахерша", "парикмахер"],
+      "meaning": "Специалист, который стрижёт, красит и укладывает волосы клиентам в салоне.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'm going to the hairdresser's on Saturday for a trim.", "ru": "В субботу я иду к парикмахеру подстричь кончики." },
+        { "en": "The hairdresser dyed her hair a lovely shade of red.", "ru": "Парикмахерша покрасила ей волосы в красивый рыжий оттенок." }
+      ]
+    }
+  ]
+}

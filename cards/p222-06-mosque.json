@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p222-06-mosque",
+  "english": "mosque",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мечеть"],
+      "meaning": "Здание, где мусульмане совершают молитву; обычно имеет купол и минарет.",
+      "inBook": true,
+      "examples": [
+        { "en": "Visitors must remove their shoes before entering the mosque.", "ru": "Посетители должны снять обувь перед входом в мечеть." },
+        { "en": "The mosque has a beautiful blue dome.", "ru": "У мечети красивый голубой купол." }
+      ]
+    }
+  ]
+}

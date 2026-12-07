@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-09-shower-gel",
+  "english": "shower gel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гель для душа"],
+      "meaning": "Жидкое средство для мытья тела под душем; заменяет кусковое мыло.",
+      "inBook": true,
+      "examples": [
+        { "en": "I prefer shower gel to bar soap.", "ru": "Я предпочитаю гель для душа кусковому мылу." },
+        { "en": "This shower gel leaves my skin feeling soft.", "ru": "После этого геля для душа кожа становится мягкой." }
+      ]
+    }
+  ]
+}

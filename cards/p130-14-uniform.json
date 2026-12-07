@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-14-uniform",
+  "english": "uniform",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["форма", "униформа"],
+      "meaning": "Одинаковая одежда, которую носят члены одной организации, например полицейские, военные или школьники.",
+      "inBook": true,
+      "examples": [
+        { "en": "Police officers wear a dark blue uniform.", "ru": "Полицейские носят тёмно-синюю форму." },
+        { "en": "Our school uniform includes a grey jumper and a tie.", "ru": "Школьная форма включает серый джемпер и галстук." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["одинаковый", "однородный"],
+      "meaning": "Одного размера, вида или цвета, без различий между частями.",
+      "examples": [
+        { "en": "The houses on our street are uniform in size.", "ru": "Дома на нашей улице одинаковые по размеру." },
+        { "en": "The bricks have a uniform colour all the way through.", "ru": "Кирпичи одинакового цвета по всей толщине." }
+      ]
+    }
+  ]
+}

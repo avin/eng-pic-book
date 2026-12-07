@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-13-painter",
+  "english": "painter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["художник", "живописец"],
+      "meaning": "Человек, который создаёт картины красками, профессионально или как увлечение.",
+      "inBook": true,
+      "examples": [
+        { "en": "He is a painter who spends every morning in his studio.", "ru": "Он художник, каждое утро проводит в мастерской." },
+        { "en": "The painter hung his new picture in the local gallery.", "ru": "Художник повесил свою новую картину в местной галерее." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["маляр"],
+      "meaning": "Рабочий, который красит стены, потолки, двери и заборы в домах и зданиях.",
+      "examples": [
+        { "en": "The painters are painting our bedroom ceiling this week.", "ru": "На этой неделе маляры красят потолок в нашей спальне." },
+        { "en": "We hired painters to paint the outside of the house.", "ru": "Мы наняли маляров, чтобы покрасить дом снаружи." }
+      ]
+    }
+  ]
+}

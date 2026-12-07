@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-08-orange",
+  "english": "orange",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["апельсин"],
+      "meaning": "Круглый цитрусовый фрукт с оранжевой кожурой и сочной сладкой мякотью, разделённой на дольки.",
+      "inBook": true,
+      "examples": [
+        { "en": "I squeezed fresh orange juice for breakfast.", "ru": "На завтрак я выжал свежий апельсиновый сок." },
+        { "en": "Peel the orange and split it into segments.", "ru": "Очистите апельсин и разделите его на дольки." },
+        { "en": "Marmalade is made from bitter Seville oranges.", "ru": "Мармелад делают из горьких севильских апельсинов." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["оранжевый"],
+      "meaning": "Цвет, который получается при смешивании красного и жёлтого, как у кожуры апельсина.",
+      "examples": [
+        { "en": "She wore an orange scarf to the match.", "ru": "На матч она надела оранжевый шарф." },
+        { "en": "The sunset turned the sky a deep orange.", "ru": "Закат окрасил небо в насыщенный оранжевый цвет." },
+        { "en": "The walls of the café were painted bright orange.", "ru": "Стены кафе выкрасили в яркий оранжевый цвет." }
+      ]
+    }
+  ]
+}

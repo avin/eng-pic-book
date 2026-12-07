@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-10-combat",
+  "english": "combat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бой", "поединок"],
+      "meaning": "Схватка между двумя противниками, в том числе спортивный поединок.",
+      "inBook": true,
+      "examples": [
+        { "en": "The two fencers were locked in fierce combat.", "ru": "Два фехтовальщика вели ожесточённый бой." },
+        { "en": "The referee stopped the combat after a foul.", "ru": "Судья остановил поединок после нарушения." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["бороться с", "противодействовать"],
+      "meaning": "Активно противодействовать чему-то плохому, например болезни, преступности или неравенству.",
+      "examples": [
+        { "en": "The government is trying to combat crime in the city.", "ru": "Правительство пытается бороться с преступностью в городе." },
+        { "en": "Doctors work hard to combat the spread of the disease.", "ru": "Врачи упорно работают, чтобы противостоять распространению болезни." }
+      ]
+    }
+  ]
+}

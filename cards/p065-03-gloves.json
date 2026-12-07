@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-03-gloves",
+  "english": "gloves",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перчатки"],
+      "meaning": "Парная одежда для рук с отдельными пальцами. Их надевают зимой или для работы, чтобы руки не мёрзли и не пачкались.",
+      "inBook": true,
+      "examples": [
+        { "en": "I always wear gloves when it snows.", "ru": "Когда идёт снег, я всегда ношу перчатки." },
+        { "en": "She lost one of her gloves on the bus.", "ru": "Она потеряла одну перчатку в автобусе." }
+      ]
+    }
+  ]
+}

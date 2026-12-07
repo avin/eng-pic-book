@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-12-spider",
+  "english": "spider",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["паук"],
+      "meaning": "Беспозвоночное животное с восемью ногами, которое плетёт паутину или ловит насекомых; не относится к насекомым.",
+      "inBook": true,
+      "examples": [
+        { "en": "A spider has spun a web in the corner of the window.", "ru": "В углу окна паук сплёл паутину." },
+        { "en": "Spiders have eight legs.", "ru": "У пауков восемь ног." },
+        { "en": "I found a big spider in the bath this morning.", "ru": "Сегодня утром я нашёл в ванне большого паука." }
+      ]
+    }
+  ]
+}

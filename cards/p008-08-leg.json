@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p008-08-leg",
+  "english": "leg",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ножка стула", "ножка"],
+      "meaning": "Одна из опор, на которых стоит предмет мебели, например стол или стул.",
+      "inBook": true,
+      "examples": [
+        { "en": "One leg of the chair is slightly shorter than the others.", "ru": "Одна ножка стула немного короче остальных." },
+        { "en": "The table wobbles because a leg is loose.", "ru": "Стол шатается, потому что одна ножка расшаталась." },
+        { "en": "She put felt pads under the legs of the table.", "ru": "Она подложила войлочные накладки под ножки стола." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нога"],
+      "meaning": "Конечность человека или животного, на которой они стоят и ходят.",
+      "examples": [
+        { "en": "He broke his leg playing football.", "ru": "Он сломал ногу, играя в футбол." },
+        { "en": "The dog stretched out its back legs.", "ru": "Собака вытянула задние лапы." },
+        { "en": "My left leg has gone to sleep.", "ru": "У меня затекла левая нога." }
+      ]
+    }
+  ]
+}

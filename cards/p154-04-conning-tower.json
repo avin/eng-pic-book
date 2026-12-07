@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-04-conning-tower",
+  "english": "conning tower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рубка"],
+      "meaning": "Надстройка на верхней части подводной лодки, где находятся командный пункт и перископы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The captain stood in the conning tower.", "ru": "Капитан стоял в рубке." },
+        { "en": "The sailors climbed the ladder into the conning tower.", "ru": "Матросы поднимались по трапу в рубку." }
+      ]
+    }
+  ]
+}

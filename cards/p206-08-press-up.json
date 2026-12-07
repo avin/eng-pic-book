@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p206-08-press-up",
+  "english": "press-up",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "отжимание"
+      ],
+      "meaning": "Упражнение, которое делают лёжа на полу: руками отжимают тело от пола, держа его прямым.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He does ten press-ups every morning.",
+          "ru": "Каждое утро он делает десять отжиманий."
+        },
+        {
+          "en": "Her press-ups are getting easier every week.",
+          "ru": "Её отжимания с каждой неделей даются всё легче."
+        },
+        {
+          "en": "Keep your back straight during each press-up.",
+          "ru": "Держи спину прямой во время каждого отжимания."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском press-up, в американском — push-up."
+}

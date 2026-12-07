@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p193-01-diver",
+  "english": "diver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ныряльщик", "прыгун в воду"],
+      "meaning": "Спортсмен, который прыгает в воду с трамплина или вышки и выполняет в полёте сложные фигуры.",
+      "inBook": true,
+      "examples": [
+        { "en": "The diver made a perfect entry into the water.", "ru": "Прыгун идеально вошёл в воду." },
+        { "en": "She trained every day to become a champion diver.", "ru": "Она тренировалась каждый день, чтобы стать чемпионкой по прыжкам в воду." },
+        { "en": "The diver waited on the board for the signal.", "ru": "Прыгун ждал сигнала на трамплине." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["водолаз", "аквалангист"],
+      "meaning": "Человек, который работает или исследует дно под водой, используя акваланг или специальный костюм.",
+      "examples": [
+        { "en": "The diver checked his air tank before going down.", "ru": "Водолаз проверил баллон с воздухом, прежде чем спуститься." },
+        { "en": "A diver found the lost anchor on the seabed.", "ru": "Водолаз нашёл потерянный якорь на морском дне." },
+        { "en": "Scuba divers need a lot of training before they go deep.", "ru": "Аквалангистам нужна долгая подготовка, прежде чем они уйдут на глубину." }
+      ]
+    }
+  ]
+}

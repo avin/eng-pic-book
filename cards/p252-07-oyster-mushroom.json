@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p252-07-oyster-mushroom",
+  "english": "oyster mushroom",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вёшенка"],
+      "meaning": "Съедобный гриб с широкой мягкой шляпкой в форме раковины; растёт на стволах мёртвых деревьев.",
+      "inBook": true,
+      "examples": [
+        { "en": "Oyster mushrooms grow on the sides of dead trees.", "ru": "Вёшенки растут на стволах мёртвых деревьев." },
+        { "en": "We fried oyster mushrooms with garlic and butter.", "ru": "Мы пожарили вёшенки с чесноком и маслом." },
+        { "en": "Oyster mushrooms are easy to grow at home.", "ru": "Вёшенки легко вырастить дома." }
+      ]
+    }
+  ]
+}

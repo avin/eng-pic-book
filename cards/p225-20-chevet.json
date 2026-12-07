@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-20-chevet",
+  "english": "chevet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чевит"],
+      "meaning": "Восточная часть готического собора за хором: апсида вместе с обходом и окружающими её капеллами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The chevet is ringed with a row of small chapels.", "ru": "Чевит окружён рядом небольших капелл." },
+        { "en": "We admired the chevet from the garden behind the church.", "ru": "Мы любовались чевитом из сада за церковью." }
+      ]
+    }
+  ]
+}

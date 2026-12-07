@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-14-operetta",
+  "english": "operetta",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["оперетта"],
+      "meaning": "Лёгкий музыкальный спектакль с песнями, танцами и разговорными диалогами, часто весёлый и с комическим сюжетом.",
+      "inBook": true,
+      "examples": [
+        { "en": "An operetta has spoken dialogue between the songs.", "ru": "В оперетте между песнями звучат разговорные диалоги." },
+        { "en": "We saw a classic operetta in Vienna.", "ru": "В Вене мы посмотрели классическую оперетту." },
+        { "en": "The audience laughed all evening during the operetta.", "ru": "Публика весь вечер смеялась во время оперетты." }
+      ]
+    }
+  ]
+}

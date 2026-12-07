@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-05-jackal",
+  "english": "jackal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шакал"],
+      "meaning": "Дикая собачья из Африки и Азии, которая охотится стаями и не брезгует падалью.",
+      "inBook": true,
+      "examples": [
+        { "en": "Jackals howled in the hills after sunset.", "ru": "После заката в холмах выли шакалы." },
+        { "en": "A jackal crept towards the camp, looking for food.", "ru": "Шакал крался к лагерю в поисках еды." }
+      ]
+    }
+  ]
+}

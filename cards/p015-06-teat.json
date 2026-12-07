@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p015-06-teat",
+  "english": "teat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["соска"],
+      "meaning": "Резиновый или силиконовый наконечник на детской бутылочке, через который ребёнок пьёт молоко или смесь.",
+      "inBook": true,
+      "examples": [
+        { "en": "Warm the bottle and test the teat on your wrist.", "ru": "Подогрейте бутылочку и проверьте соску на запястье." },
+        { "en": "The teat had a tiny hole for the milk to come through.", "ru": "В соске было крошечное отверстие, через которое идёт молоко." },
+        { "en": "Replace the teat once it starts to crack.", "ru": "Замените соску, как только она начнёт трескаться." }
+      ]
+    }
+  ],
+  "note": "Соска-пустышка по-английски называется dummy (британский вариант) или pacifier (американский); teat — это соска на бутылочке."
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-04-fiord",
+  "english": "fiord",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фьорд"],
+      "meaning": "Узкий глубокий морской залив с крутыми скалистыми берегами, вытянутый вглубь суши.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ferry sailed slowly into the narrow fiord.", "ru": "Паром медленно вошёл в узкий фьорд." },
+        { "en": "Steep mountains rise on both sides of the fiord.", "ru": "По обе стороны фьорда поднимаются крутые горы." },
+        { "en": "We spent a week sailing along the fiords.", "ru": "Неделю мы плавали на лодке вдоль фьордов." }
+      ]
+    }
+  ],
+  "note": "Чаще пишется fjord; произношение и значение те же."
+}

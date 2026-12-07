@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-09-disc",
+  "english": "disc",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["диск", "компакт-диск"],
+      "meaning": "Тонкий плоский круглый носитель, на котором записаны музыка, фильмы или данные.",
+      "inBook": true,
+      "examples": [
+        { "en": "I burned the photos onto a disc for my mum.", "ru": "Я записал фотографии на диск для мамы." },
+        { "en": "The disc is scratched and won't play any more.", "ru": "Диск поцарапан и больше не воспроизводится." },
+        { "en": "Put the disc in the drive and wait a moment.", "ru": "Вставьте диск в дисковод и немного подождите." }
+      ]
+    }
+  ],
+  "note": "В британском английском disc — для компакт-дисков и DVD; для компьютерных накопителей обычно пишут disk."
+}

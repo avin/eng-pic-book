@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-09-tracksuit",
+  "english": "tracksuit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спортивный костюм", "трикотажный костюм"],
+      "meaning": "Удобный костюм из куртки и брюк, который надевают для тренировок, бега и отдыха.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a blue tracksuit to the gym.", "ru": "Она пришла в спортзал в синем спортивном костюме." },
+        { "en": "A tracksuit is comfortable for long journeys.", "ru": "Спортивный костюм удобен для долгих поездок." },
+        { "en": "He ran in his old tracksuit every morning.", "ru": "Каждое утро он бегал в старом спортивном костюме." }
+      ]
+    }
+  ]
+}

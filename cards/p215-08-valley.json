@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p215-08-valley",
+  "english": "valley",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["долина"],
+      "meaning": "Низина между горами или холмами, по которой часто протекает река.",
+      "inBook": true,
+      "examples": [
+        { "en": "The village lies in a quiet valley.", "ru": "Деревня лежит в тихой долине." },
+        { "en": "A river winds through the valley.", "ru": "По долине извивается река." },
+        { "en": "We could see the whole valley from the top of the hill.", "ru": "С вершины холма была видна вся долина." }
+      ]
+    }
+  ]
+}

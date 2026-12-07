@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-06-turtle",
+  "english": "turtle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["морская черепаха", "черепаха"],
+      "meaning": "Пресмыкающееся с панцирем, которое живёт в море и редко выходит на сушу, чтобы отложить яйца.",
+      "inBook": true,
+      "examples": [
+        { "en": "A turtle swam slowly past the coral reef.", "ru": "Морская черепаха медленно проплыла мимо кораллового рифа." },
+        { "en": "Sea turtles can travel thousands of miles every year.", "ru": "Морские черепахи могут проплывать тысячи миль в год." }
+      ]
+    }
+  ],
+  "note": "В британском английском turtle обычно означает морскую черепаху, а сухопутную называют tortoise."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p161-02-bass-guitarist",
+  "english": "bass guitarist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бас-гитарист"],
+      "meaning": "Музыкант, который играет на бас-гитаре — низкой гитаре в составе группы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bass guitarist played a powerful line.", "ru": "Бас-гитарист сыграл мощную партию." },
+        { "en": "Our band needs a new bass guitarist.", "ru": "Нашей группе нужен новый бас-гитарист." },
+        { "en": "The bass guitarist tuned his instrument before the song.", "ru": "Перед песней бас-гитарист настроил свой инструмент." }
+      ]
+    }
+  ]
+}

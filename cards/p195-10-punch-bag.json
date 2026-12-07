@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p195-10-punch-bag",
+  "english": "punch bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боксёрский мешок"],
+      "meaning": "Плотный кожаный или тканевый мешок, подвешенный на цепи. Боксёры бьют по нему, чтобы отработать удары и выносливость.",
+      "inBook": true,
+      "examples": [
+        { "en": "He trains every morning by hitting the punch bag.", "ru": "Каждое утро он тренируется, колотя по боксёрскому мешку." },
+        { "en": "The heavy punch bag swung back after each blow.", "ru": "Тяжёлый мешок качнулся назад после каждого удара." },
+        { "en": "She wrapped her hands before working on the punch bag.", "ru": "Она забинтовала руки, прежде чем заняться боксёрским мешком." }
+      ]
+    }
+  ]
+}

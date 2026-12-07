@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p064-05-cap",
+  "english": "cap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кепка", "бейсболка"],
+      "meaning": "Головной убор с козырьком, обычно мягкий. Его носят, чтобы защитить глаза от солнца, или просто как часть повседневной одежды.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wore a baseball cap to keep the sun out of his eyes.", "ru": "Он надел бейсболку, чтобы солнце не слепило глаза." },
+        { "en": "She pulled her cap down over her ears.", "ru": "Она натянула кепку пониже, на уши." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крышка", "колпачок"],
+      "meaning": "Съёмная часть, которой закрывают бутылку, тюбик или ручку, чтобы содержимое не вытекло и не высохло.",
+      "examples": [
+        { "en": "Unscrew the cap of the bottle carefully.", "ru": "Осторожно открутите крышку бутылки." },
+        { "en": "I can't find the cap of my pen.", "ru": "Я не могу найти колпачок от ручки." }
+      ]
+    }
+  ]
+}

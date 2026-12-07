@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-09-daughter",
+  "english": "daughter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дочь"],
+      "meaning": "Девочка или женщина по отношению к своим родителям.",
+      "inBook": true,
+      "examples": [
+        { "en": "Their daughter is studying medicine at university.", "ru": "Их дочь учится на врача в университете." },
+        { "en": "My daughter loves painting pictures of horses.", "ru": "Моя дочь любит рисовать лошадей." },
+        { "en": "She is the youngest daughter in the family.", "ru": "Она самая младшая дочь в семье." }
+      ]
+    }
+  ]
+}

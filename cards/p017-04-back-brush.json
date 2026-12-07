@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-04-back-brush",
+  "english": "back brush",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["щётка для спины"],
+      "meaning": "Щётка с длинной ручкой, которой моют спину в душе или ванне.",
+      "inBook": true,
+      "examples": [
+        { "en": "She used a long back brush to scrub her shoulders.", "ru": "Она длинной щёткой для спины потёрла плечи." },
+        { "en": "Could you wash my back with the back brush?", "ru": "Ты не потрёшь мне спину щёткой?" }
+      ]
+    }
+  ]
+}

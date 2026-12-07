@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p137-03-one-way-street",
+  "english": "one-way street",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["улица с односторонним движением"],
+      "meaning": "Улица, по которой машины могут ехать только в одном направлении.",
+      "inBook": true,
+      "examples": [
+        { "en": "We turned into a one-way street by mistake.", "ru": "Мы по ошибке свернули на улицу с односторонним движением." },
+        { "en": "This one-way street is very narrow, so drive slowly.", "ru": "Эта улица с односторонним движением очень узкая, поэтому ездите медленно." },
+        { "en": "Our hotel is on a quiet one-way street near the park.", "ru": "Наш отель стоит на тихой улице с односторонним движением рядом с парком." }
+      ]
+    }
+  ]
+}

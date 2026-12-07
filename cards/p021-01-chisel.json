@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-01-chisel",
+  "english": "chisel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["долото"],
+      "meaning": "Стальной инструмент с острым рабочим краем и ручкой, которым выдалбливают и обрабатывают дерево или камень.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a chisel to cut the groove for the hinge.", "ru": "Используйте долото, чтобы выдолбить паз под петлю." },
+        { "en": "Keep the chisel sharp so that it cuts cleanly.", "ru": "Держите долото острым, чтобы оно резало чисто." },
+        { "en": "He tapped the chisel with a mallet to split the wood.", "ru": "Он ударил по долоту деревянным молотком, чтобы расколоть дерево." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["долбить", "выдалбливать"],
+      "meaning": "Вырезать или выдалбливать что-либо долотом.",
+      "examples": [
+        { "en": "He chiselled a neat hole in the wooden frame.", "ru": "Он аккуратно выдолбил отверстие в деревянной раме." },
+        { "en": "The sculptor chiselled a face out of the block of stone.", "ru": "Скульптор высек лицо из каменной глыбы." },
+        { "en": "It takes time to chisel a joint properly.", "ru": "Чтобы правильно выдолбить соединение, нужно время." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p103-03-pavement-cafe",
+  "english": "pavement cafe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["терраса кафе", "кафе на улице"],
+      "meaning": "Кафе, где столики и стулья стоят на улице, на тротуаре, а не внутри здания.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had lunch at a pavement cafe in Oxford.", "ru": "Мы пообедали в кафе на улице в Оксфорде." },
+        { "en": "The pavement cafe was full on the sunny afternoon.", "ru": "В солнечный день летняя терраса кафе была полна." },
+        { "en": "Waiters carry trays between the pavement cafe tables.", "ru": "Официанты разносят заказы по столикам на улице." }
+      ]
+    }
+  ],
+  "note": "В британском английском pavement — это тротуар, поэтому pavement cafe стоит на улице; в американском то же значит sidewalk cafe."
+}

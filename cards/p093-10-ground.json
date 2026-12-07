@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-10-ground",
+  "english": "ground",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["молотый"],
+      "meaning": "Растолчённый в мелкий порошок; так говорят о пряностях и кофе, которые перемолоты, а не в цельном виде.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a pinch of ground ginger to the biscuits.", "ru": "Добавьте в печенье щепотку молотого имбиря." },
+        { "en": "I prefer ground coffee to whole beans.", "ru": "Я предпочитаю молотый кофе зёрнам." },
+        { "en": "Ground black pepper gives the soup a sharp taste.", "ru": "Молотый чёрный перец придаёт супу острый вкус." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["земля", "почва"],
+      "meaning": "Поверхность земли, по которой ходят и на которой стоят; также земельный участок.",
+      "examples": [
+        { "en": "The ball rolled along the ground.", "ru": "Мяч покатился по земле." },
+        { "en": "They built a new house on the ground behind the school.", "ru": "Они построили новый дом на участке за школой." },
+        { "en": "Keep your feet firmly on the ground.", "ru": "Стойте на земле твёрдо." }
+      ]
+    }
+  ]
+}

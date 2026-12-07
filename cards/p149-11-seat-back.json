@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p149-11-seat-back",
+  "english": "seat back",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спинка кресла", "спинка сиденья"],
+      "meaning": "Часть кресла или сиденья, на которую опирается спина. В самолёте её можно откидывать назад, чтобы сидеть удобнее.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please keep your seat back upright during take-off and landing.", "ru": "Пожалуйста, держите спинку кресла вертикально во время взлёта и посадки." },
+        { "en": "The man in front pushed his seat back and nearly hit my knees.", "ru": "Мужчина впереди откинул спинку кресла и почти ударил меня коленями." },
+        { "en": "Someone had written their name on the back of the seat.", "ru": "Кто-то написал своё имя на спинке сиденья." }
+      ]
+    }
+  ]
+}

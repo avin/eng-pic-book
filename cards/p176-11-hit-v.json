@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-11-hit-v",
+  "english": "hit (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["бить по шайбе", "ударить по шайбе"],
+      "meaning": "В хоккее: ударить клюшкой по шайбе, чтобы послать её в нужную сторону или в ворота.",
+      "inBook": true,
+      "examples": [
+        { "en": "He hit the puck straight into the net.", "ru": "Он ударил по шайбе, и она влетела прямо в ворота." },
+        { "en": "She hit the ball hard with her racket.", "ru": "Она сильно ударила по мячу ракеткой." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["ударить", "стукнуться"],
+      "meaning": "Нанести удар кому-то или чему-то рукой или предметом; также случайно удариться обо что-то.",
+      "examples": [
+        { "en": "He hit his head on the low door.", "ru": "Он ударился головой о низкую дверь." },
+        { "en": "The car hit a tree on the bend.", "ru": "Машина врезалась в дерево на повороте." }
+      ]
+    }
+  ]
+}

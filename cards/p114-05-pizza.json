@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-05-pizza",
+  "english": "pizza",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "пицца"
+      ],
+      "meaning": "Итальянское блюдо: плоская круглая лепёшка из теста с томатным соусом, сыром и разными начинками.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We ordered a large pizza with mushrooms.",
+          "ru": "Мы заказали большую пиццу с грибами."
+        },
+        {
+          "en": "Pizza is my son's favourite Friday dinner.",
+          "ru": "Пицца — любимый ужин моего сына по пятницам."
+        },
+        {
+          "en": "The pizza was cooked in a wood-fired oven.",
+          "ru": "Пиццу испекли в печи на дровах."
+        }
+      ]
+    }
+  ]
+}

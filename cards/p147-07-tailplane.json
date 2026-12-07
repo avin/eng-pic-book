@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-07-tailplane",
+  "english": "tailplane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хвостовой стабилизатор"],
+      "meaning": "Горизонтальное крыло в хвосте самолёта, которое помогает держать его ровно в полёте.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tailplane helps keep the plane steady in the air.", "ru": "Хвостовой стабилизатор помогает держать самолёт ровно в полёте." },
+        { "en": "Check the tailplane for damage before the flight.", "ru": "Перед полётом проверьте хвостовой стабилизатор на повреждения." },
+        { "en": "Mechanics inspected the tailplane after the landing.", "ru": "После посадки механики осмотрели хвостовой стабилизатор." }
+      ]
+    }
+  ]
+}

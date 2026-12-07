@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p195-09-mouth-guard",
+  "english": "mouth guard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["капа"],
+      "meaning": "Плотно прилегающая пластиковая накладка на зубы, которая защищает зубы, губы и челюсть от ударов. Её надевают боксёры и другие спортсмены во время тренировок и боёв.",
+      "inBook": true,
+      "examples": [
+        { "en": "He always wears a mouth guard when he spars.", "ru": "Он всегда надевает капу, когда спаррингует." },
+        { "en": "The dentist made a custom mouth guard for the boxer.", "ru": "Стоматолог изготовил боксёру индивидуальную капу." },
+        { "en": "Don't forget your mouth guard before the match.", "ru": "Не забудь капу перед матчем." }
+      ]
+    }
+  ]
+}

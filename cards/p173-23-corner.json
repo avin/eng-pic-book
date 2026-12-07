@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-23-corner",
+  "english": "corner",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["угловой удар"],
+      "meaning": "Удар по мячу из углового сектора поля; назначается, когда защитник последним коснулся мяча и тот вышел за линию ворот.",
+      "inBook": true,
+      "examples": [
+        { "en": "They scored from a corner just before half-time.", "ru": "Они забили гол с углового перед самым перерывом." },
+        { "en": "The winger took the corner with his left foot.", "ru": "Фланговый игрок пробил угловой левой ногой." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["угол"],
+      "meaning": "Место, где встречаются две стены или две линии; внутренний или внешний угол комнаты, здания, улицы.",
+      "examples": [
+        { "en": "The sofa stands in the corner of the room.", "ru": "Диван стоит в углу комнаты." },
+        { "en": "Wait for me at the corner of the street.", "ru": "Подожди меня на углу улицы." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-08-ash",
+  "english": "ash",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пепел", "зола"],
+      "meaning": "Мелкий серый или чёрный порошок, остающийся после горения дерева или бумаги; при извержении вулкана так называют пыль, выброшенную в воздух.",
+      "inBook": true,
+      "examples": [
+        { "en": "She emptied the ash from the fireplace.", "ru": "Она выгребла золу из камина." },
+        { "en": "The volcano covered the town in grey ash.", "ru": "Вулкан засыпал город серым пеплом." },
+        { "en": "The fire had burned down to a pile of ash.", "ru": "Огонь догорел до кучки пепла." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ясень"],
+      "meaning": "Высокое лиственное дерево с серой корой и перистыми листьями; также светлая прочная древесина этого дерева.",
+      "examples": [
+        { "en": "The ash tree in our garden lost all its leaves.", "ru": "Ясень в нашем саду сбросил все листья." },
+        { "en": "She carved a bowl out of pale ash wood.", "ru": "Она вырезала миску из светлой ясеневой древесины." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p094-05-rind",
+  "english": "rind",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "корка",
+        "кожура"
+      ],
+      "meaning": "Твёрдая внешняя оболочка плода или сыра; её обычно срезают перед едой или использованием.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Cut off the rind before you eat the cheese.",
+          "ru": "Срежьте корку перед тем, как есть сыр."
+        },
+        {
+          "en": "Grate the lemon rind into the cake mixture.",
+          "ru": "Натрите лимонную кожуру в тесто для торта."
+        },
+        {
+          "en": "The watermelon rind is thick and dark green.",
+          "ru": "Корка арбуза толстая и тёмно-зелёная."
+        }
+      ]
+    }
+  ]
+}

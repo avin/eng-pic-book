@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-08-rat",
+  "english": "rat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крыса"],
+      "meaning": "Крупный грызун с длинным голым хвостом; часто живёт в подвалах, на свалках и в канализации.",
+      "inBook": true,
+      "examples": [
+        { "en": "A rat scurried along the side of the railway track.", "ru": "Крыса быстро пробежала вдоль железнодорожного полотна." },
+        { "en": "Keep the food in sealed boxes so rats cannot get in.", "ru": "Храните продукты в закрытых коробках, чтобы крысы не добрались до них." },
+        { "en": "The farmer set a trap for the rat in the barn.", "ru": "Фермер поставил в амбаре ловушку на крысу." }
+      ]
+    }
+  ]
+}

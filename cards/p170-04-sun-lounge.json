@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p170-04-sun-lounge",
+  "english": "sun lounge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лежак"],
+      "meaning": "Длинное мягкое кресло с наклонной спинкой и подставкой для ног, на котором лежат, загорая на пляже или у бассейна.",
+      "inBook": true,
+      "examples": [
+        { "en": "She lay on a sun lounge and read her book.", "ru": "Она лежала на лежаке и читала книгу." },
+        { "en": "We rented two sun lounges by the hotel pool.", "ru": "Мы взяли напрокат два лежака у бассейна отеля." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят sun lounger; sun lounge — это также «солнечная комната» (веранда с большими окнами)."
+}

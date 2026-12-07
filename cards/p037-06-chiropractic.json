@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-06-chiropractic",
+  "english": "chiropractic",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хиропрактика", "мануальная терапия"],
+      "meaning": "Метод нетрадиционного лечения, при котором специалист вручную корректирует позвоночник и суставы, чтобы уменьшить боль в спине или шее.",
+      "inBook": true,
+      "examples": [
+        { "en": "He sees a chiropractor for his back pain.", "ru": "Он ходит к мануальному терапевту из-за боли в спине." },
+        { "en": "Some people try chiropractic for neck pain.", "ru": "Некоторые пробуют хиропрактику от боли в шее." },
+        { "en": "Each chiropractic session cost her forty pounds.", "ru": "Каждый сеанс хиропрактики стоил ей сорок фунтов." }
+      ]
+    }
+  ]
+}

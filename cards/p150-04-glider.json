@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-04-glider",
+  "english": "glider",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["планер"],
+      "meaning": "Летательный аппарат без мотора: он держится в воздухе за счёт воздушных потоков. Поднимают его на буксире самолёта или с помощью лебёдки.",
+      "inBook": true,
+      "examples": [
+        { "en": "She learned to fly a glider when she was sixteen.", "ru": "Она научилась управлять планером, когда ей было шестнадцать." },
+        { "en": "The glider floated silently over the green hills.", "ru": "Планер бесшумно плыл над зелёными холмами." },
+        { "en": "A tow plane pulled the glider into the sky.", "ru": "Буксировочный самолёт поднял планер в небо." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-11-defender",
+  "english": "defender",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["защитник"],
+      "meaning": "Игрок, который играет в обороне и мешает соперникам подойти к своим воротам.",
+      "inBook": true,
+      "examples": [
+        { "en": "The defender blocked the striker's shot with his head.", "ru": "Защитник головой блокировал удар нападающего." },
+        { "en": "Our defenders kept a clean sheet this season.", "ru": "Наши защитники в этом сезоне не пропустили ни одного мяча." }
+      ]
+    }
+  ]
+}

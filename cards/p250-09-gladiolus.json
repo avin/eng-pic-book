@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-09-gladiolus",
+  "english": "gladiolus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гладиолус"],
+      "meaning": "Летний луковичный цветок с высоким стеблем и крупными яркими цветками, расположенными в ряд.",
+      "inBook": true,
+      "examples": [
+        { "en": "The gladiolus in the vase were pink and white.", "ru": "Гладиолусы в вазе были розовыми и белыми." },
+        { "en": "He grows gladioli in the back garden every summer.", "ru": "Каждое лето он выращивает гладиолусы на заднем дворе." },
+        { "en": "Tall gladiolus stems need a stake to stay upright.", "ru": "Высоким стеблям гладиолуса нужна подпорка, чтобы они не падали." }
+      ]
+    }
+  ],
+  "note": "Во множественном числе обычно gladioli или gladiolus."
+}

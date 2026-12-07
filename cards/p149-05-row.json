@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p149-05-row",
+  "english": "row",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ряд"],
+      "meaning": "Линия мест или предметов, стоящих один за другим.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our seats are in row twelve, by the window.", "ru": "Наши места в двенадцатом ряду, у окна." },
+        { "en": "The chairs were arranged in neat rows.", "ru": "Стулья стояли ровными рядами." },
+        { "en": "Someone is sitting in the row in front of us.", "ru": "Кто-то сидит в ряду перед нами." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["грести"],
+      "meaning": "Двигать лодку вёслами, опуская их в воду и отталкиваясь.",
+      "examples": [
+        { "en": "We rowed the boat out onto the lake.", "ru": "Мы выгребли на лодке на озеро." },
+        { "en": "Can you row, or shall I take the oars?", "ru": "Ты умеешь грести или мне взять вёсла?" }
+      ]
+    }
+  ]
+}

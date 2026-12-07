@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-06-circus",
+  "english": "circus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цирк"],
+      "meaning": "Представление с акробатами, клоунами и дрессированными животными, которое проходит под большим шатром или куполом.",
+      "inBook": true,
+      "examples": [
+        { "en": "We took the children to the circus on Saturday.", "ru": "В субботу мы повели детей в цирк." },
+        { "en": "The clowns at the circus made everyone laugh.", "ru": "Клоуны в цирке заставили всех смеяться." },
+        { "en": "The circus tent was full of families on Saturday.", "ru": "Шатер цирка в субботу был полон семей." }
+      ]
+    }
+  ]
+}

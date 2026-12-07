@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p217-08-solonetz",
+  "english": "solonetz",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["солонцы", "солонец"],
+      "meaning": "Засолённая почва засушливых районов, в нижних слоях которой много натрия; плохо пропускает воду и бедна для растений.",
+      "inBook": true,
+      "examples": [
+        { "en": "Solonetz is hard and cracks when it dries out.", "ru": "Солонцы твёрдые и растрескиваются, когда высыхают." },
+        { "en": "Few crops grow on solonetz without treatment.", "ru": "Без обработки на солонцах мало что растёт." },
+        { "en": "Water sinks slowly into solonetz after heavy rain.", "ru": "После сильного дождя вода медленно уходит в солонцы." }
+      ]
+    }
+  ]
+}

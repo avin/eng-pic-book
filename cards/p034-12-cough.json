@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p034-12-cough",
+  "english": "cough",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кашель"],
+      "meaning": "Резкий выдох с шумом, которым организм очищает горло и лёгкие; также болезнь, при которой часто кашляют.",
+      "inBook": true,
+      "examples": [
+        { "en": "He has a dry cough that won't go away.", "ru": "У него сухой кашель, который никак не проходит." },
+        { "en": "The cough kept her awake all night.", "ru": "Кашель не давал ей спать всю ночь." },
+        { "en": "Take this cough syrup before bed.", "ru": "Выпей этот сироп от кашля перед сном." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["кашлять"],
+      "meaning": "Резко выталкивать воздух из горла с характерным звуком, чтобы очистить дыхательные пути.",
+      "examples": [
+        { "en": "She started to cough when the smoke reached the room.", "ru": "Она закашлялась, когда дым дошёл до комнаты." },
+        { "en": "Cover your mouth when you cough.", "ru": "Прикрывай рот, когда кашляешь." },
+        { "en": "He kept coughing throughout the film.", "ru": "Он всё время кашлял во время фильма." }
+      ]
+    }
+  ]
+}

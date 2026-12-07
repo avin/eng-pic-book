@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-03-pupil",
+  "english": "pupil",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ученик"],
+      "meaning": "Ребёнок или подросток, который учится в школе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pupils lined up outside the classroom.", "ru": "Ученики выстроились у классной комнаты." },
+        { "en": "Each pupil has their own desk.", "ru": "У каждого ученика есть своя парта." },
+        { "en": "The new pupil sat next to me.", "ru": "Новый ученик сел рядом со мной." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зрачок"],
+      "meaning": "Тёмный круг в центре глаза, через который свет попадает внутрь глаза.",
+      "examples": [
+        { "en": "The doctor shone a light into my pupils.", "ru": "Врач посветил мне в зрачки фонариком." },
+        { "en": "Her pupils widened in the dark room.", "ru": "Её зрачки расширились в тёмной комнате." }
+      ]
+    }
+  ]
+}

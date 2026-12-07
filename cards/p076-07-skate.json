@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p076-07-skate",
+  "english": "skate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скат"],
+      "meaning": "Плоская морская рыба с хрящевым скелетом и широкими «крыльями». В пищу чаще едят именно эти «крылья», у них нежное мясо.",
+      "inBook": true,
+      "examples": [
+        { "en": "Skate wings are served with brown butter and capers.", "ru": "Крылья ската подают с коричневым маслом и каперсами." },
+        { "en": "Skate has firm, slightly sweet flesh.", "ru": "Мясо ската плотное и немного сладковатое." },
+        { "en": "The fishmonger cut the skate into large pieces.", "ru": "Продавец разрезал ската на крупные куски." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["кататься на коньках", "кататься на роликах"],
+      "meaning": "Скользить по льду на коньках или по асфальту на роликах или скейтборде.",
+      "examples": [
+        { "en": "The children love to skate on the frozen pond.", "ru": "Дети обожают кататься на коньках по замёрзшему пруду." },
+        { "en": "She learned to skate when she was six.", "ru": "Она научилась кататься на роликах, когда ей было шесть." },
+        { "en": "Some teenagers skate down the hill after school.", "ru": "Некоторые подростки катаются с горки после школы." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "skate on thin ice", "ru": "ходить по тонкому льду, рисковать" }
+  ]
+}

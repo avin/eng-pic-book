@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-09-book-shop",
+  "english": "book shop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["книжный магазин"],
+      "meaning": "Магазин, где продают книги, журналы и открытки; в некоторых есть и кафе.",
+      "inBook": true,
+      "examples": [
+        { "en": "I found an old map in the book shop near the station.", "ru": "Я нашёл старую карту в книжном магазине возле вокзала." },
+        { "en": "The book shop has a café upstairs.", "ru": "В книжном магазине наверху есть кафе." },
+        { "en": "Let's go to the book shop and look for a new novel.", "ru": "Давай зайдём в книжный магазин и поищем новый роман." }
+      ]
+    }
+  ],
+  "note": "В британском английском это слово чаще пишут слитно: bookshop."
+}

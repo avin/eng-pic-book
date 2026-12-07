@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p109-01-order-v",
+  "english": "order (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["заказывать", "заказать"],
+      "meaning": "Попросить официанта принести блюдо или напиток из меню в ресторане, кафе или баре.",
+      "inBook": true,
+      "examples": [
+        { "en": "Are you ready to order, or do you need more time?", "ru": "Вы готовы сделать заказ или вам нужно ещё время?" },
+        { "en": "We ordered two steaks and a bottle of wine.", "ru": "Мы заказали два стейка и бутылку вина." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["заказ"],
+      "meaning": "Блюдо или напиток, которые гость попросил принести из меню.",
+      "examples": [
+        { "en": "Can I take your order, please?", "ru": "Могу я принять ваш заказ?" },
+        { "en": "Our order was ready in ten minutes.", "ru": "Наш заказ был готов через десять минут." }
+      ]
+    }
+  ]
+}

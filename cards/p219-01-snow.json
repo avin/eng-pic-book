@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p219-01-snow",
+  "english": "snow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["снег"],
+      "meaning": "Белые хлопья, которые падают с неба зимой. Также так называют слой этих хлопьев на земле.",
+      "inBook": true,
+      "examples": [
+        { "en": "The snow covered the garden overnight.", "ru": "За ночь снег покрыл весь сад." },
+        { "en": "We went sledging on the hill after the snow.", "ru": "После снегопада мы катались на санках с холма." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["идти (о снеге)"],
+      "meaning": "О снеге: падать с неба. Обычно употребляется с it: it snows.",
+      "examples": [
+        { "en": "It snowed heavily during the night.", "ru": "Ночью шёл сильный снег." },
+        { "en": "I hope it snows on Christmas Day.", "ru": "Надеюсь, на Рождество пойдёт снег." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "snowed under with work", "ru": "завален работой" }
+  ]
+}

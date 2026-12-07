@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p179-09-dig-v",
+  "english": "dig (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["сделать замок", "принимать мяч снизу"],
+      "meaning": "В волейболе: принимать сильный удар соперника снизу, сцепив руки, и не давать мячу упасть на площадку.",
+      "inBook": true,
+      "examples": [
+        { "en": "He managed to dig the powerful spike from the other team.", "ru": "Ему удалось принять снизу мощный удар соперников." },
+        { "en": "Good players dig the ball before it hits the floor.", "ru": "Хорошие игроки принимают мяч снизу, пока он не упал на пол." },
+        { "en": "Dig the ball to the setter, not over the net.", "ru": "Принимайте мяч снизу на связующего, а не через сетку." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["копать", "рыть"],
+      "meaning": "Делать углубление в земле лопатой или руками.",
+      "examples": [
+        { "en": "The dog started to dig a hole under the fence.", "ru": "Собака начала рыть яму под забором." },
+        { "en": "We dug the garden to plant potatoes.", "ru": "Мы перекопали огород, чтобы посадить картошку." },
+        { "en": "They dug a deep trench for the new pipes.", "ru": "Они выкопали глубокую траншею для новых труб." }
+      ]
+    }
+  ]
+}

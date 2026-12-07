@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p052-11-model",
+  "english": "model",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["модель"],
+      "meaning": "Уменьшенная копия предмета, например самолёта, корабля или здания, часто собранная по частям.",
+      "inBook": true,
+      "examples": [
+        { "en": "He built a model of the Spitfire from a kit.", "ru": "Он собрал модель самолёта «Спитфайр» из набора." },
+        { "en": "The architect showed us a model of the new school.", "ru": "Архитектор показал нам модель новой школы." },
+        { "en": "My daughter keeps her model trains in the attic.", "ru": "Моя дочь хранит свои модели поездов на чердаке." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["манекенщица", "модель"],
+      "meaning": "Человек, который демонстрирует одежду на показах или позирует фотографам для рекламы и журналов.",
+      "examples": [
+        { "en": "She works as a model for a fashion magazine.", "ru": "Она работает моделью в модном журнале." },
+        { "en": "He became a model after winning a competition.", "ru": "Он стал моделью после победы в конкурсе." },
+        { "en": "The model walked down the catwalk in a red dress.", "ru": "Модель прошлась по подиуму в красном платье." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["лепить", "моделировать"],
+      "meaning": "Придавать форму мягкому материалу, например глине или воску; также создавать модель чего-либо для изучения.",
+      "examples": [
+        { "en": "The children modelled animals out of clay.", "ru": "Дети вылепили животных из глины." },
+        { "en": "She modelled the head in wax before casting it.", "ru": "Она вылепила голову из воска, прежде чем отлить её." },
+        { "en": "Engineers model the flow of water on a computer.", "ru": "Инженеры моделируют течение воды на компьютере." }
+      ]
+    }
+  ]
+}

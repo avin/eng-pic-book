@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p205-04-free-weights",
+  "english": "free weights",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гантельный ряд", "свободные веса"],
+      "meaning": "Гантели, штанги и блины, которые не закреплены в тренажёре и поднимаются свободно; упражнения с ними требуют больше контроля.",
+      "inBook": true,
+      "examples": [
+        { "en": "Beginners should learn the basics with free weights before using machines.", "ru": "Новичкам стоит освоить основы со свободными весами, прежде чем заниматься на тренажёрах." },
+        { "en": "The free weights area is always busiest after work.", "ru": "Зона со свободными весами всегда самая загруженная после работы." },
+        { "en": "He keeps his free weights in a box under the bed.", "ru": "Свой набор свободных весов он хранит в коробке под кроватью." }
+      ]
+    }
+  ]
+}

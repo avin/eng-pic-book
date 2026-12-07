@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-07-leather-shoes",
+  "english": "leather shoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кожаные туфли", "кожаная обувь"],
+      "meaning": "Обувь из кожи, обычно строгого вида, для работы и официальных случаев.",
+      "inBook": true,
+      "examples": [
+        { "en": "He polished his leather shoes before the wedding.", "ru": "Перед свадьбой он начистил свои кожаные туфли." },
+        { "en": "Leather shoes become more comfortable after a few weeks.", "ru": "Кожаные туфли становятся удобнее через несколько недель." },
+        { "en": "She wore black leather shoes with her suit.", "ru": "С костюмом она надела чёрные кожаные туфли." }
+      ]
+    }
+  ]
+}

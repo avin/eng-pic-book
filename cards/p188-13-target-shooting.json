@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-13-target-shooting",
+  "english": "target shooting",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пулевая стрельба", "стрельба по мишеням"],
+      "meaning": "Вид спорта, в котором стреляют из винтовки или пистолета по неподвижным мишеням с определённого расстояния.",
+      "inBook": true,
+      "examples": [
+        { "en": "Target shooting requires a steady hand and great concentration.", "ru": "Стрельба по мишеням требует твёрдой руки и большой концентрации." },
+        { "en": "He won a silver medal in target shooting at the championship.", "ru": "Он выиграл серебряную медаль по стрельбе по мишеням на чемпионате." },
+        { "en": "We went target shooting at the rifle range on Saturday.", "ru": "В субботу мы пошли стрелять по мишеням на стрельбище." }
+      ]
+    }
+  ]
+}

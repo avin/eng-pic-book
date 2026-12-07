@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p224-05-cornice",
+  "english": "cornice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карниз"],
+      "meaning": "Выступающий декоративный венец в верхней части стены здания или комнаты, над окнами или под потолком.",
+      "inBook": true,
+      "examples": [
+        { "en": "Ornate plaster flowers decorate the cornice of the living room.", "ru": "Лепные цветы украшают карниз под потолком гостиной." },
+        { "en": "The stone cornice juts out above the shop window.", "ru": "Каменный карниз выступает над витриной магазина." }
+      ]
+    }
+  ]
+}

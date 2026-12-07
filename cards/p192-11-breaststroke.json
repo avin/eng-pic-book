@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-11-breaststroke",
+  "english": "breaststroke",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["брасс"],
+      "meaning": "Стиль плавания лёжа на груди: руки и ноги работают одновременно, как у лягушки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Breaststroke is much slower than front crawl.", "ru": "Брасс намного медленнее кроля." },
+        { "en": "She learned breaststroke when she was seven.", "ru": "Она научилась плавать брассом, когда ей было семь." },
+        { "en": "His breaststroke kick looks just like a frog’s.", "ru": "Его движения ногами в брассе похожи на лягушачьи." }
+      ]
+    }
+  ]
+}

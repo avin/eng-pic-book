@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-02-ugli-fruit",
+  "english": "ugli fruit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["танжело"],
+      "meaning": "Крупный цитрусовый гибрид грейпфрута и мандарина с неровной, морщинистой жёлто-зелёной кожурой и сладко-кислой мякотью. Название происходит от английского «ugly» («уродливый»).",
+      "inBook": true,
+      "examples": [
+        { "en": "The ugli fruit has loose, wrinkled skin.", "ru": "У танжело рыхлая и морщинистая кожура." },
+        { "en": "We tried an ugli fruit from the market for the first time.", "ru": "Впервые мы попробовали танжело, купленное на рынке." },
+        { "en": "Slice the ugli fruit and eat it with a spoon.", "ru": "Нарежьте танжело и ешьте его ложкой." }
+      ]
+    }
+  ]
+}

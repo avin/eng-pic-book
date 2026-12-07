@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-09-eagle",
+  "english": "eagle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["орёл"],
+      "meaning": "Крупная хищная птица с сильным крючковатым клювом и острым зрением, которая парит высоко в небе.",
+      "inBook": true,
+      "examples": [
+        { "en": "An eagle circled high above the mountain valley.", "ru": "Орёл кружил высоко над горной долиной." },
+        { "en": "The eagle spotted a fish in the lake and dived down.", "ru": "Орёл заметил рыбу в озере и нырнул вниз." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p220-10-apartment-block",
+  "english": "apartment block",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жилой дом", "многоквартирный дом"],
+      "meaning": "Многоэтажное здание, разделённое на квартиры, в которых живут разные семьи.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our apartment block has a lift but no garden.", "ru": "В нашем жилом доме есть лифт, но нет сада." },
+        { "en": "The apartment block was built in the 1960s.", "ru": "Этот жилой дом построили в шестидесятых годах." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят block of flats."
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-18-sheet",
+  "english": "sheet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ледяная площадка", "лёд для керлинга"],
+      "meaning": "Ледяная площадка, на которой проводят соревнования по керлингу; на одном листе льда обычно играют несколько команд.",
+      "inBook": true,
+      "examples": [
+        { "en": "The curling sheet was freshly prepared before the final.", "ru": "Ледяную площадку перед финалом свежо подготовили." },
+        { "en": "Each team plays on its own sheet of ice.", "ru": "Каждая команда играет на своей ледяной площадке." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лист", "простыня"],
+      "meaning": "Плоский кусок бумаги, ткани или металла; также простыня на кровать.",
+      "examples": [
+        { "en": "She tore a sheet of paper from her notebook.", "ru": "Она вырвала лист бумаги из тетради." },
+        { "en": "He spread a clean sheet over the bed.", "ru": "Он постелил чистую простыню на кровать." }
+      ]
+    }
+  ]
+}

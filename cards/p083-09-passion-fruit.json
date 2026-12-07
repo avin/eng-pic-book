@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-09-passion-fruit",
+  "english": "passion fruit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["маракуйя"],
+      "meaning": "Небольшой круглый или овальный плод с твёрдой морщинистой кожурой и ароматной кисло-сладкой мякотью с чёрными семенами внутри.",
+      "inBook": true,
+      "examples": [
+        { "en": "Passion fruit has a sharp, tangy flavour.", "ru": "У маракуйи резкий, кисловатый вкус." },
+        { "en": "I scooped the seeds out of a passion fruit with a spoon.", "ru": "Я ложкой выбрал семена из маракуйи." },
+        { "en": "She stirred passion fruit into the yogurt.", "ru": "Она добавила маракуйю в йогурт." }
+      ]
+    }
+  ]
+}

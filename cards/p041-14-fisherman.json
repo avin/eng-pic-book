@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-14-fisherman",
+  "english": "fisherman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рыбак"],
+      "meaning": "Человек, который ловит рыбу, как работу или как увлечение.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fisherman came back to the harbour with a full net.", "ru": "Рыбак вернулся в гавань с полной сетью." },
+        { "en": "My uncle is a keen fisherman and goes out every Sunday.", "ru": "Мой дядя — увлечённый рыбак, по воскресеньям он выходит на лодке." }
+      ]
+    }
+  ]
+}

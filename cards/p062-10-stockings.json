@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-10-stockings",
+  "english": "stockings",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "чулки"
+      ],
+      "meaning": "Тонкие женские чулки, которые доходят до бедра или до середины бедра и держатся на резинке или подвязках.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She wore black stockings with a short dress.",
+          "ru": "Она надела чёрные чулки с коротким платьем."
+        },
+        {
+          "en": "Old-fashioned stockings were held up by garters.",
+          "ru": "Старомодные чулки держались на подвязках."
+        },
+        {
+          "en": "Her stockings had a small ladder in them.",
+          "ru": "На её чулках была маленькая спущенная петля."
+        }
+      ]
+    }
+  ],
+  "note": "Чулки доходят не до пояса, как tights (колготки)."
+}

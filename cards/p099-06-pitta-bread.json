@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p099-06-pitta-bread",
+  "english": "pitta bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пита", "питы"],
+      "meaning": "Плоская круглая лепёшка из пшеничной муки с полостью внутри, которую можно наполнить начинкой. Распространена на Ближнем Востоке и в Греции.",
+      "inBook": true,
+      "examples": [
+        { "en": "She filled the warm pitta bread with falafel and salad.", "ru": "Она наполнила тёплую питу фалафелем и салатом." },
+        { "en": "Cut the pitta bread in half to make a pocket.", "ru": "Разрежьте питу пополам, чтобы получился карман." },
+        { "en": "Pitta bread is great for dipping in hummus.", "ru": "Питу хорошо макать в хумус." }
+      ]
+    }
+  ]
+}

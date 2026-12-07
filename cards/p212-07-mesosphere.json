@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-07-mesosphere",
+  "english": "mesosphere",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мезосфера"],
+      "meaning": "Слой атмосферы между стратосферой и термосферой; здесь самая низкая температура во всей атмосфере.",
+      "inBook": true,
+      "examples": [
+        { "en": "The mesosphere is the coldest layer of the atmosphere.", "ru": "Мезосфера — самый холодный слой атмосферы." },
+        { "en": "Most meteors burn up when they enter the mesosphere.", "ru": "Большинство метеоров сгорает, попадая в мезосферу." },
+        { "en": "Temperatures fall sharply as you climb through the mesosphere.", "ru": "При подъёме через мезосферу температура резко падает." }
+      ]
+    }
+  ]
+}

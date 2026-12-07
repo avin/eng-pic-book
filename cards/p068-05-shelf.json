@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p068-05-shelf",
+  "english": "shelf",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "полка"
+      ],
+      "meaning": "Плоская горизонтальная поверхность, на которую ставят вещи; в холодильнике так называют полку внутри камеры.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Put the milk on the top shelf of the fridge.",
+          "ru": "Поставьте молоко на верхнюю полку холодильника."
+        },
+        {
+          "en": "There are three shelves in the kitchen cupboard.",
+          "ru": "В кухонном шкафу три полки."
+        },
+        {
+          "en": "The glass shelf is easy to clean.",
+          "ru": "Стеклянную полку легко мыть."
+        }
+      ]
+    }
+  ]
+}

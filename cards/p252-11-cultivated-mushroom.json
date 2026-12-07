@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p252-11-cultivated-mushroom",
+  "english": "cultivated mushroom",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шампиньон", "шампиньоны"],
+      "meaning": "Белый гриб, который выращивают в специальных помещениях; его продают в магазинах и используют в готовке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cultivated mushrooms are grown in dark cellars.", "ru": "Шампиньоны выращивают в тёмных подвалах." },
+        { "en": "I added some cultivated mushrooms to the pizza.", "ru": "Я добавил шампиньоны в пиццу." },
+        { "en": "Sliced cultivated mushrooms go well with chicken.", "ru": "Нарезанные шампиньоны хорошо сочетаются с курицей." }
+      ]
+    }
+  ],
+  "note": "В магазинах Великобритании чаще говорят button mushroom."
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-09-fibula",
+  "english": "fibula",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["малоберцовая кость", "малоберцовая"],
+      "meaning": "Тонкая кость голени с внешней стороны, рядом с большеберцовой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fibula is the thinner of the two bones in the lower leg.", "ru": "Малоберцовая кость — более тонкая из двух костей голени." },
+        { "en": "He broke his fibula playing rugby.", "ru": "Он сломал малоберцовую кость, играя в регби." }
+      ]
+    }
+  ]
+}

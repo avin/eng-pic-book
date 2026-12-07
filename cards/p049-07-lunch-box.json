@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-07-lunch-box",
+  "english": "lunch box",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коробка для завтрака", "ланчбокс"],
+      "meaning": "Небольшая коробка или контейнер, в котором ребёнок берёт с собой еду в школу.",
+      "inBook": true,
+      "examples": [
+        { "en": "She packed a sandwich and an apple in her lunch box.", "ru": "Она положила бутерброд и яблоко в коробку для завтрака." },
+        { "en": "Don't forget to wash your lunch box.", "ru": "Не забудь помыть свою коробку для завтрака." },
+        { "en": "His lunch box had a picture of a dinosaur on it.", "ru": "На его коробке для завтрака был нарисован динозавр." }
+      ]
+    }
+  ]
+}

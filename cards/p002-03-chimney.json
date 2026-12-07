@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p002-03-chimney",
+  "english": "chimney",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["труба", "дымоход"],
+      "meaning": "Вертикальная труба на крыше, по которой уходит дым из камина, печи или котла.",
+      "inBook": true,
+      "examples": [
+        { "en": "Smoke was rising from the chimney.", "ru": "Из трубы поднимался дым." },
+        { "en": "The chimney needs sweeping before winter.", "ru": "Дымоход нужно почистить до зимы." },
+        { "en": "A bird had fallen down the chimney.", "ru": "Птица упала в дымоход." }
+      ]
+    }
+  ]
+}

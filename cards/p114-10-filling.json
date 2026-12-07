@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-10-filling",
+  "english": "filling",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["начинка"],
+      "meaning": "Продукт, который кладут внутрь сэндвича, пирога, блинчика или другого блюда, например сыр, ветчину или фарш.",
+      "inBook": true,
+      "examples": [
+        { "en": "What filling would you like in your sandwich?", "ru": "Какую начинку вы хотите в сэндвич?" },
+        { "en": "The apple filling in the pie was sweet and warm.", "ru": "Яблочная начинка в пироге была сладкой и тёплой." },
+        { "en": "The filling was made of minced beef and onions.", "ru": "Начинка была из говяжьего фарша и лука." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пломба"],
+      "meaning": "Материал, которым стоматолог заполняет дырку в зубе после удаления кариеса.",
+      "examples": [
+        { "en": "I have to go to the dentist for a filling.", "ru": "Мне нужно к стоматологу, поставить пломбу." },
+        { "en": "I lost a filling after chewing a toffee.", "ru": "Я потерял пломбу, разжевав тянучку." },
+        { "en": "The dentist said the filling needed replacing.", "ru": "Стоматолог сказал, что пломбу нужно заменить." }
+      ]
+    }
+  ]
+}

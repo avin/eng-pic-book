@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p206-12-bicep-curl",
+  "english": "bicep curl",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "упражнение для бицепсов",
+        "подъём на бицепс"
+      ],
+      "meaning": "Упражнение с гантелями или штангой: сгибаешь руки в локтях, поднимая груз к плечам, и нагружаешь бицепс.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He does three sets of bicep curls with dumbbells.",
+          "ru": "Он делает три подхода упражнения на бицепс с гантелями."
+        },
+        {
+          "en": "Keep your elbows still during each bicep curl.",
+          "ru": "Во время каждого подъёма на бицепс держи локти неподвижными."
+        },
+        {
+          "en": "Bicep curls with a heavy bar build bigger arms.",
+          "ru": "Подъём штанги на бицепс помогает нарастить руки."
+        }
+      ]
+    }
+  ],
+  "note": "Сама мышца называется biceps; в сочетании bicep curl обычно пишут без «s»."
+}

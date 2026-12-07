@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-09-coffee-table",
+  "english": "coffee table",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["журнальный столик", "кофейный столик"],
+      "meaning": "Невысокий столик перед диваном, на котором ставят чашки, журналы и пульт от телевизора.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put your cup on the coffee table, not on the carpet.", "ru": "Поставьте чашку на журнальный столик, а не на ковёр." },
+        { "en": "The remote control is under the newspapers on the coffee table.", "ru": "Пульт лежит под газетами на журнальном столике." },
+        { "en": "We played cards at the coffee table after dinner.", "ru": "После ужина мы играли в карты за журнальным столиком." }
+      ]
+    }
+  ]
+}

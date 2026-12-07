@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-02-engine",
+  "english": "engine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["двигатель"],
+      "meaning": "Механизм, который создаёт тягу самолёта. У большинства самолётов несколько двигателей.",
+      "inBook": true,
+      "examples": [
+        { "en": "One of the engines made a strange noise after takeoff.", "ru": "После взлёта один из двигателей издал странный звук." },
+        { "en": "The plane has two engines, one under each wing.", "ru": "У самолёта два двигателя, по одному под каждым крылом." },
+        { "en": "The pilot shut down the left engine.", "ru": "Пилот выключил левый двигатель." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["локомотив", "паровоз"],
+      "meaning": "Мощная машина, которая тянет поезд.",
+      "examples": [
+        { "en": "The steam engine puffed slowly out of the station.", "ru": "Паровоз медленно выпустил пар и выехал со станции." },
+        { "en": "A new diesel engine was attached to the front of the train.", "ru": "К передней части поезда прицепили новый тепловоз." }
+      ]
+    }
+  ]
+}

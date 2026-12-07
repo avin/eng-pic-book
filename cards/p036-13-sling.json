@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-13-sling",
+  "english": "sling",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перевязка", "перевязь"],
+      "meaning": "Косынка или ремень, которые поддерживают сломанную или травмированную руку, подвешивая её к шее.",
+      "inBook": true,
+      "examples": [
+        { "en": "He has his arm in a sling after the fall.", "ru": "После падения у него рука на перевязи." },
+        { "en": "The nurse tied a sling around my arm.", "ru": "Медсестра завязала мне руку перевязью." },
+        { "en": "You'll need to wear the sling for a week.", "ru": "Вам нужно будет носить перевязь неделю." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["небрежно бросить", "закинуть"],
+      "meaning": "Быстро и небрежно перекинуть что-то через плечо или куда-то бросить.",
+      "examples": [
+        { "en": "Sling your backpack over your shoulder before you leave.", "ru": "Она закинула рюкзак на плечо и ушла." },
+        { "en": "He slings his coat over the back of the chair.", "ru": "Он небрежно бросил пальто на спинку стула." },
+        { "en": "Don't just sling your clothes on the floor.", "ru": "Не бросай одежду на пол как попало." }
+      ]
+    }
+  ]
+}

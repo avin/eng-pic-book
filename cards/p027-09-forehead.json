@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p027-09-forehead",
+  "english": "forehead",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лоб"],
+      "meaning": "Верхняя часть лица над бровями, до линии волос.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wiped the sweat from her forehead.", "ru": "Она вытерла пот со лба." },
+        { "en": "He has a bruise on his forehead from the fall.", "ru": "После падения у него синяк на лбу." }
+      ]
+    }
+  ]
+}

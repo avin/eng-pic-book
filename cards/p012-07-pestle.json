@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-07-pestle",
+  "english": "pestle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пестик"],
+      "meaning": "Тяжёлая палочка с утолщением на конце, которой растирают продукты в ступке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grind the spices with a pestle in a mortar.", "ru": "Растирайте специи пестиком в ступке." },
+        { "en": "Use the pestle to crush the garlic cloves.", "ru": "Растолките зубчики чеснока пестиком." },
+        { "en": "The wooden pestle fits my hand well.", "ru": "Деревянный пестик удобно лежит в руке." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "mortar and pestle", "ru": "ступка с пестиком" }
+  ]
+}

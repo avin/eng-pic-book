@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-01-anorak",
+  "english": "anorak",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куртка", "анорак"],
+      "meaning": "Лёгкая куртка с капюшоном, защищающая от дождя и ветра; её надевают на прогулку и в походы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put on your anorak, it is raining outside.", "ru": "Надень анорак, на улице идёт дождь." },
+        { "en": "He zipped up his anorak and walked up the hill.", "ru": "Он застегнул анорак и пошёл в гору." },
+        { "en": "An anorak with a hood keeps you dry.", "ru": "Анорак с капюшоном защищает от дождя." }
+      ]
+    }
+  ]
+}

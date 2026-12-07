@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-06-footstrap",
+  "english": "footstrap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лямка для ступни", "ремешок для ноги"],
+      "meaning": "Ремешок на доске для виндсёрфинга, в который вставляют ногу, чтобы не сорваться с доски.",
+      "inBook": true,
+      "examples": [
+        { "en": "Tighten the footstrap before you start windsurfing.", "ru": "Затяните лямку, прежде чем начинать кататься." },
+        { "en": "His back foot fits into the footstrap at the rear of the board.", "ru": "Задняя нога входит в лямку в задней части доски." },
+        { "en": "A loose footstrap can make you lose balance in strong winds.", "ru": "Слабая лямка может лишить вас равновесия при сильном ветре." }
+      ]
+    }
+  ]
+}

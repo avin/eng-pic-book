@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-04-marinated",
+  "english": "marinated",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["в маринаде", "маринованный"],
+      "meaning": "Вымоченный перед готовкой в смеси масла, кислоты (уксуса или лимонного сока) и специй, чтобы мясо стало мягче и ароматнее.",
+      "inBook": true,
+      "examples": [
+        { "en": "The chicken was marinated in lemon and garlic overnight.", "ru": "Курицу мариновали в лимоне и чесноке всю ночь." },
+        { "en": "Marinated olives make a tasty snack with drinks.", "ru": "Маринованные оливки — вкусная закуска к напиткам." },
+        { "en": "These marinated vegetables go well with grilled meat.", "ru": "Эти маринованные овощи хорошо сочетаются с мясом на гриле." }
+      ]
+    }
+  ]
+}

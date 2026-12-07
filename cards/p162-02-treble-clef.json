@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-02-treble-clef",
+  "english": "treble clef",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скрипичный ключ"],
+      "meaning": "Знак в начале нотного стана, который задаёт высокий регистр: ноты на таком стане звучат выше, например для скрипки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The treble clef is written at the start of the stave.", "ru": "Скрипичный ключ пишется в начале нотного стана." },
+        { "en": "Violin music is always written with a treble clef.", "ru": "Музыку для скрипки всегда записывают со скрипичным ключом." },
+        { "en": "Can you draw a treble clef on this blank stave?", "ru": "Можешь нарисовать скрипичный ключ на этом пустом нотном стане?" }
+      ]
+    }
+  ]
+}

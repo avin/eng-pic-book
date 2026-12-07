@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-01-lane",
+  "english": "lane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "дорожка"
+      ],
+      "meaning": "Отдельная полоса на беговой дорожке, в бассейне или на дороге, по которой движется один спортсмен или одна машина.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Each runner has their own lane on the track.",
+          "ru": "У каждого бегуна своя дорожка на стадионе."
+        },
+        {
+          "en": "I swim up and down in the slow lane.",
+          "ru": "Я плаваю туда-обратно по медленной дорожке."
+        },
+        {
+          "en": "Keep to the left-hand lane when you drive.",
+          "ru": "Когда едешь за рулём, держись левой полосы."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "переулок"
+      ],
+      "meaning": "Узкая улица, часто между домами или полями, где ездят редко и где можно спокойно пройти пешком.",
+      "examples": [
+        {
+          "en": "We walked along a quiet lane between the fields.",
+          "ru": "Мы шли по тихому переулку между полями."
+        },
+        {
+          "en": "The village lane is too narrow for buses.",
+          "ru": "Деревенский переулок слишком узкий для автобусов."
+        },
+        {
+          "en": "Turn right into the lane just past the church.",
+          "ru": "Поверните направо в переулок сразу за церковью."
+        }
+      ]
+    }
+  ]
+}

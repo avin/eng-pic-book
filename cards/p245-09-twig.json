@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-09-twig",
+  "english": "twig",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["веточка", "прутик"],
+      "meaning": "Тонкая молодая ветка дерева или кустарника, часто сухая и ломкая.",
+      "inBook": true,
+      "examples": [
+        { "en": "A small bird landed on a twig.", "ru": "Маленькая птичка села на веточку." },
+        { "en": "She picked up a dry twig to light the fire.", "ru": "Она подняла сухой прутик, чтобы разжечь огонь." },
+        { "en": "The twig snapped under his foot.", "ru": "Веточка хрустнула у него под ногой." }
+      ]
+    }
+  ]
+}

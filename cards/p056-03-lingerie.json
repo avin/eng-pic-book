@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p056-03-lingerie",
+  "english": "lingerie",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["женское бельё"],
+      "meaning": "Женское нижнее бельё: бюстгальтеры, трусики, комбинации и другие предметы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought some new lingerie for the holiday.", "ru": "Она купила новое бельё для отпуска." },
+        { "en": "The lingerie department is on the second floor.", "ru": "Отдел женского белья находится на втором этаже." },
+        { "en": "Silk lingerie is expensive, but it feels wonderful.", "ru": "Шёлковое бельё дорогое, зато оно приятно на ощупь." }
+      ]
+    }
+  ]
+}

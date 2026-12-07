@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-12-cherry-tree",
+  "english": "cherry tree",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вишня"],
+      "meaning": "Дерево с сочными вишнями. Весной оно покрыто нежными белыми или розовыми цветами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cherry tree in the garden is covered in pink blossom.", "ru": "Вишня в саду вся в розовом цвету." },
+        { "en": "We picked cherries from the cherry tree behind the house.", "ru": "Мы собрали вишни с дерева за домом." }
+      ]
+    }
+  ]
+}

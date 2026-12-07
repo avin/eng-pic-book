@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-11-skull",
+  "english": "skull",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["череп", "черепная коробка"],
+      "meaning": "Костный каркас головы, который защищает мозг и формирует лицо.",
+      "inBook": true,
+      "examples": [
+        { "en": "The skull protects the brain from injury.", "ru": "Череп защищает мозг от повреждений." },
+        { "en": "He fractured his skull in the fall.", "ru": "При падении он получил перелом черепа." }
+      ]
+    }
+  ]
+}

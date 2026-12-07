@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p071-06-marshmallow",
+  "english": "marshmallow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пастила", "маршмеллоу"],
+      "meaning": "Мягкая воздушная сладость из сахара, желатина и воды, белого или розового цвета; её часто жарят на огне.",
+      "inBook": true,
+      "examples": [
+        { "en": "We toasted marshmallows over the campfire.", "ru": "Мы жарили маршмеллоу над костром." },
+        { "en": "Put a marshmallow in your hot chocolate.", "ru": "Положи маршмеллоу в горячий шоколад." },
+        { "en": "The marshmallows were soft and sweet inside.", "ru": "Маршмеллоу внутри были мягкими и сладкими." }
+      ]
+    }
+  ]
+}

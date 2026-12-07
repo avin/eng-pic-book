@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p224-03-gable",
+  "english": "gable",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фронтон", "щипец"],
+      "meaning": "Треугольная верхняя часть торцевой стены дома под двускатной крышей.",
+      "inBook": true,
+      "examples": [
+        { "en": "The house has a red brick gable at the end of the roof.", "ru": "У дома кирпичный фронтон в торце крыши." },
+        { "en": "Birds nested in the gable above the attic window.", "ru": "Птицы свили гнездо в фронтоне над окном чердака." }
+      ]
+    }
+  ]
+}

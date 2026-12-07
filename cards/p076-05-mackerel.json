@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p076-05-mackerel",
+  "english": "mackerel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скумбрия"],
+      "meaning": "Морская рыба с полосатой спинкой и жирным, вкусным мясом. Её часто жарят, коптят или запекают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Smoked mackerel on toast makes a quick lunch.", "ru": "Копчёная скумбрия на тосте — быстрый обед." },
+        { "en": "Mackerel is an oily fish rich in omega-3.", "ru": "Скумбрия — жирная рыба, богатая омега-3." },
+        { "en": "Grill the mackerel with lemon and salt until the skin is crisp.", "ru": "Жарьте скумбрию на гриле с лимоном и солью, пока кожа не станет хрустящей." }
+      ]
+    }
+  ]
+}

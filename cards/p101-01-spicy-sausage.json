@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p101-01-spicy-sausage",
+  "english": "spicy sausage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колбаса пикантная"],
+      "meaning": "Колбаса с острыми специями, например перцем; её едят холодной в качестве закуски или на бутерброде.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered a plate of spicy sausage and cheese.", "ru": "Мы заказали тарелку пикантной колбасы и сыра." },
+        { "en": "Spicy sausage goes well with fresh bread.", "ru": "Пикантная колбаса хорошо сочетается со свежим хлебом." },
+        { "en": "He added slices of spicy sausage to the pizza.", "ru": "Он добавил ломтики пикантной колбасы в пиццу." }
+      ]
+    }
+  ]
+}

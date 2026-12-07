@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-01-buttercup",
+  "english": "buttercup",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лютик"],
+      "meaning": "Полевой цветок с блестящими жёлтыми лепестками, растущий на лугах. Растение ядовито для скота.",
+      "inBook": true,
+      "examples": [
+        { "en": "The meadow was dotted with yellow buttercups.", "ru": "Луг был усеян жёлтыми лютиками." },
+        { "en": "Hold a buttercup under your chin: if it shows yellow, you like butter.", "ru": "Поднеси лютик к подбородку: если на коже отразится жёлтый, значит, ты любишь масло." }
+      ]
+    }
+  ]
+}

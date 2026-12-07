@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-10-buttock",
+  "english": "buttock",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ягодичная мышца", "ягодица"],
+      "meaning": "Мышца, образующая ягодицу; она разгибает бедро и участвует в движении ног.",
+      "inBook": true,
+      "examples": [
+        { "en": "Squats work the buttock muscles and the thighs.", "ru": "Приседания нагружают ягодичные мышцы и бёдра." },
+        { "en": "He landed hard on his buttock after the slip.", "ru": "После падения он сильно приземлился на ягодицу." }
+      ]
+    }
+  ],
+  "note": "Чаще употребляется во множественном числе: buttocks."
+}

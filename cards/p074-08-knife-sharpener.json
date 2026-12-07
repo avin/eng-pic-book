@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p074-08-knife-sharpener",
+  "english": "knife sharpener",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["точило для ножей", "точилка для ножей"],
+      "meaning": "Приспособление для заточки ножей: бруск, ручная или электрическая точилка. Им возвращают лезвию остроту.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use the knife sharpener before you carve the roast.", "ru": "Наточите нож точилкой, прежде чем резать жаркое." },
+        { "en": "The knife sharpener is in the drawer next to the cooker.", "ru": "Точилка для ножей лежит в ящике рядом с плитой." },
+        { "en": "Our old knife sharpener still works perfectly.", "ru": "Наша старая точилка по-прежнему работает отлично." }
+      ]
+    }
+  ]
+}

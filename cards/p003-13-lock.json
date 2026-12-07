@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-13-lock",
+  "english": "lock",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["замок"],
+      "meaning": "Механизм на двери или ящике, который открывается и закрывается ключом или кодом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lock on the front door is broken.", "ru": "Замок на входной двери сломан." },
+        { "en": "Check that the lock has clicked shut.", "ru": "Проверьте, защёлкнулся ли замок." },
+        { "en": "She changed the lock after the burglary.", "ru": "Она поменяла замок после кражи со взломом." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["запирать", "запереть"],
+      "meaning": "Закрывать дверь, ворота или машину на ключ, чтобы никто не мог войти или выйти.",
+      "examples": [
+        { "en": "Please lock the door when you leave.", "ru": "Пожалуйста, заприте дверь, когда будете уходить." },
+        { "en": "Remember to lock the car before you walk away.", "ru": "Не забудьте запереть машину, прежде чем уйти." },
+        { "en": "They lock the gates at ten o'clock every night.", "ru": "Каждый вечер ворота запирают в десять часов." }
+      ]
+    }
+  ]
+}

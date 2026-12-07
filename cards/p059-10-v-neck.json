@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-10-v-neck",
+  "english": "v-neck",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["V-образный вырез"],
+      "meaning": "Вырез горловины в форме буквы V; так также называют одежду с таким вырезом.",
+      "inBook": true,
+      "examples": [
+        { "en": "He chose a navy v-neck sweater for the trip.", "ru": "Для поездки он выбрал тёмно-синий свитер с V-образным вырезом." },
+        { "en": "A v-neck top suits my shape better.", "ru": "Блузка с V-образным вырезом мне идёт больше." },
+        { "en": "The v-neck shows a little of the collarbone.", "ru": "V-образный вырез немного открывает ключицу." }
+      ]
+    }
+  ]
+}

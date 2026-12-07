@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-11-dromedary",
+  "english": "dromedary",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["верблюд", "одногорбый верблюд", "дромадер"],
+      "meaning": "Одногорбый верблюд, живущий в жарких пустынях Африки и Азии; может долго идти без воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "The dromedary carried our bags across the desert.", "ru": "Одногорбый верблюд нёс наши сумки через пустыню." },
+        { "en": "A dromedary can go for days without drinking water.", "ru": "Дромадер может несколько дней обходиться без воды." },
+        { "en": "Dromedaries have one hump, unlike the Bactrian camel.", "ru": "У дромадера один горб, в отличие от двугорбого бактриана." }
+      ]
+    }
+  ],
+  "note": "Одногорбый верблюд — dromedary; двугорбый — Bactrian camel."
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-13-atmosphere",
+  "english": "atmosphere",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "атмосфера"
+      ],
+      "meaning": "Слой газов, который окружает планету; у Земли это воздух, который мы дышим.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The atmosphere protects us from harmful radiation from the Sun.",
+          "ru": "Атмосфера защищает нас от вредного излучения Солнца."
+        },
+        {
+          "en": "Oxygen makes up a large part of the Earth's atmosphere.",
+          "ru": "Кислород составляет большую часть земной атмосферы."
+        },
+        {
+          "en": "Meteors burn up when they enter the atmosphere.",
+          "ru": "Метеориты сгорают, когда входят в атмосферу."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "обстановка",
+        "атмосфера"
+      ],
+      "meaning": "Общее настроение, которое чувствуется в каком-либо месте или ситуации.",
+      "examples": [
+        {
+          "en": "The café has a warm and friendly atmosphere.",
+          "ru": "В кафе тёплая и дружелюбная атмосфера."
+        },
+        {
+          "en": "The atmosphere in the office was tense before the meeting.",
+          "ru": "Перед совещанием в офисе царила напряжённая обстановка."
+        },
+        {
+          "en": "I love the lively atmosphere of the market.",
+          "ru": "Мне нравится оживлённая атмосфера рынка."
+        }
+      ]
+    }
+  ]
+}

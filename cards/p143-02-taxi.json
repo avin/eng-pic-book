@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p143-02-taxi",
+  "english": "taxi",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["такси"],
+      "meaning": "Легковой автомобиль с водителем, который за плату везёт пассажира туда, куда тот укажет.",
+      "inBook": true,
+      "examples": [
+        { "en": "We called a taxi to take us to the station.", "ru": "Мы вызвали такси, чтобы доехать до вокзала." },
+        { "en": "The taxi driver knew the quickest way through the city centre.", "ru": "Таксист знал самый быстрый путь через центр города." },
+        { "en": "Could you wait for a taxi outside the flat, please?", "ru": "Не могли бы вы подождать такси у подъезда?" }
+      ]
+    }
+  ]
+}

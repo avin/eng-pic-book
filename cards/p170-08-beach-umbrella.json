@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p170-08-beach-umbrella",
+  "english": "beach umbrella",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пляжный зонтик"],
+      "meaning": "Большой зонт от солнца, который устанавливают в песке на пляже.",
+      "inBook": true,
+      "examples": [
+        { "en": "We put up a beach umbrella to get some shade.", "ru": "Мы установили пляжный зонтик, чтобы спрятаться от солнца." },
+        { "en": "The beach umbrella blew over in the strong wind.", "ru": "Пляжный зонтик опрокинуло сильным ветром." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p198-08-opponent",
+  "english": "opponent",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["противник", "оппонент"],
+      "meaning": "Человек, с которым сражаются или соревнуются; соперник в поединке, игре или споре.",
+      "inBook": true,
+      "examples": [
+        { "en": "The boxer tired his opponent with quick jabs.", "ru": "Боксёр измотал противника быстрыми джебами." },
+        { "en": "She shook hands with her opponent before the bout.", "ru": "Она пожала руку сопернице перед боем." },
+        { "en": "His opponent in the debate made some strong points.", "ru": "Его оппонент в дебатах привёл несколько сильных аргументов." }
+      ]
+    }
+  ]
+}

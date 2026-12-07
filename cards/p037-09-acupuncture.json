@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-09-acupuncture",
+  "english": "acupuncture",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["иглоукалывание"],
+      "meaning": "Метод традиционной китайской медицины: в определённые точки тела втыкают тонкие иглы, чтобы снять боль или улучшить самочувствие.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has acupuncture once a week to help with her back pain.", "ru": "Она раз в неделю делает иглоукалывание от боли в спине." },
+        { "en": "Some people believe acupuncture can reduce stress.", "ru": "Некоторые люди верят, что иглоукалывание снижает стресс." }
+      ]
+    }
+  ]
+}

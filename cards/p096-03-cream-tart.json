@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p096-03-cream-tart",
+  "english": "cream tart",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["пирог с кремом"],
+      "meaning": "Открытый пирог с песочной основой и заварным или сливочным кремом внутри.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cream tart was topped with fresh strawberries.", "ru": "Пирог с кремом был украшен свежей клубникой." },
+        { "en": "She baked a cream tart for the church fête.", "ru": "Она испекла пирог с кремом для церковного праздника." },
+        { "en": "Slice the cream tart and serve it chilled.", "ru": "Нарежьте пирог с кремом и подайте охлаждённым." }
+      ]
+    }
+  ]
+}

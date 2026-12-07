@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-09-suslik",
+  "english": "suslik",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["суслик"],
+      "meaning": "Небольшой степной грызун с коротким хвостом, который живёт в норах и часто встаёт столбиком на задние лапы.",
+      "inBook": true,
+      "examples": [
+        { "en": "A suslik stood up on its hind legs and whistled.", "ru": "Суслик встал на задние лапы и засвистел." },
+        { "en": "Susliks live in burrows across the steppe.", "ru": "Суслики живут в норах по всей степи." },
+        { "en": "The suslik dived into its hole when the hawk appeared.", "ru": "Суслик нырнул в нору, когда появился ястреб." }
+      ]
+    }
+  ]
+}

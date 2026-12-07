@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-10-gold-bullion",
+  "english": "gold bullion",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["золотой слиток", "золото в слитках"],
+      "meaning": "Золото в виде слитков, брусков определённого веса. Его покупают как вложение или хранят в банке.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bank keeps gold bullion in a secure vault.", "ru": "Банк хранит золотые слитки в надёжном хранилище." },
+        { "en": "Investors often buy gold bullion when prices are uncertain.", "ru": "Инвесторы часто покупают золото в слитках, когда цены нестабильны." },
+        { "en": "The thieves stole three bars of gold bullion.", "ru": "Воры украли три золотых слитка." }
+      ]
+    }
+  ]
+}

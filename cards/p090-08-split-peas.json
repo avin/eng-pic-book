@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p090-08-split-peas",
+  "english": "split peas",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лущёный горох"],
+      "meaning": "Сушёный горох, у которого семена разделены на половинки; из него варят густые супы и пюре.",
+      "inBook": true,
+      "examples": [
+        { "en": "Split peas make a thick and warming soup.", "ru": "Из лущёного гороха получается густой и согревающий суп." },
+        { "en": "Simmer the split peas for about forty minutes.", "ru": "Варите лущёный горох около сорока минут." },
+        { "en": "We always keep a bag of split peas in the cupboard.", "ru": "Мы всегда держим в шкафу пакет лущёного гороха." }
+      ]
+    }
+  ]
+}

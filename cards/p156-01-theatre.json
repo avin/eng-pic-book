@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-01-theatre",
+  "english": "theatre",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["театр"],
+      "meaning": "Здание, где ставят спектакли, или сам вид искусства — сценическое представление.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went to the theatre to see a musical.", "ru": "Мы пошли в театр на мюзикл." },
+        { "en": "The theatre was full on opening night.", "ru": "В театре был аншлаг в вечер премьеры." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["операционная"],
+      "meaning": "Специальная комната в больнице, где врачи проводят операции.",
+      "examples": [
+        { "en": "The surgeon scrubbed up before entering the theatre.", "ru": "Хирург вымылся перед входом в операционную." },
+        { "en": "Nurses prepared the theatre for the operation.", "ru": "Медсёстры подготовили операционную к операции." }
+      ]
+    }
+  ],
+  "note": "В британском английском пишется theatre, в американском — theater."
+}

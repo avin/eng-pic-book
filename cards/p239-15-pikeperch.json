@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-15-pikeperch",
+  "english": "pikeperch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["судак"],
+      "meaning": "Ценная хищная пресноводная рыба с острыми зубами и большими глазами; водится в больших реках и озёрах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A pikeperch has large eyes that see well in the dark.", "ru": "У судака большие глаза, которые хорошо видят в темноте." },
+        { "en": "Pikeperch is excellent when baked with herbs.", "ru": "Судак очень вкусен, запечённый с зеленью." },
+        { "en": "The fisherman caught a pikeperch near the weir.", "ru": "Рыбак поймал судака у плотины." }
+      ]
+    }
+  ]
+}

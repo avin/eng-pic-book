@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-07-casserole-dish",
+  "english": "casserole dish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жаропрочная кастрюля", "жаропрочная форма"],
+      "meaning": "Глубокая жаропрочная посуда с крышкой, в которой тушат и запекают блюда прямо в духовке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cook the beef stew slowly in a casserole dish.", "ru": "Тушите говядину медленно в жаропрочной кастрюле." },
+        { "en": "Put the casserole dish in the oven for an hour.", "ru": "Поставьте жаропрочную кастрюлю в духовку на час." },
+        { "en": "The lasagne is bubbling in the casserole dish.", "ru": "Лазанья булькает в жаропрочной форме." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p175-13-leg-guards",
+  "english": "leg guards",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["щитки"],
+      "meaning": "Твёрдые защитные накладки на ноги, которые прикрывают голень и колено от ударов шайбой, клюшкой или мячом.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pulled on his leg guards before the game.", "ru": "Перед игрой он надел щитки." },
+        { "en": "Good leg guards protect the knees and shins from hard hits.", "ru": "Хорошие щитки защищают колени и голени от сильных ударов." }
+      ]
+    }
+  ]
+}

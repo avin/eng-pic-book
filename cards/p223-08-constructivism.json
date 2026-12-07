@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-08-constructivism",
+  "english": "constructivism",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["конструктивизм"],
+      "meaning": "Направление в архитектуре и искусстве 1920-х годов, особенно в СССР: простые геометрические формы, функциональность, открытые конструкции без лишнего декора.",
+      "inBook": true,
+      "examples": [
+        { "en": "The old factory building is a fine example of constructivism.", "ru": "Старое здание фабрики — хороший пример конструктивизма." },
+        { "en": "The poster uses bold shapes typical of constructivism.", "ru": "На плакате смелые формы, характерные для конструктивизма." }
+      ]
+    }
+  ]
+}

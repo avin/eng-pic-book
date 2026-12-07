@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p032-06-brother-in-law",
+  "english": "brother-in-law",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зять", "шурин", "свояк", "деверь"],
+      "meaning": "Брат твоего супруга или супруги, а также муж твоей сестры.",
+      "inBook": true,
+      "examples": [
+        { "en": "My brother-in-law is a keen cyclist.", "ru": "Мой шурин — увлечённый велосипедист." },
+        { "en": "She went camping with her brother-in-law last August.", "ru": "В прошлом августе она ездила в поход со своим деверем." },
+        { "en": "His brother-in-law owns a garage in Leeds.", "ru": "Его зять владеет гаражом в Лидсе." }
+      ]
+    }
+  ],
+  "note": "В русском языке есть разные слова: шурин (брат жены), деверь (брат мужа), зять (муж сестры). В английском — одно."
+}

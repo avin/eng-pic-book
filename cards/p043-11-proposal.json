@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-11-proposal",
+  "english": "proposal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "проект",
+        "предложение"
+      ],
+      "meaning": "Письменное предложение о том, что нужно сделать, купить или изменить, обычно с обоснованием и условиями.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She sent a proposal to the client with the new prices.",
+          "ru": "Она отправила клиенту предложение с новыми ценами."
+        },
+        {
+          "en": "The board will review our proposal on Monday.",
+          "ru": "Совет директоров рассмотрит наш проект в понедельник."
+        },
+        {
+          "en": "He made a proposal to move the team to a bigger office.",
+          "ru": "Он предложил перевести команду в офис побольше."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "предложение руки и сердца"
+      ],
+      "meaning": "Просьба выйти замуж или жениться, обычно сделанная торжественно.",
+      "examples": [
+        {
+          "en": "He made a proposal on the beach at sunset.",
+          "ru": "Он сделал ей предложение на пляже на закате."
+        },
+        {
+          "en": "She said yes to his proposal.",
+          "ru": "Она согласилась на его предложение."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "make a proposal",
+      "ru": "внести предложение"
+    }
+  ]
+}

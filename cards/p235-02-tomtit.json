@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p235-02-tomtit",
+  "english": "tomtit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["синица"],
+      "meaning": "Маленькая птица с яркими пятнами на головке; так разговорно в Британии называют синиц, например большую синицу или лазоревку.",
+      "inBook": true,
+      "examples": [
+        { "en": "A tomtit hopped along the garden fence.", "ru": "Синица прыгала вдоль садового забора." },
+        { "en": "The tomtit pecked seeds from the bird feeder.", "ru": "Синица клевала семечки из кормушки." },
+        { "en": "We spotted a blue tomtit in the apple tree.", "ru": "Мы заметили лазоревку на яблоне." }
+      ]
+    }
+  ]
+}

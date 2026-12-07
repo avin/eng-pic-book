@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-14-yard",
+  "english": "yard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рея"],
+      "meaning": "Горизонтальный брус на мачте парусного судна, к которому крепится парус.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sail was tied to the yard.", "ru": "Парус был привязан к рее." },
+        { "en": "Sailors climbed the rope to reach the yard.", "ru": "Матросы поднимались по канату на рею." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["двор", "участок"],
+      "meaning": "Открытая огороженная площадка возле дома или здания, часто с газоном или садом.",
+      "examples": [
+        { "en": "The children played football in the yard.", "ru": "Дети играли в футбол во дворе." },
+        { "en": "We hung the washing out in the back yard.", "ru": "Мы повесили бельё на заднем дворе." }
+      ]
+    }
+  ]
+}

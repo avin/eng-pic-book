@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p101-07-salami",
+  "english": "salami",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["салями"],
+      "meaning": "Сырокопчёная колбаса из свинины с добавлением специй; её нарезают тонкими кружками.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pizza was topped with salami and olives.", "ru": "Пиццу украсили салями и оливками." },
+        { "en": "Slice the salami thinly and arrange it on a plate.", "ru": "Нарежьте салями тонкими ломтиками и выложите на тарелку." },
+        { "en": "She ate salami sandwiches for lunch every day.", "ru": "Она каждый день обедала сэндвичами с салями." }
+      ]
+    }
+  ]
+}

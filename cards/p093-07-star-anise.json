@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-07-star-anise",
+  "english": "star anise",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бадьян"],
+      "meaning": "Сушёный плод звездообразной формы с сильным анисовым вкусом; его используют в азиатских супах, бульонах и выпечке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Drop a star anise into the soup while it simmers.", "ru": "Бросьте в суп бадьян, пока он томится на медленном огне." },
+        { "en": "Star anise tastes strongly of liquorice.", "ru": "Бадьян на вкус сильно напоминает лакрицу." },
+        { "en": "Remove the star anise before you serve the dish.", "ru": "Выньте бадьян перед подачей блюда." }
+      ]
+    }
+  ]
+}

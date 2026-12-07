@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p084-02-melon",
+  "english": "melon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дыня"],
+      "meaning": "Крупный сладкий плод с толстой коркой и мягкой мякотью; обычно его едят в свежем виде, нарезав ломтиками.",
+      "inBook": true,
+      "examples": [
+        { "en": "Melon is a juicy fruit that is perfect in summer.", "ru": "Дыня — сочный фрукт, который идеально подходит для лета." },
+        { "en": "She cut the melon into thin slices.", "ru": "Она нарезала дыню тонкими ломтиками." },
+        { "en": "Honeydew melon is pale green inside.", "ru": "Медовая дыня внутри светло-зелёная." }
+      ]
+    }
+  ]
+}

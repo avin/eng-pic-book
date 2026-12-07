@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-14-bill",
+  "english": "bill",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клюв"],
+      "meaning": "Твёрдый роговой выступ на голове птицы, которым она клюёт и ест.",
+      "inBook": true,
+      "examples": [
+        { "en": "The duck used its flat bill to dig in the mud.", "ru": "Утка плоским клювом копалась в иле." },
+        { "en": "The parrot's curved bill can crack hard nuts.", "ru": "Изогнутым клювом попугай может расколоть твёрдый орех." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["счёт"],
+      "meaning": "Документ с суммой, которую нужно заплатить в ресторане, магазине или за услугу.",
+      "examples": [
+        { "en": "Could we have the bill, please?", "ru": "Принесите, пожалуйста, счёт." },
+        { "en": "The electricity bill arrives at our house every month.", "ru": "Счёт за электричество приходит к нам каждый месяц." },
+        { "en": "She checked the bill carefully before paying.", "ru": "Она внимательно проверила счёт перед оплатой." }
+      ]
+    }
+  ],
+  "note": "В американском английском в ресторане счёт называют «check»."
+}

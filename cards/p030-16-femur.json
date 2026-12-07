@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-16-femur",
+  "english": "femur",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бедренная кость"],
+      "meaning": "Самая длинная и самая прочная кость скелета человека; она идёт от таза до колена.",
+      "inBook": true,
+      "examples": [
+        { "en": "The femur is the longest bone in the human body.", "ru": "Бедренная кость — самая длинная кость в теле человека." },
+        { "en": "She broke her femur in a skiing accident.", "ru": "Она сломала бедренную кость, катаясь на лыжах." },
+        { "en": "The doctor could see the femur clearly on the X-ray.", "ru": "Врач ясно видел бедренную кость на рентгеновском снимке." }
+      ]
+    }
+  ]
+}

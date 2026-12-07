@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-02-battery-pack",
+  "english": "battery pack",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отделение для батареек", "аккумуляторный блок"],
+      "meaning": "Съёмный блок или отсек с батареями, который вставляют в инструмент или устройство, чтобы оно работало.",
+      "inBook": true,
+      "examples": [
+        { "en": "Remove the battery pack before you clean the drill.", "ru": "Выньте аккумуляторный блок, прежде чем чистить дрель." },
+        { "en": "The battery pack takes about two hours to charge fully.", "ru": "Аккумуляторный блок нужно около двух часов, чтобы полностью зарядиться." }
+      ]
+    }
+  ]
+}

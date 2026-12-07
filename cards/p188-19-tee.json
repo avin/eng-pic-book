@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-19-tee",
+  "english": "tee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["«дом»", "центр «дома»"],
+      "meaning": "Центральная точка круглой мишени на ледяной площадке в керлинге; очки начисляются за камни, которые лежат ближе всего к ней.",
+      "inBook": true,
+      "examples": [
+        { "en": "The skip aimed her stone right onto the tee.", "ru": "Скип направила свой камень точно в центр «дома»." },
+        { "en": "Points depend on how close your stones are to the tee.", "ru": "Очки зависят от того, насколько близко ваши камни находятся к центру." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тии", "подставка для мяча"],
+      "meaning": "В гольфе — небольшая подставка, на которую кладут мяч перед первым ударом, а также сама площадка для начала удара.",
+      "examples": [
+        { "en": "He placed the ball on the tee and took a swing.", "ru": "Он положил мяч на тии и замахнулся." },
+        { "en": "The golfer hit a long shot from the first tee.", "ru": "Гольфист сделал длинный удар с первой стартовой площадки." }
+      ]
+    }
+  ]
+}

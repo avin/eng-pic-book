@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p085-05-white-currant",
+  "english": "white currant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["белая смородина"],
+      "meaning": "Светлая, жёлтовато-белая ягода — разновидность красной смородины; вкус мягче и слаще, чем у красной.",
+      "inBook": true,
+      "examples": [
+        { "en": "White currants are sweeter than redcurrants.", "ru": "Белая смородина слаще красной." },
+        { "en": "The white currant bush was covered in pale, translucent berries.", "ru": "Куст был усыпан светлыми полупрозрачными ягодами белой смородины." },
+        { "en": "Add a handful of white currants to the fruit salad.", "ru": "Добавьте горсть белой смородины в фруктовый салат." }
+      ]
+    }
+  ]
+}

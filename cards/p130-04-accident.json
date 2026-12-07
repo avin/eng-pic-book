@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-04-accident",
+  "english": "accident",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["авария", "дорожно-транспортное происшествие"],
+      "meaning": "Неожиданное происшествие на дороге, в результате которого машины повреждены или люди ранены.",
+      "inBook": true,
+      "examples": [
+        { "en": "There was a bad accident on the motorway this morning.", "ru": "Сегодня утром на автостраде произошла серьёзная авария." },
+        { "en": "Three cars were damaged in the accident.", "ru": "В аварии были повреждены три машины." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["несчастный случай"],
+      "meaning": "Неожиданное событие, которое приводит к травме или ущербу, например дома, на работе или при спорте.",
+      "examples": [
+        { "en": "He broke his arm in a bicycle accident last summer.", "ru": "Прошлым летом он сломал руку в аварии на велосипеде." },
+        { "en": "The school reported an accident in the science lab.", "ru": "Школа сообщила о несчастном случае в лаборатории." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "by accident", "ru": "случайно" }
+  ]
+}

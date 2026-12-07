@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-10-cleat",
+  "english": "cleat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крепительная планка", "кнехт"],
+      "meaning": "Приспособление с рожками на палубе яхты, на которое наматывают канаты и шкоты, чтобы закрепить их.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wrap the rope around the cleat in a figure of eight.", "ru": "Обмотайте канат вокруг кнехта восьмёркой." },
+        { "en": "Make sure the mainsheet is secure on the cleat before you leave.", "ru": "Убедитесь, что грота-шкот надёжно закреплён на кнехте, прежде чем отчаливать." },
+        { "en": "Each cleat on the deck has a rope tied to it.", "ru": "К каждому кнехту на палубе привязан канат." }
+      ]
+    }
+  ]
+}

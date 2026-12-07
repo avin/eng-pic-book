@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-09-calf",
+  "english": "calf",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["икра"],
+      "meaning": "Мышца на задней стороне голени, ниже колена.",
+      "inBook": true,
+      "examples": [
+        { "en": "I pulled a muscle in my calf during the run.", "ru": "Во время пробежки я потянул мышцу икры." },
+        { "en": "She rubbed her aching calves after the hike.", "ru": "После похода она растирала ноющие икры." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["телёнок"],
+      "meaning": "Детёныш коровы, а также некоторых других крупных животных, например слона или кита.",
+      "examples": [
+        { "en": "The cow gave birth to a calf this morning.", "ru": "Сегодня утром корова отелилась: родился телёнок." },
+        { "en": "The farmer kept the calf in the barn.", "ru": "Фермер держал телёнка в сарае." }
+      ]
+    }
+  ]
+}

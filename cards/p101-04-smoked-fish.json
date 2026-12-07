@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p101-04-smoked-fish",
+  "english": "smoked fish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["копчёная рыба"],
+      "meaning": "Рыба, которую коптят над дымом для вкуса и сохранности; её едят холодной, например на завтрак или закуску.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had smoked fish on toast for breakfast.", "ru": "На завтрак мы ели копчёную рыбу на тосте." },
+        { "en": "Smoked fish has a strong, salty flavour.", "ru": "Копчёная рыба имеет сильный солоноватый вкус." },
+        { "en": "She bought some smoked fish at the market.", "ru": "Она купила копчёной рыбы на рынке." }
+      ]
+    }
+  ]
+}

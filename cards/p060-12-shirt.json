@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-12-shirt",
+  "english": "shirt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сорочка", "рубашка"],
+      "meaning": "Верхняя одежда с воротником, рукавами и застёжкой спереди; мужская сорочка часто носится с галстуком.",
+      "inBook": true,
+      "examples": [
+        { "en": "He ironed his white shirt for the interview.", "ru": "Для собеседования он погладил белую рубашку." },
+        { "en": "She bought a cotton shirt with blue stripes.", "ru": "Она купила хлопковую рубашку в синюю полоску." },
+        { "en": "Tuck your shirt into your trousers.", "ru": "Заправь рубашку в брюки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p157-05-audio-guide",
+  "english": "audio guide",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аудиогид"],
+      "meaning": "Небольшое устройство с наушниками, которое выдают в музее или на выставке и которое рассказывает о экспонатах.",
+      "inBook": true,
+      "examples": [
+        { "en": "You can hire an audio guide at the entrance.", "ru": "Аудиогид можно взять на входе." },
+        { "en": "The audio guide explains each painting in English.", "ru": "Аудиогид рассказывает о каждой картине на английском." },
+        { "en": "I listened to the audio guide as I walked around.", "ru": "Я слушал аудиогид, пока ходил по залам." }
+      ]
+    }
+  ]
+}

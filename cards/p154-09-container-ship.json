@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-09-container-ship",
+  "english": "container ship",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["контейнеровоз"],
+      "meaning": "Грузовое судно, которое перевозит стандартные контейнеры.",
+      "inBook": true,
+      "examples": [
+        { "en": "A container ship was unloading at the port.", "ru": "У порта разгружался контейнеровоз." },
+        { "en": "The container ship carried thousands of boxes to Asia.", "ru": "Контейнеровоз вёз тысячи контейнеров в Азию." }
+      ]
+    }
+  ]
+}

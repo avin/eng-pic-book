@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-09-hose",
+  "english": "hose",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["брандспойт", "шланг"],
+      "meaning": "Длинная гибкая трубка, по которой течёт вода; пожарные используют её для тушения огня.",
+      "inBook": true,
+      "examples": [
+        { "en": "Dad used a hose to water the lawn.", "ru": "Папа поливал газон из шланга." },
+        { "en": "The firefighters connected the hose to the hydrant.", "ru": "Пожарные присоединили брандспойт к гидранту." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["поливать из шланга", "смыть водой"],
+      "meaning": "Смывать или поливать что-либо водой из шланга.",
+      "examples": [
+        { "en": "I hosed the mud off my bike in the yard.", "ru": "Я смыл грязь с велосипеда во дворе из шланга." },
+        { "en": "They hosed down the car after the muddy trip.", "ru": "Они смыли грязь с машины водой из шланга после поездки по грязи." }
+      ]
+    }
+  ]
+}

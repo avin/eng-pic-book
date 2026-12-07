@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-04-freight-train",
+  "english": "freight train",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["товарный поезд", "грузовой поезд"],
+      "meaning": "Поезд, который перевозит грузы, а не пассажиров.",
+      "inBook": true,
+      "examples": [
+        { "en": "A long freight train carried coal past the village.", "ru": "Длинный товарный поезд вёз уголь мимо деревни." },
+        { "en": "The freight train had over fifty wagons behind the engine.", "ru": "За локомотивом товарного поезда было больше пятидесяти вагонов." },
+        { "en": "Freight trains often run through the night.", "ru": "Товарные поезда часто ходят ночью." }
+      ]
+    }
+  ]
+}

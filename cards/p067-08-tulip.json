@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p067-08-tulip",
+  "english": "tulip",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тюльпан"],
+      "meaning": "Весенний цветок в форме чаши на длинном стебле; бывает разных цветов, часто его продают в цветочных магазинах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The florist sells tulips in bunches of ten.", "ru": "Флорист продаёт тюльпаны десятками." },
+        { "en": "The tulips opened up in the spring sunshine.", "ru": "Тюльпаны раскрылись под весенним солнцем." }
+      ]
+    }
+  ]
+}

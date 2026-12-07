@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p053-07-bookshelf",
+  "english": "bookshelf",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "книжная полка",
+        "книжный стеллаж"
+      ],
+      "meaning": "Полка или открытый шкаф с полками, на которых хранят книги.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The bookshelf is full of old novels.",
+          "ru": "Книжная полка полна старых романов."
+        },
+        {
+          "en": "I put the new dictionary on the bookshelf.",
+          "ru": "Я поставил новый словарь на книжную полку."
+        }
+      ]
+    }
+  ]
+}

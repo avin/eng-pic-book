@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-17-apsidiole",
+  "english": "apsidiole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["венец капелл", "малая апсида"],
+      "meaning": "Небольшая апсида или капелла, выступающая из обхода вокруг алтаря в соборе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Each apsidiole holds a small altar and a narrow window.", "ru": "В каждой апсидиоле есть маленький алтарь и узкое окно." },
+        { "en": "Light comes in through the apsidioles around the choir.", "ru": "Свет проникает через апсидиолы вокруг хора." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-04-left-hand-drive",
+  "english": "left-hand drive",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["левосторонний руль", "автомобиль с левосторонним рулём"],
+      "meaning": "Расположение руля слева, как в машинах для стран, где движение правостороннее (например, в США и большинстве стран Европы).",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought a left-hand drive car when we lived in France.", "ru": "Когда мы жили во Франции, купили машину с левосторонним рулём." },
+        { "en": "Driving a left-hand drive car on British roads takes getting used to.", "ru": "Водить машину с левосторонним рулём по британским дорогам нужно привыкнуть." },
+        { "en": "The import was a left-hand drive model from Germany.", "ru": "Это был импортный автомобиль из Германии с левосторонним рулём." }
+      ]
+    }
+  ]
+}

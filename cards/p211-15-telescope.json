@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-15-telescope",
+  "english": "telescope",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["телескоп"],
+      "meaning": "Оптический прибор с длинной трубой и линзами или зеркалом, которым рассматривают далёкие небесные тела.",
+      "inBook": true,
+      "examples": [
+        { "en": "Through the telescope we could see Saturn's rings.", "ru": "Через телескоп мы увидели кольца Сатурна." },
+        { "en": "The school bought a new telescope last year.", "ru": "В прошлом году школа купила новый телескоп." },
+        { "en": "She looked at the Moon through a small telescope.", "ru": "Она смотрела на Луну в небольшой телескоп." }
+      ]
+    }
+  ]
+}

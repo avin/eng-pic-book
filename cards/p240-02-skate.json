@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p240-02-skate",
+  "english": "skate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гладкий скат"],
+      "meaning": "Плоская морская рыба из семейства скатов с широкими плавниками-крыльями; лежит на дне.",
+      "inBook": true,
+      "examples": [
+        { "en": "The skate lay flat on the sandy seabed.", "ru": "Гладкий скат лежал плашмя на песчаном дне." },
+        { "en": "Skates have wide, flat bodies and long tails.", "ru": "У скатов широкое плоское тело и длинный хвост." },
+        { "en": "We ate skate wings with brown butter.", "ru": "Мы ели крылья ската с коричневым маслом." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коньки"],
+      "meaning": "Обувь с лезвием для катания по льду или с колёсиками для катания по асфальту; обычно употребляется во множественном числе «skates».",
+      "examples": [
+        { "en": "She laced up her skates before going onto the ice.", "ru": "Она зашнуровала коньки, прежде чем выйти на лёд." },
+        { "en": "Roller skates have four wheels under each boot.", "ru": "У роликовых коньков под каждым ботинком по четыре колеса." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["кататься на коньках", "скользить"],
+      "meaning": "Двигаться по льду или асфальту на коньках или роликах.",
+      "examples": [
+        { "en": "Children skate on the frozen lake every winter.", "ru": "Дети каждую зиму катаются на коньках по замёрзшему озеру." },
+        { "en": "We skated around the rink until dark.", "ru": "Мы катались вокруг катка до темноты." }
+      ]
+    }
+  ]
+}

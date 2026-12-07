@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p080-13-shallot",
+  "english": "shallot",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лук-шалот", "шалот"],
+      "meaning": "Мелкая луковица с нежным и более сладким вкусом, чем у репчатого лука. Её используют в соусах, заправках и во французской кухне.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fry the finely chopped shallot in butter until soft.", "ru": "Обжарьте мелко нарубленный шалот на масле до мягкости." },
+        { "en": "A dressing with shallot and mustard goes well with salad.", "ru": "Заправка с шалотом и горчицей хорошо подходит к салату." },
+        { "en": "Shallots are sweeter than ordinary onions.", "ru": "Шалот слаще обычного репчатого лука." }
+      ]
+    }
+  ]
+}

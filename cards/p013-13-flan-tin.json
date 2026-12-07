@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-13-flan-tin",
+  "english": "flan tin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["форма для сладкого пирога", "форма для флана"],
+      "meaning": "Неглубокая форма с волнистыми краями и съёмным дном, в которой готовят открытые сладкие пироги и тарты.",
+      "inBook": true,
+      "examples": [
+        { "en": "Line the flan tin with shortcrust pastry and fill it with jam.", "ru": "Выложите форму песочным тестом и наполните её джемом." },
+        { "en": "Lift the flan out of the tin once it has cooled.", "ru": "Когда флан остынет, выньте его из формы." },
+        { "en": "The fluted edges of the flan tin make the pastry look neat.", "ru": "Волнистые края формы делают тесто аккуратным." }
+      ]
+    }
+  ]
+}

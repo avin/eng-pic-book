@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-06-paprika",
+  "english": "paprika",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["красный перец", "паприка"],
+      "meaning": "Молотый сушёный красный перец, мягкий или острый; придаёт блюдам яркий красный цвет, особенно венгерскому гуляшу и тушёному мясу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sprinkle a little paprika over the deviled eggs.", "ru": "Посыпьте фаршированные яйца щепоткой паприки." },
+        { "en": "Paprika gives the goulash its rich red colour.", "ru": "Паприка придаёт гуляшу насыщенный красный цвет." },
+        { "en": "Smoked paprika adds a deep, smoky flavour.", "ru": "Копчёная паприка придаёт глубокий дымный вкус." }
+      ]
+    }
+  ]
+}

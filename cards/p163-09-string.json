@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p163-09-string",
+  "english": "string",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["струна"],
+      "meaning": "Тонкая натянутая проволока или нить на музыкальном инструменте, которая издаёт звук при игре.",
+      "inBook": true,
+      "examples": [
+        { "en": "The guitar has six strings.", "ru": "У гитары шесть струн." },
+        { "en": "One string snapped during the concert.", "ru": "Во время концерта лопнула одна струна." },
+        { "en": "Tune each string before you start playing.", "ru": "Настрой каждую струну, прежде чем начать играть." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шнур", "верёвка"],
+      "meaning": "Тонкая верёвка или нить, которой что-то связывают, подвешивают или перевязывают.",
+      "examples": [
+        { "en": "Tie the parcel up with a piece of string.", "ru": "Перевяжи посылку куском бечёвки." },
+        { "en": "She hung the lanterns on a string across the garden.", "ru": "Она подвесила фонарики на верёвке через весь сад." },
+        { "en": "A string of pearls lay on the velvet cloth.", "ru": "Нитка жемчуга лежала на бархатной скатерти." }
+      ]
+    }
+  ]
+}

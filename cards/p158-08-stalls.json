@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-08-stalls",
+  "english": "stalls",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["партер"],
+      "meaning": "Места на первом этаже зрительного зала, прямо перед сценой и под балконами или ярусами. Используется обычно во множественном числе.",
+      "inBook": true,
+      "examples": [
+        { "en": "We sat in the stalls, close to the stage.", "ru": "Мы сидели в партере, близко к сцене." },
+        { "en": "The stalls were full before the curtain went up.", "ru": "Партер был полон до того, как поднялся занавес." },
+        { "en": "Seats in the stalls cost more than the upper seats.", "ru": "Места в партере стоят дороже, чем места наверху." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прилавки", "киоски"],
+      "meaning": "Небольшие открытые торговые точки на рынке, ярмарке или улице, где продают товары или еду. Используется обычно во множественном числе.",
+      "examples": [
+        { "en": "The market stalls sell fresh fruit and flowers.", "ru": "На рыночных прилавках продают свежие фрукты и цветы." },
+        { "en": "We bought a snack from one of the food stalls.", "ru": "Мы купили закуску в одном из киосков с едой." },
+        { "en": "Each stall at the fair had its own games.", "ru": "У каждого киоска на ярмарке были свои игры." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p118-08-roast-chicken",
+  "english": "roast chicken",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жареный цыплёнок", "жареная курица"],
+      "meaning": "Курица или цыплёнок, запечённые целиком в духовке; обычно подают как основное блюдо обеда или ужина.",
+      "inBook": true,
+      "examples": [
+        { "en": "We're having roast chicken with potatoes for dinner.", "ru": "На ужин у нас жареная курица с картофелем." },
+        { "en": "She stuffed the roast chicken with lemon and herbs.", "ru": "Она нафаршировала курицу лимоном и травами." },
+        { "en": "Roast chicken on Sunday is a family tradition.", "ru": "Жареная курица по воскресеньям — семейная традиция." }
+      ]
+    }
+  ]
+}

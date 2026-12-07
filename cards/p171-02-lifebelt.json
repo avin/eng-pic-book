@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p171-02-lifebelt",
+  "english": "lifebelt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спасательный круг"],
+      "meaning": "Круглый спасательный пояс, который бросают человеку, упавшему в воду, или вешают на борту корабля и у водоёма.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lifeguard threw a lifebelt to the swimmer.", "ru": "Спасатель бросил спасательный круг пловцу." },
+        { "en": "There is a lifebelt on the wall next to the harbour.", "ru": "На стене у гавани висит спасательный круг." }
+      ]
+    }
+  ]
+}

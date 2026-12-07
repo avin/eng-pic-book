@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-06-purse",
+  "english": "purse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кошелёк", "кошелёк для монет"],
+      "meaning": "Небольшой футляр для мелочи и купюр, часто с застёжкой. В британском английском он меньше бумажника.",
+      "inBook": true,
+      "examples": [
+        { "en": "She took a few coins out of her purse.", "ru": "Она достала несколько монет из кошелька." },
+        { "en": "The child counted the money in his purse.", "ru": "Ребёнок пересчитал деньги в своём кошельке." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дамская сумочка", "сумка"],
+      "meaning": "В американском английском так называют женскую сумку, которую носят в руке или на плече. В британском английском для этого обычно говорят handbag.",
+      "examples": [
+        { "en": "She put her keys and lipstick into her purse.", "ru": "Она положила ключи и помаду в свою сумочку." },
+        { "en": "He found the ticket at the bottom of her purse.", "ru": "Он нашёл билет на дне её сумочки." }
+      ]
+    }
+  ],
+  "note": "В британском английском purse обычно значит кошелёк для мелочи, а женскую сумку называют handbag."
+}

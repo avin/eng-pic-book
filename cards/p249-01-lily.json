@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-01-lily",
+  "english": "lily",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "лилия"
+      ],
+      "meaning": "Крупный цветок на длинном стебле, обычно белый, розовый или оранжевый, с сильным приятным запахом.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The white lilies on the table smell wonderful.",
+          "ru": "Белые лилии на столе чудесно пахнут."
+        },
+        {
+          "en": "She bought a bunch of lilies for her mum.",
+          "ru": "Она купила маме букет лилий."
+        }
+      ]
+    }
+  ]
+}

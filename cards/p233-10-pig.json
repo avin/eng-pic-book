@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p233-10-pig",
+  "english": "pig",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свинья"],
+      "meaning": "Домашнее животное с розоватой кожей и коротким хвостом, которое разводят на мясо.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pig rolled happily in the mud on the farm.", "ru": "Свинья весело валялась в грязи на ферме." },
+        { "en": "Our neighbour keeps two pigs at the bottom of his garden.", "ru": "Наш сосед держит двух свиней в конце сада." }
+      ]
+    }
+  ]
+}

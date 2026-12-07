@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-08-greengrocer",
+  "english": "greengrocer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зеленщик", "продавец овощей и фруктов"],
+      "meaning": "Торговец, который продаёт овощи и фрукты в небольшом магазине или на рынке.",
+      "inBook": true,
+      "examples": [
+        { "en": "I buy apples and carrots from the greengrocer on the corner.", "ru": "Я покупаю яблоки и морковь у зеленщика на углу." },
+        { "en": "The greengrocer puts oranges and cabbages outside his shop.", "ru": "Зеленщик выставляет апельсины и капусту перед своим магазином." }
+      ]
+    }
+  ]
+}

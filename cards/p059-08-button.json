@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-08-button",
+  "english": "button",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пуговица"],
+      "meaning": "Маленький предмет на одежде, который продевают в петлю, чтобы застегнуть одежду.",
+      "inBook": true,
+      "examples": [
+        { "en": "One button came off my coat.", "ru": "С моего пальто оторвалась пуговица." },
+        { "en": "Sew the button back on the shirt, please.", "ru": "Пришей, пожалуйста, пуговицу обратно на рубашку." },
+        { "en": "He pressed the button for the lift.", "ru": "Он нажал кнопку вызова лифта." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["застёгивать"],
+      "meaning": "Застёгивать одежду, продевая пуговицы в петли.",
+      "examples": [
+        { "en": "Button your coat before you go outside.", "ru": "Застегни пальто, прежде чем выйти на улицу." },
+        { "en": "She buttoned up her blouse at the top.", "ru": "Она застегнула блузку на верхнюю пуговицу." },
+        { "en": "He buttoned his jacket when the guests arrived.", "ru": "Когда пришли гости, он застегнул пиджак." }
+      ]
+    }
+  ]
+}

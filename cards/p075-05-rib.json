@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-05-rib",
+  "english": "rib",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грудинка", "рёберная часть", "рёбрышко"],
+      "meaning": "Кусок мяса с рёберной части туши, со своей костью. Его обычно запекают или готовят на гриле целиком или порциями.",
+      "inBook": true,
+      "examples": [
+        { "en": "We roasted a rib of beef for Sunday lunch.", "ru": "На воскресный обед мы запекли рёберную часть говядины." },
+        { "en": "Pork ribs are cheaper than fillet and very tasty.", "ru": "Свиные рёбрышки дешевле вырезки и очень вкусные." },
+        { "en": "The ribs were coated in barbecue sauce and grilled slowly.", "ru": "Рёбрышки покрыли барбекю-соусом и медленно обжарили на гриле." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ребро"],
+      "meaning": "Одна из изогнутых костей, которые образуют грудную клетку человека и животных.",
+      "examples": [
+        { "en": "He broke a rib when he fell off his bike.", "ru": "Он сломал ребро, когда упал с велосипеда." },
+        { "en": "The bones that protect your heart and lungs are called ribs.", "ru": "Кости, которые защищают сердце и лёгкие, называются рёбрами." },
+        { "en": "She felt a sharp pain in her side, between two ribs.", "ru": "Она почувствовала резкую боль в боку, между двумя рёбрами." }
+      ]
+    }
+  ]
+}

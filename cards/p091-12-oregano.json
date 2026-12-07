@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-12-oregano",
+  "english": "oregano",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["душица"],
+      "meaning": "Пряное растение с сильным, немного горьковатым ароматом; сушёные листья добавляют в пиццу, томатные соусы и блюда греческой кухни.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sprinkle some dried oregano on the pizza.", "ru": "Посыпьте пиццу сушёной душицей." },
+        { "en": "Oregano gives the tomato sauce a warm, earthy flavour.", "ru": "Душица придаёт томатному соусу тёплый, земляной вкус." },
+        { "en": "She bought a jar of oregano from the market.", "ru": "Она купила на рынке баночку душицы." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-05-teacher",
+  "english": "teacher",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["учитель", "преподаватель"],
+      "meaning": "Человек, который учит детей или взрослых в школе, колледже или университете.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our maths teacher gives us a lot of homework.", "ru": "Наш учитель математики задаёт нам много домашних заданий." },
+        { "en": "She has been a teacher for twenty years.", "ru": "Она работает учителем уже двадцать лет." }
+      ]
+    }
+  ]
+}

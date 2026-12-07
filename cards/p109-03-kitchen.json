@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p109-03-kitchen",
+  "english": "kitchen",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кухня"],
+      "meaning": "Помещение, где готовят еду. В ресторане там работают повара, а гости туда обычно не заходят.",
+      "inBook": true,
+      "examples": [
+        { "en": "The kitchen is closed after ten o'clock.", "ru": "Кухня закрывается после десяти вечера." },
+        { "en": "Our kitchen has a large oven and two sinks.", "ru": "На нашей кухне большая духовка и две раковины." }
+      ]
+    }
+  ]
+}

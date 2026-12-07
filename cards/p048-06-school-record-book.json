@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-06-school-record-book",
+  "english": "school record book",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дневник"],
+      "meaning": "Тетрадь, в которую ученики записывают домашние задания, а учителя и родители — оценки и замечания.",
+      "inBook": true,
+      "examples": [
+        { "en": "Mum checks my school record book every evening.", "ru": "Мама каждый вечер проверяет мой дневник." },
+        { "en": "The teacher wrote a note in my school record book.", "ru": "Учительница написала замечание в моём дневнике." },
+        { "en": "Don't forget to get your school record book signed.", "ru": "Не забудь, чтобы твой дневник подписали." }
+      ]
+    }
+  ]
+}

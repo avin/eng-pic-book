@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p194-12-regulator",
+  "english": "regulator",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["регулятор", "дыхательный автомат"],
+      "meaning": "Устройство на баллоне акваланга, которое понижает давление воздуха до уровня, удобного для дыхания; дайвер вставляет его в рот.",
+      "inBook": true,
+      "examples": [
+        { "en": "Check that the regulator is working before you dive.", "ru": "Проверь, работает ли регулятор, прежде чем нырять." },
+        { "en": "Breathe slowly through the regulator.", "ru": "Дыши медленно через регулятор." },
+        { "en": "The diver’s regulator started to leak bubbles.", "ru": "Из регулятора водолаза начали выходить пузыри." }
+      ]
+    }
+  ]
+}

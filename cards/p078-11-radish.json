@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-11-radish",
+  "english": "radish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["редис", "редиска"],
+      "meaning": "Небольшой круглый корнеплод с красной кожурой и острым жгучим вкусом; обычно его едят сырым, в салатах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add sliced radishes to the green salad.", "ru": "Добавьте нарезанный редис в зелёный салат." },
+        { "en": "Radishes have a peppery taste and a crisp texture.", "ru": "Редис имеет жгучий вкус и хрустящую мякоть." },
+        { "en": "She grew radishes in a window box.", "ru": "Она выращивала редис в ящике на подоконнике." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p015-08-sterilizer",
+  "english": "sterilizer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стерилизатор"],
+      "meaning": "Прибор или контейнер, в котором стерилизуют детские бутылочки и соски горячим паром или специальным раствором.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the bottles in the sterilizer for ten minutes.", "ru": "Положите бутылочки в стерилизатор на десять минут." },
+        { "en": "The electric sterilizer switches itself off when it is finished.", "ru": "Электрический стерилизатор сам выключается, когда процесс закончен." },
+        { "en": "Always rinse the teats before you put them in the sterilizer.", "ru": "Перед тем как положить соски в стерилизатор, всегда их ополаскивайте." }
+      ]
+    }
+  ]
+}

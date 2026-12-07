@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p148-10-pillow",
+  "english": "pillow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "подушка"
+      ],
+      "meaning": "Мягкая подушка, на которую кладут голову во время сна.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She fluffed up her pillow before bed.",
+          "ru": "Перед сном она взбила подушку."
+        },
+        {
+          "en": "This pillow is too hard for my neck.",
+          "ru": "Эта подушка слишком жёсткая для моей шеи."
+        }
+      ]
+    }
+  ]
+}

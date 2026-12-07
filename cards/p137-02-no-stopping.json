@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p137-02-no-stopping",
+  "english": "no stopping",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["остановка запрещена", "стоянка запрещена"],
+      "meaning": "Надпись на знаке: здесь нельзя останавливаться даже ненадолго, например чтобы высадить пассажира.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sign says no stopping, so we drove on.", "ru": "На знаке написано «остановка запрещена», и мы поехали дальше." },
+        { "en": "No stopping is allowed on the red line by the school.", "ru": "У школы, на красной линии, остановка запрещена." },
+        { "en": "We could not stop to drop off the children because of the no stopping rule.", "ru": "Мы не могли остановиться и высадить детей из-за запрета." }
+      ]
+    }
+  ]
+}

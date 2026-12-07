@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-07-swallow",
+  "english": "swallow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ласточка"],
+      "meaning": "Небольшая птица с длинными острыми крыльями и раздвоенным хвостом, которая летает низко над землёй и водой.",
+      "inBook": true,
+      "examples": [
+        { "en": "Swallows nest under the eaves of our house every summer.", "ru": "Ласточки каждое лето вьют гнёзда под карнизом нашего дома." },
+        { "en": "The swallow swooped low over the lake.", "ru": "Ласточка низко спикировала над озером." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["глотать", "проглотить"],
+      "meaning": "Протолкнуть что-либо через горло в желудок.",
+      "examples": [
+        { "en": "He swallowed the tablet with a glass of water.", "ru": "Он проглотил таблетку, запив её стаканом воды." },
+        { "en": "She swallowed hard before answering the question.", "ru": "Она сглотнула, прежде чем ответить на вопрос." }
+      ]
+    }
+  ]
+}

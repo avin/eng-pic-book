@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-14-ceramic-hob",
+  "english": "ceramic hob",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["керамическая конфорка", "керамическая варочная панель"],
+      "meaning": "Плоская стеклокерамическая поверхность с нагревательными зонами, на которой готовят еду в кухонной плите.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wipe the ceramic hob after every use.", "ru": "Протирайте керамическую конфорку после каждого использования." },
+        { "en": "The pan is too big for this ceramic hob.", "ru": "Сковорода слишком большая для этой керамической конфорки." },
+        { "en": "Don't drag heavy pans across the ceramic hob.", "ru": "Не волоките тяжёлые кастрюли по керамической поверхности." }
+      ]
+    }
+  ],
+  "note": "Hob — британское слово для варочной панели; в американском английском — cooktop или stovetop."
+}

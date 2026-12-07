@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p243-08-mussel",
+  "english": "mussel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мидия"],
+      "meaning": "Морской моллюск с двумя тёмными створками раковины; прикрепляется к камням и его едят.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ate steamed mussels with garlic and fresh bread.", "ru": "Мы ели мидии на пару с чесноком и свежим хлебом." },
+        { "en": "Mussels cling to the rocks at low tide.", "ru": "Мидии прилипают к камням при отливе." }
+      ]
+    }
+  ]
+}

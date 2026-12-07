@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p079-08-cherry-tomato",
+  "english": "cherry tomato",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["томат черри", "помидор черри"],
+      "meaning": "Маленький круглый сладкий томат размером с вишню; его едят целиком в салатах или запекают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Halve the cherry tomatoes and toss them with basil.", "ru": "Разрежьте помидоры черри пополам и смешайте с базиликом." },
+        { "en": "A punnet of cherry tomatoes costs a pound.", "ru": "Упаковка помидоров черри стоит фунт." },
+        { "en": "Roast cherry tomatoes make a lovely pasta sauce.", "ru": "Запечённые помидоры черри — отличный соус для пасты." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p163-01-violin",
+  "english": "violin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "скрипка"
+      ],
+      "meaning": "Самый маленький и высокий по звуку смычковый инструмент оркестра; на нём играют, прижимая к плечу.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She has played the violin since she was six.",
+          "ru": "Она играет на скрипке с шести лет."
+        },
+        {
+          "en": "The high notes of the violin sounded beautiful.",
+          "ru": "Высокие ноты скрипки звучали красиво."
+        },
+        {
+          "en": "He bought a second-hand violin for his son.",
+          "ru": "Он купил сыну подержанную скрипку."
+        }
+      ]
+    }
+  ]
+}

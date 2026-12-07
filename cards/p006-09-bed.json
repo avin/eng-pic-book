@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p006-09-bed",
+  "english": "bed",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кровать"],
+      "meaning": "Мебель для сна и отдыха: на ней лежат, укрываясь одеялом.",
+      "inBook": true,
+      "examples": [
+        { "en": "I went to bed early last night.", "ru": "Вчера вечером я лёг спать рано." },
+        { "en": "The bed is made of solid wood.", "ru": "Кровать сделана из массивного дерева." }
+      ]
+    }
+  ]
+}

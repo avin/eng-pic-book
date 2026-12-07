@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-08-pan-fried",
+  "english": "pan fried",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["обжаренный на сковороде", "обжаренный"],
+      "meaning": "Приготовленный на сковороде в небольшом количестве масла, обычно до золотистой корочки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The salmon was pan fried until the skin was crispy.", "ru": "Лосось обжарили на сковороде до хрустящей корочки." },
+        { "en": "Pan fried gnocchi with sage is delicious.", "ru": "Ньокки, обжаренные на сковороде с шалфеем, очень вкусные." },
+        { "en": "I prefer pan fried steak to grilled steak.", "ru": "Я предпочитаю стейк, обжаренный на сковороде, стейку на гриле." }
+      ]
+    }
+  ]
+}

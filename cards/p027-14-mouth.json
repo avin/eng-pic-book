@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p027-14-mouth",
+  "english": "mouth",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рот"],
+      "meaning": "Отверстие на нижней части лица, через которое человек ест, пьёт и говорит.",
+      "inBook": true,
+      "examples": [
+        { "en": "Close your mouth when you chew.", "ru": "Закрой рот, когда жуёшь." },
+        { "en": "She put a sweet in her mouth.", "ru": "Она положила конфету в рот." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["устье"],
+      "meaning": "Место, где река впадает в море или другой водоём.",
+      "examples": [
+        { "en": "The ship sailed out from the mouth of the river.", "ru": "Корабль вышел из устья реки." },
+        { "en": "The town sits at the mouth of the Thames.", "ru": "Город стоит в устье Темзы." }
+      ]
+    }
+  ]
+}

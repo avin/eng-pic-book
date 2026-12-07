@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p112-08-dessert",
+  "english": "dessert",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["десерт"],
+      "meaning": "Сладкое блюдо, которое едят в конце обеда или ужина.",
+      "inBook": true,
+      "examples": [
+        { "en": "What's for dessert?", "ru": "Что на десерт?" },
+        { "en": "I can never resist a chocolate dessert.", "ru": "Я никогда не могу устоять перед шоколадным десертом." },
+        { "en": "We shared a sticky toffee pudding for dessert.", "ru": "На десерт мы разделили один липкий тоффи-пудинг." }
+      ]
+    }
+  ]
+}

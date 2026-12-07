@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-13-grass",
+  "english": "grass",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трава"],
+      "meaning": "Низкое зелёное растение, которое покрывает землю в парках, на лугах и в садах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please do not walk on the grass in the park.", "ru": "Пожалуйста, не ходите по траве в парке." },
+        { "en": "The grass was wet after the rain, so we sat on the bench.", "ru": "Трава была мокрой после дождя, поэтому мы сели на скамью." }
+      ]
+    }
+  ]
+}

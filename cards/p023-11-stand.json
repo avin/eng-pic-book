@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-11-stand",
+  "english": "stand",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подставка", "стойка"],
+      "meaning": "Устройство или приспособление, на которое что-то ставят или вешают, чтобы оно держалось устойчиво.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the tools on the stand so they stay dry.", "ru": "Положите инструменты на подставку, чтобы они не намокли." },
+        { "en": "The lamp has a heavy metal stand.", "ru": "У лампы тяжёлая металлическая подставка." },
+        { "en": "She put the flower pot on a wooden stand.", "ru": "Она поставила цветочный горшок на деревянную подставку." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["стоять", "вставать"],
+      "meaning": "Находиться в вертикальном положении на ногах или на основании; также — подниматься на ноги.",
+      "examples": [
+        { "en": "Please stand still while I take your photo.", "ru": "Пожалуйста, стойте спокойно, пока я фотографирую вас." },
+        { "en": "The old church stands at the top of the hill.", "ru": "Старая церковь стоит на вершине холма." },
+        { "en": "Everyone had to stand up when the head teacher came in.", "ru": "Все встали, когда вошёл директор." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["киоск", "торговый прилавок"],
+      "meaning": "Небольшой открытый или закрытый лоток, где продают товары на рынке, на улице или на вокзале.",
+      "examples": [
+        { "en": "She sells fresh fruit at a market stand on Saturdays.", "ru": "По субботам она продаёт свежие фрукты на рыночном прилавке." },
+        { "en": "The newspaper stand near the station is open until midnight.", "ru": "Газетный киоск у вокзала работает до полуночи." },
+        { "en": "We bought hot chestnuts from a stand on the corner.", "ru": "Мы купили горячие каштаны в киоске на углу." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Stand up for yourself.", "ru": "Постоять за себя." }
+  ]
+}

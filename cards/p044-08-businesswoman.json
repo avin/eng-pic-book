@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-08-businesswoman",
+  "english": "businesswoman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бизнес-леди", "деловая женщина", "предпринимательница"],
+      "meaning": "Женщина, которая занимается бизнесом или руководит компанией.",
+      "inBook": true,
+      "examples": [
+        { "en": "The businesswoman opened her first office in London.", "ru": "Бизнес-леди открыла свой первый офис в Лондоне." },
+        { "en": "Many young women dream of becoming a businesswoman.", "ru": "Многие молодые женщины мечтают стать бизнес-леди." },
+        { "en": "The businesswoman gave a short speech at the conference.", "ru": "Деловая женщина выступила с короткой речью на конференции." }
+      ]
+    }
+  ]
+}

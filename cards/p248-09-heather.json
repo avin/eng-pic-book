@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-09-heather",
+  "english": "heather",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вереск"],
+      "meaning": "Низкий вечнозелёный кустарник с мелкими розовыми или фиолетовыми цветками, который растёт на пустошах и торфяниках.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hillside was covered with purple heather in August.", "ru": "В августе склон холма был покрыт фиолетовым вереском." },
+        { "en": "We walked across the moor through the heather.", "ru": "Мы шли по пустоши сквозь заросли вереска." }
+      ]
+    }
+  ]
+}

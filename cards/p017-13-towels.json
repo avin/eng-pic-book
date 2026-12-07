@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-13-towels",
+  "english": "towels",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["полотенца", "полотенце"],
+      "meaning": "Мягкие ткани для вытирания тела или посуды; во множественном числе говорят о нескольких полотенцах, например, о запасе в доме.",
+      "inBook": true,
+      "examples": [
+        { "en": "The clean towels are in the cupboard on the landing.", "ru": "Чистые полотенца лежат в шкафу на площадке." },
+        { "en": "We need to buy more towels for the guest room.", "ru": "Нужно купить ещё полотенец для гостевой комнаты." }
+      ]
+    }
+  ]
+}

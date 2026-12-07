@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-03-stationery",
+  "english": "stationery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["канцтовары"],
+      "meaning": "Ручки, карандаши, бумага, конверты, блокноты и другие принадлежности для письма и работы в офисе.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need to buy some stationery for school.", "ru": "Мне нужно купить канцтовары для школы." },
+        { "en": "The stationery department sells pens, notebooks and envelopes.", "ru": "В отделе канцтоваров продаются ручки, блокноты и конверты." },
+        { "en": "She writes her letters on expensive stationery.", "ru": "Она пишет письма на дорогой писчей бумаге." }
+      ]
+    }
+  ],
+  "note": "Не путайте с stationary (неподвижный, стоящий на месте): в слове stationery вторая часть -ery, как в слове «канцелярия»."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-06-top-tier",
+  "english": "top tier",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["верхний слой", "верхний ярус"],
+      "meaning": "Верхний ярус многоярусного торта. Обычно он самый маленький; в Британии его часто оставляют до крестин ребёнка.",
+      "inBook": true,
+      "examples": [
+        { "en": "Traditionally, the top tier is saved for the christening.", "ru": "По традиции верхний ярус торта оставляют для крестин." },
+        { "en": "The top tier was smaller and decorated with sugar roses.", "ru": "Верхний ярус был меньше и украшен сахарными розами." },
+        { "en": "Lift off the top tier before you cut the cake.", "ru": "Прежде чем резать торт, снимите верхний ярус." }
+      ]
+    }
+  ]
+}

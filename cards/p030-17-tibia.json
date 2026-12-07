@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-17-tibia",
+  "english": "tibia",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["большеберцовая кость"],
+      "meaning": "Более крупная из двух костей голени, расположенная с внутренней стороны ноги под коленом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tibia is the larger of the two bones in the lower leg.", "ru": "Большеберцовая кость — более крупная из двух костей голени." },
+        { "en": "He fractured his tibia during a football match.", "ru": "Он сломал большеберцовую кость во время футбольного матча." },
+        { "en": "The surgeon fixed the tibia with a metal plate.", "ru": "Хирург скрепил большеберцовую кость металлической пластиной." }
+      ]
+    }
+  ]
+}

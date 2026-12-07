@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-15-gull",
+  "english": "gull",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чайка"],
+      "meaning": "Морская птица с белым телом и серыми крыльями; часто кружит над пляжами, портами и городскими улицами.",
+      "inBook": true,
+      "examples": [
+        { "en": "Gulls circled above the harbour, screaming for food.", "ru": "Над гаванью кружили чайки и громко кричали в поисках еды." },
+        { "en": "A gull stole a chip right out of the boy's hand.", "ru": "Чайка вытащила чипсину прямо из руки мальчика." },
+        { "en": "We heard the gulls calling early in the morning by the sea.", "ru": "Рано утром у моря мы слышали крики чаек." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-12-round-neck",
+  "english": "round neck",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["круглая горловина", "круглый вырез"],
+      "meaning": "Круглый вырез на футболке или свитере, плотно облегающий шею.",
+      "inBook": true,
+      "examples": [
+        { "en": "She prefers a t-shirt with a round neck.", "ru": "Она предпочитает футболку с круглой горловиной." },
+        { "en": "The round neck of the sweater is a little tight.", "ru": "Круглая горловина свитера немного тесновата." },
+        { "en": "A round neck looks casual and simple.", "ru": "Круглая горловина выглядит просто и повседневно." }
+      ]
+    }
+  ]
+}

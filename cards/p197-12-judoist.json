@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-12-judoist",
+  "english": "judoist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дзюдоист"],
+      "meaning": "Спортсмен, который занимается дзюдо или участвует в соревнованиях по нему.",
+      "inBook": true,
+      "examples": [
+        { "en": "The judoist bowed before the match began.", "ru": "Дзюдоист поклонился перед началом схватки." },
+        { "en": "She is a talented judoist and has won several medals.", "ru": "Она талантливая дзюдоистка и выиграла несколько медалей." },
+        { "en": "Every judoist must learn how to fall safely.", "ru": "Каждый дзюдоист должен уметь безопасно падать." }
+      ]
+    }
+  ],
+  "note": "Для женщины — «дзюдоистка»."
+}

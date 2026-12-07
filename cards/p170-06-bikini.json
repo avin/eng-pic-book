@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p170-06-bikini",
+  "english": "bikini",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бикини"],
+      "meaning": "Женский раздельный купальник из двух частей: верха и низа.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought a new red bikini for her holiday in Spain.", "ru": "Она купила новое красное бикини для отпуска в Испании." },
+        { "en": "Bikinis are very popular on the beaches in the south.", "ru": "Бикини очень популярны на пляжах юга." }
+      ]
+    }
+  ]
+}

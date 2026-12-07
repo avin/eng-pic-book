@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p015-04-high-chair",
+  "english": "high chair",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["высокий стул", "высокий детский стульчик"],
+      "meaning": "Детский стульчик на высоких ножках со столиком-подносом, за которым кормят малыша.",
+      "inBook": true,
+      "examples": [
+        { "en": "Strap the baby into the high chair before lunch.", "ru": "Перед обедом пристегните малыша в высокий стульчик." },
+        { "en": "She threw her spoon on the floor from the high chair.", "ru": "Она уронила ложку на пол со своего высокого стульчика." },
+        { "en": "The high chair folds away when we don't need it.", "ru": "Высокий стульчик складывается, когда он не нужен." }
+      ]
+    }
+  ]
+}

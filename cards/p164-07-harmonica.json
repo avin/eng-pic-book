@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-07-harmonica",
+  "english": "harmonica",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["губная гармоника", "губная гармошка"],
+      "meaning": "Маленький духовой инструмент, который держат у рта и играют, дуя в него и вдыхая; помещается в карман.",
+      "inBook": true,
+      "examples": [
+        { "en": "He played a tune on his harmonica by the campfire.", "ru": "Он сыграл мелодию на губной гармонике у костра." },
+        { "en": "A harmonica is small enough to fit in a pocket.", "ru": "Губная гармоника достаточно мала, чтобы поместиться в карман." },
+        { "en": "Blues musicians often use a harmonica in their songs.", "ru": "Блюзовые музыканты часто используют губную гармонику в своих песнях." }
+      ]
+    }
+  ]
+}

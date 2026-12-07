@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-08-kickboxing",
+  "english": "kickboxing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кикбоксинг"],
+      "meaning": "Боевой вид спорта, в котором соперники наносят удары руками и ногами.",
+      "inBook": true,
+      "examples": [
+        { "en": "She takes kickboxing classes twice a week.", "ru": "Она ходит на занятия по кикбоксингу дважды в неделю." },
+        { "en": "Kickboxing builds strength, speed and stamina.", "ru": "Кикбоксинг развивает силу, скорость и выносливость." },
+        { "en": "He won the national kickboxing championship last year.", "ru": "В прошлом году он выиграл чемпионат страны по кикбоксингу." }
+      ]
+    }
+  ]
+}

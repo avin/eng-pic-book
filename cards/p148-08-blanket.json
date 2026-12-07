@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p148-08-blanket",
+  "english": "blanket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плед", "одеяло"],
+      "meaning": "Тёплое покрывало, которым укрываются, сидя или лёжа, чтобы согреться.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wrapped a blanket around her shoulders.", "ru": "Она накинула плед на плечи." },
+        { "en": "Could I have another blanket, please? It's cold.", "ru": "Можно ещё один плед? Здесь холодно." },
+        { "en": "We spread a blanket on the grass for the picnic.", "ru": "Мы расстелили плед на траве для пикника." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["покров", "пелена"],
+      "meaning": "Толстый слой, который полностью покрывает поверхность, например снег или туман.",
+      "examples": [
+        { "en": "A blanket of snow covered the fields.", "ru": "Поля покрыл толстый слой снега." },
+        { "en": "A blanket of fog hung over the river.", "ru": "Над рекой висела пелена тумана." }
+      ]
+    }
+  ]
+}

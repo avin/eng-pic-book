@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p099-10-white-flour",
+  "english": "white flour",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "белая мука",
+        "пшеничная мука"
+      ],
+      "meaning": "Мука из очищенного пшеничного зерна, без отрубей. Из неё пекут светлый хлеб, пироги и печенье.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Use plain white flour for the sponge cake.",
+          "ru": "Для бисквита используйте обычную белую муку."
+        },
+        {
+          "en": "White flour gives a lighter texture than wholemeal.",
+          "ru": "Белая мука даёт более воздушную текстуру, чем цельнозерновая."
+        },
+        {
+          "en": "She dusted the worktop with white flour before rolling out the dough.",
+          "ru": "Перед тем как раскатать тесто, она присыпала стол белой мукой."
+        }
+      ]
+    }
+  ],
+  "note": "В британских рецептах её часто называют plain flour (без разрыхлителя) или strong white flour (для хлеба)."
+}

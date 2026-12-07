@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p174-13-wall",
+  "english": "wall",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стенка", "живая стенка защитников"],
+      "meaning": "В футболе: группа защитников, которые стоят плотной линией перед своими воротами, когда соперник бьёт штрафной или свободный удар.",
+      "inBook": true,
+      "examples": [
+        { "en": "The defenders formed a wall to block the free kick.", "ru": "Защитники встали стенкой, чтобы закрыть свободный удар." },
+        { "en": "The ball bounced off the wall of players.", "ru": "Мяч отскочил от стенки из игроков." },
+        { "en": "The striker tried to curl the shot over the wall.", "ru": "Нападающий попытался пробить по дуге над стенкой." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стена"],
+      "meaning": "Вертикальная конструкция из кирпича, камня или бетона, которая отгораживает одно пространство от другого или ограждает территорию.",
+      "examples": [
+        { "en": "We hung a painting on the wall above the sofa.", "ru": "Мы повесили картину на стену над диваном." },
+        { "en": "They built a high stone wall around the garden.", "ru": "Они построили высокую каменную стену вокруг сада." }
+      ]
+    }
+  ]
+}

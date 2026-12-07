@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p116-15-egg-white",
+  "english": "egg white",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "белок"
+      ],
+      "meaning": "Прозрачная жидкость вокруг желтка; при взбивании она превращается в пышную пену.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Whisk the egg white until it forms stiff peaks.",
+          "ru": "Взбейте белок до жёстких пиков."
+        },
+        {
+          "en": "She beat the egg white into a light foam.",
+          "ru": "Она взбила белок в лёгкую пену."
+        },
+        {
+          "en": "Egg white contains very little fat.",
+          "ru": "В яичном белке почти нет жира."
+        }
+      ]
+    }
+  ]
+}

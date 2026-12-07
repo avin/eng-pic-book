@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-13-schoolgirl",
+  "english": "schoolgirl",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["школьница"],
+      "meaning": "Девочка, которая учится в школе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The schoolgirl read her book under the tree.", "ru": "Школьница читала книгу под деревом." },
+        { "en": "A schoolgirl in a green uniform waited at the bus stop.", "ru": "Школьница в зелёной форме ждала на остановке." },
+        { "en": "She was a bright schoolgirl with lots of friends.", "ru": "Она была способной школьницей с большим количеством друзей." }
+      ]
+    }
+  ]
+}

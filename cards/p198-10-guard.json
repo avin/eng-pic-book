@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p198-10-guard",
+  "english": "guard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "шлем",
+        "защитное снаряжение"
+      ],
+      "meaning": "Защитное приспособление, которое надевают на голову или другую часть тела, чтобы смягчить удары во время спорта.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He wore a padded guard over his head.",
+          "ru": "Он был в мягком защитном шлеме."
+        },
+        {
+          "en": "A good guard protects the head during sparring.",
+          "ru": "Хороший шлем защищает голову во время спарринга."
+        },
+        {
+          "en": "Always check that your guard fits snugly.",
+          "ru": "Всегда проверяй, плотно ли сидит защита."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "стойка"
+      ],
+      "meaning": "Защитная стойка боксёра или борца: руки подняты к лицу, корпус готов к защите и ответным действиям.",
+      "examples": [
+        {
+          "en": "Keep your guard up at all times.",
+          "ru": "Держи стойку всё время."
+        },
+        {
+          "en": "He dropped his guard for a second and was hit.",
+          "ru": "Он на секунду опустил защиту и получил удар."
+        },
+        {
+          "en": "She stood in guard, waiting for an opening.",
+          "ru": "Она стояла в стойке и ждала удобного момента."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "off guard",
+      "ru": "врасплох"
+    },
+    {
+      "en": "on guard",
+      "ru": "начеку"
+    }
+  ]
+}

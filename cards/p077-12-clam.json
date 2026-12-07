@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p077-12-clam",
+  "english": "clam",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["съедобный моллюск", "моллюск"],
+      "meaning": "Двустворчатый морской или речной моллюск с округлой раковиной; его едят варёным или в супах, а живёт он в песке и иле.",
+      "inBook": true,
+      "examples": [
+        { "en": "We dug for clams on the beach at low tide.", "ru": "Мы выкапывали моллюсков на пляже во время отлива." },
+        { "en": "Clam chowder is a thick soup made with clams.", "ru": "Клэм-чаудер — густой суп с моллюсками." },
+        { "en": "Steamed clams with butter and parsley taste delicious.", "ru": "Паровые моллюски с маслом и петрушкой очень вкусные." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-16-football-shirt",
+  "english": "football shirt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["футбольная форма", "футболка"],
+      "meaning": "Игровая футболка футболиста с номером и эмблемой команды; болельщики тоже носят такие футболки.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wore his favourite football shirt to the match.", "ru": "Он надел свою любимую футбольную футболку на матч." },
+        { "en": "Old football shirts from the nineties are very popular now.", "ru": "Старые футбольные футболки девяностых сейчас очень популярны." }
+      ]
+    }
+  ]
+}

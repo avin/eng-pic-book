@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p089-07-sesame-seed",
+  "english": "sesame seed",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кунжут", "семя кунжута"],
+      "meaning": "Мелкое плоское семя кунжута, белое или чёрное; его посыпают булочки и используют в восточной кухне и для халвы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bread roll was topped with sesame seeds.", "ru": "Булочку посыпали кунжутом." },
+        { "en": "Tahini is a paste made from ground sesame seeds.", "ru": "Тахини — паста из молотого кунжута." },
+        { "en": "Toast the sesame seeds lightly before serving.", "ru": "Слегка обжарьте кунжут перед подачей." }
+      ]
+    }
+  ]
+}

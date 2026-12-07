@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-07-swimsuit",
+  "english": "swimsuit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плавательный костюм", "купальник"],
+      "meaning": "Облегающая одежда для плавания и занятий в бассейне.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought a new swimsuit for the summer.", "ru": "Она купила новый купальник на лето." },
+        { "en": "Competitors must wear a proper swimsuit, not shorts.", "ru": "Участники соревнований должны быть в плавательном костюме, а не в шортах." },
+        { "en": "Her swimsuit was still wet from the morning swim.", "ru": "Её купальник был ещё мокрым после утреннего заплыва." }
+      ]
+    }
+  ]
+}

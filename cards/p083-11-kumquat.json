@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-11-kumquat",
+  "english": "kumquat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кумкват"],
+      "meaning": "Маленький овальный оранжевый цитрусовый плод, похожий на мандарин; его едят целиком, вместе с сладковатой кожурой.",
+      "inBook": true,
+      "examples": [
+        { "en": "A kumquat is small enough to eat whole, skin and all.", "ru": "Кумкват достаточно маленький, чтобы съесть его целиком, вместе с кожурой." },
+        { "en": "She made marmalade from kumquats and lemons.", "ru": "Она сварила мармелад из кумкватов и лимонов." },
+        { "en": "The kumquat tree was covered in bright orange fruit.", "ru": "Дерево кумквата было усыпано ярко-оранжевыми плодами." }
+      ]
+    }
+  ]
+}

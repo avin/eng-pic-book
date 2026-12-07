@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-03-share-price",
+  "english": "share price",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цена акций"],
+      "meaning": "Стоимость одной акции компании на бирже в данный момент. Она постоянно меняется.",
+      "inBook": true,
+      "examples": [
+        { "en": "The share price fell sharply after the bad news.", "ru": "После плохих новостей цена акций резко упала." },
+        { "en": "Check the share price in the paper every morning.", "ru": "Каждое утро смотрите цену акций в газете." },
+        { "en": "The share price of the company doubled last year.", "ru": "В прошлом году цена акций компании удвоилась." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-08-earth",
+  "english": "Earth",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "Земля"
+      ],
+      "meaning": "Третья планета от Солнца; наш дом, единственная известная планета, где есть жизнь.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The Earth goes round the Sun once a year.",
+          "ru": "Земля раз в год обходит вокруг Солнца."
+        },
+        {
+          "en": "Seventy per cent of the Earth is covered by water.",
+          "ru": "Около семидесяти процентов поверхности Земли покрыто водой."
+        },
+        {
+          "en": "Astronauts saw the Earth through the window of the spacecraft.",
+          "ru": "Астронавты видели Землю в иллюминатор космического корабля."
+        }
+      ]
+    }
+  ],
+  "note": "Строчное earth означает почву или сушу."
+}

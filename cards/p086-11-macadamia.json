@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p086-11-macadamia",
+  "english": "macadamia",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["макадамия", "орех макадамия"],
+      "meaning": "Круглый маслянистый орех австралийского происхождения с мягким вкусом; его едят жареным или добавляют в шоколад и печенье.",
+      "inBook": true,
+      "examples": [
+        { "en": "She added macadamia nuts to the cookie dough.", "ru": "Она добавила орехи макадамия в тесто для печенья." },
+        { "en": "These chocolates have a macadamia centre.", "ru": "Внутри этих шоколадных конфет есть орех макадамия." },
+        { "en": "Macadamias are quite expensive, so we buy them rarely.", "ru": "Орехи макадамия довольно дорогие, поэтому мы покупаем их редко." }
+      ]
+    }
+  ]
+}

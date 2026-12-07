@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-13-whiskers",
+  "english": "whiskers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["усы"],
+      "meaning": "Длинные жёсткие волоски на морде кошек, мышей и других животных; помогают им чувствовать предметы вокруг.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cat's whiskers twitched when it smelled the fish.", "ru": "Усы кошки дрогнули, когда она почуяла рыбу." },
+        { "en": "Mice have sensitive whiskers that help them find their way in the dark.", "ru": "У мышей чувствительные усы, которые помогают находить дорогу в темноте." },
+        { "en": "The kitten's whiskers were long and white.", "ru": "Усы у котёнка были длинные и белые." }
+      ]
+    }
+  ],
+  "note": "Обычно во множественном числе. Усы человека — moustache."
+}

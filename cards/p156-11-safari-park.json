@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-11-safari-park",
+  "english": "safari park",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парк сафари"],
+      "meaning": "Большая огороженная территория, где дикие животные живут почти на свободе, а посетители смотрят на них из машины.",
+      "inBook": true,
+      "examples": [
+        { "en": "We drove slowly through the safari park to see the giraffes.", "ru": "Мы медленно ехали по парку сафари, чтобы увидеть жирафов." },
+        { "en": "You can see lions from the car at the safari park.", "ru": "В парке сафари львов можно увидеть прямо из машины." },
+        { "en": "The safari park is two hours from our house.", "ru": "Парк сафари находится в двух часах езды от нашего дома." }
+      ]
+    }
+  ]
+}

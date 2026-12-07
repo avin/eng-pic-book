@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p148-01-carousel",
+  "english": "carousel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["транспортёр", "багажная лента"],
+      "meaning": "Движущаяся лента в зале прилёта аэропорта, по которой выезжает багаж пассажиров.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our suitcases were already on the carousel.", "ru": "Наши чемоданы уже были на транспортёре." },
+        { "en": "Wait by carousel number four for your bags.", "ru": "Ждите багаж у транспортёра номер четыре." },
+        { "en": "My bag was the last one to come off the carousel.", "ru": "Моя сумка была последней, которая выехала с транспортёра." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карусель"],
+      "meaning": "Аттракцион с сиденьями или лошадками, который кружится на ярмарке или в парке.",
+      "examples": [
+        { "en": "The children rode the carousel at the fair.", "ru": "Дети катались на карусели на ярмарке." },
+        { "en": "The painted horses on the carousel looked magical.", "ru": "Нарисованные лошадки на карусели выглядели волшебно." }
+      ]
+    }
+  ]
+}

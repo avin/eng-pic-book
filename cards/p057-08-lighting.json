@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-08-lighting",
+  "english": "lighting",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["светильники"],
+      "meaning": "Лампы, люстры, торшеры и другие осветительные приборы; также отдел магазина, где их продают.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lighting department sells lamps and ceiling lights.", "ru": "В отделе светильников продаются лампы и потолочные светильники." },
+        { "en": "We bought a new pendant light for the kitchen.", "ru": "Для кухни мы купили новый подвесной светильник." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["освещение"],
+      "meaning": "Свет в помещении или на улице и то, как он организован; качество освещения.",
+      "examples": [
+        { "en": "The lighting in the hall is too dim to read.", "ru": "Освещение в холле слишком тусклое, чтобы читать." },
+        { "en": "Good lighting makes the photos look much better.", "ru": "Хорошее освещение делает фотографии намного лучше." }
+      ]
+    }
+  ]
+}

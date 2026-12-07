@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-04-mouse",
+  "english": "mouse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мышь"],
+      "meaning": "Маленький грызун с длинным хвостом, который живёт в домах, полях и амбарах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A mouse ran under the sofa when the cat came in.", "ru": "Мышь юркнула под диван, когда пришла кошка." },
+        { "en": "There was a mouse in the kitchen cupboard last night.", "ru": "Прошлой ночью в кухонном шкафу была мышь." },
+        { "en": "The field mouse collected seeds for the winter.", "ru": "Полевая мышь запасала семена на зиму." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["компьютерная мышь", "мышка"],
+      "meaning": "Небольшое устройство, которое двигают по столу, чтобы перемещать курсор на экране компьютера.",
+      "examples": [
+        { "en": "Click the left button on the mouse to open the file.", "ru": "Нажмите левую кнопку мыши, чтобы открыть файл." },
+        { "en": "My mouse stopped working, so I bought a new one.", "ru": "Мышка сломалась, и я купил новую." },
+        { "en": "Use the mouse to drag the window into the corner.", "ru": "Перетащите окно в угол с помощью мыши." }
+      ]
+    }
+  ]
+}

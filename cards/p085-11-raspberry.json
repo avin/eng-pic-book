@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p085-11-raspberry",
+  "english": "raspberry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["малина"],
+      "meaning": "Мелкая сочная ягода красного цвета, состоящая из множества маленьких зёрнышек; растёт на кустах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Raspberries are soft, so handle them gently.", "ru": "Малина мягкая, поэтому обращайтесь с ней осторожно." },
+        { "en": "We picked a bowl of raspberries from the bushes.", "ru": "Мы собрали миску малины с кустов." },
+        { "en": "She put a few raspberries on her yogurt.", "ru": "Она положила несколько ягод малины в йогурт." }
+      ]
+    }
+  ]
+}

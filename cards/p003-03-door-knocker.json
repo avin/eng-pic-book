@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-03-door-knocker",
+  "english": "door knocker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дверное кольцо", "дверной молоток"],
+      "meaning": "Металлическое кольцо или молоточек на входной двери, которым стучат, чтобы привлечь внимание хозяев.",
+      "inBook": true,
+      "examples": [
+        { "en": "She knocked on the door with the brass knocker.", "ru": "Она постучала в дверь медным дверным молотком." },
+        { "en": "The door knocker shaped like a lion looked very old.", "ru": "Дверное кольцо в форме льва выглядело очень старым." },
+        { "en": "Give the door knocker a few sharp raps.", "ru": "Постучите дверным молотком несколько раз." }
+      ]
+    }
+  ]
+}

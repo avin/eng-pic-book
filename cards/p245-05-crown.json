@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-05-crown",
+  "english": "crown",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крона"],
+      "meaning": "Верхняя часть дерева, где растут ветви и листва; вся густая «шапка» листьев над стволом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The crown of the oak tree spread wide over the lawn.", "ru": "Крона дуба широко раскинулась над газоном." },
+        { "en": "Birds were nesting high in the crown.", "ru": "Высоко в кроне птицы свили гнёзда." },
+        { "en": "A strong wind shook the tops of the trees and their crowns.", "ru": "Сильный ветер качал верхушки деревьев и их кроны." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["корона"],
+      "meaning": "Украшение в виде обруча с драгоценностями, которое носит король или королева; символ королевской власти.",
+      "examples": [
+        { "en": "The queen wore a golden crown at the ceremony.", "ru": "На церемонии королева носила золотую корону." },
+        { "en": "The king placed the crown on his head.", "ru": "Король надел корону на голову." },
+        { "en": "A jewelled crown sat on a velvet cushion.", "ru": "На бархатной подушке лежала корона, украшенная драгоценностями." }
+      ]
+    }
+  ]
+}

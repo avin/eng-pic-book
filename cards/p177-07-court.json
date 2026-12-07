@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p177-07-court",
+  "english": "court",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баскетбольная площадка", "площадка"],
+      "meaning": "Специально размеченная площадка, на которой играют в баскетбол, теннис или другие игры с мячом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children played basketball on the outdoor court.", "ru": "Дети играли в баскетбол на открытой площадке." },
+        { "en": "The players ran back onto the court after the break.", "ru": "После перерыва игроки вышли обратно на площадку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["суд", "зал суда"],
+      "meaning": "Судебное учреждение или помещение, где судья рассматривает дела и выносит решения.",
+      "examples": [
+        { "en": "The case will be heard in court next week.", "ru": "На следующей неделе дело будут слушать в суде." },
+        { "en": "She went to court to fight for her rights.", "ru": "Она пошла в суд, чтобы отстаивать свои права." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-02-ring-finger",
+  "english": "ring finger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["безымянный палец"],
+      "meaning": "Четвёртый палец руки, между средним и мизинцем; на него обычно надевают обручальное кольцо.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wears her wedding ring on her ring finger.", "ru": "Обручальное кольцо она носит на безымянном пальце." },
+        { "en": "He cut his ring finger while chopping onions.", "ru": "Он порезал безымянный палец, резав лук." }
+      ]
+    }
+  ]
+}

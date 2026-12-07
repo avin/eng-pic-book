@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-16-ambulatory",
+  "english": "ambulatory",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["амбулаторий", "обходная галерея"],
+      "meaning": "Крытый проход вокруг алтарной части собора, за алтарём и вдоль апсиды, по которому можно обойти хор.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pilgrims walked slowly around the ambulatory behind the altar.", "ru": "Паломники медленно обходили амбулаторий за алтарём." },
+        { "en": "Small chapels open off the ambulatory on the outside.", "ru": "От амбулатория с наружной стороны отходят небольшие капеллы." }
+      ]
+    }
+  ]
+}

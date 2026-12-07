@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-03-earthenware-dish",
+  "english": "earthenware dish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["керамический горшочек", "керамическая форма"],
+      "meaning": "Посуда из обожжённой глины, в которой запекают блюдо и подают его прямо на стол.",
+      "inBook": true,
+      "examples": [
+        { "en": "Bake the chicken and potatoes in an earthenware dish.", "ru": "Запеките курицу с картофелем в керамическом горшочке." },
+        { "en": "The soup is served in individual earthenware dishes.", "ru": "Суп подают в отдельных керамических горшочках." },
+        { "en": "Be careful, the earthenware dish is very hot.", "ru": "Осторожно, керамический горшочек очень горячий." }
+      ]
+    }
+  ]
+}

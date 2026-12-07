@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-08-footpath",
+  "english": "footpath",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пешеходная тропа", "пешеходная дорожка"],
+      "meaning": "Узкая дорожка для пешеходов в парке, в поле или в сельской местности. В Британии footpath — это не тротуар, а общедоступная тропа.",
+      "inBook": true,
+      "examples": [
+        { "en": "Follow the footpath across the field to the village.", "ru": "Идите по пешеходной тропе через поле к деревне." },
+        { "en": "The footpath is closed because of the building work.", "ru": "Пешеходная дорожка закрыта из-за строительных работ." }
+      ]
+    }
+  ],
+  "note": "В британском английском тротуар — pavement; footpath означает пешеходную тропу."
+}

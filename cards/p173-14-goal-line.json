@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-14-goal-line",
+  "english": "goal line",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["линия ворот"],
+      "meaning": "Белая линия поперёк поля, на которой стоят ворота; если мяч полностью пересёк её, засчитывается гол.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ball had crossed the goal line before the keeper caught it.", "ru": "Мяч пересёк линию ворот, прежде чем вратарь его поймал." },
+        { "en": "A defender cleared the ball off the goal line.", "ru": "Защитник выбил мяч с линии ворот." }
+      ]
+    }
+  ]
+}

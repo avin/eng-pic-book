@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-05-milk-carton",
+  "english": "milk carton",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["пакет молока"],
+      "meaning": "Картонная упаковка молока, обычно прямоугольная, с крышкой или пробкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "There's a milk carton in the fridge.", "ru": "В холодильнике стоит пакет молока." },
+        { "en": "Please pick up a milk carton on your way home.", "ru": "Купи, пожалуйста, пакет молока по дороге домой." },
+        { "en": "The milk carton is almost empty.", "ru": "Пакет молока почти пустой." }
+      ]
+    }
+  ]
+}

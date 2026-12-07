@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-08-kneecap",
+  "english": "kneecap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коленная чашечка", "надколенник"],
+      "meaning": "Плоская кость впереди колена, которая защищает коленный сустав.",
+      "inBook": true,
+      "examples": [
+        { "en": "He scraped his kneecap on the rough pavement.", "ru": "Он ободрал коленную чашечку о шершавый асфальт." },
+        { "en": "The kneecap slides up and down when the knee bends.", "ru": "Коленная чашечка скользит вверх и вниз, когда сгибается колено." }
+      ]
+    }
+  ]
+}

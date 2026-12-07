@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-09-inflatable-dinghy",
+  "english": "inflatable dinghy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["надувная лодка"],
+      "meaning": "Лёгкая лодка из прочной ткани или резины, которую надувают воздухом.",
+      "inBook": true,
+      "examples": [
+        { "en": "We inflated the dinghy with a foot pump.", "ru": "Мы накачали надувную лодку ножным насосом." },
+        { "en": "The inflatable dinghy bobbed beside the yacht.", "ru": "Надувная лодка покачивалась рядом с яхтой." }
+      ]
+    }
+  ]
+}

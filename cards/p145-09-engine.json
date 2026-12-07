@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-09-engine",
+  "english": "engine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["локомотив", "паровоз", "тепловоз"],
+      "meaning": "Мощная машина, которая тянет вагоны поезда. В её кабине сидит машинист.",
+      "inBook": true,
+      "examples": [
+        { "en": "The engine pulled twelve carriages up the hill.", "ru": "Локомотив тянул двенадцать вагонов в гору." },
+        { "en": "The driver checked the engine before the journey.", "ru": "Машинист проверил локомотив перед отправлением." },
+        { "en": "A new engine was attached to the front of the train.", "ru": "К переду поезда прицепили новый локомотив." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["двигатель", "мотор"],
+      "meaning": "Механизм, который приводит в движение автомобиль, самолёт или лодку.",
+      "examples": [
+        { "en": "The engine started with a loud roar.", "ru": "Двигатель заурчал и завёлся." },
+        { "en": "My car engine needs a new oil filter.", "ru": "Двигателю моей машины нужен новый масляный фильтр." }
+      ]
+    }
+  ]
+}

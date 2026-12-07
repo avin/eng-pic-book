@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p088-08-pearl-barley",
+  "english": "pearl barley",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перловая крупа", "перловка"],
+      "meaning": "Крупа из ячменя с отшлифованными круглыми зёрнами; её варят в супах и гарнирах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add pearl barley to the vegetable soup.", "ru": "Добавьте перловку в овощной суп." },
+        { "en": "Pearl barley takes about forty minutes to cook.", "ru": "Перловка варится около сорока минут." },
+        { "en": "We served the lamb with pearl barley and carrots.", "ru": "Баранину мы подали с перловкой и морковью." }
+      ]
+    }
+  ]
+}

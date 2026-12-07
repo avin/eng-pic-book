@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p094-02-camembert",
+  "english": "camembert",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["камамбер"],
+      "meaning": "Мягкий французский сыр с белой корочкой и кремовой сердцевиной; его часто подают тёплым.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had camembert and grapes for dessert.", "ru": "На десерт у нас были камамбер и виноград." },
+        { "en": "The camembert was soft and runny in the middle.", "ru": "Камамбер был мягким и текучим в середине." },
+        { "en": "Bake the whole camembert in its box for twenty minutes.", "ru": "Запекайте целый камамбер в коробочке двадцать минут." }
+      ]
+    }
+  ]
+}

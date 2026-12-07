@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-07-ointment",
+  "english": "ointment",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мазь"],
+      "meaning": "Густое лекарство, которое наносят на кожу, чтобы лечить ожоги, раны, сыпь или воспаление.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put a little ointment on the burn.", "ru": "Нанесите немного мази на ожог." },
+        { "en": "The doctor prescribed an ointment for his rash.", "ru": "Врач выписал ему мазь от сыпи." },
+        { "en": "This ointment smells of herbs and cools the skin.", "ru": "Эта мазь пахнет травами и охлаждает кожу." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-07-elephant",
+  "english": "elephant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["слон"],
+      "meaning": "Самое крупное наземное млекопитающее с длинным хоботом и большими ушами; живёт в Африке и Азии.",
+      "inBook": true,
+      "examples": [
+        { "en": "The elephant pulled the logs along with its trunk.", "ru": "Слон тащил брёвна хоботом." },
+        { "en": "Elephants live in family groups led by the oldest female.", "ru": "Слоны живут семьями, которые возглавляет старейшая самка." },
+        { "en": "The elephant splashed water over itself in the river.", "ru": "Слон плескался в реке, обливая себя водой." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Nobody mentioned the debt, but it was the elephant in the room.", "ru": "Никто не упоминал о долге, но всем было ясно, что это главная проблема, о которой молчат." }
+  ]
+}

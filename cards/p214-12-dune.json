@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p214-12-dune",
+  "english": "dune",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дюна"],
+      "meaning": "Холм из песка, который ветер наносит в пустыне или на морском берегу.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children rolled down the sand dunes on the beach.", "ru": "Дети скатывались с песчаных дюн на пляже." },
+        { "en": "Camels walked slowly over the golden dunes.", "ru": "Верблюды медленно шли по золотистым дюнам." },
+        { "en": "The dunes shift slowly when the wind blows strongly.", "ru": "Дюны медленно перемещаются, когда сильно дует ветер." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-09-apron",
+  "english": "apron",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["площадка перед ангаром", "перрон аэропорта"],
+      "meaning": "Открытая площадка в аэропорту, где самолёты стоят, загружаются и обслуживаются.",
+      "inBook": true,
+      "examples": [
+        { "en": "The planes were parked on the apron in neat rows.", "ru": "Самолёты стояли на перроне аэропорта ровными рядами." },
+        { "en": "Ground staff drove a van across the apron.", "ru": "Наземный персонал проехал на фургоне по площадке." },
+        { "en": "Our plane was towed back onto the apron.", "ru": "Наш самолёт отбуксировали обратно на перрон." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фартук"],
+      "meaning": "Кусок ткани или пластика, который надевают поверх одежды, чтобы не испачкаться, обычно на кухне или при работе.",
+      "examples": [
+        { "en": "She tied an apron around her waist before cooking.", "ru": "Она завязала фартук на талии перед готовкой." },
+        { "en": "Wear an apron when you paint, so you don't get stains.", "ru": "Надевайте фартук, когда красите, чтобы не испачкаться." }
+      ]
+    }
+  ]
+}

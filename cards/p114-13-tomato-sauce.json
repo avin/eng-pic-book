@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-13-tomato-sauce",
+  "english": "tomato sauce",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кетчуп", "томатный соус"],
+      "meaning": "Густой сладко-кислый соус из томатов, сахара и уксуса; его подают к картофелю фри, сосискам и бургерам.",
+      "inBook": true,
+      "examples": [
+        { "en": "Can I have some tomato sauce with my chips, please?", "ru": "Можно мне кетчупа к чипсам, пожалуйста?" },
+        { "en": "She squeezed a lot of tomato sauce onto her hot dog.", "ru": "Она выдавила на хот-дог много кетчупа." },
+        { "en": "The kids always spill tomato sauce on the tablecloth.", "ru": "Дети всегда проливают кетчуп на скатерть." }
+      ]
+    }
+  ]
+}

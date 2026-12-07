@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p015-02-construction-set",
+  "english": "construction set",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["конструктор"],
+      "meaning": "Набор деталей, из которых ребёнок собирает модели, постройки и машинки.",
+      "inBook": true,
+      "examples": [
+        { "en": "He built a tower out of the construction set.", "ru": "Он построил башню из конструктора." },
+        { "en": "My son got a new construction set for his birthday.", "ru": "Сын получил новый конструктор на день рождения." },
+        { "en": "Some of the pieces from the construction set have gone missing.", "ru": "Некоторые детали от конструктора пропали." }
+      ]
+    }
+  ]
+}

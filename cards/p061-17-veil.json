@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-17-veil",
+  "english": "veil",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фата"],
+      "meaning": "Лёгкая ткань, которую невеста надевает на голову и которая спускается на лицо или плечи.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bride wore a long white veil.", "ru": "Невеста была в длинной белой фате." },
+        { "en": "She lifted her veil and kissed her husband.", "ru": "Она подняла фату и поцеловала мужа." },
+        { "en": "The veil was held in place with small pearl pins.", "ru": "Фата держалась на маленьких жемчужных шпильках." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пелена", "завеса"],
+      "meaning": "Что-то тонкое и полупрозрачное, что скрывает предметы или правду; часто употребляется в переносном смысле.",
+      "examples": [
+        { "en": "A veil of mist hung over the valley.", "ru": "Над долиной висела пелена тумана." },
+        { "en": "The truth was hidden behind a veil of secrecy.", "ru": "Правда была скрыта за завесой секретности." }
+      ]
+    }
+  ]
+}

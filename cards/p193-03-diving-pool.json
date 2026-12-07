@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p193-03-diving-pool",
+  "english": "diving pool",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бассейн", "бассейн для прыжков в воду"],
+      "meaning": "Глубокий бассейн, предназначенный для прыжков в воду с трамплина и вышки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The diving pool is much deeper than the swimming pool next door.", "ru": "Бассейн для прыжков намного глубже соседнего плавательного бассейна." },
+        { "en": "We watched the divers from the balcony above the diving pool.", "ru": "Мы смотрели на прыгунов с балкона над бассейном для прыжков." },
+        { "en": "Only trained divers are allowed in the diving pool.", "ru": "В бассейн для прыжков пускают только обученных прыгунов." }
+      ]
+    }
+  ]
+}

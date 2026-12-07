@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p063-05-trainers",
+  "english": "trainers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "кроссовки"
+      ],
+      "meaning": "Лёгкая спортивная обувь на мягкой подошве, которую носят для бега, спорта и в повседневной жизни.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I need new trainers for running.",
+          "ru": "Мне нужны новые кроссовки для бега."
+        },
+        {
+          "en": "He wore white trainers with his suit.",
+          "ru": "Он был в белых кроссовках с костюмом."
+        },
+        {
+          "en": "Put your trainers on, we're going to the park.",
+          "ru": "Надевай кроссовки, мы идём в парк."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском — trainers; в американском — sneakers."
+}

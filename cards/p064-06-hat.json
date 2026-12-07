@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p064-06-hat",
+  "english": "hat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шляпка", "шляпа"],
+      "meaning": "Головной убор, который защищает от солнца, дождя или холода или служит украшением. Женские шляпы часто бывают с полями и украшены лентами или цветами.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a big straw hat to the garden party.", "ru": "На садовый приём она пришла в большой соломенной шляпке." },
+        { "en": "Don't forget your hat, it's sunny today.", "ru": "Не забудь шляпу, сегодня солнечно." }
+      ]
+    }
+  ]
+}

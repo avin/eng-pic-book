@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p117-05-vegetable-soup",
+  "english": "vegetable soup",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["овощной суп"],
+      "meaning": "Суп из овощей — моркови, лука, картофеля, капусты; обычно его варят без мяса.",
+      "inBook": true,
+      "examples": [
+        { "en": "She made a big pot of vegetable soup for lunch.", "ru": "Она сварила большую кастрюлю овощного супа на обед." },
+        { "en": "Add a pinch of pepper to the vegetable soup.", "ru": "Добавьте щепотку перца в овощной суп." },
+        { "en": "We had hot vegetable soup with crusty rolls.", "ru": "Мы ели горячий овощной суп с хрустящими булочками." }
+      ]
+    }
+  ]
+}

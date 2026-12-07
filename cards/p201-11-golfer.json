@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-11-golfer",
+  "english": "golfer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["игрок в гольф", "гольфист"],
+      "meaning": "Человек, который играет в гольф, обычно регулярно и на поле для гольфа.",
+      "inBook": true,
+      "examples": [
+        { "en": "My dad is a keen golfer and plays every Sunday.", "ru": "Мой папа увлечённый игрок в гольф и играет каждое воскресенье." },
+        { "en": "The golfer lined up the putt very carefully.", "ru": "Игрок очень внимательно прицелился перед ударом по грину." },
+        { "en": "Even a beginner golfer can enjoy a day on the course.", "ru": "Даже начинающий игрок в гольф может получить удовольствие от игры на поле." }
+      ]
+    }
+  ]
+}

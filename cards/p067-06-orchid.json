@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p067-06-orchid",
+  "english": "orchid",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["орхидея"],
+      "meaning": "Экзотическое растение с необычными яркими цветами; его часто держат в горшке дома или в офисе как декоративное.",
+      "inBook": true,
+      "examples": [
+        { "en": "This orchid has beautiful pink flowers.", "ru": "У этой орхидеи красивые розовые цветы." },
+        { "en": "Orchids are quite difficult to keep alive.", "ru": "Орхидеи довольно трудно сохранить живыми." }
+      ]
+    }
+  ]
+}

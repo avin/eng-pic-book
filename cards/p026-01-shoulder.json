@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-01-shoulder",
+  "english": "shoulder",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плечо"],
+      "meaning": "Часть тела, где рука соединяется с туловищем.",
+      "inBook": true,
+      "examples": [
+        { "en": "He carried the bag over his shoulder.", "ru": "Он нёс сумку на плече." },
+        { "en": "She tapped me on the shoulder to get my attention.", "ru": "Она тронула меня за плечо, чтобы привлечь внимание." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["взваливать на себя", "брать на себя"],
+      "meaning": "Принять на себя тяжёлую задачу или ответственность.",
+      "examples": [
+        { "en": "She shouldered the blame for the mistake.", "ru": "Она взяла на себя вину за ошибку." },
+        { "en": "He shouldered the heavy rucksack and set off.", "ru": "Он взвалил тяжёлый рюкзак на плечи и отправился в путь." }
+      ]
+    }
+  ]
+}

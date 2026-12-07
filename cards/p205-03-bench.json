@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p205-03-bench",
+  "english": "bench",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["атлетическая скамья", "скамья"],
+      "meaning": "Скамья для силовых упражнений, например для жима штанги лёжа; на ней лежат или сидят во время занятий.",
+      "inBook": true,
+      "examples": [
+        { "en": "He lay down on the bench and lifted the bar.", "ru": "Он лёг на скамью и поднял штангу." },
+        { "en": "Please put the dumbbells back next to the bench when you finish.", "ru": "Пожалуйста, положи гантели у скамьи, когда закончишь." },
+        { "en": "Adjust the bench to a flat position before you start.", "ru": "Перед началом выстави скамью в горизонтальное положение." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-12-swimming-suit",
+  "english": "swimming suit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "купальник"
+      ],
+      "meaning": "Женская одежда для плавания, которая закрывает тело от груди до бёдер.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She put on her swimming suit and jumped into the pool.",
+          "ru": "Она надела купальник и прыгнула в бассейн."
+        },
+        {
+          "en": "Don't forget your swimming suit for the holiday.",
+          "ru": "Не забудь купальник для отпуска."
+        },
+        {
+          "en": "The swimming suit dried quickly in the sun.",
+          "ru": "Купальник быстро высох на солнце."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят swimming costume или swimsuit."
+}

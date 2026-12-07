@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p092-03-mace",
+  "english": "mace",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мускатный цвет"],
+      "meaning": "Пряная оболочка семени мускатного ореха; по вкусу похожа на мускатный орех, но мягче и тоньше.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a pinch of ground mace to the sauce.", "ru": "Добавьте в соус щепотку молотого мускатного цвета." },
+        { "en": "Mace tastes similar to nutmeg but a little sharper.", "ru": "Мускатный цвет на вкус похож на мускатный орех, но немного резче." },
+        { "en": "The dried mace was bright orange in the jar.", "ru": "Высушенный мускатный цвет в банке был ярко-оранжевым." }
+      ]
+    }
+  ]
+}

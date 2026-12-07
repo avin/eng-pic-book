@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-11-buckle",
+  "english": "buckle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пряжка"],
+      "meaning": "Металлическая или пластиковая рамка с язычком, которой застёгивают ремень, сумку или обувь.",
+      "inBook": true,
+      "examples": [
+        { "en": "The buckle on his belt is made of brass.", "ru": "Пряжка на его ремне сделана из латуни." },
+        { "en": "She undid the buckle on her sandal.", "ru": "Она расстегнула пряжку на сандалии." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["погнуться", "прогнуться", "подломиться"],
+      "meaning": "Сгибаться или искривляться под давлением, обычно не выдерживая нагрузки. Так говорят о металле, конструкции или ногах.",
+      "examples": [
+        { "en": "The metal shelf buckled under the heavy books.", "ru": "Металлическая полка прогнулась под тяжёлыми книгами." },
+        { "en": "His knees buckled and he sat down on the step.", "ru": "У него подогнулись колени, и он сел на ступеньку." }
+      ]
+    }
+  ]
+}

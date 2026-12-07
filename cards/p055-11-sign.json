@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p055-11-sign",
+  "english": "sign",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вывеска"],
+      "meaning": "Табличка или надпись над входом или на фасаде, которая показывает название магазина или заведения.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sign above the door says 'Open'.", "ru": "Вывеска над дверью говорит «Открыто»." },
+        { "en": "The shop sign was lit up in the dark.", "ru": "Вывеска магазина горела в темноте." },
+        { "en": "We couldn't find the café because its sign was hidden by a tree.", "ru": "Мы не могли найти кафе, потому что его вывеску закрывало дерево." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["признак", "знак"],
+      "meaning": "То, по чему можно понять, что что-то есть или что-то происходит.",
+      "examples": [
+        { "en": "Her silence was a sign that she was angry.", "ru": "Её молчание было признаком того, что она злится." },
+        { "en": "Dark clouds are a sign of rain.", "ru": "Тёмные тучи — признак дождя." },
+        { "en": "He showed no sign of tiredness.", "ru": "Он не показывал ни малейших признаков усталости." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["подписывать", "расписываться"],
+      "meaning": "Ставить свою подпись на документе, чтобы подтвердить согласие или получение.",
+      "examples": [
+        { "en": "Please sign the form at the bottom of the page.", "ru": "Пожалуйста, подпишите форму внизу страницы." },
+        { "en": "They signed the contract on Monday.", "ru": "В понедельник они подписали контракт." },
+        { "en": "She signed her name in the visitors' book.", "ru": "Она расписалась в книге посетителей." }
+      ]
+    }
+  ]
+}

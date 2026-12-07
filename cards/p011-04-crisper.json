@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-04-crisper",
+  "english": "crisper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отделение для овощей", "ящик для овощей"],
+      "meaning": "Выдвижной ящик в нижней части холодильника, где хранят овощи и фрукты, чтобы они дольше оставались свежими.",
+      "inBook": true,
+      "examples": [
+        { "en": "Keep the carrots in the crisper.", "ru": "Держите морковь в ящике для овощей." },
+        { "en": "The lettuce is wrapped up in the crisper drawer.", "ru": "Салат завёрнут и лежит в отделении для овощей." },
+        { "en": "Clean the crisper once a month.", "ru": "Раз в месяц моите отделение для овощей." }
+      ]
+    }
+  ]
+}

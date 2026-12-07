@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p235-05-magpie",
+  "english": "magpie",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сорока"],
+      "meaning": "Чёрно-белая птица с длинным хвостом и блестящим отливом на крыльях; известна тем, что любит блестящие предметы.",
+      "inBook": true,
+      "examples": [
+        { "en": "A magpie landed on the fence and cocked its head.", "ru": "Сорока села на забор и склонила голову набок." },
+        { "en": "Magpies often build their nests in tall trees.", "ru": "Сороки часто строят гнёзда на высоких деревьях." },
+        { "en": "There is an old rhyme about counting magpies.", "ru": "Есть старая считалочка про то, как считать сорок." }
+      ]
+    }
+  ]
+}

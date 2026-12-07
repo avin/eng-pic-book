@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-11-banister",
+  "english": "banister",
+  "note": "Отдельные вертикальные стойки перил по-английски называются baluster; banister — это перила целиком.",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["балясина", "перила"],
+      "meaning": "Деревянная или металлическая стойка, которая поддерживает поручень лестницы; вместе такие стойки образуют ограждение.",
+      "inBook": true,
+      "examples": [
+        { "en": "She ran her hand along the smooth wooden banister.", "ru": "Она провела рукой по гладким деревянным перилам." },
+        { "en": "Several banisters were broken, so the stairs felt unsafe.", "ru": "Несколько балясин были сломаны, и лестница казалась небезопасной." },
+        { "en": "The children slid down the banister when no one was looking.", "ru": "Дети съезжали по перилам, когда никто не смотрел." }
+      ]
+    }
+  ]
+}

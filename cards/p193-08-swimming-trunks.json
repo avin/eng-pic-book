@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p193-08-swimming-trunks",
+  "english": "swimming trunks",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "плавки",
+        "плавательные шорты"
+      ],
+      "meaning": "Мужской купальный костюм в виде коротких шорт для плавания в бассейне или море.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He put on his swimming trunks and ran into the sea.",
+          "ru": "Он надел плавки и побежал в море."
+        },
+        {
+          "en": "Don't forget your swimming trunks for the pool on Saturday.",
+          "ru": "Не забудь плавки для бассейна в субботу."
+        }
+      ]
+    }
+  ]
+}

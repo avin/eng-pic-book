@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-06-car-stereo",
+  "english": "car stereo",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["автомобильная стереосистема", "автомагнитола"],
+      "meaning": "Аудиосистема в автомобиле для прослушивания радио, дисков и музыки с телефона.",
+      "inBook": true,
+      "examples": [
+        { "en": "The car stereo plays music from my phone through Bluetooth.", "ru": "Автомагнитола воспроизводит музыку с телефона по Bluetooth." },
+        { "en": "Someone broke into the car and stole the car stereo.", "ru": "Кто-то взломал машину и украл автомагнитолу." },
+        { "en": "Could you turn the car stereo down, please? The baby is asleep.", "ru": "Сделай, пожалуйста, потише автомагнитолу: ребёнок спит." }
+      ]
+    }
+  ]
+}

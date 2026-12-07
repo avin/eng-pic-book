@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-14-lintel",
+  "english": "lintel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перемычка"],
+      "meaning": "Горизонтальная балка или каменная плита над дверным или оконным проёмом, которая держит вес стены над ним.",
+      "inBook": true,
+      "examples": [
+        { "en": "A stone lintel sits above the front door.", "ru": "Над входной дверью лежит каменная перемычка." },
+        { "en": "The builder replaced the rotten wooden lintel over the window.", "ru": "Строитель заменил гнилую деревянную перемычку над окном." }
+      ]
+    }
+  ]
+}

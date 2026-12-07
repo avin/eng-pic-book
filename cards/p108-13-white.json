@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-13-white",
+  "english": "white",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["белое", "белое вино"],
+      "meaning": "Так в баре или ресторане коротко называют белое вино. Обычно говорят a glass of white или a bottle of white.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could I have a glass of white, please?", "ru": "Можно бокал белого, пожалуйста?" },
+        { "en": "Is the house white any good?", "ru": "Белое вино, которое подают в заведении, хорошее?" }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["белый"],
+      "meaning": "Цвета снега или молока, без цвета и оттенков.",
+      "examples": [
+        { "en": "The walls of the kitchen are white.", "ru": "Стены кухни белые." },
+        { "en": "She has a white cat with blue eyes.", "ru": "У неё белая кошка с голубыми глазами." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-07-honeysuckle",
+  "english": "honeysuckle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жимолость"],
+      "meaning": "Вьющийся кустарник с душистыми трубчатыми цветками; часто растёт на заборах и беседках.",
+      "inBook": true,
+      "examples": [
+        { "en": "The honeysuckle smells lovely in the evening.", "ru": "Вечером жимолость пахнет просто замечательно." },
+        { "en": "Honeysuckle had climbed all the way up the garden fence.", "ru": "Жимолость заплела весь садовый забор." },
+        { "en": "Bees love the sweet nectar of honeysuckle flowers.", "ru": "Пчёлы любят сладкий нектар цветков жимолости." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-09-rev-counter",
+  "english": "rev counter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["индикатор оборотов двигателя", "тахометр"],
+      "meaning": "Прибор на приборной панели, который показывает, как быстро работает двигатель, в оборотах в минуту.",
+      "inBook": true,
+      "examples": [
+        { "en": "Change gear when the rev counter reaches three thousand.", "ru": "Переключайте передачу, когда тахометр покажет три тысячи." },
+        { "en": "The rev counter jumped as he pressed the accelerator.", "ru": "Стрелка индикатора оборотов подскочила, когда он нажал на газ." },
+        { "en": "Good drivers listen to the engine as well as watch the rev counter.", "ru": "Хорошие водители слушают двигатель, а не только смотрят на тахометр." }
+      ]
+    }
+  ]
+}

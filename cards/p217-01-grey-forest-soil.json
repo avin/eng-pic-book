@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p217-01-grey-forest-soil",
+  "english": "grey forest soil",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["серые лесные почвы", "серая лесная почва"],
+      "meaning": "Тип почвы умеренного пояса, который образуется под широколиственными лесами; имеет серый гумусовый слой и довольно плодородна.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grey forest soil forms under broad-leaved woodland.", "ru": "Серые лесные почвы образуются под широколиственными лесами." },
+        { "en": "Farmers value grey forest soil for its fertility.", "ru": "Фермеры ценят серые лесные почвы за плодородие." },
+        { "en": "Much of central Russia has grey forest soil.", "ru": "На большей части центральной России распространены серые лесные почвы." }
+      ]
+    }
+  ]
+}

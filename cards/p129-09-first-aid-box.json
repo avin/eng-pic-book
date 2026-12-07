@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-09-first-aid-box",
+  "english": "first aid box",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аптечка первой помощи", "аптечка"],
+      "meaning": "Коробка или сумка с бинтами, пластырями и другими средствами для оказания первой помощи при травмах.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is a first aid box in the kitchen cupboard.", "ru": "В кухонном шкафу есть аптечка первой помощи." },
+        { "en": "Our school keeps a first aid box in the office.", "ru": "В нашей школе аптечка первой помощи хранится в кабинете." },
+        { "en": "Check that the first aid box has everything you need.", "ru": "Проверьте, что в аптечке первой помощи есть всё необходимое." }
+      ]
+    }
+  ]
+}

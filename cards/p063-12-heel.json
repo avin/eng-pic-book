@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p063-12-heel",
+  "english": "heel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["каблук"],
+      "meaning": "Задняя часть подошвы обуви, которая поднимает пятку над полом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The heel of this shoe is too high for walking.", "ru": "Каблук этой туфли слишком высокий для ходьбы." },
+        { "en": "She broke the heel on her boot.", "ru": "Она сломала каблук на сапоге." },
+        { "en": "Shoe shops can replace a worn heel.", "ru": "В обувных мастерских могут заменить стёртый каблук." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пятка"],
+      "meaning": "Задняя часть стопы, которая опирается на пол и находится под лодыжкой.",
+      "examples": [
+        { "en": "He hurt his heel when he jumped off the wall.", "ru": "Он ушиб пятку, когда спрыгнул со стены." },
+        { "en": "Her heel was sore after the long walk.", "ru": "После долгой прогулки у неё болела пятка." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p034-01-headache",
+  "english": "headache",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["головная боль"],
+      "meaning": "Боль в голове, которая может быть слабой или сильной.",
+      "inBook": true,
+      "examples": [
+        { "en": "I have a terrible headache after a long day at the computer.", "ru": "У меня ужасно болит голова после долгого дня за компьютером." },
+        { "en": "She took a painkiller for her headache.", "ru": "Она выпила обезболивающее от головной боли." },
+        { "en": "Loud music always gives me a headache.", "ru": "Громкая музыка всегда вызывает у меня головную боль." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "have a splitting headache", "ru": "раскалывается голова" }
+  ]
+}

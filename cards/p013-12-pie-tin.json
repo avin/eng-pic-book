@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-12-pie-tin",
+  "english": "pie tin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["форма для пирога"],
+      "meaning": "Круглая металлическая форма с невысокими бортиками, в которой выпекают пироги и открытые пирожки.",
+      "inBook": true,
+      "examples": [
+        { "en": "She greased the pie tin before she poured in the filling.", "ru": "Она смазала форму для пирога маслом, прежде чем налить начинку." },
+        { "en": "Press the pastry into the pie tin and bake it for twenty-five minutes.", "ru": "Выложите тесто в форму для пирога и выпекайте двадцать пять минут." },
+        { "en": "I bought a new pie tin with a loose base.", "ru": "Я купила новую форму для пирога с разъёмным дном." }
+      ]
+    }
+  ]
+}

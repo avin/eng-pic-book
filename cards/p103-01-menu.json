@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p103-01-menu",
+  "english": "menu",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["меню"],
+      "meaning": "Список блюд и напитков в ресторане или кафе, из которого посетитель выбирает заказ.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could I see the menu, please?", "ru": "Можно посмотреть меню, пожалуйста?" },
+        { "en": "The menu has a good choice of vegetarian dishes.", "ru": "В меню много вегетарианских блюд." },
+        { "en": "I'm not sure what to order from this menu.", "ru": "Я не знаю, что заказать из этого меню." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["меню (в программе)"],
+      "meaning": "Список команд, который открывается на экране компьютера или телефона и позволяет выбрать нужное действие.",
+      "examples": [
+        { "en": "Open the menu and choose Settings.", "ru": "Откройте меню и выберите «Настройки»." },
+        { "en": "Click the menu in the top right corner.", "ru": "Нажмите на меню в правом верхнем углу." },
+        { "en": "The menu disappears when you click outside it.", "ru": "Меню исчезает, когда вы нажимаете за его пределами." }
+      ]
+    }
+  ]
+}

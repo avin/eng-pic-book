@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p096-07-choux-pastry",
+  "english": "choux pastry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шу", "заварное тесто"],
+      "meaning": "Лёгкое воздушное тесто из воды, масла, муки и яиц; в духовке оно поднимается и становится полым внутри.",
+      "inBook": true,
+      "examples": [
+        { "en": "Choux pastry puffs up in the oven because of the steam.", "ru": "Заварное тесто поднимается в духовке благодаря пару." },
+        { "en": "Profiteroles are made from choux pastry and filled with cream.", "ru": "Профитроли делают из заварного теста и начиняют кремом." },
+        { "en": "Pipe the choux pastry into small balls before baking.", "ru": "Перед выпечкой выложите заварное тесто маленькими шариками." }
+      ]
+    }
+  ]
+}

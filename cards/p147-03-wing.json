@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-03-wing",
+  "english": "wing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "крыло",
+        "крылышко"
+      ],
+      "meaning": "Передняя часть тела птицы, которой она летает. В кулинарии так называют крылышки птицы, которые едят отдельно.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Chicken wings are cheap and good for a party.",
+          "ru": "Куриные крылышки дешёвые и хорошо подходят для вечеринки."
+        },
+        {
+          "en": "The bird spread its wings and flew away.",
+          "ru": "Птица расправила крылья и улетела."
+        },
+        {
+          "en": "Bake the wings with garlic and honey for twenty minutes.",
+          "ru": "Запекайте крылышки с чесноком и мёдом двадцать минут."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "крыло здания",
+        "флигель"
+      ],
+      "meaning": "Пристроенная часть большого здания, например больницы или дворца, которая отходит от главного корпуса.",
+      "examples": [
+        {
+          "en": "The hospital has a new wing for children.",
+          "ru": "В больнице появилось новое детское крыло."
+        },
+        {
+          "en": "The west wing of the house was damaged in the storm.",
+          "ru": "Западное крыло дома пострадало во время бури."
+        },
+        {
+          "en": "The science labs are in the east wing.",
+          "ru": "Лаборатории естественных наук находятся в восточном крыле."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "under someone's wing",
+      "ru": "под чьим-то крылом, под покровительством"
+    }
+  ]
+}

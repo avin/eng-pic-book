@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-12-shoulder-blade",
+  "english": "shoulder-blade",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лопатка"],
+      "meaning": "Плоская треугольная кость на спине, сзади плеча.",
+      "inBook": true,
+      "examples": [
+        { "en": "She felt a sharp pain near her left shoulder-blade.", "ru": "Она почувствовала резкую боль около левой лопатки." },
+        { "en": "Pull your shoulder-blades back and stand up straight.", "ru": "Отведи лопатки назад и выпрями спину." }
+      ]
+    }
+  ]
+}

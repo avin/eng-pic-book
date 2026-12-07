@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-15-painting",
+  "english": "painting",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["картина"],
+      "meaning": "Изображение, нарисованное красками на холсте или бумаге, которое вешают на стену как украшение.",
+      "inBook": true,
+      "examples": [
+        { "en": "A painting of a sailing ship hangs above the fireplace.", "ru": "Над камином висит картина с парусником." },
+        { "en": "She bought a small painting at the market.", "ru": "Она купила небольшую картину на рынке." },
+        { "en": "The gallery has a famous painting by Monet.", "ru": "В галерее есть известная картина Моне." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["живопись"],
+      "meaning": "Искусство создавать картины красками; также сам процесс рисования красками.",
+      "examples": [
+        { "en": "She studied painting at art college.", "ru": "Она изучала живопись в художественном колледже." },
+        { "en": "Painting is her favourite way to relax.", "ru": "Живопись — её любимый способ расслабиться." },
+        { "en": "He has been painting since he was a child.", "ru": "Он рисует с самого детства." }
+      ]
+    }
+  ]
+}

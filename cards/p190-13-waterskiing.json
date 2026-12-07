@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-13-waterskiing",
+  "english": "waterskiing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["водные лыжи"],
+      "meaning": "Вид водного спорта: катание на лыжах по воде, которые тянет за собой моторная лодка на буксире.",
+      "inBook": true,
+      "examples": [
+        { "en": "Waterskiing needs good balance and strong legs.", "ru": "Катание на водных лыжах требует хорошего равновесия и сильных ног." },
+        { "en": "She fell off three times before she mastered waterskiing.", "ru": "Она упала три раза, прежде чем освоила катание на водных лыжах." },
+        { "en": "We went waterskiing behind a speedboat on the lake.", "ru": "Мы катались на водных лыжах за моторкой на озере." }
+      ]
+    }
+  ]
+}

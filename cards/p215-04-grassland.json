@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p215-04-grassland",
+  "english": "grassland",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["степь", "травянистая равнина"],
+      "meaning": "Открытая равнина, покрытая травой, где почти нет деревьев; встречается в засушливых районах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The grassland stretches for miles with almost no trees.", "ru": "Степь тянется на много миль, почти без деревьев." },
+        { "en": "Farmers grow wheat on the fertile grassland.", "ru": "Фермеры выращивают пшеницу на плодородной степи." },
+        { "en": "Bison once grazed across the vast North American grassland.", "ru": "Когда-то бизоны паслись на огромных североамериканских степях." }
+      ]
+    }
+  ]
+}

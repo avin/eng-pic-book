@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p005-10-curtain",
+  "english": "curtain",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["портьера", "штора", "занавеска"],
+      "meaning": "Большое полотно из плотной ткани на окне или в проёме, которое раздвигают или задёргивают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Close the curtains, it's getting dark outside.", "ru": "Задёрни шторы, на улице темнеет." },
+        { "en": "Heavy velvet curtains covered the windows.", "ru": "Окна закрывали тяжёлые бархатные портьеры." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["занавес"],
+      "meaning": "Большое полотно на сцене театра, которое поднимают в начале спектакля и опускают в конце.",
+      "examples": [
+        { "en": "The curtain rose and the play began.", "ru": "Занавес поднялся, и спектакль начался." },
+        { "en": "The audience clapped as the curtain fell.", "ru": "Зрители захлопали, когда опустился занавес." }
+      ]
+    }
+  ]
+}

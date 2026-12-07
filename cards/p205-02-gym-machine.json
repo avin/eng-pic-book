@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p205-02-gym-machine",
+  "english": "gym machine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жимовая скамья", "силовой тренажёр"],
+      "meaning": "Силовой тренажёр в спортзале: металлическая конструкция с весами и рычагами для проработки отдельных мышц.",
+      "inBook": true,
+      "examples": [
+        { "en": "He uses the gym machine to train his back and shoulders.", "ru": "Он тренирует спину и плечи на силовом тренажёре." },
+        { "en": "Every gym machine in the room was busy this evening.", "ru": "Все силовые тренажёры в зале были заняты этим вечером." },
+        { "en": "Ask the trainer to show you how to adjust the gym machine.", "ru": "Попроси тренера показать, как отрегулировать силовой тренажёр." }
+      ]
+    }
+  ]
+}

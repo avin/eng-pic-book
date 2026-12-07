@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p125-03-lift",
+  "english": "lift",
+  "note": "В британском английском lift, в американском — elevator.",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "лифт"
+      ],
+      "meaning": "Кабина, которая перевозит людей между этажами здания.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We took the lift to the eighth floor.",
+          "ru": "Мы поднялись на восьмой этаж на лифте."
+        },
+        {
+          "en": "The lift is out of order again.",
+          "ru": "Лифт опять не работает."
+        },
+        {
+          "en": "Wait for the lift, the stairs are too steep.",
+          "ru": "Подождите лифт, лестница слишком крутая."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": [
+        "поднимать",
+        "поднять"
+      ],
+      "meaning": "Поднимать что-то вверх или переносить с одного места на другое.",
+      "examples": [
+        {
+          "en": "Lift the box onto the table, please.",
+          "ru": "Поставьте, пожалуйста, коробку на стол."
+        },
+        {
+          "en": "He lifted the child onto his shoulders.",
+          "ru": "Он посадил ребёнка к себе на плечи."
+        },
+        {
+          "en": "She lifted the lid and looked inside.",
+          "ru": "Она подняла крышку и заглянула внутрь."
+        }
+      ]
+    }
+  ]
+}

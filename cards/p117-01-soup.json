@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p117-01-soup",
+  "english": "soup",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "суп"
+      ],
+      "meaning": "Горячее жидкое блюдо из овощей, мяса или рыбы, сваренное в бульоне или воде.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I'd like the tomato soup, please.",
+          "ru": "Мне, пожалуйста, томатный суп."
+        },
+        {
+          "en": "The soup was too hot to eat straight away.",
+          "ru": "Суп был слишком горячим, чтобы сразу его есть."
+        },
+        {
+          "en": "Mum makes a lovely leek and potato soup.",
+          "ru": "Мама варит восхитительный суп из порея и картофеля."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "in the soup",
+      "ru": "в затруднительном положении, в беде"
+    }
+  ]
+}

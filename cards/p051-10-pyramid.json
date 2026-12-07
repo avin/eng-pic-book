@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-10-pyramid",
+  "english": "pyramid",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пирамида"],
+      "meaning": "Геометрическое тело с многоугольным основанием и треугольными гранями, которые сходятся в одной вершине.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pyramid has a square base and four triangular sides.", "ru": "У пирамиды квадратное основание и четыре треугольные грани." },
+        { "en": "Ancient Egyptians built the pyramids as royal tombs.", "ru": "Древние египтяне строили пирамиды как царские гробницы." },
+        { "en": "The children stacked the blocks into a small pyramid.", "ru": "Дети сложили кубики в небольшую пирамиду." }
+      ]
+    }
+  ]
+}

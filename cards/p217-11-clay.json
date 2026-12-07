@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p217-11-clay",
+  "english": "clay",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["глина"],
+      "meaning": "Плотная мелкозернистая земля, которая становится пластичной при намокании; из неё делают кирпичи и керамику.",
+      "inBook": true,
+      "examples": [
+        { "en": "The potter shaped the wet clay on the wheel.", "ru": "Гончар лепил мокрую глину на гончарном круге." },
+        { "en": "Heavy clay soil is hard to dig in wet weather.", "ru": "Тяжёлую глинистую почву трудно копать в дождливую погоду." },
+        { "en": "The children made little animals out of modelling clay.", "ru": "Дети лепили маленьких животных из пластилина." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-01-sweets",
+  "english": "sweets",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["конфеты"],
+      "meaning": "Небольшие сладости, например леденцы, жевательные конфеты или карамель; в Британии так называют сладости вообще.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children got a bag of sweets at the party.", "ru": "На празднике детям выдали пакетик конфет." },
+        { "en": "She bought a bag of sweets from the corner shop.", "ru": "Она купила пакетик конфет в магазинчике на углу." },
+        { "en": "Don't eat too many sweets before dinner.", "ru": "Не ешь слишком много конфет перед ужином." }
+      ]
+    }
+  ],
+  "note": "В британском английском sweets — любые конфеты; в американском так говорят реже, там чаще candy."
+}

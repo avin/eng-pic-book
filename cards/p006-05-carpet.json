@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p006-05-carpet",
+  "english": "carpet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ковёр", "ковровое покрытие"],
+      "meaning": "Толстое мягкое покрытие из ткани или шерсти, которым застилают пол комнаты.",
+      "inBook": true,
+      "examples": [
+        { "en": "The carpet in the bedroom is soft and warm.", "ru": "Ковёр в спальне мягкий и тёплый." },
+        { "en": "We need to vacuum the carpet today.", "ru": "Сегодня нужно пропылесосить ковёр." }
+      ]
+    }
+  ],
+  "note": "Carpet обычно покрывает пол целиком и прибит к полу; маленький ковёр, который можно переставить, называется rug."
+}

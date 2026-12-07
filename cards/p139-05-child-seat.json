@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-05-child-seat",
+  "english": "child seat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["детское сиденье", "детское автокресло"],
+      "meaning": "Специальное кресло, которое крепится в машине и удерживает маленького ребёнка во время поездки.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought a new child seat for the baby.", "ru": "Мы купили новое детское автокресло для малыша." },
+        { "en": "Our toddler always sits in a child seat in the back.", "ru": "Наш малыш всегда ездит в детском кресле на заднем сиденье." },
+        { "en": "Fit the child seat carefully, following the instructions.", "ru": "Установите детское кресло аккуратно, по инструкции." }
+      ]
+    }
+  ]
+}

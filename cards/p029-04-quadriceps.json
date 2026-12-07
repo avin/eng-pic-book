@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-04-quadriceps",
+  "english": "quadriceps",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["четырёхглавая мышца", "четырёхглавая мышца бедра"],
+      "meaning": "Крупная мышца на передней стороне бедра, которая разгибает колено.",
+      "inBook": true,
+      "examples": [
+        { "en": "Squats work the quadriceps very hard.", "ru": "Приседания очень сильно нагружают четырёхглавые мышцы бедра." },
+        { "en": "His quadriceps were sore after the long bike ride.", "ru": "После долгой поездки на велосипеде у него болели четырёхглавые мышцы." }
+      ]
+    }
+  ]
+}

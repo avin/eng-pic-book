@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-02-biceps",
+  "english": "biceps",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бицепс", "двуглавая мышца"],
+      "meaning": "Крупная мышца на передней стороне плеча, которая сгибает руку в локте.",
+      "inBook": true,
+      "examples": [
+        { "en": "He flexed his biceps to show off his muscles.", "ru": "Он напряг бицепс, чтобы показать мышцы." },
+        { "en": "Arm curls are a simple exercise for the biceps.", "ru": "Сгибания рук с гантелями — простое упражнение для бицепсов." }
+      ]
+    }
+  ]
+}

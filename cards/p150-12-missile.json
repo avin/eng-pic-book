@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-12-missile",
+  "english": "missile",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ракета"],
+      "meaning": "Управляемый снаряд с двигателем, который запускают с земли, самолёта или корабля, чтобы поразить цель на расстоянии.",
+      "inBook": true,
+      "examples": [
+        { "en": "The army fired a missile at the target across the border.", "ru": "Армия выпустила ракету по цели за границей." },
+        { "en": "Anti-aircraft missiles protect the airport from attack.", "ru": "Зенитные ракеты защищают аэропорт от нападения." },
+        { "en": "The submarine launched a missile from under the sea.", "ru": "Подводная лодка выпустила ракету из-под воды." }
+      ]
+    }
+  ]
+}

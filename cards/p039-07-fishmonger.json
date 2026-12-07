@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-07-fishmonger",
+  "english": "fishmonger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["продавщица рыбы", "продавец рыбы"],
+      "meaning": "Торговец, который продаёт рыбу и морепродукты в магазине или на рынке.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fishmonger filleted the salmon for us.", "ru": "Продавец рыбы разделал для нас лосось на филе." },
+        { "en": "We bought fresh prawns from the fishmonger on Saturday.", "ru": "В субботу мы купили свежих креветок у продавца рыбы." }
+      ]
+    }
+  ]
+}

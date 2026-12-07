@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-10-ice-and-lemon",
+  "english": "ice and lemon",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["со льдом и лимоном"],
+      "meaning": "Напиток подают с кубиками льда и дольками или кружочками лимона. Так часто заказывают водку или виски.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like vodka with ice and lemon, please.", "ru": "Мне водку со льдом и лимоном, пожалуйста." },
+        { "en": "The waiter brought the drink with ice and lemon on the side.", "ru": "Официант принёс напиток со льдом и лимоном отдельно." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p080-06-swede",
+  "english": "swede",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["брюква"],
+      "meaning": "Корнеплод с желтоватой или оранжевой мякотью и сладковатым вкусом; его варят, размешивают в пюре или запекают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Mash the swede with butter and black pepper.", "ru": "Разомните брюкву с маслом и чёрным перцем." },
+        { "en": "Swede is a traditional ingredient in Scottish dishes.", "ru": "Брюква — традиционный ингредиент шотландских блюд." },
+        { "en": "We roasted chunks of swede and carrot for dinner.", "ru": "На ужин мы запекли куски брюквы и моркови." }
+      ]
+    }
+  ],
+  "note": "В британском английском swede — брюква; в американском говорят rutabaga."
+}

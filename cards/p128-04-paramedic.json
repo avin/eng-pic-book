@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p128-04-paramedic",
+  "english": "paramedic",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фельдшер", "парамедик"],
+      "meaning": "Специалист, который оказывает первую медицинскую помощь на месте происшествия и в машине скорой помощи.",
+      "inBook": true,
+      "examples": [
+        { "en": "The paramedic checked his pulse before the ambulance left.", "ru": "Фельдшер проверил ему пульс, прежде чем скорая тронулась." },
+        { "en": "Paramedics arrived at the scene within five minutes.", "ru": "Фельдшеры прибыли на место через пять минут." },
+        { "en": "She trained for two years to become a paramedic.", "ru": "Она два года училась, чтобы стать фельдшером." }
+      ]
+    }
+  ]
+}

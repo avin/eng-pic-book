@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-11-kayak-paddling",
+  "english": "kayak paddling",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гребля на байдарках", "байдарочный спорт"],
+      "meaning": "Гребля в байдарке: гребец сидит лицом вперёд и гребёт двухлопастным веслом; может быть как отдыхом, так и соревновательным видом спорта.",
+      "inBook": true,
+      "examples": [
+        { "en": "Kayak paddling is a popular summer activity on the river.", "ru": "Гребля на байдарках — популярное летнее занятие на реке." },
+        { "en": "She took up kayak paddling to keep fit.", "ru": "Она начала заниматься греблей на байдарках, чтобы поддерживать форму." },
+        { "en": "Kayak paddling requires strong arms and a good sense of balance.", "ru": "Гребля на байдарках требует сильных рук и хорошего чувства равновесия." }
+      ]
+    }
+  ]
+}

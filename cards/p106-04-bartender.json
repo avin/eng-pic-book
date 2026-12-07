@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p106-04-bartender",
+  "english": "bartender",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бармен"],
+      "meaning": "Человек, который готовит и подаёт напитки за стойкой бара.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bartender mixed my drink with plenty of ice.", "ru": "Бармен приготовил мой напиток с большим количеством льда." },
+        { "en": "Our bartender knows every regular by name.", "ru": "Наш бармен знает каждого постоянного гостя по имени." },
+        { "en": "Ask the bartender to recommend a good white wine.", "ru": "Спросите у бармена, какое белое вино он посоветует." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят barman или barmaid (для женщины); bartender — скорее американский вариант."
+}

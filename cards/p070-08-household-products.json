@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-08-household-products",
+  "english": "household products",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хозяйственные товары", "товары для дома"],
+      "meaning": "Товары для уборки и повседневного ухода за домом: моющие средства, мешки для мусора, фольга, бумажные полотенца.",
+      "inBook": true,
+      "examples": [
+        { "en": "We buy household products like washing-up liquid once a month.", "ru": "Мы покупаем хозяйственные товары, например средство для мытья посуды, раз в месяц." },
+        { "en": "Household products are on the bottom shelf, next to the cleaning section.", "ru": "Хозяйственные товары стоят на нижней полке, рядом с отделом бытовой химии." },
+        { "en": "The shop sells food, household products and toys.", "ru": "В магазине продают продукты, хозяйственные товары и игрушки." }
+      ]
+    }
+  ]
+}

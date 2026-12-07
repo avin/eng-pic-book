@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p137-08-road-works",
+  "english": "road works",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дорожные работы"],
+      "meaning": "Ремонт или строительство на дороге; обычно обозначаются знаками и ограничивают движение.",
+      "inBook": true,
+      "examples": [
+        { "en": "Road works on the motorway caused long delays.", "ru": "Дорожные работы на автостраде вызвали долгие задержки." },
+        { "en": "We slowed down because of the road works ahead.", "ru": "Мы сбавили скорость из-за дорожных работ впереди." },
+        { "en": "The road works will finish next month.", "ru": "Дорожные работы закончатся в следующем месяце." }
+      ]
+    }
+  ]
+}

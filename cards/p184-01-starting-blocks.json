@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p184-01-starting-blocks",
+  "english": "starting blocks",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стартовые колодки"],
+      "meaning": "Две наклонные опоры, закреплённые на дорожке, от которых спринтер отталкивается на старте.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pushed hard against the starting blocks and shot forward.", "ru": "Он сильно оттолкнулся от стартовых колодок и рванул вперёд." },
+        { "en": "Fix your feet firmly in the starting blocks before the gun.", "ru": "Перед выстрелом крепко упрись ногами в стартовые колодки." },
+        { "en": "The new starting blocks are adjustable for taller runners.", "ru": "Новые стартовые колодки регулируются под рост бегуна." }
+      ]
+    }
+  ]
+}

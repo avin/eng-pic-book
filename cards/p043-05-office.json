@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-05-office",
+  "english": "office",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["офис", "контора"],
+      "meaning": "Помещение или здание, где работают сотрудники организации; также комната, где выполняют служебную работу.",
+      "inBook": true,
+      "examples": [
+        { "en": "She works in an office on the third floor.", "ru": "Она работает в офисе на третьем этаже." },
+        { "en": "The office is closed on public holidays.", "ru": "В государственные праздники офис закрыт." },
+        { "en": "We moved the whole office to a bigger building last spring.", "ru": "Весной прошлого года мы переехали со всем офисом в здание побольше." }
+      ]
+    }
+  ]
+}

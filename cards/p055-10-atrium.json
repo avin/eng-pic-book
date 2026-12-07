@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p055-10-atrium",
+  "english": "atrium",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["атриум"],
+      "meaning": "Большой открытый зал внутри здания, часто под стеклянной крышей, например в торговом центре или гостинице.",
+      "inBook": true,
+      "examples": [
+        { "en": "The shopping centre has a huge atrium with plants and benches.", "ru": "В торговом центре огромный атриум с растениями и скамейками." },
+        { "en": "We met under the glass roof of the atrium.", "ru": "Мы встретились под стеклянной крышей атриума." },
+        { "en": "Sunlight fills the hotel's atrium in the morning.", "ru": "Утром атриум гостиницы заполняет солнечный свет." }
+      ]
+    }
+  ]
+}

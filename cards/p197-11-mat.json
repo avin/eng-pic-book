@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-11-mat",
+  "english": "mat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "татами"
+      ],
+      "meaning": "Плотное покрытие из спрессованных слоёв, которым устилают пол в залах для дзюдо и карате.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Take off your shoes before stepping onto the mat.",
+          "ru": "Сними обувь, прежде чем ступить на татами."
+        },
+        {
+          "en": "The judokas bowed to each other on the mat.",
+          "ru": "Дзюдоисты поклонились друг другу на татами."
+        },
+        {
+          "en": "The gym floor is covered with blue mats.",
+          "ru": "Пол зала покрыт синими татами."
+        }
+      ]
+    }
+  ],
+  "note": "В борьбе это покрытие называют «ковёр»."
+}

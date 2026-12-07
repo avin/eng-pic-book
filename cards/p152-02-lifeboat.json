@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p152-02-lifeboat",
+  "english": "lifeboat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "спасательная шлюпка",
+        "спасательная лодка"
+      ],
+      "meaning": "Небольшая лодка, которая хранится на корабле или на берегу и используется, чтобы спасать людей с тонущего судна или из воды.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Passengers climbed into the lifeboats when the ship began to sink.",
+          "ru": "Когда корабль начал тонуть, пассажиры сели в спасательные шлюпки."
+        },
+        {
+          "en": "The lifeboat crew rescued two fishermen from the rocks.",
+          "ru": "Экипаж спасательной лодки вытащил двух рыбаков с камней."
+        },
+        {
+          "en": "Every ship must carry enough lifeboats for its passengers.",
+          "ru": "Каждое судно должно везти достаточно спасательных шлюпок для пассажиров."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p076-13-red-mullet",
+  "english": "red mullet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["барабулька"],
+      "meaning": "Небольшая морская рыба красного цвета с нежным мясом. Её часто жарят целиком, вместе с головой.",
+      "inBook": true,
+      "examples": [
+        { "en": "Red mullet is often grilled whole with the head on.", "ru": "Барабульку часто жарят на гриле целиком, вместе с головой." },
+        { "en": "The restaurant serves red mullet with saffron sauce.", "ru": "В ресторане подают барабульку с шафрановым соусом." },
+        { "en": "Red mullet is best eaten fresh on the day it is caught.", "ru": "Барабульку лучше есть свежей, в день улова." }
+      ]
+    }
+  ]
+}

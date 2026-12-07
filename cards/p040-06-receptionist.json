@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-06-receptionist",
+  "english": "receptionist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["секретарь", "администратор"],
+      "meaning": "Сотрудник, который встречает посетителей, отвечает на звонки и записывает на приём в офисе, отеле или клинике.",
+      "inBook": true,
+      "examples": [
+        { "en": "The receptionist asked us to sign in at the front desk.", "ru": "Секретарь попросила нас отметиться у стойки регистрации." },
+        { "en": "Call the receptionist and make an appointment.", "ru": "Позвоните администратору и запишитесь на приём." }
+      ]
+    }
+  ]
+}

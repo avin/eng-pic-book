@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p120-12-knickerbocker",
+  "english": "knickerbocker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "фрукты с мороженым и взбитыми сливками",
+        "десерт «никербокер»"
+      ],
+      "meaning": "Десерт в высоком стакане из фруктов, мороженого, желе и взбитых сливок; его часто подают в кафе.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I ordered a knickerbocker glory with extra cream.",
+          "ru": "Я заказал десерт «никербокер» с дополнительными сливками."
+        },
+        {
+          "en": "The kids shared a huge knickerbocker glory at the seaside café.",
+          "ru": "Дети разделили огромный «никербокер» в кафе у моря."
+        },
+        {
+          "en": "A knickerbocker glory comes in a tall glass with a long spoon.",
+          "ru": "Никербокер подают в высоком стакане с длинной ложкой."
+        }
+      ]
+    }
+  ],
+  "note": "Полное название в английском — knickerbocker glory; в книге дано сокращённо."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p194-11-weight-belt",
+  "english": "weight belt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свинцовый пояс", "грузовой пояс"],
+      "meaning": "Пояс с тяжёлыми грузами, который помогает дайверу легче уходить под воду.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wore a weight belt to help him sink.", "ru": "Он надел грузовой пояс, чтобы легче уходить на глубину." },
+        { "en": "Remove your weight belt before you swim to the surface.", "ru": "Сними грузовой пояс, прежде чем плыть к поверхности." },
+        { "en": "The weight belt was heavy, but it kept him steady.", "ru": "Пояс был тяжёлым, но он помогал держаться ровно." }
+      ]
+    }
+  ]
+}

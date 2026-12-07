@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-12-harp",
+  "english": "harp",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "арфа"
+      ],
+      "meaning": "Большой музыкальный инструмент с рядом струн разной длины, которые перебирают пальцами.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She plucked the strings of the harp gently.",
+          "ru": "Она осторожно перебирала струны арфы."
+        },
+        {
+          "en": "Her grandmother played the harp at weddings.",
+          "ru": "Её бабушка играла на арфе на свадьбах."
+        },
+        {
+          "en": "The harp has a soft and beautiful sound.",
+          "ru": "Арфа звучит мягко и красиво."
+        }
+      ]
+    }
+  ]
+}

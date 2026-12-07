@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-04-drill-v",
+  "english": "drill (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["сверлить"],
+      "meaning": "Делать отверстие в материале вращающимся сверлом или дрелью.",
+      "inBook": true,
+      "examples": [
+        { "en": "Drill a hole in the wall for the shelf bracket.", "ru": "Просверлите отверстие в стене для кронштейна полки." },
+        { "en": "We drilled slowly through the old tiles.", "ru": "Мы медленно сверлили старую плитку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дрель"],
+      "meaning": "Инструмент для сверления отверстий; может быть электрическим или ручным.",
+      "examples": [
+        { "en": "The drill is in the garage, on the top shelf.", "ru": "Дрель лежит в гараже, на верхней полке." },
+        { "en": "Use a hand drill for small holes in soft wood.", "ru": "Для мелких отверстий в мягкой древесине используйте ручную дрель." }
+      ]
+    }
+  ]
+}

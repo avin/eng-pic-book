@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p137-01-no-entry",
+  "english": "no entry",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["проезд запрещён", "въезд запрещён"],
+      "meaning": "Надпись на дорожном знаке: в эту сторону или на эту дорогу въезжать нельзя.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is a no entry sign at the end of this street.", "ru": "В конце этой улицы стоит знак «въезд запрещён»." },
+        { "en": "We ignored the no entry sign and got a fine.", "ru": "Мы проигнорировали знак «проезд запрещён» и получили штраф." },
+        { "en": "The no entry sign told us to turn around.", "ru": "Знак «проезд запрещён» велел нам развернуться." }
+      ]
+    }
+  ]
+}

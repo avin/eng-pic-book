@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-06-fire",
+  "english": "fire",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пожар", "огонь"],
+      "meaning": "Горящее пламя, которое может уничтожить здание или вещи; также огонь в печи, камине или костре.",
+      "inBook": true,
+      "examples": [
+        { "en": "A fire broke out in the factory last night.", "ru": "Прошлой ночью на заводе вспыхнул пожар." },
+        { "en": "We sat round the fire and told stories.", "ru": "Мы сидели у костра и рассказывали истории." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["уволить"],
+      "meaning": "Лишить человека работы, обычно за плохую работу или нарушение правил.",
+      "examples": [
+        { "en": "The manager fired him for being late every day.", "ru": "Менеджер уволил его за то, что он каждый день опаздывал." },
+        { "en": "They fired half the staff after the company lost money.", "ru": "После убытков компании уволили половину сотрудников." }
+      ]
+    }
+  ],
+  "note": "В британской разговорной речи для увольнения чаще используют глагол sack."
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-12-score-a-goal-v",
+  "english": "score a goal (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": [
+        "забить гол"
+      ],
+      "meaning": "Отправить мяч в ворота соперника, чтобы получить очко.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She scored a goal in the first minute.",
+          "ru": "Она забила гол в первую минуту."
+        },
+        {
+          "en": "He scored a goal from thirty metres out.",
+          "ru": "Он забил гол с тридцати метров."
+        }
+      ]
+    }
+  ]
+}

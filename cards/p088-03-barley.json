@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p088-03-barley",
+  "english": "barley",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ячмень"],
+      "meaning": "Злак, зёрна которого используют для варки пива, приготовления крупы и корма для скота.",
+      "inBook": true,
+      "examples": [
+        { "en": "Barley is used to brew beer.", "ru": "Ячмень используют для варки пива." },
+        { "en": "The field was full of ripe barley.", "ru": "Поле было полно спелого ячменя." },
+        { "en": "Cows eat barley in the winter.", "ru": "Зимой коровы едят ячмень." }
+      ]
+    }
+  ]
+}

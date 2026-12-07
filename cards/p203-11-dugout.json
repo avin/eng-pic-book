@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-11-dugout",
+  "english": "dugout",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скамейка команды", "дагаут"],
+      "meaning": "Закрытая скамейка сбоку от бейсбольного поля, где сидят запасные игроки и тренеры во время матча.",
+      "inBook": true,
+      "examples": [
+        { "en": "The players sat in the dugout and cheered for their teammates.", "ru": "Игроки сидели на скамейке и болели за своих товарищей." },
+        { "en": "The coach stood at the edge of the dugout, shouting instructions.", "ru": "Тренер стоял у края скамейки и громко давал указания." },
+        { "en": "After his injury, he spent the rest of the game in the dugout.", "ru": "После травмы он провёл остаток игры на скамейке." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-03-cocoa-powder",
+  "english": "cocoa powder",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["порошок какао", "какао-порошок"],
+      "meaning": "Сухой порошок из обжаренных бобов какао; им посыпают десерты, добавляют в выпечку и горячий шоколад.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sift the cocoa powder with the flour.", "ru": "Просейте какао-порошок вместе с мукой." },
+        { "en": "She dusted the cake with cocoa powder.", "ru": "Она посыпала торт какао-порошком." },
+        { "en": "Mix two spoons of cocoa powder with hot milk.", "ru": "Смешайте две ложки какао-порошка с горячим молоком." }
+      ]
+    }
+  ]
+}

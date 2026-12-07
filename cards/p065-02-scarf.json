@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-02-scarf",
+  "english": "scarf",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["косынка", "шарф"],
+      "meaning": "Кусок ткани или вязаное полотно, которое носят на шее или на голове, чтобы согреться или как украшение.",
+      "inBook": true,
+      "examples": [
+        { "en": "She tied a silk scarf around her neck.", "ru": "Она повязала шёлковую косынку на шею." },
+        { "en": "It's cold, so wear your scarf.", "ru": "Холодно, так что надень шарф." }
+      ]
+    }
+  ]
+}

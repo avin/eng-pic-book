@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-14-flash-card",
+  "english": "flash card",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["флеш-карта", "карта памяти"],
+      "meaning": "Маленькая карточка с электронной памятью, которую вставляют в фотоаппарат, телефон или компьютер для хранения файлов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the flash card into the camera before you take photos.", "ru": "Вставьте флеш-карту в фотоаппарат перед съёмкой." },
+        { "en": "The flash card is full of holiday photos.", "ru": "Флеш-карта полна фотографий с отпуска." },
+        { "en": "I lost the flash card with all my music.", "ru": "Я потерял флеш-карту со всей своей музыкой." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карточка для запоминания"],
+      "meaning": "Картонная карточка с словом или картинкой с одной стороны и переводом или ответом с другой; её используют для заучивания.",
+      "examples": [
+        { "en": "She learned French verbs with flash cards.", "ru": "Она учила французские глаголы по карточкам." },
+        { "en": "Use flash cards to test yourself every evening.", "ru": "Проверяйте себя по карточкам каждый вечер." },
+        { "en": "The teacher held up a flash card with a picture of a dog.", "ru": "Учитель показал карточку с картинкой собаки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-05-marigold",
+  "english": "marigold",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бархатцы", "ноготки"],
+      "meaning": "Яркий оранжевый или жёлтый цветок с пышными головками; часто растёт на клумбах и в огородах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Orange marigolds grew in a bright row along the fence.", "ru": "Оранжевые бархатцы яркой полосой росли вдоль забора." },
+        { "en": "We planted marigolds to keep the insects away.", "ru": "Мы посадили бархатцы, чтобы отпугивать насекомых." }
+      ]
+    }
+  ]
+}

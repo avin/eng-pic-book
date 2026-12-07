@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p106-05-beer-tap",
+  "english": "beer tap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пивной кран"],
+      "meaning": "Кран на стойке бара, через который разливают пиво из бочки или кеги в кружку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The beer tap was broken, so we drank wine instead.", "ru": "Пивной кран сломался, поэтому мы пили вино." },
+        { "en": "Pull the beer tap slowly to avoid too much foam.", "ru": "Открывайте пивной кран медленно, чтобы не было слишком много пены." },
+        { "en": "The new beer tap is shiny and made of chrome.", "ru": "Новый пивной кран блестящий и хромированный." }
+      ]
+    }
+  ]
+}

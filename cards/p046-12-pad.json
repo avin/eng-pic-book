@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-12-pad",
+  "english": "pad",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коврик", "коврик для мыши"],
+      "meaning": "Тонкая плоская подкладка, которую кладут на стол под мышку, чтобы она двигалась плавно.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put your mouse on the pad and move it slowly.", "ru": "Положите мышку на коврик и двигайте её медленно." },
+        { "en": "My mouse pad has a picture of a cat on it.", "ru": "На моём коврике для мыши нарисован кот." },
+        { "en": "Clean the pad regularly so the mouse moves smoothly.", "ru": "Регулярно чистите коврик, чтобы мышка двигалась плавно." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["блокнот", "альбом"],
+      "meaning": "Стопка листов бумаги, скреплённых с одного края, для записей, набросков или рисунков.",
+      "examples": [
+        { "en": "Bring a pad of paper and a pen to the meeting.", "ru": "Возьмите с собой на совещание блокнот и ручку." },
+        { "en": "The artist sketched the garden in her sketch pad.", "ru": "Художница набросала сад в своём альбоме для эскизов." }
+      ]
+    }
+  ]
+}

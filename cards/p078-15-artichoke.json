@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-15-artichoke",
+  "english": "artichoke",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["артишок"],
+      "meaning": "Овощ-соцветие с плотными зелёными листьями; едят мякоть у основания листьев и донышко, которое остаётся после них.",
+      "inBook": true,
+      "examples": [
+        { "en": "We steamed the artichokes and dipped the leaves in butter.", "ru": "Мы приготовили артишоки на пару и макали листья в масло." },
+        { "en": "Globe artichokes are often served as a starter.", "ru": "Артишоки часто подают как закуску." },
+        { "en": "She scooped out the fuzzy choke of the artichoke to reach the heart.", "ru": "Она вынула волокнистую часть, чтобы добраться до донышка." }
+      ]
+    }
+  ]
+}

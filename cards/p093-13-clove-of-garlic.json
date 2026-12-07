@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-13-clove-of-garlic",
+  "english": "clove of garlic",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["долька чеснока", "зубчик чеснока"],
+      "meaning": "Одна отдельная долька головки чеснока; рецепты обычно указывают, сколько таких долек нужно.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add two cloves of garlic to the frying pan.", "ru": "Добавьте на сковороду две дольки чеснока." },
+        { "en": "Crush one clove of garlic with the back of a knife.", "ru": "Раздавите одну дольку чеснока тыльной стороной ножа." },
+        { "en": "The recipe calls for three cloves of garlic.", "ru": "По рецепту нужны три дольки чеснока." }
+      ]
+    }
+  ]
+}

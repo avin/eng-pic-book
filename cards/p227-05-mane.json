@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-05-mane",
+  "english": "mane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "грива"
+      ],
+      "meaning": "Длинные густые волосы, растущие на шее лошади или льва.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She brushed the pony's mane until it shone.",
+          "ru": "Она расчёсывала гриву пони, пока та не заблестела."
+        },
+        {
+          "en": "The lion's mane was thick and golden.",
+          "ru": "Грива льва была густой и золотистой."
+        }
+      ]
+    }
+  ]
+}

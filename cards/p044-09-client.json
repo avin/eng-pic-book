@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-09-client",
+  "english": "client",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клиент"],
+      "meaning": "Человек или организация, которые пользуются услугами фирмы или покупают её товары.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our client wants the report by Friday.", "ru": "Наш клиент хочет получить отчёт к пятнице." },
+        { "en": "The lawyer has a new client from Manchester.", "ru": "У адвоката появился новый клиент из Манчестера." },
+        { "en": "A good shop always listens to its clients.", "ru": "Хороший магазин всегда прислушивается к своим клиентам." }
+      ]
+    }
+  ]
+}

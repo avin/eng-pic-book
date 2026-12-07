@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p096-01-mousse",
+  "english": "mousse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мусс"],
+      "meaning": "Лёгкий воздушный десерт из взбитых сливок или яиц с ароматизатором, например шоколадный мусс.",
+      "inBook": true,
+      "examples": [
+        { "en": "For dessert we had chocolate mousse.", "ru": "На десерт у нас был шоколадный мусс." },
+        { "en": "The mousse was light, airy and not too sweet.", "ru": "Мусс был лёгким, воздушным и не слишком сладким." },
+        { "en": "Fold the whipped cream gently into the chocolate mousse.", "ru": "Аккуратно вмешайте взбитые сливки в шоколадный мусс." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мусс для волос", "пенка для волос"],
+      "meaning": "Лёгкое средство для укладки в виде пены; его наносят на влажные волосы, чтобы придать объём.",
+      "examples": [
+        { "en": "She uses mousse to give her hair more volume.", "ru": "Она использует мусс, чтобы придать волосам объём." },
+        { "en": "Apply a little mousse to damp hair before drying it.", "ru": "Нанесите немного мусса на влажные волосы перед сушкой." }
+      ]
+    }
+  ]
+}

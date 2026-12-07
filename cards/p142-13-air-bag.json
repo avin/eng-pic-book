@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-13-air-bag",
+  "english": "air bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подушка безопасности"],
+      "meaning": "Надувная подушка в автомобиле, которая быстро раздувается при аварии и защищает водителя и пассажиров.",
+      "inBook": true,
+      "examples": [
+        { "en": "The air bag inflated and saved the driver from serious injury.", "ru": "Подушка безопасности раздулась и спасла водителя от серьёзной травмы." },
+        { "en": "Never put a child seat in front of an active air bag.", "ru": "Никогда не ставьте детское кресло перед работающей подушкой безопасности." },
+        { "en": "All new cars have several air bags, at the front and at the sides.", "ru": "У всех новых машин есть несколько подушек безопасности: спереди и по бокам." }
+      ]
+    }
+  ]
+}

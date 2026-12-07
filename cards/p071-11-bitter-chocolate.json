@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p071-11-bitter-chocolate",
+  "english": "bitter chocolate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["горький шоколад", "тёмный шоколад"],
+      "meaning": "Шоколад с высоким содержанием какао и небольшим количеством сахара; у него горьковатый вкус.",
+      "inBook": true,
+      "examples": [
+        { "en": "I prefer bitter chocolate with a high cocoa content.", "ru": "Я предпочитаю горький шоколад с высоким содержанием какао." },
+        { "en": "Bitter chocolate is good for baking chocolate cakes.", "ru": "Горький шоколад подходит для выпечки шоколадных пирогов." },
+        { "en": "He doesn't like bitter chocolate; he prefers sweet milk chocolate.", "ru": "Он не любит горький шоколад и предпочитает сладкий молочный." }
+      ]
+    }
+  ],
+  "note": "Чаще в разговоре говорят dark chocolate; bitter chocolate — скорее про вкус и рецепты."
+}

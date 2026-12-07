@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p220-03-one-way-system",
+  "english": "one-way system",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["одностороннее движение", "система одностороннего движения"],
+      "meaning": "Схема движения, при которой транспорт на группе улиц в центре города ездит только в одном направлении.",
+      "inBook": true,
+      "examples": [
+        { "en": "The town centre has a one-way system to ease traffic.", "ru": "В центре города введено одностороннее движение, чтобы разгрузить дороги." },
+        { "en": "Our hotel is hard to find because of the one-way system.", "ru": "Отель трудно найти из-за системы одностороннего движения." }
+      ]
+    }
+  ]
+}

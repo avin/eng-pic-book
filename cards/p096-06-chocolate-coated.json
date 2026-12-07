@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p096-06-chocolate-coated",
+  "english": "chocolate coated",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["облитый шоколадом", "в шоколадной глазури"],
+      "meaning": "Покрытый снаружи тонким слоем шоколада; так обычно описывают печенье, орехи и фрукты.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought chocolate coated biscuits for the picnic.", "ru": "Для пикника она купила печенье в шоколаде." },
+        { "en": "The chocolate coated strawberries looked very tempting.", "ru": "Клубника в шоколадной глазури выглядела очень соблазнительно." },
+        { "en": "These nuts are chocolate coated and sold in small bags.", "ru": "Эти орехи покрыты шоколадом и продаются в маленьких пакетиках." }
+      ]
+    }
+  ]
+}

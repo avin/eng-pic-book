@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p214-03-bank",
+  "english": "bank",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["берег"],
+      "meaning": "Земля по краю реки, озера или канала, где вода соприкасается с сушей.",
+      "inBook": true,
+      "examples": [
+        { "en": "We sat on the grassy bank and watched the boats.", "ru": "Мы сидели на травянистом берегу и смотрели на лодки." },
+        { "en": "The river bank was muddy after the heavy rain.", "ru": "После сильного дождя берег реки был грязным." },
+        { "en": "Ducks often gather on the bank near the bridge.", "ru": "Утки часто собираются на берегу возле моста." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["банк"],
+      "meaning": "Финансовое учреждение, которое хранит деньги клиентов, выдаёт кредиты и проводит платежи.",
+      "examples": [
+        { "en": "I need to go to the bank to withdraw some cash.", "ru": "Мне нужно зайти в банк, чтобы снять наличные." },
+        { "en": "She works as a cashier at the local bank.", "ru": "Она работает кассиром в местном банке." },
+        { "en": "My savings are kept in a bank account.", "ru": "Мои сбережения лежат на банковском счёте." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "to break the bank", "ru": "влететь в копеечку" }
+  ]
+}

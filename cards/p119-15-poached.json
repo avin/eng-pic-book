@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-15-poached",
+  "english": "poached",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["пашот", "сваренный в кипятке"],
+      "meaning": "Приготовленный в почти кипящей воде без скорлупы или кожи, например яйцо или рыба.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like poached eggs on toast for breakfast.", "ru": "На завтрак я хочу яйца пашот на тосте." },
+        { "en": "Poached salmon with dill is light and fresh.", "ru": "Лосось, сваренный в воде, с укропом — лёгкий и свежий." },
+        { "en": "The chef served poached pears with vanilla cream.", "ru": "Повар подал груши пашот с ванильным кремом." }
+      ]
+    }
+  ]
+}

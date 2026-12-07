@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p116-11-waffles",
+  "english": "waffles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вафли"],
+      "meaning": "Тонкие хрустящие лепёшки с ячеистым узором, которые пекут в вафельнице; их подают с сиропом, фруктами или взбитыми сливками.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered waffles with strawberries and cream.", "ru": "Мы заказали вафли с клубникой и сливками." },
+        { "en": "The kids love maple syrup on their waffles.", "ru": "Дети любят кленовый сироп на своих вафлях." },
+        { "en": "These frozen waffles only need a quick toast.", "ru": "Эти замороженные вафли нужно лишь быстро поджарить." }
+      ]
+    }
+  ]
+}

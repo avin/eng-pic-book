@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-06-index-finger",
+  "english": "index finger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["указательный палец"],
+      "meaning": "Палец рядом с большим, которым обычно что-то показывают или нажимают.",
+      "inBook": true,
+      "examples": [
+        { "en": "She pointed at the sign with her index finger.", "ru": "Она указала на вывеску указательным пальцем." },
+        { "en": "Press the button with your index finger.", "ru": "Нажми на кнопку указательным пальцем." }
+      ]
+    }
+  ]
+}

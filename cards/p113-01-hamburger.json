@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-01-hamburger",
+  "english": "hamburger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гамбургер"],
+      "meaning": "Булочка с котлетой из рубленого мяса, а также с овощами и соусом. Его едят руками.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a hamburger with cheese and extra onions.", "ru": "Мне, пожалуйста, гамбургер с сыром и дополнительным луком." },
+        { "en": "The hamburger was juicy and the bun was warm.", "ru": "Гамбургер был сочным, а булочка — тёплой." },
+        { "en": "Kids love a plain hamburger with ketchup.", "ru": "Дети любят простой гамбургер с кетчупом." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-11-lavender",
+  "english": "lavender",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лаванда"],
+      "meaning": "Ароматный кустарник с длинными колосьями фиолетовых цветков; его используют в парфюмерии и для сушёных букетов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Bees hovered over the lavender in the garden.", "ru": "Пчёлы кружились над лавандой в саду." },
+        { "en": "She put dried lavender in the drawers to keep the clothes fresh.", "ru": "Она положила сушёную лаванду в ящики, чтобы одежда пахла свежо." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["лавандовый", "светло-фиолетовый"],
+      "meaning": "Нежный светло-фиолетовый цвет, как у одноимённого цветка.",
+      "examples": [
+        { "en": "She wore a lavender dress to the wedding.", "ru": "Она пришла на свадьбу в лавандовом платье." },
+        { "en": "The bedroom walls were painted a pale lavender.", "ru": "Стены спальни были выкрашены в бледный лавандовый цвет." }
+      ]
+    }
+  ]
+}

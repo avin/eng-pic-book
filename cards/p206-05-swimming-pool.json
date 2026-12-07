@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p206-05-swimming-pool",
+  "english": "swimming pool",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плавательный бассейн", "бассейн"],
+      "meaning": "Искусственный водоём для плавания и занятий водными видами спорта.",
+      "inBook": true,
+      "examples": [
+        { "en": "We go to the swimming pool every Saturday morning.", "ru": "Мы ходим в бассейн каждую субботу утром." },
+        { "en": "The swimming pool is closed today for cleaning.", "ru": "Сегодня бассейн закрыт на уборку." },
+        { "en": "Children must be supervised near the swimming pool.", "ru": "У бассейна за детьми нужно обязательно следить." }
+      ]
+    }
+  ]
+}

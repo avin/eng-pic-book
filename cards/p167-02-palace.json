@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p167-02-palace",
+  "english": "palace",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дворец"],
+      "meaning": "Очень большое и роскошное здание, где живёт король, королева или другой правитель.",
+      "inBook": true,
+      "examples": [
+        { "en": "The royal family lives in a grand palace in London.", "ru": "Королевская семья живёт в величественном дворце в Лондоне." },
+        { "en": "We toured the palace and saw the gold ballroom.", "ru": "Мы осмотрели дворец и увидели золотой бальный зал." }
+      ]
+    }
+  ]
+}

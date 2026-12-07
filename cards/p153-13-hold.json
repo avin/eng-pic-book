@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-13-hold",
+  "english": "hold",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трюм"],
+      "meaning": "Закрытое отделение в нижней части судна, где хранится груз.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cargo was stored in the hold.", "ru": "Груз хранился в трюме." },
+        { "en": "Workers loaded the crates into the hold.", "ru": "Рабочие грузили ящики в трюм." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["держать", "удерживать"],
+      "meaning": "Держать что-либо в руках или в определённом положении.",
+      "examples": [
+        { "en": "She held the baby in her arms.", "ru": "Она держала малыша на руках." },
+        { "en": "Hold the rope tight while I climb.", "ru": "Держи верёвку крепко, пока я буду подниматься." }
+      ]
+    }
+  ]
+}

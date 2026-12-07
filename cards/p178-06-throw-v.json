@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-06-throw-v",
+  "english": "throw (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["бросать", "кидать"],
+      "meaning": "Посылать предмет по воздуху, быстро двигая рукой, чтобы он полетел в нужную сторону.",
+      "inBook": true,
+      "examples": [
+        { "en": "He threw the ball to his teammate.", "ru": "Он бросил мяч своему партнёру по команде." },
+        { "en": "Please don't throw rubbish on the floor.", "ru": "Пожалуйста, не бросайте мусор на пол." }
+      ]
+    }
+  ]
+}

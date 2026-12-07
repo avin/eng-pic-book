@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p168-03-skateboarding",
+  "english": "skateboarding",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["катание на скейтборде", "скейтбординг"],
+      "meaning": "Катание на короткой доске с колёсами, которое бывает и развлечением, и спортом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Skateboarding is popular with teenagers in the town.", "ru": "Скейтбординг популярен среди подростков в городе." },
+        { "en": "She learnt skateboarding by practising in the empty car park.", "ru": "Она научилась кататься на скейтборде, тренируясь на пустой стоянке." }
+      ]
+    }
+  ]
+}

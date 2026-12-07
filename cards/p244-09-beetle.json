@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-09-beetle",
+  "english": "beetle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жук"],
+      "meaning": "Насекомое с твёрдыми надкрыльями, которые защищают тонкие крылья; жуков очень много видов, разных размеров и окрасок.",
+      "inBook": true,
+      "examples": [
+        { "en": "A black beetle crawled under the stone.", "ru": "Чёрный жук заполз под камень." },
+        { "en": "The beetle has a hard shell on its back.", "ru": "У жука на спине твёрдый панцирь." },
+        { "en": "We found a shiny green beetle in the garden.", "ru": "В саду мы нашли блестящего зелёного жука." }
+      ]
+    }
+  ]
+}

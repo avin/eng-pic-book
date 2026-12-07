@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-10-tumbler",
+  "english": "tumbler",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стакан", "стакан для воды"],
+      "meaning": "Стакан без ножки и без ручки, с плоским дном; из него пьют воду, сок или виски.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pour the orange juice into a tumbler.", "ru": "Налейте апельсиновый сок в стакан." },
+        { "en": "He drank a whisky from a heavy glass tumbler.", "ru": "Он пил виски из тяжёлого стакана." },
+        { "en": "Each guest had a water tumbler by their plate.", "ru": "У каждого гостя возле тарелки стоял стакан для воды." }
+      ]
+    }
+  ]
+}

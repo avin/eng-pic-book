@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-12-kayak",
+  "english": "kayak",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["байдарка", "каяк"],
+      "meaning": "Узкая лодка с закрытой палубой, в которой гребец сидит лицом вперёд и гребёт двухлопастным веслом.",
+      "inBook": true,
+      "examples": [
+        { "en": "We hired a kayak and paddled along the coast.", "ru": "Мы взяли напрокат байдарку и поплыли вдоль берега." },
+        { "en": "The kayak tipped over, but she rolled back up quickly.", "ru": "Байдарка перевернулась, но она быстро выпрямилась." },
+        { "en": "Sea kayaks are longer and more stable than river ones.", "ru": "Морские байдарки длиннее и устойчивее речных." }
+      ]
+    }
+  ]
+}

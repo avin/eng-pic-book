@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-11-lane-line",
+  "english": "lane line",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["разделительная линия", "линия разметки"],
+      "meaning": "Белая или жёлтая линия на дороге, которая отделяет ряды друг от друга.",
+      "inBook": true,
+      "examples": [
+        { "en": "Do not cross the white lane line unless you are overtaking.", "ru": "Не пересекайте белую разделительную линию, если не обгоняете." },
+        { "en": "The lane line had faded and was hard to see at night.", "ru": "Линия разметки стёрлась и ночью была плохо видна." },
+        { "en": "Keep between the lane lines when you are driving.", "ru": "Во время езды держитесь между линиями разметки." }
+      ]
+    }
+  ]
+}

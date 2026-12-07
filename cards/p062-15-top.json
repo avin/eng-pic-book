@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-15-top",
+  "english": "top",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["топ"],
+      "meaning": "Женская облегающая или короткая блузка без рукавов или с бретелями, которую носят с юбкой или брюками.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a white top with jeans.", "ru": "Она была в белом топе и джинсах." },
+        { "en": "This cropped top shows off her waist.", "ru": "Этот укороченный топ открывает талию." },
+        { "en": "I need a plain black top for work.", "ru": "Мне нужен простой чёрный топ для работы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["верх", "вершина"],
+      "meaning": "Самая верхняя часть чего-либо; противоположность низу.",
+      "examples": [
+        { "en": "She stood at the top of the stairs.", "ru": "Она стояла наверху лестницы." },
+        { "en": "Put the lid on the top of the box.", "ru": "Положи крышку на верх коробки." }
+      ]
+    }
+  ]
+}

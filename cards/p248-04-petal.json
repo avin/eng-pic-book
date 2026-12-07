@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-04-petal",
+  "english": "petal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лепесток"],
+      "meaning": "Нежная, часто яркая часть венчика цветка, которая привлекает насекомых.",
+      "inBook": true,
+      "examples": [
+        { "en": "A single petal fell onto the table.", "ru": "На стол упал один лепесток." },
+        { "en": "The rose has soft pink petals.", "ru": "У розы мягкие розовые лепестки." }
+      ]
+    }
+  ]
+}

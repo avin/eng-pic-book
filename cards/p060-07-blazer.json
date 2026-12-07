@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-07-blazer",
+  "english": "blazer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["блейзер", "пиджак"],
+      "meaning": "Лёгкий пиджак из однотонной или полосатой ткани, часто с металлическими пуговицами; его носят и с брюками, и с джинсами.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a navy blazer over a white blouse.", "ru": "Она надела тёмно-синий блейзер поверх белой блузки." },
+        { "en": "A blazer makes a casual outfit look smarter.", "ru": "Блейзер делает повседневный образ элегантнее." },
+        { "en": "He bought a school blazer for his son.", "ru": "Он купил сыну школьный блейзер." }
+      ]
+    }
+  ]
+}

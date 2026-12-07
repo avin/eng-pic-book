@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p214-11-canyon",
+  "english": "canyon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["каньон"],
+      "meaning": "Глубокое каменистое ущелье с крутыми стенками, которое обычно прорезала река за очень долгое время.",
+      "inBook": true,
+      "examples": [
+        { "en": "The Grand Canyon was carved by the Colorado River over millions of years.", "ru": "Большой каньон был прорезан рекой Колорадо за миллионы лет." },
+        { "en": "We hiked down into the canyon before sunrise.", "ru": "Мы спустились в каньон до восхода солнца." },
+        { "en": "Eagles nest on the high walls of the canyon.", "ru": "Орлы гнездятся на высоких стенах каньона." }
+      ]
+    }
+  ]
+}

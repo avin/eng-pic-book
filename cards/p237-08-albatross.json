@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-08-albatross",
+  "english": "albatross",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["альбатрос"],
+      "meaning": "Большая морская птица с очень длинными узкими крыльями; может часами парить над океаном почти без взмахов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The albatross glided above the waves for hours without landing.", "ru": "Альбатрос часами парил над волнами, не садясь на воду." },
+        { "en": "Albatrosses spend most of their lives at sea.", "ru": "Альбатросы большую часть жизни проводят в море." },
+        { "en": "A huge albatross followed the ship across the ocean.", "ru": "Огромный альбатрос летел за кораблём через океан." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "an albatross around your neck", "ru": "камень на шее, тяжкое бремя" }
+  ]
+}

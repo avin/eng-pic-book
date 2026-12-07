@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-12-persimmon",
+  "english": "persimmon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хурма"],
+      "meaning": "Оранжевый сладкий плод, похожий на большой помидор; мякоть становится мягкой и сладкой, когда плод полностью созреет.",
+      "inBook": true,
+      "examples": [
+        { "en": "The persimmon is sweet only when it is fully ripe.", "ru": "Хурма становится сладкой, только когда полностью созреет." },
+        { "en": "Persimmons are orange and look a bit like tomatoes.", "ru": "Хурма оранжевая и немного похожа на помидор." },
+        { "en": "I ate a soft persimmon with a spoon.", "ru": "Я съел мягкую хурму ложкой." }
+      ]
+    }
+  ]
+}

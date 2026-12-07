@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p252-06-honey-agaric",
+  "english": "honey agaric",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["опёнок", "опята"],
+      "meaning": "Съедобный гриб с золотисто-коричневой шляпкой; растёт большими группами на пнях и стволах деревьев.",
+      "inBook": true,
+      "examples": [
+        { "en": "Honey agarics grow in big clusters on old tree stumps.", "ru": "Опята растут большими группами на старых пнях." },
+        { "en": "She made a hearty soup with honey agarics and potatoes.", "ru": "Она сварила сытный суп с опятами и картошкой." },
+        { "en": "Be sure of every mushroom before you pick honey agarics.", "ru": "Прежде чем собирать опята, убедитесь, что это они." }
+      ]
+    }
+  ]
+}

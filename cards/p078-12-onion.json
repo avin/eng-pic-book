@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-12-onion",
+  "english": "onion",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["репчатый лук", "лук"],
+      "meaning": "Круглый овощ с сочными слоистыми луковицами и резким вкусом; его добавляют почти во все блюда, сырым или жареным.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fry the chopped onion until soft and golden.", "ru": "Обжарьте нарезанный лук до мягкости и золотистого цвета." },
+        { "en": "Peeling an onion can make your eyes water.", "ru": "От чистки лука могут слезиться глаза." },
+        { "en": "We had burgers with fried onions and ketchup.", "ru": "Мы ели бургеры с жареным луком и кетчупом." }
+      ]
+    }
+  ],
+  "note": "Зелёный лук по-английски — spring onion; onion означает репчатый лук."
+}

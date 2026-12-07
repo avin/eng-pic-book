@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p206-02-cross-trainer",
+  "english": "cross trainer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "кроссовый тренажёр",
+        "эллиптический тренажёр"
+      ],
+      "meaning": "Тренажёр для кардионагрузки: ноги движутся по замкнутой овальной траектории, а руками можно держаться за поручни.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She uses the cross trainer while she watches television.",
+          "ru": "Она занимается на эллиптическом тренажёре, пока смотрит телевизор."
+        },
+        {
+          "en": "The cross trainer is much quieter than the treadmill.",
+          "ru": "Эллиптический тренажёр намного тише беговой дорожки."
+        },
+        {
+          "en": "Ten minutes on the cross trainer and I'm already sweating.",
+          "ru": "Десять минут на кроссовом тренажёре — и я уже в поту."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском это cross trainer, в американском — elliptical."
+}

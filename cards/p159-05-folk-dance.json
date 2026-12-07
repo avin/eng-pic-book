@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p159-05-folk-dance",
+  "english": "folk dance",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["народный танец"],
+      "meaning": "Традиционный танец какого-либо народа или региона, который передаётся из поколения в поколение.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children learnt a traditional folk dance at school.", "ru": "В школе дети выучили традиционный народный танец." },
+        { "en": "The festival ended with a lively folk dance.", "ru": "Фестиваль завершился задорным народным танцем." },
+        { "en": "Every region has its own folk dances.", "ru": "У каждого региона есть свои народные танцы." }
+      ]
+    }
+  ]
+}

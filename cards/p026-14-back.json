@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-14-back",
+  "english": "back",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спина"],
+      "meaning": "Задняя часть туловища человека от шеи до талии.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has a sore back after gardening all day.", "ru": "После целого дня в саду у неё болит спина." },
+        { "en": "He lay on his back and looked at the stars.", "ru": "Он лёг на спину и смотрел на звёзды." }
+      ]
+    },
+    {
+      "partOfSpeech": "adverb",
+      "translations": ["назад", "обратно"],
+      "meaning": "В сторону, противоположную той, куда человек смотрит или движется; в прежнее место.",
+      "examples": [
+        { "en": "Can you step back, please?", "ru": "Отойдите назад, пожалуйста." },
+        { "en": "We got back home after midnight.", "ru": "Мы вернулись домой после полуночи." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["задний"],
+      "meaning": "Находящийся позади, в задней части чего-либо.",
+      "examples": [
+        { "en": "Put the bags on the back seat.", "ru": "Положи сумки на заднее сиденье." },
+        { "en": "We sat in the back row of the cinema.", "ru": "Мы сидели на последнем ряду в кинотеатре." }
+      ]
+    }
+  ]
+}

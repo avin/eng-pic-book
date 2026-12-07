@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p112-09-soft-drinks",
+  "english": "soft drinks",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["безалкогольные напитки"],
+      "meaning": "Напитки без алкоголя: вода, соки, газировка и лимонады.",
+      "inBook": true,
+      "examples": [
+        { "en": "The shop sells soft drinks in cans and bottles.", "ru": "В магазине продают безалкогольные напитки в банках и бутылках." },
+        { "en": "Kids always ask for soft drinks at parties.", "ru": "На вечеринках дети всегда просят безалкогольные напитки." },
+        { "en": "Do you have any soft drinks without sugar?", "ru": "У вас есть безалкогольные напитки без сахара?" }
+      ]
+    }
+  ]
+}

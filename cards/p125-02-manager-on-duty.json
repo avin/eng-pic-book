@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p125-02-manager-on-duty",
+  "english": "manager on duty",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дежурный администратор", "администратор"],
+      "meaning": "Старший сотрудник, который отвечает за работу гостиницы в вечернее и ночное время, когда основного руководства нет.",
+      "inBook": true,
+      "examples": [
+        { "en": "Ask the manager on duty to call a doctor.", "ru": "Попросите дежурного администратора вызвать врача." },
+        { "en": "The manager on duty will deal with your complaint.", "ru": "Дежурный администратор займётся вашей жалобой." },
+        { "en": "There is always a manager on duty at night.", "ru": "Ночью всегда есть дежурный администратор." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-07-semiquaver",
+  "english": "semiquaver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шестнадцатая нота", "шестнадцатая"],
+      "meaning": "Нота вдвое короче восьмой, то есть четверть доли; обозначается закрашенным овалом с двумя флажками.",
+      "inBook": true,
+      "examples": [
+        { "en": "Four semiquavers are equal to one crotchet.", "ru": "Четыре шестнадцатые равны одной четвертной." },
+        { "en": "The pianist rushed through a fast run of semiquavers.", "ru": "Пианист быстро пробежал стремительный пассаж из шестнадцатых." },
+        { "en": "Each beat in the middle section holds four semiquavers.", "ru": "В средней части каждая доля содержит четыре шестнадцатые." }
+      ]
+    }
+  ],
+  "note": "В американской нотации её называют sixteenth note."
+}

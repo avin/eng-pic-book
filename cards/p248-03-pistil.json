@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-03-pistil",
+  "english": "pistil",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пестик"],
+      "meaning": "Женская часть цветка, которая находится в его центре и содержит завязь с семязачатками.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pistil sits in the centre of the flower.", "ru": "Пестик находится в центре цветка." },
+        { "en": "Under the microscope we could see the pistil clearly.", "ru": "Под микроскопом мы хорошо видели пестик." }
+      ]
+    }
+  ]
+}

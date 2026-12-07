@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-06-colouring-pencil",
+  "english": "colouring pencil",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цветной карандаш"],
+      "meaning": "Карандаш с цветным грифелем, которым рисуют и раскрашивают картинки.",
+      "inBook": true,
+      "examples": [
+        { "en": "He coloured the sun with a yellow colouring pencil.", "ru": "Он раскрасил солнце жёлтым цветным карандашом." },
+        { "en": "Please put the colouring pencils back in the box.", "ru": "Пожалуйста, положите цветные карандаши обратно в коробку." },
+        { "en": "My daughter drew a horse with her colouring pencils.", "ru": "Моя дочь нарисовала лошадь цветными карандашами." }
+      ]
+    }
+  ]
+}

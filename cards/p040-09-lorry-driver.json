@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-09-lorry-driver",
+  "english": "lorry driver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["водитель грузовика", "дальнобойщик"],
+      "meaning": "Водитель, который перевозит товары на грузовике, часто на большие расстояния.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lorry driver delivered the furniture to our new house.", "ru": "Водитель грузовика привёз мебель в наш новый дом." },
+        { "en": "He has been a lorry driver for twenty years.", "ru": "Он уже двадцать лет работает водителем грузовика." }
+      ]
+    }
+  ],
+  "note": "В британском английском грузовик — lorry, в американском — truck."
+}

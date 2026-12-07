@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-08-jacket",
+  "english": "jacket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жакет"],
+      "meaning": "Женская верхняя одежда с рукавами, короче пальто, которую носят с юбкой или брюками.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought a red jacket for the autumn.", "ru": "Она купила красный жакет на осень." },
+        { "en": "The jacket matches her grey skirt perfectly.", "ru": "Жакет идеально сочетается с её серой юбкой." },
+        { "en": "He took off his jacket because the office was warm.", "ru": "Он снял пиджак, потому что в офисе было тепло." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куртка", "пиджак"],
+      "meaning": "Любая верхняя одежда с рукавами, которую надевают поверх остального; также пиджак как часть костюма.",
+      "examples": [
+        { "en": "Take a warm jacket, it is cold outside.", "ru": "Возьми тёплую куртку, на улице холодно." },
+        { "en": "He wore a dark suit jacket to the interview.", "ru": "На собеседование он пришёл в тёмном пиджаке." }
+      ]
+    }
+  ]
+}

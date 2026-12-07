@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-10-cuff-links",
+  "english": "cuff links",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["запонки"],
+      "meaning": "Пара небольших украшений, которыми скрепляют манжеты рубашки вместо пуговиц. Их носят с официальной рубашкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "He fastened his shirt with a pair of gold cuff links.", "ru": "Он застегнул рубашку золотыми запонками." },
+        { "en": "I can't find my cuff links anywhere.", "ru": "Я нигде не могу найти свои запонки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p229-06-lemur",
+  "english": "lemur",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лемур"],
+      "meaning": "Древесное животное из семейства приматов, живущее на Мадагаскаре; у него длинный хвост и большие глаза.",
+      "inBook": true,
+      "examples": [
+        { "en": "Lemurs live in the forests of Madagascar.", "ru": "Лемуры живут в лесах Мадагаскара." },
+        { "en": "The ring-tailed lemur sat on a branch and watched us.", "ru": "Кольцехвостый лемур сидел на ветке и смотрел на нас." },
+        { "en": "Visitors to the zoo loved the playful lemurs.", "ru": "Посетители зоопарка любили игривых лемуров." }
+      ]
+    }
+  ]
+}

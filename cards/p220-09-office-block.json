@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p220-09-office-block",
+  "english": "office block",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["офисное здание"],
+      "meaning": "Большое здание, в котором находятся офисы нескольких компаний.",
+      "inBook": true,
+      "examples": [
+        { "en": "She works on the fourth floor of an office block.", "ru": "Она работает на четвёртом этаже офисного здания." },
+        { "en": "The office block was built in the 1980s.", "ru": "Офисное здание построили в восьмидесятые годы." }
+      ]
+    }
+  ]
+}

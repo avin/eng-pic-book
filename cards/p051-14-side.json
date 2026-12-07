@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-14-side",
+  "english": "side",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грань"],
+      "meaning": "Плоская поверхность геометрического тела, например куба или пирамиды.",
+      "inBook": true,
+      "examples": [
+        { "en": "A cube has six sides of equal size.", "ru": "У куба шесть граней одинакового размера." },
+        { "en": "Each side of the pyramid is a triangle.", "ru": "Каждая грань пирамиды — треугольник." },
+        { "en": "Paint one side of the box red.", "ru": "Покрасьте одну грань коробки в красный цвет." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сторона"],
+      "meaning": "Отрезок, который ограничивает плоскую фигуру, например треугольник или квадрат.",
+      "examples": [
+        { "en": "The triangle has three sides of different lengths.", "ru": "У этого треугольника три стороны разной длины." },
+        { "en": "Measure each side of the square.", "ru": "Измерьте каждую сторону квадрата." },
+        { "en": "The opposite sides of a rectangle are equal.", "ru": "Противоположные стороны прямоугольника равны." }
+      ]
+    }
+  ]
+}

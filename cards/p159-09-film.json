@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p159-09-film",
+  "english": "film",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плёнка", "фотоплёнка"],
+      "meaning": "Тонкая светочувствительная лента для фотоаппарата; на ней сохраняется изображение.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put a new roll of film into the camera.", "ru": "Она вставила в фотоаппарат новый рулон плёнки." },
+        { "en": "The photos were printed from an old film.", "ru": "Фотографии напечатали с неиспользованной старой плёнки." },
+        { "en": "Film is hard to find in shops these days.", "ru": "Сейчас плёнку трудно найти в магазинах." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фильм"],
+      "meaning": "Кинематографическое произведение, которое показывают в кинотеатре или по телевизору.",
+      "examples": [
+        { "en": "We watched a funny film last night.", "ru": "Вчера вечером мы посмотрели смешной фильм." },
+        { "en": "The film starts at seven o'clock.", "ru": "Фильм начинается в семь часов." },
+        { "en": "He wants to make a film about the sea.", "ru": "Он хочет снять фильм о море." }
+      ]
+    }
+  ]
+}

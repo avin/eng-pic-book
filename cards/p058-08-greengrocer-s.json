@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p058-08-greengrocer-s",
+  "english": "greengrocer’s",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["овощной магазин"],
+      "meaning": "Магазин, где продают овощи и фрукты, обычно свежие и местные.",
+      "inBook": true,
+      "examples": [
+        { "en": "We buy apples and potatoes at the greengrocer’s.", "ru": "Яблоки и картофель мы покупаем в овощном магазине." },
+        { "en": "The greengrocer’s has fresh strawberries this week.", "ru": "На этой неделе в овощном магазине есть свежая клубника." },
+        { "en": "Mum asked me to stop at the greengrocer’s on the way home.", "ru": "Мама попросила меня по дороге домой заглянуть в овощной магазин." }
+      ]
+    }
+  ]
+}

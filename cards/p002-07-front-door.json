@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p002-07-front-door",
+  "english": "front door",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парадная дверь", "входная дверь"],
+      "meaning": "Главная входная дверь дома, обычно та, которая выходит на улицу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please lock the front door when you leave.", "ru": "Пожалуйста, заприте входную дверь, когда будете уходить." },
+        { "en": "The postman rang at the front door.", "ru": "Почтальон позвонил в парадную дверь." },
+        { "en": "She painted the front door bright red.", "ru": "Она выкрасила входную дверь в ярко-красный цвет." }
+      ]
+    }
+  ]
+}

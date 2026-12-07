@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p143-01-underground-map",
+  "english": "underground map",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["схема метро", "карта метро"],
+      "meaning": "Упрощённая схематическая карта линий метро, на которой показаны станции и пересадки, но не точные расстояния.",
+      "inBook": true,
+      "examples": [
+        { "en": "Look at the underground map to find the quickest route.", "ru": "Посмотрите на схему метро, чтобы найти самый быстрый маршрут." },
+        { "en": "I always keep a copy of the underground map in my bag.", "ru": "Я всегда ношу с собой копию схемы метро." },
+        { "en": "On the underground map, each line has its own colour.", "ru": "На схеме метро каждая линия имеет свой цвет." }
+      ]
+    }
+  ]
+}

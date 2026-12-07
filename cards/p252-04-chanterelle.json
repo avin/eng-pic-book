@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p252-04-chanterelle",
+  "english": "chanterelle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лисичка"],
+      "meaning": "Съедобный гриб золотисто-жёлтого цвета с воронкообразной шляпкой и приятным запахом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Chanterelles are golden yellow and shaped like little funnels.", "ru": "Лисички золотисто-жёлтые и похожи на маленькие воронки." },
+        { "en": "We fried chanterelles with onions and cream.", "ru": "Мы пожарили лисички с луком и сливками." },
+        { "en": "You can find chanterelles in the forest after the rain.", "ru": "После дождя в лесу можно найти лисички." }
+      ]
+    }
+  ]
+}

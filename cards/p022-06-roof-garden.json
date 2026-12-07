@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p022-06-roof-garden",
+  "english": "roof garden",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сад на крыше", "садик на крыше"],
+      "meaning": "Сад с растениями и скамейками, устроенный на плоской крыше здания; обычно есть в городе, где мало места на земле.",
+      "inBook": true,
+      "examples": [
+        { "en": "We have lunch in the roof garden when it is warm.", "ru": "Когда тепло, мы обедаем в саду на крыше." },
+        { "en": "The hotel roof garden has wonderful views over the city.", "ru": "Сад на крыше отеля открывает прекрасный вид на город." },
+        { "en": "She grows herbs in pots in her roof garden.", "ru": "Она выращивает травы в горшках в своём саду на крыше." }
+      ]
+    }
+  ]
+}

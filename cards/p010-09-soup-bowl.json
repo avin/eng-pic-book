@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-09-soup-bowl",
+  "english": "soup bowl",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["суповая тарелка", "миска для супа"],
+      "meaning": "Глубокая тарелка с широкими краями, в которую наливают суп.",
+      "inBook": true,
+      "examples": [
+        { "en": "She poured the tomato soup into a warm soup bowl.", "ru": "Она налила томатный суп в тёплую суповую тарелку." },
+        { "en": "Each soup bowl has a small handle on the side.", "ru": "У каждой суповой тарелки сбоку есть маленькая ручка." },
+        { "en": "Take the empty soup bowls to the sink.", "ru": "Отнесите пустые суповые тарелки в раковину." }
+      ]
+    }
+  ]
+}

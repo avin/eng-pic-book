@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p222-04-church",
+  "english": "church",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "церковь"
+      ],
+      "meaning": "Здание для христианского богослужения; также община верующих, которая там собирается.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The village church dates back to the twelfth century.",
+          "ru": "Сельская церковь построена ещё в XII веке."
+        },
+        {
+          "en": "We go to church on Sunday mornings.",
+          "ru": "По воскресным утрам мы ходим в церковь."
+        }
+      ]
+    }
+  ]
+}

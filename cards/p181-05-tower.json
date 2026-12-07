@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-05-tower",
+  "english": "tower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вышка"],
+      "meaning": "В теннисе: высокое кресло судьи у сетки, с которого он следит за игрой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The umpire sat high up in the tower.", "ru": "Судья сидел высоко на вышке." },
+        { "en": "From the tower, he could see the whole court.", "ru": "С вышки он видел весь корт." },
+        { "en": "The umpire climbed down from the tower after the match.", "ru": "После матча судья спустился с вышки." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["башня"],
+      "meaning": "Высокое узкое здание или часть здания, например в замке или церкви.",
+      "examples": [
+        { "en": "The old church tower can be seen from miles away.", "ru": "Колокольню старой церкви видно за много миль." },
+        { "en": "We climbed the tower to see the view of the city.", "ru": "Мы поднялись на башню, чтобы посмотреть на город." },
+        { "en": "The castle has a tower on each corner.", "ru": "У замка по башне на каждом углу." }
+      ]
+    }
+  ]
+}

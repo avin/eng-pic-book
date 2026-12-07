@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-08-toilet-seat",
+  "english": "toilet seat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сиденье унитаза"],
+      "meaning": "Пластиковое или деревянное кольцо-сиденье на унитазе, на которое садятся.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please put the toilet seat down after you use it.", "ru": "Пожалуйста, опускайте сиденье унитаза после использования." },
+        { "en": "The toilet seat is cold in winter.", "ru": "Зимой сиденье унитаза холодное." },
+        { "en": "The child kept sticking her fingers under the toilet seat.", "ru": "Девочка всё время засовывала пальцы под сиденье унитаза." }
+      ]
+    }
+  ]
+}

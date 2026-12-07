@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-01-ship",
+  "english": "ship",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["теплоход", "корабль", "судно"],
+      "meaning": "Большое морское судно, предназначенное для перевозки людей или грузов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ship sailed for Greece at dawn.", "ru": "Теплоход отплыл в Грецию на рассвете." },
+        { "en": "We took a ship across the Channel.", "ru": "Мы переправились через Ла-Манш на корабле." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["отправлять", "перевозить"],
+      "meaning": "Отправлять товары или грузы, обычно морем, самолётом или почтой.",
+      "examples": [
+        { "en": "The company ships orders within two days.", "ru": "Компания отправляет заказы в течение двух дней." },
+        { "en": "They ship most of their goods by sea.", "ru": "Они перевозят большую часть своих товаров морем." }
+      ]
+    }
+  ]
+}

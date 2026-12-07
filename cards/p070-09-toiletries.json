@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-09-toiletries",
+  "english": "toiletries",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["туалетные принадлежности", "средства личной гигиены"],
+      "meaning": "Средства личной гигиены: мыло, шампунь, зубная паста, дезодорант, бритвенные принадлежности.",
+      "inBook": true,
+      "examples": [
+        { "en": "She packed her toiletries in a small bag before the trip.", "ru": "Перед поездкой она сложила туалетные принадлежности в небольшую сумку." },
+        { "en": "Don't forget your toiletries when you stay in a hotel.", "ru": "Не забудьте туалетные принадлежности, если будете жить в гостинице." },
+        { "en": "The toiletries aisle is opposite the pharmacy counter.", "ru": "Отдел с туалетными принадлежностями находится напротив аптечного прилавка." }
+      ]
+    }
+  ]
+}

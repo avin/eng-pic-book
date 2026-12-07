@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p086-03-cashewnut",
+  "english": "cashewnut",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кешью", "орех кешью"],
+      "meaning": "Изогнутый светлый орех с мягким нежным вкусом; его едят как закуску или добавляют в блюда.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cashew nuts are often roasted and salted.", "ru": "Орехи кешью часто обжаривают и солят." },
+        { "en": "She added cashews to the vegetable stir-fry.", "ru": "Она добавила кешью в овощи для вока." },
+        { "en": "Cashewnuts are sold in small bags at the supermarket.", "ru": "Кешью продают в маленьких пакетах в супермаркете." }
+      ]
+    }
+  ]
+}

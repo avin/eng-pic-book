@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-17-dome",
+  "english": "dome",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["купол"],
+      "meaning": "Полусферическая крыша или верхняя часть здания, похожая на перевёрнутую чашу.",
+      "inBook": true,
+      "examples": [
+        { "en": "The observatory has a dome that opens at night.", "ru": "У обсерватории есть купол, который открывается ночью." },
+        { "en": "The cathedral's dome can be seen from far away.", "ru": "Купол собора видно издалека." },
+        { "en": "Rain ran down the glass dome of the greenhouse.", "ru": "По стеклянному куполу теплицы стекал дождь." }
+      ]
+    }
+  ]
+}

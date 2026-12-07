@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p035-03-thermometer",
+  "english": "thermometer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["термометр"],
+      "meaning": "Прибор для измерения температуры: медицинский — для температуры тела, уличный — для температуры воздуха.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the thermometer under your tongue for a minute.", "ru": "Положи термометр под язык на минуту." },
+        { "en": "The thermometer outside shows 25 degrees.", "ru": "Уличный термометр показывает 25 градусов." },
+        { "en": "The nurse checked my temperature with a digital thermometer.", "ru": "Медсестра измерила мне температуру электронным термометром." }
+      ]
+    }
+  ]
+}

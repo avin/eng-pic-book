@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-12-freighter",
+  "english": "freighter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грузовое судно"],
+      "meaning": "Большое судно, предназначенное для перевозки грузов, а не пассажиров.",
+      "inBook": true,
+      "examples": [
+        { "en": "The freighter carried wheat across the Atlantic.", "ru": "Грузовое судно перевозило пшеницу через Атлантику." },
+        { "en": "Dozens of containers were loaded onto the freighter.", "ru": "На грузовое судно погрузили десятки контейнеров." }
+      ]
+    }
+  ]
+}

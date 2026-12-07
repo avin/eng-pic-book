@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p199-02-kick",
+  "english": "kick",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["удар ногой", "пинок"],
+      "meaning": "Удар ногой, например по мячу или в боевом искусстве.",
+      "inBook": true,
+      "examples": [
+        { "en": "His kick sent the ball into the top corner.", "ru": "Его удар ногой отправил мяч в верхний угол." },
+        { "en": "The karate student practised a high kick.", "ru": "Ученик каратэ отрабатывал высокий удар ногой." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["пинать", "ударить ногой"],
+      "meaning": "Ударить кого-либо или что-либо ногой.",
+      "examples": [
+        { "en": "Don't kick the football against the window.", "ru": "Не пинай футбольный мяч в окно." },
+        { "en": "The horse kicked the gate when it was angry.", "ru": "Лошадь лягнула ворота, когда рассердилась." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "kick the habit", "ru": "бросить вредную привычку" }
+  ]
+}

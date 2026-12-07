@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p243-10-wood-louse",
+  "english": "wood louse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мокрица"],
+      "meaning": "Маленькое серое ракообразное, которое живёт под камнями и гнилой древесиной; при опасности сворачивается в шарик.",
+      "inBook": true,
+      "examples": [
+        { "en": "A wood louse crawled out from under the old log.", "ru": "Мокрица выползла из-под старого бревна." },
+        { "en": "Wood lice roll into a ball when they feel frightened.", "ru": "Мокрицы сворачиваются в шарик, когда пугаются." }
+      ]
+    }
+  ],
+  "note": "Пишется также woodlouse; это не вошь, а ракообразное."
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-07-bud",
+  "english": "bud",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "бутон"
+      ],
+      "meaning": "Ещё не распустившийся цветок или лист, маленький закрытый росток на растении.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The roses are just beginning to form buds.",
+          "ru": "У роз только начинают появляться бутоны."
+        },
+        {
+          "en": "Each stem has one or two buds at the top.",
+          "ru": "На каждом стебле сверху один-два бутона."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-11-fracture",
+  "english": "fracture",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перелом"],
+      "meaning": "Повреждение кости, при котором она трескается или ломается; в медицине часто называют переломом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The X-ray showed a fracture in his arm.", "ru": "На рентгене был виден перелом руки." },
+        { "en": "A fracture usually takes six to eight weeks to heal.", "ru": "Перелом обычно срастается за шесть-восемь недель." },
+        { "en": "She had a fracture of the wrist after the fall.", "ru": "После падения у неё был перелом запястья." }
+      ]
+    }
+  ]
+}

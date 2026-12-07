@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-01-crust",
+  "english": "crust",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["земная кора"],
+      "meaning": "Твёрдый внешний слой Земли, на котором лежат континенты и океаны.",
+      "inBook": true,
+      "examples": [
+        { "en": "The Earth's crust is very thin compared with the mantle.", "ru": "Земная кора очень тонкая по сравнению с мантией." },
+        { "en": "Volcanoes break through the crust.", "ru": "Вулканы прорываются сквозь земную кору." },
+        { "en": "Earthquakes happen when the crust moves.", "ru": "Землетрясения случаются, когда движется земная кора." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["корка", "корочка"],
+      "meaning": "Твёрдый внешний слой хлеба, пирога или сыра.",
+      "examples": [
+        { "en": "I love the crust of fresh bread.", "ru": "Я люблю хрустящую корку свежего хлеба." },
+        { "en": "Cut the crust off the sandwich.", "ru": "Отрежь корочку от бутерброда." },
+        { "en": "The pie has a golden crust.", "ru": "У пирога золотистая корочка." }
+      ]
+    }
+  ]
+}

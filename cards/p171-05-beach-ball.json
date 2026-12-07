@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p171-05-beach-ball",
+  "english": "beach ball",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пляжный мяч"],
+      "meaning": "Лёгкий яркий надувной мяч, которым играют на пляже или в бассейне.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children kicked the beach ball across the sand.", "ru": "Дети гоняли пляжный мяч по песку." },
+        { "en": "We bought a bright beach ball for the holiday.", "ru": "Мы купили яркий пляжный мяч для отпуска." }
+      ]
+    }
+  ]
+}

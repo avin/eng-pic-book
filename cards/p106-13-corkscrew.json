@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p106-13-corkscrew",
+  "english": "corkscrew",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["штопор"],
+      "meaning": "Инструмент со спиралью на конце, которым вытаскивают пробку из бутылки вина.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hand me the corkscrew, and I'll open the wine.", "ru": "Дай мне штопор, я открою вино." },
+        { "en": "This corkscrew is old, but it still works well.", "ru": "Этот штопор старый, но всё ещё работает хорошо." },
+        { "en": "Twist the corkscrew slowly into the cork.", "ru": "Медленно вверните штопор в пробку." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p229-10-tiger",
+  "english": "tiger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тигр"],
+      "meaning": "Крупная кошка с рыжей шерстью и чёрными полосами; самая большая из кошачьих, живёт в Азии.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tiger crept silently through the tall grass.", "ru": "Тигр бесшумно крался по высокой траве." },
+        { "en": "Tigers have orange fur with black stripes.", "ru": "У тигров оранжевый мех с чёрными полосами." },
+        { "en": "Each tiger's stripes are unique, like a fingerprint.", "ru": "Полосы каждого тигра уникальны, как отпечатки пальцев." }
+      ]
+    }
+  ]
+}

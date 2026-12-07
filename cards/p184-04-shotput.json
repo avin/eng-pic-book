@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p184-04-shotput",
+  "english": "shotput",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["толкание ядра"],
+      "meaning": "Вид лёгкой атлетики: спортсмен толкает тяжёлый металлический шар (ядро) как можно дальше.",
+      "inBook": true,
+      "examples": [
+        { "en": "He won a bronze medal in the shotput.", "ru": "Он выиграл бронзовую медаль в толкании ядра." },
+        { "en": "She practises the shotput in the park every evening.", "ru": "Она тренируется в толкании ядра в парке каждый вечер." },
+        { "en": "The shotput landed nearly twenty metres away.", "ru": "Ядро упало почти в двадцати метрах." }
+      ]
+    }
+  ]
+}

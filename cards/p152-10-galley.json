@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p152-10-galley",
+  "english": "galley",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["камбуз"],
+      "meaning": "Кухня на корабле или в самолёте, где готовят еду для экипажа и пассажиров.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cook prepared breakfast in the galley.", "ru": "Повар приготовил завтрак на камбузе." },
+        { "en": "The flight attendants restocked the galley before takeoff.", "ru": "Бортпроводники пополнили запасы на кухне перед взлётом." }
+      ]
+    }
+  ]
+}

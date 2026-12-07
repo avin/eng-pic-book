@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p213-07-northern-hemisphere",
+  "english": "northern hemisphere",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Северное полушарие"],
+      "meaning": "Половина Земли к северу от экватора; здесь находятся Европа, Азия и Северная Америка.",
+      "inBook": true,
+      "examples": [
+        { "en": "Most of the world's land is in the northern hemisphere.", "ru": "Большая часть суши на Земле находится в Северном полушарии." },
+        { "en": "Summer in the northern hemisphere is winter in the southern one.", "ru": "Лето в Северном полушарии — это зима в Южном." },
+        { "en": "The northern hemisphere has more land than the southern hemisphere.", "ru": "В Северном полушарии суши больше, чем в Южном." }
+      ]
+    }
+  ]
+}

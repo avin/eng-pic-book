@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p055-07-shop-assistant",
+  "english": "shop assistant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "продавец"
+      ],
+      "meaning": "Сотрудник магазина, который помогает покупателям выбрать товар и обслуживает их на кассе.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The shop assistant helped me find a medium size.",
+          "ru": "Продавец помог мне найти размер M."
+        },
+        {
+          "en": "Ask the shop assistant if this jacket comes in blue.",
+          "ru": "Спросите продавца, есть ли эта куртка в синем цвете."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p081-01-avocado",
+  "english": "avocado",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["авокадо"],
+      "meaning": "Тропический плод грушевидной формы с зелёной или тёмной кожурой, мягкой маслянистой мякотью и большой косточкой внутри.",
+      "inBook": true,
+      "examples": [
+        { "en": "Spread mashed avocado on toast with a squeeze of lime.", "ru": "Намажьте на тост размятое авокадо с каплей лайма." },
+        { "en": "This avocado is still hard, so leave it on the windowsill.", "ru": "Это авокадо ещё твёрдое, оставьте его на подоконнике." },
+        { "en": "Guacamole is made from avocado, lime and onion.", "ru": "Гуакамоле готовят из авокадо, лайма и лука." }
+      ]
+    }
+  ]
+}

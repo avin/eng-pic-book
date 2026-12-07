@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-01-fire-extinguisher",
+  "english": "fire extinguisher",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["огнетушитель"],
+      "meaning": "Металлический баллон с распыляемым веществом, которым тушат небольшой огонь.",
+      "inBook": true,
+      "examples": [
+        { "en": "Keep a fire extinguisher in the kitchen, just in case.", "ru": "Держите огнетушитель на кухне на всякий случай." },
+        { "en": "She grabbed the fire extinguisher and sprayed the burning pan.", "ru": "Она схватила огнетушитель и обрызгала горящую сковородку." }
+      ]
+    }
+  ]
+}

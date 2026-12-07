@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-09-judge",
+  "english": "judge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["арбитр", "судья"],
+      "meaning": "Человек, который следит за соблюдением правил в спортивном соревновании и оценивает выступления или результат.",
+      "inBook": true,
+      "examples": [
+        { "en": "The judge awarded her full marks for the routine.", "ru": "Судья поставила ей максимальный балл за программу." },
+        { "en": "Two of the judges disagreed about the decision.", "ru": "Двое судей не согласились с решением." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["судья"],
+      "meaning": "Служитель закона, который ведёт судебное разбирательство и выносит приговор.",
+      "examples": [
+        { "en": "The judge sentenced him to two years in prison.", "ru": "Судья приговорил его к двум годам тюрьмы." },
+        { "en": "The judge listened carefully to both sides before deciding.", "ru": "Судья внимательно выслушал обе стороны, прежде чем принять решение." }
+      ]
+    }
+  ]
+}

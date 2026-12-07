@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-22-cervical-vertebrae",
+  "english": "cervical vertebrae",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шейные позвонки"],
+      "meaning": "Семь верхних позвонков позвоночника, из которых состоит шея.",
+      "inBook": true,
+      "examples": [
+        { "en": "There are seven cervical vertebrae in the human neck.", "ru": "В шее человека семь шейных позвонков." },
+        { "en": "He damaged his cervical vertebrae in a car accident.", "ru": "Он повредил шейные позвонки в автомобильной аварии." },
+        { "en": "A good pillow helps keep the cervical vertebrae in line.", "ru": "Хорошая подушка помогает держать шейные позвонки в правильном положении." }
+      ]
+    }
+  ],
+  "note": "Единственное число — cervical vertebra (шейный позвонок)."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p138-04-parking-meter",
+  "english": "parking meter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["счётчик парковки", "паркомат"],
+      "meaning": "Устройство на улице, в которое водитель платит за парковку; оно показывает, сколько времени оплачено.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put coins into the parking meter before you leave.", "ru": "Опустите монеты в счётчик парковки, прежде чем уйти." },
+        { "en": "This parking meter takes cards as well as coins.", "ru": "Этот паркомат принимает и карты, и монеты." },
+        { "en": "The time ran out on the parking meter, so we got a ticket.", "ru": "Оплаченное время у счётчика закончилось, и нам выписали штраф." }
+      ]
+    }
+  ]
+}

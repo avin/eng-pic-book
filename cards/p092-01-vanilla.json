@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p092-01-vanilla",
+  "english": "vanilla",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ваниль"],
+      "meaning": "Стручки тропической орхидеи, из которых получают ароматный экстракт для выпечки, десертов и мороженого.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a teaspoon of vanilla extract to the cake mix.", "ru": "Добавьте в тесто для кекса чайную ложку ванильного экстракта." },
+        { "en": "Vanilla ice cream is my favourite flavour.", "ru": "Ванильное мороженое — мой любимый вкус." },
+        { "en": "Split the vanilla pod and scrape out the seeds.", "ru": "Разрежьте ванильный стручок и выскребите семена." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["обычный", "без изысков"],
+      "meaning": "Так говорят о чём-то очень простом и привычном, без особенностей или ярких деталей. Слово часто звучит неодобрительно.",
+      "examples": [
+        { "en": "The room was rather vanilla, with plain white walls.", "ru": "Комната была довольно обычной, с простыми белыми стенами." },
+        { "en": "I want something vanilla, nothing too fancy.", "ru": "Мне нужно что-нибудь простое, без излишеств." },
+        { "en": "Her style is quite vanilla compared with her sister's.", "ru": "Её стиль довольно прост по сравнению со стилем сестры." }
+      ]
+    }
+  ]
+}

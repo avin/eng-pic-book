@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-10-shorts",
+  "english": "shorts",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шорты"],
+      "meaning": "Короткие брюки, доходящие до колен или чуть выше; их носят летом и на спорте. Слово употребляется во множественном числе.",
+      "inBook": true,
+      "examples": [
+        { "en": "It is hot, so wear shorts and a t-shirt.", "ru": "Жарко, так что надень шорты и футболку." },
+        { "en": "He played football in long shorts.", "ru": "Он играл в футбол в длинных шортах." },
+        { "en": "She bought denim shorts for the summer.", "ru": "Она купила джинсовые шорты на лето." }
+      ]
+    }
+  ],
+  "note": "Shorts всегда во множественном числе: a pair of shorts, «пара шорт»."
+}

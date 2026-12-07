@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-02-printer",
+  "english": "printer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["принтер"],
+      "meaning": "Устройство, которое печатает на бумаге тексты и изображения с компьютера.",
+      "inBook": true,
+      "examples": [
+        { "en": "The printer on the second floor is out of ink.", "ru": "В принтере на втором этаже закончилась краска." },
+        { "en": "I'll print the tickets on the printer in the hall.", "ru": "Я распечатаю билеты на принтере в холле." },
+        { "en": "This printer is fast but very noisy.", "ru": "Этот принтер быстрый, но очень шумный." }
+      ]
+    }
+  ]
+}

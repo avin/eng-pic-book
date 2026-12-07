@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p144-01-automatic-door",
+  "english": "automatic door",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["автоматическая дверь"],
+      "meaning": "Дверь, которая открывается и закрывается сама, когда к ней подходит человек или нажата кнопка; такие двери ставят в автобусах, магазинах и на вокзалах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The automatic door opened as we walked up to the bus.", "ru": "Автоматическая дверь открылась, когда мы подошли к автобусу." },
+        { "en": "Please wait until the automatic door has fully closed.", "ru": "Подождите, пока автоматическая дверь полностью не закроется." },
+        { "en": "The supermarket has an automatic door at the main entrance.", "ru": "У главного входа в супермаркете стоит автоматическая дверь." }
+      ]
+    }
+  ]
+}

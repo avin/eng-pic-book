@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-10-stork",
+  "english": "stork",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аист"],
+      "meaning": "Большая белая птица с длинными ногами и длинным клювом; строит огромные гнёзда на крышах, колокольнях и столбах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A stork built its huge nest on top of the church roof.", "ru": "Аист построил огромное гнездо на крыше церкви." },
+        { "en": "We saw a stork standing on one leg in the marsh.", "ru": "На болоте мы увидели аиста, стоящего на одной ноге." },
+        { "en": "Storks fly thousands of miles to spend the winter in Africa.", "ru": "Аисты летят тысячи миль, чтобы зимовать в Африке." }
+      ]
+    }
+  ]
+}

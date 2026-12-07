@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-13-dunk-v",
+  "english": "dunk (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["забрасывать в прыжке", "забивать сверху", "данкать"],
+      "meaning": "В баскетболе: прыгнуть и забросить мяч сверху прямо в кольцо.",
+      "inBook": true,
+      "examples": [
+        { "en": "He ran up the court and dunked the ball over the defender.", "ru": "Он разбежался по площадке и забросил мяч сверху через защитника." },
+        { "en": "The crowd cheered when she dunked in the final minute.", "ru": "Зрители закричали, когда она забила данк на последней минуте." },
+        { "en": "Only the tallest players can dunk in our league.", "ru": "В нашей лиге данк могут сделать только самые высокие игроки." }
+      ]
+    }
+  ]
+}

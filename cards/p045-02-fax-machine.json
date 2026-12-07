@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p045-02-fax-machine",
+  "english": "fax machine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["факс", "факсимильный аппарат"],
+      "meaning": "Аппарат, который передаёт копию документа по телефонной линии на другой такой же аппарат.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our office has an old fax machine in the corner.", "ru": "В нашем офисе в углу стоит старый факс." },
+        { "en": "Send the contract to the fax machine on the second floor.", "ru": "Отправьте договор на факс на втором этаже." },
+        { "en": "The fax machine stopped working this morning.", "ru": "Факс сломался сегодня утром." }
+      ]
+    }
+  ]
+}

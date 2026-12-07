@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p219-09-flood",
+  "english": "flood",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["наводнение"],
+      "meaning": "Большое количество воды, которая заливает обычно сухую землю, например после сильного дождя или разлива реки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The flood left many families without homes.", "ru": "Наводнение оставило многие семьи без домов." },
+        { "en": "The river burst its banks and caused a flood.", "ru": "Река вышла из берегов и вызвала наводнение." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["затоплять", "заливать"],
+      "meaning": "Покрывать водой землю или помещение, так что вода разливается повсюду.",
+      "examples": [
+        { "en": "Heavy rain flooded the basement again.", "ru": "Сильный дождь снова затопил подвал." },
+        { "en": "The kitchen was flooded after the pipe burst.", "ru": "Кухню залило водой, когда лопнула труба." }
+      ]
+    }
+  ]
+}

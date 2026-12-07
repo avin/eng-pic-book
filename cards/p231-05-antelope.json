@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-05-antelope",
+  "english": "antelope",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["антилопа"],
+      "meaning": "Стройное травоядное животное с изящными ногами и часто изогнутыми рогами; живёт в Африке и Азии и умеет быстро бегать.",
+      "inBook": true,
+      "examples": [
+        { "en": "The antelope ran swiftly across the open plain.", "ru": "Антилопа быстро бежала по открытой равнине." },
+        { "en": "Lions often hunt antelope in the grasslands.", "ru": "Львы часто охотятся на антилоп на травянистых равнинах." },
+        { "en": "The antelope's curved horns are its most striking feature.", "ru": "Изогнутые рога — самая заметная черта антилопы." }
+      ]
+    }
+  ]
+}

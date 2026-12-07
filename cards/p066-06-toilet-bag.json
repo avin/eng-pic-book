@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-06-toilet-bag",
+  "english": "toilet bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["несессер", "косметичка", "сумка для туалетных принадлежностей"],
+      "meaning": "Небольшая сумка для зубной щётки, пасты, мыла и других средств гигиены, которую берут в поездку.",
+      "inBook": true,
+      "examples": [
+        { "en": "She packed her toothbrush in a toilet bag.", "ru": "Зубную щётку она положила в несессер." },
+        { "en": "Put your toiletries in the toilet bag before you travel.", "ru": "Перед поездкой сложи туалетные принадлежности в несессер." }
+      ]
+    }
+  ]
+}

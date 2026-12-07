@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-08-blade",
+  "english": "blade",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нож", "лезвие"],
+      "meaning": "Режущая часть ножа или прибора; в кухонной технике — вращающийся нож внутри блендера или комбайна.",
+      "inBook": true,
+      "examples": [
+        { "en": "Be careful, the blade of the blender is very sharp.", "ru": "Осторожно, нож блендера очень острый." },
+        { "en": "Never put your fingers near the blade.", "ru": "Никогда не подносите пальцы к ножу." },
+        { "en": "Rinse the blade under warm water after use.", "ru": "Промойте нож под тёплой водой после использования." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лопасть"],
+      "meaning": "Плоская часть вентилятора, винта или пропеллера, которая вращается и создаёт движение воздуха.",
+      "examples": [
+        { "en": "The fan blades were covered in dust.", "ru": "Лопасти вентилятора были покрыты пылью." },
+        { "en": "One of the blades on the propeller is bent.", "ru": "Одна из лопастей винта погнута." }
+      ]
+    }
+  ]
+}

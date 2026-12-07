@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p187-11-singles",
+  "english": "singles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["одиночное катание"],
+      "meaning": "Вид фигурного катания, в котором спортсмен выступает один, без партнёра.",
+      "inBook": true,
+      "examples": [
+        { "en": "She trains hard for the women's singles at the championship.", "ru": "Она усердно тренируется к чемпионату в женском одиночном катании." },
+        { "en": "Singles skaters perform their routines alone on the ice.", "ru": "Фигуристы в одиночном катании выполняют программу на льду одни." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["одиночная игра", "одиночный разряд"],
+      "meaning": "В теннисе и некоторых других играх — матч, в котором каждый из двух игроков играет сам за себя.",
+      "examples": [
+        { "en": "She prefers singles to doubles.", "ru": "Она предпочитает одиночную игру парной." },
+        { "en": "He reached the final of the men's singles.", "ru": "Он вышел в финал мужского одиночного разряда." }
+      ]
+    }
+  ]
+}

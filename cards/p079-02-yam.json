@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p079-02-yam",
+  "english": "yam",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ямс"],
+      "meaning": "Крахмалистый клубень тропических растений, похожий на картофель, но крупнее и с шершавой тёмной кожурой; основная еда во многих странах Африки и Карибского региона.",
+      "inBook": true,
+      "examples": [
+        { "en": "Yam is a staple food in many parts of Africa.", "ru": "Ямс — основной продукт питания во многих странах Африки." },
+        { "en": "Boil the yam until it is soft enough to mash.", "ru": "Отварите ямс до мягкости, чтобы его можно было размять." },
+        { "en": "Our local shop sells yams from the Caribbean.", "ru": "В нашем местном магазине продают ямс из Карибского региона." }
+      ]
+    }
+  ]
+}

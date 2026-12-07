@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-13-cape-gooseberry",
+  "english": "cape gooseberry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["физалис", "физалис перуанский"],
+      "meaning": "Небольшой оранжевый ягодный плод, который растёт в тонкой бумажной оболочке-«фонарике». Его едят свежим или используют в десертах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Peel back the papery husk to find the cape gooseberry inside.", "ru": "Снимите бумажную оболочку и найдите золотистую ягоду внутри." },
+        { "en": "Cape gooseberries make a pretty garnish for a chocolate cake.", "ru": "Физалис красиво украшает шоколадный торт." },
+        { "en": "The cape gooseberry has a sweet and sour taste.", "ru": "У физалиса сладко-кислый вкус." }
+      ]
+    }
+  ]
+}

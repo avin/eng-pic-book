@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-13-coriander",
+  "english": "coriander",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кориандр", "кинза"],
+      "meaning": "Зелень с резким цитрусовым ароматом; её листья добавляют в салаты, карри и мексиканские блюда. Семена этого растения тоже используют как пряность.",
+      "inBook": true,
+      "examples": [
+        { "en": "Scatter fresh coriander over the curry.", "ru": "Посыпьте карри свежей кинзой." },
+        { "en": "Crush a teaspoon of coriander seeds in a pan.", "ru": "Обжарьте на сковороде чайную ложку семян кориандра." },
+        { "en": "Coriander leaves have a strong, citrusy smell.", "ru": "Листья кинзы имеют сильный цитрусовый запах." }
+      ]
+    }
+  ],
+  "note": "В Британии зелень чаще называют coriander, в Америке — cilantro."
+}

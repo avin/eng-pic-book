@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-13-pen",
+  "english": "pen",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ручка"],
+      "meaning": "Письменный прибор с чернилами, которым пишут на бумаге.",
+      "inBook": true,
+      "examples": [
+        { "en": "Can I borrow your pen, please?", "ru": "Можно одолжить твою ручку?" },
+        { "en": "She signed the form with a black pen.", "ru": "Она подписала форму чёрной ручкой." },
+        { "en": "The pen has run out of ink.", "ru": "В ручке закончились чернила." }
+      ]
+    }
+  ]
+}

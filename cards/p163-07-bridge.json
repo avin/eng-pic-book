@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p163-07-bridge",
+  "english": "bridge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кобылка", "подставка"],
+      "meaning": "Небольшая деталь на корпусе струнного инструмента, которая держит струны и передаёт их колебания на деку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bridge holds the strings above the body of the guitar.", "ru": "Кобылка держит струны над корпусом гитары." },
+        { "en": "Check that the bridge is not loose before you tune up.", "ru": "Перед настройкой проверь, не расшаталась ли кобылка." },
+        { "en": "The violin bridge is carved from maple wood.", "ru": "Кобылка скрипки вырезана из клёнового дерева." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мост"],
+      "meaning": "Сооружение, по которому люди, машины или поезда переходят или переезжают через реку, дорогу или овраг.",
+      "examples": [
+        { "en": "We walked across the old bridge over the river.", "ru": "Мы перешли по старому мосту через реку." },
+        { "en": "The bridge was closed for repairs last week.", "ru": "На прошлой неделе мост закрыли на ремонт." },
+        { "en": "Trains cross the bridge every ten minutes.", "ru": "Поезда пересекают мост каждые десять минут." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-24-lumbar-vertebrae",
+  "english": "lumbar vertebrae",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поясничные позвонки"],
+      "meaning": "Пять крупных позвонков нижней части спины, которые несут основную нагрузку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lumbar vertebrae carry much of the weight of the upper body.", "ru": "Поясничные позвонки несут основную нагрузку верхней части тела." },
+        { "en": "She had an injection in her lower lumbar vertebrae.", "ru": "Ей сделали укол в нижние поясничные позвонки." },
+        { "en": "Lifting heavy boxes can strain the lumbar vertebrae.", "ru": "Поднятие тяжёлых коробок может перенапрячь поясничные позвонки." }
+      ]
+    }
+  ],
+  "note": "Единственное число — lumbar vertebra (поясничный позвонок)."
+}

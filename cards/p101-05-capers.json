@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p101-05-capers",
+  "english": "capers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["каперсы"],
+      "meaning": "Маленькие зелёные бутоны растения, которые маринуют в уксусе или соли; их добавляют в соусы и к рыбе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a spoonful of capers to the tartare sauce.", "ru": "Добавьте ложку каперсов в соус тартар." },
+        { "en": "Smoked salmon is often served with capers.", "ru": "Копчёного лосося часто подают с каперсами." },
+        { "en": "She sprinkled capers over the pasta.", "ru": "Она посыпала пасту каперсами." }
+      ]
+    }
+  ],
+  "note": "Обычно употребляется во множественном числе; единственное число caper в речи почти не встречается."
+}

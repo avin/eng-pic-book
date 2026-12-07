@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p166-01-street-map",
+  "english": "street map",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["план города"],
+      "meaning": "Подробная карта улиц одного города, где видны дороги, районы и основные здания.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pick up a street map at the tourist office.", "ru": "Возьмите план города в туристическом информационном центре." },
+        { "en": "I checked the street map to find the station.", "ru": "Я посмотрел план города, чтобы найти вокзал." }
+      ]
+    }
+  ]
+}

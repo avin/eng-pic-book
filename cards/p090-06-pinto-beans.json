@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p090-06-pinto-beans",
+  "english": "pinto beans",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пёстрая фасоль", "фасоль пинто"],
+      "meaning": "Пятнистая бежево-розовая фасоль; её часто готовят в мексиканской кухне, например в рефритос.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pinto beans are popular in Mexican cooking.", "ru": "Пёстрая фасоль популярна в мексиканской кухне." },
+        { "en": "Cook the pinto beans with garlic and onion.", "ru": "Готовьте пёструю фасоль с чесноком и луком." },
+        { "en": "The chilli was made with pinto beans instead of kidney beans.", "ru": "Чили приготовили с пёстрой фасолью вместо красной." }
+      ]
+    }
+  ]
+}

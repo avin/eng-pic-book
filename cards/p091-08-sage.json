@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-08-sage",
+  "english": "sage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шалфей"],
+      "meaning": "Пряное растение с мягкими серо-зелёными листьями и сильным ароматом; его добавляют в начинки и блюда из птицы и свинины.",
+      "inBook": true,
+      "examples": [
+        { "en": "Mix some chopped sage into the stuffing.", "ru": "Добавьте в начинку немного нарубленного шалфея." },
+        { "en": "Sage and onion stuffing goes well with roast turkey.", "ru": "Начинка с шалфеем и луком отлично подходит к жареной индейке." },
+        { "en": "She used fresh sage leaves to flavour the butter.", "ru": "Она использовала свежие листья шалфея, чтобы ароматизировать масло." }
+      ]
+    }
+  ]
+}

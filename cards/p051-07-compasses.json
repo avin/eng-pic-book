@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-07-compasses",
+  "english": "compasses",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["циркуль"],
+      "meaning": "Чертёжный инструмент из двух ножек, соединённых шарниром. Им проводят окружности и дуги.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use compasses to draw a circle with a radius of four centimetres.", "ru": "Циркулем проведите окружность радиусом четыре сантиметра." },
+        { "en": "Adjust the compasses to the right width before you start.", "ru": "Перед началом отрегулируйте раствор циркуля." },
+        { "en": "I need a pair of compasses for my geometry homework.", "ru": "Мне нужен циркуль для домашнего задания по геометрии." }
+      ]
+    }
+  ],
+  "note": "Слово всегда во множественном числе: a pair of compasses — циркуль. Не путайте с compass («компас»)."
+}

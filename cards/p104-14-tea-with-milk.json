@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-14-tea-with-milk",
+  "english": "tea with milk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чай с молоком"],
+      "meaning": "Чай, в который добавлено молоко. В Британии так чаще всего пьют чёрный чай.",
+      "inBook": true,
+      "examples": [
+        { "en": "Would you like tea with milk or lemon?", "ru": "Вы будете чай с молоком или с лимоном?" },
+        { "en": "My grandmother always drinks her tea with milk.", "ru": "Моя бабушка всегда пьёт чай с молоком." },
+        { "en": "Tea with milk and two sugars, please.", "ru": "Чай с молоком и двумя кусочками сахара, пожалуйста." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-06-ice-hockey-player",
+  "english": "ice hockey player",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хоккеист"],
+      "meaning": "Игрок, который участвует в хоккее с шайбой на льду.",
+      "inBook": true,
+      "examples": [
+        { "en": "Every ice hockey player needs strong skates.", "ru": "Каждому хоккеисту нужны крепкие коньки." },
+        { "en": "My brother wants to become a professional ice hockey player.", "ru": "Мой брат хочет стать профессиональным хоккеистом." }
+      ]
+    }
+  ]
+}

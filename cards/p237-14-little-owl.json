@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-14-little-owl",
+  "english": "little owl",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сыч"],
+      "meaning": "Небольшая сова с жёлтыми глазами, которая охотится в сумерках; живёт в открытых местностях, садах и на фермах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A little owl sat on the old fence post.", "ru": "Сыч сидел на старом столбе забора." },
+        { "en": "The little owl is smaller than the tawny owl.", "ru": "Сыч меньше, чем неясыть." },
+        { "en": "We heard a little owl calling at dusk.", "ru": "На закате мы слышали крик сыча." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p224-06-pillar",
+  "english": "pillar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колонна", "столб"],
+      "meaning": "Вертикальная опора, поддерживающая крышу, перекрытие или арку; иногда просто декоративный столб.",
+      "inBook": true,
+      "examples": [
+        { "en": "Two stone pillars hold up the porch roof.", "ru": "Две каменные колонны держат крышу крыльца." },
+        { "en": "The pillars of the old temple are covered in moss.", "ru": "Колонны старого храма покрыты мхом." }
+      ]
+    },
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["столп общества"],
+      "meaning": "Опора, основа чего-либо, важный человек или организация, на которых всё держится.",
+      "examples": [
+        { "en": "She is a pillar of the community and runs the local school.", "ru": "Она столп общества и руководит местной школой." },
+        { "en": "The family business was a pillar of the town for decades.", "ru": "Семейное дело десятилетиями было опорой города." }
+      ]
+    }
+  ]
+}

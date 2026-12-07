@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-20-cathetus",
+  "english": "cathetus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["катет"],
+      "meaning": "Одна из двух сторон прямоугольного треугольника, которые образуют прямой угол. Каждый катет примыкает к прямому углу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Each cathetus meets the other at the right angle.", "ru": "Каждый катет соединяется с другим под прямым углом." },
+        { "en": "Measure both catheti to calculate the area.", "ru": "Измерьте оба катета, чтобы вычислить площадь." },
+        { "en": "The shorter cathetus is three centimetres long.", "ru": "Меньший катет равен трём сантиметрам." }
+      ]
+    }
+  ],
+  "note": "В английском языке катет чаще называют leg («нога»): the legs of a right-angled triangle."
+}

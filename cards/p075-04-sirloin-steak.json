@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-04-sirloin-steak",
+  "english": "sirloin steak",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["филейный край", "поясничный отруб"],
+      "meaning": "Стейк из поясничной части говядины: нежный, с полоской жира по краю. Его жарят на сковороде или на гриле.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like the sirloin steak, medium rare, please.", "ru": "Мне, пожалуйста, стейк из филейного края с кровью." },
+        { "en": "A sirloin steak takes about four minutes each side in a hot pan.", "ru": "Стейк из филейного края жарится около четырёх минут с каждой стороны на горячей сковороде." },
+        { "en": "We shared a big sirloin steak with chips and salad.", "ru": "Мы разделили большой стейк из филейного края с картошкой фри и салатом." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p166-08-guided-tour",
+  "english": "guided tour",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["экскурсия"],
+      "meaning": "Осмотр места или прогулка под руководством гида, который рассказывает о нём.",
+      "inBook": true,
+      "examples": [
+        { "en": "We joined a guided tour of the old castle.", "ru": "Мы присоединились к экскурсии по старому замку." },
+        { "en": "The guided tour lasts about two hours and includes a short walk.", "ru": "Экскурсия длится около двух часов и включает короткую прогулку." }
+      ]
+    }
+  ]
+}

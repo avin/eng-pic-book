@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-01-spruce",
+  "english": "spruce",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ель"],
+      "meaning": "Хвойное дерево с короткими острыми иглами и поникшими шишками; растёт в лесах и часто ставят его на Рождество.",
+      "inBook": true,
+      "examples": [
+        { "en": "We decorated a spruce with lights for Christmas.", "ru": "На Рождество мы украсили ель гирляндами." },
+        { "en": "The spruce forest was dark and quiet.", "ru": "Еловый лес был тёмным и тихим." },
+        { "en": "Spruce needles are sharp to touch.", "ru": "Еловые иголки колючие на ощупь." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["приводить в порядок", "наводить лоск"],
+      "meaning": "Делать что-то опрятнее или привлекательнее; чаще употребляют в сочетании spruce up, например, перед гостями или переездом.",
+      "examples": [
+        { "en": "We spruced up the living room before the guests came.", "ru": "Перед приходом гостей мы привели гостиную в порядок." },
+        { "en": "She spruced herself up before the party.", "ru": "Перед вечеринкой она привела себя в порядок." },
+        { "en": "Let's spruce up the garden this weekend.", "ru": "Давайте в эти выходные приведём сад в порядок." }
+      ]
+    }
+  ]
+}

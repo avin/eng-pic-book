@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p174-01-dribble-v",
+  "english": "dribble (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["вести мяч"],
+      "meaning": "Двигаться с мячом, всё время касаясь его ногами, и обходить соперников.",
+      "inBook": true,
+      "examples": [
+        { "en": "He dribbled past two defenders before shooting.", "ru": "Он обвёл двух защитников, прежде чем ударить." },
+        { "en": "She loves to dribble down the wing.", "ru": "Она любит вести мяч по флангу." }
+      ]
+    }
+  ]
+}

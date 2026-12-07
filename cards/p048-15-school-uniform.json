@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-15-school-uniform",
+  "english": "school uniform",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["школьная форма"],
+      "meaning": "Одежда одного образца, которую ученики носят в школе по правилам учебного заведения.",
+      "inBook": true,
+      "examples": [
+        { "en": "All the children wear the same school uniform.", "ru": "Все дети носят одинаковую школьную форму." },
+        { "en": "My son's school uniform is grey with a red tie.", "ru": "Школьная форма моего сына серая, с красным галстуком." },
+        { "en": "Did you iron your school uniform?", "ru": "Ты погладил школьную форму?" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-15-black-tea",
+  "english": "black tea",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чёрный чай"],
+      "meaning": "Чай из ферментированных листьев. Настой тёмного цвета, с более крепким вкусом, чем у зелёного чая.",
+      "inBook": true,
+      "examples": [
+        { "en": "Black tea is stronger than green tea.", "ru": "Чёрный чай крепче зелёного." },
+        { "en": "I'll have a cup of black tea with lemon.", "ru": "Я выпью чашку чёрного чая с лимоном." },
+        { "en": "Most English breakfasts include a pot of black tea.", "ru": "В английский завтрак обычно входит чайник чёрного чая." }
+      ]
+    }
+  ]
+}

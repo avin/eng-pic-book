@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-05-renaissance",
+  "english": "Renaissance",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ренессанс", "Возрождение"],
+      "meaning": "Эпоха в Европе XIV–XVI веков, когда возродился интерес к искусству и культуре Античности; также стиль в архитектуре и живописи этого времени.",
+      "inBook": true,
+      "examples": [
+        { "en": "Michelangelo is one of the great artists of the Renaissance.", "ru": "Микеланджело — один из великих художников эпохи Возрождения." },
+        { "en": "The palace was built in the Renaissance style.", "ru": "Дворец построен в стиле ренессанс." }
+      ]
+    }
+  ]
+}

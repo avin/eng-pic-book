@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p086-01-pine-nut",
+  "english": "pine nut",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кедровый орех", "кедровый орешек"],
+      "meaning": "Маленькое мягкое семя из шишки кедра с нежным сливочным вкусом; часто добавляют в салаты, соусы и песто.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pine nuts add a buttery crunch to pesto.", "ru": "Кедровые орешки добавляют песто сливочный хруст." },
+        { "en": "She toasted a handful of pine nuts in a dry pan.", "ru": "Она поджарила горсть кедровых орешков на сухой сковороде." },
+        { "en": "Pine nuts are expensive, so use them sparingly.", "ru": "Кедровые орехи дорогие, поэтому используйте их умеренно." }
+      ]
+    }
+  ]
+}

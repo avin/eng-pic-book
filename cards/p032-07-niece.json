@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p032-07-niece",
+  "english": "niece",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["племянница"],
+      "meaning": "Дочь твоего брата или сестры.",
+      "inBook": true,
+      "examples": [
+        { "en": "My niece is starting university in September.", "ru": "Моя племянница поступает в университет в сентябре." },
+        { "en": "She is my brother's daughter, so she is my niece.", "ru": "Она дочь моего брата, значит, она моя племянница." },
+        { "en": "We took our niece to the seaside for her birthday.", "ru": "На день рождения мы повезли нашу племянницу к морю." }
+      ]
+    }
+  ]
+}

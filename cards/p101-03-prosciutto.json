@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p101-03-prosciutto",
+  "english": "prosciutto",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сырокопчёная ветчина"],
+      "meaning": "Итальянская ветчина, которую солят и сушат без варки; её нарезают очень тонкими ломтиками.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wrap the melon in thin slices of prosciutto.", "ru": "Заверните дыню в тонкие ломтики сырокопчёной ветчины." },
+        { "en": "The deli sells prosciutto by the hundred grams.", "ru": "В магазине деликатесов сырокопчёную ветчину продают на граммы." },
+        { "en": "Prosciutto and melon is a classic summer starter.", "ru": "Сырокопчёная ветчина с дыней — классическая летняя закуска." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-05-chef",
+  "english": "chef",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шеф-повар"],
+      "meaning": "Главный повар в ресторане, который руководит кухней и придумывает новые блюда.",
+      "inBook": true,
+      "examples": [
+        { "en": "The chef trained for ten years before opening his own restaurant.", "ru": "Шеф-повар учился десять лет, прежде чем открыть собственный ресторан." },
+        { "en": "Our chef recommends the fish today.", "ru": "Наш шеф-повар сегодня рекомендует рыбу." }
+      ]
+    }
+  ]
+}

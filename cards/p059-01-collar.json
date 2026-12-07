@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-01-collar",
+  "english": "collar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["воротничок", "воротник"],
+      "meaning": "Часть одежды вокруг шеи: отложной или стоячий воротник рубашки, блузки или пальто.",
+      "inBook": true,
+      "examples": [
+        { "en": "He turned up the collar of his coat against the wind.", "ru": "Он поднял воротник пальто от ветра." },
+        { "en": "The shirt has a white collar and blue cuffs.", "ru": "У рубашки белый воротничок и синие манжеты." },
+        { "en": "The collar was too tight for him.", "ru": "Воротничок был ему слишком тесен." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ошейник"],
+      "meaning": "Ремешок, который надевают на шею собаки или кошки, часто с именем и номером телефона хозяина.",
+      "examples": [
+        { "en": "The dog has a red collar with its name on it.", "ru": "На собаке красный ошейник с её именем." },
+        { "en": "Please put a collar on the cat before we go out.", "ru": "Пожалуйста, надень ошейник на кошку, прежде чем мы выйдем." },
+        { "en": "She bought a new collar for her puppy.", "ru": "Она купила щенку новый ошейник." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-14-rotor-blade",
+  "english": "rotor blade",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лопасть винта", "лопасть ротора"],
+      "meaning": "Одна из длинных лопастей, которые вращаются над вертолётом и создают подъёмную силу.",
+      "inBook": true,
+      "examples": [
+        { "en": "A rotor blade broke off during the storm.", "ru": "Во время шторма от винта отломилась лопасть." },
+        { "en": "Each rotor blade must be checked before every flight.", "ru": "Перед каждым полётом нужно проверять каждую лопасть винта." },
+        { "en": "The rotor blades kicked up dust as the helicopter landed.", "ru": "Лопасти винта подняли пыль, когда вертолёт садился." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p084-10-papaya",
+  "english": "papaya",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["папайя"],
+      "meaning": "Тропический грушевидный плод с оранжевой мякотью и чёрными семенами внутри; его едят сырым.",
+      "inBook": true,
+      "examples": [
+        { "en": "Papaya is orange inside and has black seeds.", "ru": "Папайя внутри оранжевая и с чёрными семенами." },
+        { "en": "We had papaya and lime for breakfast.", "ru": "На завтрак мы ели папайю с лаймом." },
+        { "en": "Scoop out the seeds before you eat the papaya.", "ru": "Выньте семена, прежде чем есть папайю." }
+      ]
+    }
+  ]
+}

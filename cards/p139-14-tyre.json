@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-14-tyre",
+  "english": "tyre",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шина", "покрышка"],
+      "meaning": "Резиновая оболочка, которая надевается на колесо машины или велосипеда и заполнена воздухом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The front tyre was completely flat.", "ru": "Переднее колесо совсем спустило." },
+        { "en": "Check the tyre pressure once a month.", "ru": "Проверяйте давление в шинах раз в месяц." },
+        { "en": "The winter tyres gave us much better grip on the ice.", "ru": "Зимние шины дали нам гораздо лучшее сцепление на льду." }
+      ]
+    }
+  ],
+  "note": "В американском английском говорят tire."
+}

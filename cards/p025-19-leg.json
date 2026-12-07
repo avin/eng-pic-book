@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-19-leg",
+  "english": "leg",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нога"],
+      "meaning": "Нижняя часть тела человека от бедра до ступни, на которой мы ходим.",
+      "inBook": true,
+      "examples": [
+        { "en": "My left leg has gone to sleep.", "ru": "У меня онемела левая нога." },
+        { "en": "He broke his leg skiing last winter.", "ru": "Прошлой зимой он сломал ногу, катаясь на лыжах." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ножка"],
+      "meaning": "Опора стула, стола или другой мебели.",
+      "examples": [
+        { "en": "One leg of the table is shorter than the others.", "ru": "Одна ножка стола короче остальных." },
+        { "en": "The chair wobbles because a leg is loose.", "ru": "Стул шатается, потому что ножка расшаталась." }
+      ]
+    }
+  ]
+}

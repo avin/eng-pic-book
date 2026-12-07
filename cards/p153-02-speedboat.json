@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-02-speedboat",
+  "english": "speedboat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["катер"],
+      "meaning": "Небольшая быстроходная лодка с мощным мотором.",
+      "inBook": true,
+      "examples": [
+        { "en": "We hired a speedboat to visit the islands.", "ru": "Мы наняли катер, чтобы съездить на острова." },
+        { "en": "The speedboat zoomed across the bay.", "ru": "Катер промчался через бухту." }
+      ]
+    }
+  ]
+}

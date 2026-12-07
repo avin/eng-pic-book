@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p088-11-bran",
+  "english": "bran",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отруби"],
+      "meaning": "Наружная оболочка зёрен злаков, которая остаётся после помола муки; её добавляют в хлеб и каши, потому что в ней много клетчатки.",
+      "inBook": true,
+      "examples": [
+        { "en": "He sprinkles bran on his porridge every morning.", "ru": "Каждое утро он посыпает кашу отрубями." },
+        { "en": "Wholemeal bread contains bran.", "ru": "В цельнозерновом хлебе есть отруби." },
+        { "en": "Bran is high in fibre.", "ru": "Отруби богаты клетчаткой." }
+      ]
+    }
+  ]
+}

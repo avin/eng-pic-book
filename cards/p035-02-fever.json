@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p035-02-fever",
+  "english": "fever",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жар", "высокая температура"],
+      "meaning": "Повышенная температура тела, которая обычно говорит о том, что организм борется с инфекцией.",
+      "inBook": true,
+      "examples": [
+        { "en": "The little boy had a fever of 39 degrees.", "ru": "У мальчика была температура 39 градусов." },
+        { "en": "He's in bed with a fever.", "ru": "Он лежит в постели с высокой температурой." },
+        { "en": "A fever is a sign that your body is fighting an infection.", "ru": "Жар — признак того, что организм борется с инфекцией." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "run a temperature", "ru": "иметь температуру" }
+  ]
+}

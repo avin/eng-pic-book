@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p086-08-hazelnut",
+  "english": "hazelnut",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фундук", "лесной орех"],
+      "meaning": "Круглый коричневый орех с твёрдой гладкой скорлупой и сладковатым вкусом; растёт на кустах лещины.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hazelnuts are often mixed with chocolate.", "ru": "Фундук часто смешивают с шоколадом." },
+        { "en": "She toasted hazelnuts in a dry pan.", "ru": "Она подсушила фундук на сухой сковороде." },
+        { "en": "Chocolate spread is often made with ground hazelnuts.", "ru": "Шоколадную пасту часто делают с молотым фундуком." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-12-door-chain",
+  "english": "door chain",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цепочка", "дверная цепочка"],
+      "meaning": "Металлическая цепочка на внутренней стороне двери, которая позволяет открыть её лишь на небольшую щель.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put the door chain on before opening the door.", "ru": "Она накинула дверную цепочку, прежде чем открыть дверь." },
+        { "en": "He peered through the gap where the door chain stopped it.", "ru": "Он выглянул в щель, где его остановила дверная цепочка." },
+        { "en": "Always fasten the door chain at night.", "ru": "Всегда накидывайте цепочку на ночь." }
+      ]
+    }
+  ]
+}

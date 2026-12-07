@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-17-hydrant",
+  "english": "hydrant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гидрант", "пожарный гидрант"],
+      "meaning": "Колонка с краном на улице, из которой пожарные берут воду для тушения огня.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fire engine connected its hose to the hydrant.", "ru": "Пожарная машина подсоединила свой шланг к гидранту." },
+        { "en": "Don't park your car in front of the hydrant.", "ru": "Не паркуйте машину перед гидрантом." }
+      ]
+    }
+  ]
+}

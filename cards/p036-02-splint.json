@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-02-splint",
+  "english": "splint",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шина"],
+      "meaning": "Жёсткая планка или повязка, которой фиксируют сломанную кость или сустав, чтобы они не двигались во время заживления.",
+      "inBook": true,
+      "examples": [
+        { "en": "The doctor put a splint on my broken finger.", "ru": "Врач наложил мне шину на сломанный палец." },
+        { "en": "He had to wear a splint on his wrist for six weeks.", "ru": "Ему пришлось шесть недель носить шину на запястье." },
+        { "en": "The splint keeps the leg still while the bone heals.", "ru": "Шина держит ногу неподвижно, пока кость срастается." }
+      ]
+    }
+  ]
+}

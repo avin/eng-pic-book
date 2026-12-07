@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-05-circle",
+  "english": "circle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["круг"],
+      "meaning": "Замкнутая фигура, все точки которой одинаково удалены от центра.",
+      "inBook": true,
+      "examples": [
+        { "en": "Draw a circle around the correct answer.", "ru": "Обведите кругом правильный ответ." },
+        { "en": "The children sat in a circle on the carpet.", "ru": "Дети сели кругом на ковёр." },
+        { "en": "The sun looked like a large orange circle.", "ru": "Солнце было похоже на большой оранжевый круг." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["круг общения", "круг"],
+      "meaning": "Группа людей, которые знакомы друг с другом или объединены общими интересами.",
+      "examples": [
+        { "en": "She has a small circle of close friends.", "ru": "У неё небольшой круг близких друзей." },
+        { "en": "He moves in a circle of artists and writers.", "ru": "Он вращается в кругу художников и писателей." },
+        { "en": "The news spread quickly through our circle.", "ru": "Новость быстро разошлась по нашему кругу." }
+      ]
+    }
+  ]
+}

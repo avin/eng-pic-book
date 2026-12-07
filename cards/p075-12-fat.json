@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-12-fat",
+  "english": "fat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жир", "сало"],
+      "meaning": "Жировая ткань в мясе или жидкость, которую из неё вытапливают. Жиры используют для готовки и входят в состав пищи.",
+      "inBook": true,
+      "examples": [
+        { "en": "Trim the fat off the lamb chops before cooking.", "ru": "Перед готовкой срежьте жир с бараньих отбивных." },
+        { "en": "Melt the fat in a pan before you fry the onions.", "ru": "Растопите жир на сковороде, прежде чем жарить лук." },
+        { "en": "Too much fat is bad for your heart.", "ru": "Слишком много жира вредно для сердца." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["жирный"],
+      "meaning": "Содержащий много жира. Так говорят о мясе, колбасе или блюдах, которые кажутся тяжёлыми.",
+      "examples": [
+        { "en": "This pork is too fat for my liking.", "ru": "Эта свинина слишком жирная на мой вкус." },
+        { "en": "Choose lean mince, not the fat one.", "ru": "Выбирайте нежирный фарш, а не жирный." },
+        { "en": "Avoid fat cuts of meat if you are on a diet.", "ru": "Если вы на диете, избегайте жирных кусков мяса." }
+      ]
+    }
+  ]
+}

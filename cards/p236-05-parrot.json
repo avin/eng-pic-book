@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-05-parrot",
+  "english": "parrot",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["попугай"],
+      "meaning": "Яркая птица с крепким загнутым клювом, которая умеет повторять человеческую речь и другие звуки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The parrot repeated every word its owner said.", "ru": "Попугай повторял каждое слово, которое говорил хозяин." },
+        { "en": "A green parrot sat on a perch in the pet shop.", "ru": "В зоомагазине на жёрдочке сидел зелёный попугай." },
+        { "en": "Parrots can live for many decades if they are well cared for.", "ru": "При хорошем уходе попугаи живут несколько десятков лет." }
+      ]
+    }
+  ]
+}

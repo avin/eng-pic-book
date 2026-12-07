@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-15-sailor",
+  "english": "sailor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["моряк"],
+      "meaning": "Человек, который работает на корабле или служит во флоте.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sailors raised the sails as the wind picked up.", "ru": "Моряки подняли паруса, когда поднялся ветер." },
+        { "en": "My son wants to become a sailor and see the world.", "ru": "Мой сын хочет стать моряком и повидать мир." }
+      ]
+    }
+  ]
+}

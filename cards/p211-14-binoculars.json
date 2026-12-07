@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-14-binoculars",
+  "english": "binoculars",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бинокль"],
+      "meaning": "Оптический прибор с двумя трубками, через который смотрят на далёкие предметы сразу двумя глазами.",
+      "inBook": true,
+      "examples": [
+        { "en": "He used binoculars to watch the birds in the trees.", "ru": "Он смотрел на птиц в деревьях в бинокль." },
+        { "en": "Hand me the binoculars, please.", "ru": "Передай мне бинокль, пожалуйста." },
+        { "en": "The binoculars make distant ships look much closer.", "ru": "Бинокль делает далёкие корабли гораздо ближе." }
+      ]
+    }
+  ]
+}

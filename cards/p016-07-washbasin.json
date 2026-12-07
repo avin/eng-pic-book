@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-07-washbasin",
+  "english": "washbasin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["раковина", "умывальник"],
+      "meaning": "Керамическая или фарфоровая чаша с краном, в которой моют руки и лицо.",
+      "inBook": true,
+      "examples": [
+        { "en": "He washed his hands in the washbasin.", "ru": "Он помыл руки в раковине." },
+        { "en": "There is a crack in the washbasin.", "ru": "В раковине есть трещина." },
+        { "en": "Clean the washbasin with soap and warm water.", "ru": "Вымойте раковину мылом и тёплой водой." }
+      ]
+    }
+  ],
+  "note": "В ванной комнате в британском английском говорят washbasin, а на кухне раковину называют sink."
+}

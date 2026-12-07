@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-04-skunk",
+  "english": "skunk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скунс"],
+      "meaning": "Небольшой зверёк с чёрно-белым мехом, который при опасности выбрасывает едкую жидкость с резким запахом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The skunk raised its tail and sprayed a strong smell.", "ru": "Скунс поднял хвост и выпустил едкую струю." },
+        { "en": "Our dog got sprayed by a skunk in the garden.", "ru": "В саду нашу собаку обрызгал скунс." }
+      ]
+    }
+  ]
+}

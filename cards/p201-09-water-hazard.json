@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-09-water-hazard",
+  "english": "water hazard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["водная преграда"],
+      "meaning": "Участок поля для гольфа с водой: пруд, ручей или озеро. Если мяч попадает в него, игрок получает штрафной удар.",
+      "inBook": true,
+      "examples": [
+        { "en": "His ball landed in the water hazard, so he took a penalty stroke.", "ru": "Его мяч упал в водную преграду, поэтому ему засчитали штрафной удар." },
+        { "en": "The course has a water hazard on the eighteenth hole.", "ru": "На восемнадцатой лунке поля есть водная преграда." },
+        { "en": "Be careful near the water hazard on the left.", "ru": "Будьте осторожны рядом с водной преградой слева." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p215-11-forest",
+  "english": "forest",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лес"],
+      "meaning": "Большой участок земли, густо покрытый деревьями и кустарником, часто с дикой природой.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wolves live deep in the forest.", "ru": "Волки живут в глубине леса." },
+        { "en": "We got lost in the forest after dark.", "ru": "После наступления темноты мы заблудились в лесу." },
+        { "en": "The walk through the forest took about two hours.", "ru": "Прогулка через лес заняла около двух часов." }
+      ]
+    }
+  ],
+  "note": "Forest — большой дикий лес; для небольшой рощи или леса в значении «древесины» используют wood."
+}

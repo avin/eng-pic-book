@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-04-cabinet",
+  "english": "cabinet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шкаф для посуды", "кухонный шкаф", "шкафчик"],
+      "meaning": "Шкаф с дверцами или ящиками, в котором хранят посуду, продукты или другие вещи; на кухне такие шкафы обычно висят над столешницей или стоят под ней.",
+      "inBook": true,
+      "examples": [
+        { "en": "The mugs are in the cabinet above the sink.", "ru": "Кружки стоят в шкафу над раковиной." },
+        { "en": "Put the cereal back in the cabinet.", "ru": "Уберите хлопья обратно в шкафчик." },
+        { "en": "The kitchen cabinets are painted dark green.", "ru": "Кухонные шкафы покрашены в тёмно-зелёный цвет." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кабинет министров", "правительство"],
+      "meaning": "Группа главных министров страны, которые вместе руководят правительством; в Великобритании — The Cabinet.",
+      "examples": [
+        { "en": "The Prime Minister met the Cabinet on Monday.", "ru": "В понедельник премьер-министр собрал кабинет министров." },
+        { "en": "She was appointed to the Cabinet last year.", "ru": "В прошлом году её назначили в кабинет министров." },
+        { "en": "Two ministers resigned from the Cabinet.", "ru": "Два министра ушли в отставку из кабинета." }
+      ]
+    }
+  ]
+}

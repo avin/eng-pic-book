@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-15-bowsprit",
+  "english": "bowsprit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бушприт"],
+      "meaning": "Длинный брус, выступающий вперёд с носа парусного судна.",
+      "inBook": true,
+      "examples": [
+        { "en": "A sailor sat on the bowsprit, watching the waves.", "ru": "Матрос сидел на бушприте и смотрел на волны." },
+        { "en": "The bowsprit points forward from the front of the ship.", "ru": "Бушприт выступает вперёд с носа корабля." }
+      ]
+    }
+  ]
+}

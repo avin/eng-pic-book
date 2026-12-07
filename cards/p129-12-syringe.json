@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-12-syringe",
+  "english": "syringe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шприц"],
+      "meaning": "Медицинский инструмент из цилиндра с поршнем и иглой, которым вводят лекарство под кожу или в вену или берут кровь.",
+      "inBook": true,
+      "examples": [
+        { "en": "The nurse filled the syringe with medicine.", "ru": "Медсестра набрала лекарство в шприц." },
+        { "en": "Many children are afraid of the syringe.", "ru": "Многие дети боятся шприца." },
+        { "en": "Throw the used syringe into the special box.", "ru": "Выбросьте использованный шприц в специальный контейнер." }
+      ]
+    }
+  ]
+}

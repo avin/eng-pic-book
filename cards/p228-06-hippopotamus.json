@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-06-hippopotamus",
+  "english": "hippopotamus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гиппопотам", "бегемот"],
+      "meaning": "Крупное полуводное млекопитающее с огромной головой и массивным телом; большую часть дня проводит в реках и озёрах Африки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hippopotamus lay submerged in the muddy river.", "ru": "Бегемот лежал в мутной реке, погрузившись почти целиком." },
+        { "en": "A hippopotamus can open its mouth very wide.", "ru": "Бегемот может очень широко раскрыть пасть." },
+        { "en": "Hippos can be dangerous if they feel threatened near water.", "ru": "Бегемоты могут быть опасны, если почувствуют угрозу у воды." }
+      ]
+    }
+  ],
+  "note": "В разговорной речи — hippo."
+}

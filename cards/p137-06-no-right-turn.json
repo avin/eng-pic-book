@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p137-06-no-right-turn",
+  "english": "no right turn",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["правый поворот запрещён", "поворот направо запрещён"],
+      "meaning": "Надпись на знаке, запрещающая поворачивать направо на этом перекрёстке.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is a no right turn sign at this junction.", "ru": "На этом перекрёстке стоит знак «правый поворот запрещён»." },
+        { "en": "We had to go round the block because of a no right turn rule.", "ru": "Из-за запрета правого поворота нам пришлось объехать квартал." },
+        { "en": "Look for the no right turn sign before you pull out.", "ru": "Перед выездом посмотрите, есть ли знак «правый поворот запрещён»." }
+      ]
+    }
+  ]
+}

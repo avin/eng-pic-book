@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-09-four",
+  "english": "four",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["четвёрка"],
+      "meaning": "Гоночная лодка на четырёх гребцов, каждый из которых гребёт одним веслом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The men's four won gold at the championships.", "ru": "Мужская четвёрка выиграла золото на чемпионате." },
+        { "en": "Each rower in the four pulls in time with the others.", "ru": "Каждый гребец в четвёрке гребёт в одном ритме с остальными." },
+        { "en": "We practised our starts for hours in the four.", "ru": "Мы часами отрабатывали старты в четвёрке." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-02-ant",
+  "english": "ant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["муравей"],
+      "meaning": "Маленькое насекомое, которое живёт большими семьями в муравейнике и часто работает сообща.",
+      "inBook": true,
+      "examples": [
+        { "en": "Ants carried crumbs back to their nest.", "ru": "Муравьи тащили крошки обратно в муравейник." },
+        { "en": "An ant crawled across my picnic blanket.", "ru": "Муравей полз по моему пикниковому пледу." }
+      ]
+    }
+  ]
+}

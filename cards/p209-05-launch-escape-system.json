@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-05-launch-escape-system",
+  "english": "launch escape system",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["система аварийного спасения"],
+      "meaning": "Аварийная система на ракете: при опасности на старте или в полёте она быстро отделяет капсулу с экипажем от ракеты.",
+      "inBook": true,
+      "examples": [
+        { "en": "The launch escape system pulls the capsule away from a failing rocket.", "ru": "Система аварийного спасения отводит капсулу от неисправной ракеты." },
+        { "en": "Engineers tested the launch escape system on the ground.", "ru": "Инженеры испытали систему аварийного спасения на земле." },
+        { "en": "The astronauts trust the launch escape system to protect them.", "ru": "Астронавты доверяют системе аварийного спасения, которая их защищает." }
+      ]
+    }
+  ]
+}

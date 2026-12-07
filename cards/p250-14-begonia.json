@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-14-begonia",
+  "english": "begonia",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бегония"],
+      "meaning": "Декоративное растение с сочными листьями и яркими цветками; его выращивают в помещении и на балконах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The begonias in the window box are bright red.", "ru": "Бегонии в ящике на окне ярко-красные." },
+        { "en": "She bought a begonia for the living room.", "ru": "Она купила бегонию для гостиной." },
+        { "en": "Begonias need shade and regular watering in summer.", "ru": "Летом бегониям нужна тень и регулярный полив." }
+      ]
+    }
+  ]
+}

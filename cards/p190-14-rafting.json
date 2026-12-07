@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-14-rafting",
+  "english": "rafting",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рафтинг", "сплав на плотах"],
+      "meaning": "Спуск по бурной реке на надувном плоту; участники гребут веслами и вместе справляются с порогами.",
+      "inBook": true,
+      "examples": [
+        { "en": "Last summer we went white-water rafting in Wales.", "ru": "Прошлым летом мы сплавлялись на рафтинге по порогам в Уэльсе." },
+        { "en": "Rafting down the river took almost three hours.", "ru": "Сплав по реке занял почти три часа." },
+        { "en": "Always listen to the guide before rafting in fast water.", "ru": "Всегда слушайте инструктора перед рафтингом на быстрой воде." }
+      ]
+    }
+  ]
+}

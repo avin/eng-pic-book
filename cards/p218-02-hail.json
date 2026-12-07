@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p218-02-hail",
+  "english": "hail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["град"],
+      "meaning": "Осадки в виде твёрдых ледяных шариков или комков, которые падают во время грозы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hail damaged the roof of the car during the storm.", "ru": "Во время грозы град повредил крышу машины." },
+        { "en": "Large hailstones fell on the garden.", "ru": "В сад падали крупные градины." },
+        { "en": "The hail stopped after ten minutes.", "ru": "Через десять минут град прекратился." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["остановить (такси)", "окликнуть"],
+      "meaning": "Подать знак или громко окликнуть кого-либо, чтобы остановить; чаще всего — поймать такси на улице.",
+      "examples": [
+        { "en": "She stood at the kerb and hailed a taxi.", "ru": "Она встала у бордюра и остановила такси." },
+        { "en": "He hailed me from across the street.", "ru": "Он окликнул меня через улицу." }
+      ]
+    }
+  ]
+}

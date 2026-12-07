@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-03-deck",
+  "english": "deck",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["палуба"],
+      "meaning": "Горизонтальный настил на корабле или судне, по которому ходят люди. Слово также используют для открытой площадки на крыше или на веранде дома.",
+      "inBook": true,
+      "examples": [
+        { "en": "We sat on the deck and watched the sunset.", "ru": "Мы сидели на палубе и смотрели на закат." },
+        { "en": "The sailors scrubbed the deck before dawn.", "ru": "Матросы драили палубу перед рассветом." },
+        { "en": "Our new deck at the back of the house is made of wood.", "ru": "Наша новая терраса за домом сделана из дерева." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колода"],
+      "meaning": "Набор игральных карт, обычно из 52 штук, с которым играют в карточные игры.",
+      "examples": [
+        { "en": "Shuffle the deck and deal five cards to each player.", "ru": "Перетасуйте колоду и раздайте по пять карт каждому игроку." },
+        { "en": "There is a full deck of cards in the kitchen drawer.", "ru": "В ящике кухонного стола лежит полная колода карт." }
+      ]
+    }
+  ]
+}

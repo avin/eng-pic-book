@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-03-jacket",
+  "english": "jacket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пиджак"],
+      "meaning": "Верхняя часть делового костюма с рукавами и застёжкой спереди; её надевают с брюками и рубашкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "He put on a dark jacket for the meeting.", "ru": "Он надел тёмный пиджак на совещание." },
+        { "en": "The jacket was too big across the shoulders.", "ru": "Пиджак был слишком велик в плечах." },
+        { "en": "Hang your jacket on the back of the chair.", "ru": "Повесь пиджак на спинку стула." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куртка"],
+      "meaning": "Лёгкая или утеплённая верхняя одежда, которую надевают на улицу в прохладную погоду.",
+      "examples": [
+        { "en": "Take a warm jacket, because it may rain later.", "ru": "Возьми тёплую куртку, потому что позже может пойти дождь." },
+        { "en": "She zipped up her jacket and went outside.", "ru": "Она застегнула молнию на куртке и вышла на улицу." },
+        { "en": "The leather jacket looks great on him.", "ru": "Кожаная куртка ему очень идёт." }
+      ]
+    }
+  ]
+}

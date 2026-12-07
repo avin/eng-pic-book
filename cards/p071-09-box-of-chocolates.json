@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p071-09-box-of-chocolates",
+  "english": "box of chocolates",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коробка шоколадных конфет", "коробка конфет"],
+      "meaning": "Коробка с набором шоколадных конфет разной начинки; её часто дарят на праздники.",
+      "inBook": true,
+      "examples": [
+        { "en": "He gave her a box of chocolates on Valentine's Day.", "ru": "На День святого Валентина он подарил ей коробку шоколадных конфет." },
+        { "en": "We opened the box of chocolates after dinner.", "ru": "После ужина мы открыли коробку шоколадных конфет." },
+        { "en": "The box of chocolates was wrapped in gold paper.", "ru": "Коробка шоколадных конфет была завёрнута в золотистую бумагу." }
+      ]
+    }
+  ]
+}

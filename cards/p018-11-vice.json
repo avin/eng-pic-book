@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-11-vice",
+  "english": "vice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тиски"],
+      "meaning": "Приспособление с двумя челюстями на верстаке, в которое зажимают деталь, чтобы удобно было её пилить, сверлить или обрабатывать.",
+      "inBook": true,
+      "examples": [
+        { "en": "Clamp the pipe in the vice before you cut it.", "ru": "Зажмите трубу в тиски, прежде чем её резать." },
+        { "en": "The vice on the workbench is rusty but it still works.", "ru": "Тиски на верстаке ржавые, но ещё работают." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["порок", "дурная привычка"],
+      "meaning": "Дурная привычка или слабость человека, то, что считается вредным для характера или здоровья.",
+      "examples": [
+        { "en": "Biting his nails was his only vice.", "ru": "Грызть ногти была его единственной дурной привычкой." },
+        { "en": "Lying is a vice that always comes back to haunt you.", "ru": "Ложь — порок, который рано или поздно всплывает." }
+      ]
+    }
+  ],
+  "note": "В британском написании «vice» означает тиски; в американском для тисков используют «vise», а «vice» остаётся словом «порок»."
+}

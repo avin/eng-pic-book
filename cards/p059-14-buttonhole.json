@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-14-buttonhole",
+  "english": "buttonhole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["петлица", "петля для пуговицы"],
+      "meaning": "Прорезь в ткани одежды, через которую продевают пуговицу; также цветок, вставленный в такую прорезь на лацкане.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wore a red flower in his buttonhole.", "ru": "В петлице у него был красный цветок." },
+        { "en": "The buttonhole on my shirt is too small.", "ru": "Петля для пуговицы на моей рубашке слишком мала." },
+        { "en": "She sewed a new buttonhole on the coat.", "ru": "Она вышила новую петлю для пуговицы на пальто." }
+      ]
+    }
+  ]
+}

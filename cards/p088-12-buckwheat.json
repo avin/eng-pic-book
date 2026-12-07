@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p088-12-buckwheat",
+  "english": "buckwheat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гречневая крупа", "гречка"],
+      "meaning": "Крупа из зёрен гречихи — растения, похожего на злак; её варят как кашу или используют для блинов.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had buckwheat with mushrooms for lunch.", "ru": "На обед мы ели гречку с грибами." },
+        { "en": "Buckwheat pancakes are popular in Russia.", "ru": "Гречневые блины популярны в России." },
+        { "en": "Buckwheat is naturally gluten-free.", "ru": "Гречка от природы не содержит глютен." }
+      ]
+    }
+  ]
+}

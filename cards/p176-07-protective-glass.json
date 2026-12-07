@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-07-protective-glass",
+  "english": "protective glass",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["защитное стекло", "защитное ограждение"],
+      "meaning": "Прозрачное прочное стекло над бортами хоккейной площадки, которое не даёт шайбе и игрокам вылетать к зрителям.",
+      "inBook": true,
+      "examples": [
+        { "en": "The protective glass stops the puck from flying into the crowd.", "ru": "Защитное стекло не даёт шайбе вылететь к зрителям." },
+        { "en": "Fans watched the match from behind the protective glass.", "ru": "Болельщики смотрели матч из-за защитного стекла." }
+      ]
+    }
+  ]
+}

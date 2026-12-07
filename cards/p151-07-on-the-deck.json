@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-07-on-the-deck",
+  "english": "on the deck",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["на палубе"],
+      "meaning": "Указывает, что человек или предмет находится на палубе корабля или на открытой площадке судна.",
+      "inBook": true,
+      "examples": [
+        { "en": "The passengers stood on the deck to see the coastline.", "ru": "Пассажиры стояли на палубе, чтобы увидеть берег." },
+        { "en": "We had lunch on the deck of the ferry.", "ru": "Мы обедали на палубе парома." },
+        { "en": "Leave your bag on the deck, not in the cabin.", "ru": "Оставьте сумку на палубе, а не в каюте." }
+      ]
+    }
+  ]
+}

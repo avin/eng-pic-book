@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-08-ovenproof",
+  "english": "ovenproof",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["жаропрочный", "предназначенный для духовки"],
+      "meaning": "Выдерживающий высокую температуру духовки, поэтому его можно в ней использовать.",
+      "inBook": true,
+      "examples": [
+        { "en": "Make sure the dish is ovenproof before you use it.", "ru": "Убедитесь, что посуда жаропрочная, прежде чем её использовать." },
+        { "en": "Use an ovenproof pan for the frittata.", "ru": "Для фриттаты возьмите сковороду, которая выдерживает духовку." },
+        { "en": "Only ovenproof glass can go in the oven.", "ru": "В духовку можно ставить только жаропрочное стекло." }
+      ]
+    }
+  ]
+}

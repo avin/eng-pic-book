@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-24-choir",
+  "english": "choir",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хор"],
+      "meaning": "Группа людей, которые вместе поют; чаще всего так называют церковный, школьный или концертный хор.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sings in the church choir every Sunday.", "ru": "Она поёт в церковном хоре каждое воскресенье." },
+        { "en": "The school choir performed at the Christmas concert.", "ru": "Школьный хор выступил на рождественском концерте." },
+        { "en": "The choir practises on Thursday evenings in the hall.", "ru": "Хор репетирует по четвергам вечером в зале." }
+      ]
+    }
+  ]
+}

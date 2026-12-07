@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-15-flea",
+  "english": "flea",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["блоха"],
+      "meaning": "Мелкое насекомое без крыльев с сильными задними ногами, которое прыгает и паразитирует на животных, питаясь их кровью.",
+      "inBook": true,
+      "examples": [
+        { "en": "The dog has fleas and keeps scratching.", "ru": "У собаки блохи, и она всё время чешется." },
+        { "en": "A flea can jump many times its own height.", "ru": "Блоха может прыгнуть в много раз выше своего роста." },
+        { "en": "We gave the cat a treatment to kill the fleas.", "ru": "Мы дали коту средство от блох." }
+      ]
+    }
+  ]
+}

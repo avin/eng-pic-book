@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p092-07-turmeric",
+  "english": "turmeric",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куркума"],
+      "meaning": "Жёлтый порошок из корня тропического растения; придаёт блюдам яркий золотистый цвет и слегка землистый вкус.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a pinch of turmeric to the rice.", "ru": "Добавьте в рис щепотку куркумы." },
+        { "en": "Turmeric stains your fingers bright yellow.", "ru": "Куркума окрашивает пальцы в яркий жёлтый цвет." },
+        { "en": "Curry powder often contains turmeric.", "ru": "В порошке карри часто есть куркума." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-07-carve-v",
+  "english": "carve (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["вырезать", "резать"],
+      "meaning": "Вырезать фигуру или узор из дерева, камня или другого материала.",
+      "inBook": true,
+      "examples": [
+        { "en": "He carved a small bird out of pine.", "ru": "Он вырезал из сосны маленькую птичку." },
+        { "en": "She carved her initials into the old oak table.", "ru": "Она вырезала свои инициалы на старом дубовом столе." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["нарезать", "разрезать мясо"],
+      "meaning": "Разрезать мясо на порции, например жаркое или птицу, обычно за столом.",
+      "examples": [
+        { "en": "Shall I carve the chicken, or will you?", "ru": "Я нарежу курицу или ты сделаешь это?" },
+        { "en": "She carved the roast beef into thin slices.", "ru": "Она нарезала ростбиф тонкими ломтиками." }
+      ]
+    }
+  ]
+}

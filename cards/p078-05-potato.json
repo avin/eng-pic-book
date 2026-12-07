@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-05-potato",
+  "english": "potato",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["картофель", "картошка"],
+      "meaning": "Клубневый овощ с крахмалистой мякотью; его варят, жарят, запекают или делают из него пюре. Один из самых распространённых продуктов в Британии.",
+      "inBook": true,
+      "examples": [
+        { "en": "Peel the potatoes and put them in boiling water.", "ru": "Почистите картофель и опустите его в кипяток." },
+        { "en": "We had mashed potato with sausages for supper.", "ru": "На ужин у нас было картофельное пюре с сосисками." },
+        { "en": "Baked potato with cheese is a cheap, filling lunch.", "ru": "Печёный картофель с сыром — дешёвый и сытный обед." }
+      ]
+    }
+  ]
+}

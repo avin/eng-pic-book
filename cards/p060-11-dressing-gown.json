@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-11-dressing-gown",
+  "english": "dressing gown",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["халат", "домашний халат"],
+      "meaning": "Длинная свободная одежда с поясом, которую надевают дома — после душа или утром.",
+      "inBook": true,
+      "examples": [
+        { "en": "He put on his dressing gown after the bath.", "ru": "После ванны он надел халат." },
+        { "en": "She wears a fluffy dressing gown in winter.", "ru": "Зимой она ходит в пушистом халате." },
+        { "en": "The hotel gives each guest a white dressing gown.", "ru": "В отеле каждому гостю выдают белый халат." }
+      ]
+    }
+  ],
+  "note": "В американском английском говорят bathrobe или robe."
+}

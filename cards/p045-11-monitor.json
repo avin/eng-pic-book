@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p045-11-monitor",
+  "english": "monitor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["монитор"],
+      "meaning": "Экран компьютера или телевизора, на котором показывается изображение.",
+      "inBook": true,
+      "examples": [
+        { "en": "The monitor shows the sales figures for each month.", "ru": "На мониторе показаны цифры продаж за каждый месяц." },
+        { "en": "Turn off the monitor when you leave the office.", "ru": "Выключайте монитор, когда уходите из офиса." },
+        { "en": "He bought a larger monitor for his new computer.", "ru": "Он купил монитор побольше для нового компьютера." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["контролировать", "следить за"],
+      "meaning": "Внимательно следить за чем-либо, чтобы видеть изменения и вовремя замечать проблемы.",
+      "examples": [
+        { "en": "The nurse monitors the patient's heart rate.", "ru": "Медсестра следит за пульсом пациента." },
+        { "en": "We monitor our costs every month.", "ru": "Мы контролируем расходы каждый месяц." },
+        { "en": "Please monitor the situation and report any problems.", "ru": "Пожалуйста, следите за ситуацией и сообщайте о любых проблемах." }
+      ]
+    }
+  ]
+}

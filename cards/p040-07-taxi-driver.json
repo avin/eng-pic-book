@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-07-taxi-driver",
+  "english": "taxi driver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["таксист"],
+      "meaning": "Водитель, который за плату возит пассажиров на такси.",
+      "inBook": true,
+      "examples": [
+        { "en": "The taxi driver took us to the station in ten minutes.", "ru": "Таксист довёз нас до вокзала за десять минут." },
+        { "en": "I asked the taxi driver to turn the music down.", "ru": "Я попросил таксиста сделать музыку тише." }
+      ]
+    }
+  ]
+}

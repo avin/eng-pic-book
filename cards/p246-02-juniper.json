@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p246-02-juniper",
+  "english": "juniper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["можжевельник"],
+      "meaning": "Хвойный кустарник или небольшое дерево; его мелкие синеватые шишечки-ягоды используют как пряность и для вкуса джина.",
+      "inBook": true,
+      "examples": [
+        { "en": "Juniper berries give gin its special flavour.", "ru": "Ягоды можжевельника придают джину особый вкус." },
+        { "en": "The hillside was covered with low juniper bushes.", "ru": "Склон холма был покрыт низкими кустами можжевельника." },
+        { "en": "A juniper bush grew between the rocks.", "ru": "Между камнями рос куст можжевельника." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-08-corner-flag",
+  "english": "corner flag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["угловой флаг"],
+      "meaning": "Флажок на невысоком шесте, который стоит в каждом углу поля и отмечает его границы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ball rolled past the corner flag and out of play.", "ru": "Мяч прокатился мимо углового флажка и вышел из игры." },
+        { "en": "Stand next to the corner flag and wait for the whistle.", "ru": "Встань рядом с угловым флажком и жди свистка." }
+      ]
+    }
+  ]
+}

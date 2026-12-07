@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p167-08-square",
+  "english": "square",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["площадь"],
+      "meaning": "Открытое место в городе, обычно вымощенное и окружённое зданиями, где собираются люди.",
+      "inBook": true,
+      "examples": [
+        { "en": "We met our friends in the main square at noon.", "ru": "Мы встретились с друзьями на главной площади в полдень." },
+        { "en": "There is a fountain in the middle of the square.", "ru": "Посреди площади есть фонтан." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["квадратный"],
+      "meaning": "Имеющий форму квадрата: четыре равные стороны и прямые углы.",
+      "examples": [
+        { "en": "She put the cake on a square plate.", "ru": "Она поставила торт на квадратную тарелку." },
+        { "en": "The garden is almost square, about ten metres each way.", "ru": "Сад почти квадратный, примерно десять метров в каждую сторону." }
+      ]
+    }
+  ]
+}

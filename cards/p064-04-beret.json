@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p064-04-beret",
+  "english": "beret",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["берет"],
+      "meaning": "Мягкая круглая шапочка без козырька, плоская сверху. Её носят и женщины, и мужчины, часто в городе или как часть одежды художников и военных.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a red beret that matched her scarf.", "ru": "Она надела красный берет, под цвет шарфа." },
+        { "en": "The artist sketching in the square had a black beret.", "ru": "Художник, рисовавший на площади, был в чёрном берете." }
+      ]
+    }
+  ]
+}

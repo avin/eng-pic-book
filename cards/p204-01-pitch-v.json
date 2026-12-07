@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p204-01-pitch-v",
+  "english": "pitch (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["подавать", "бросать мяч питчером"],
+      "meaning": "В бейсболе: бросать мяч отбивающему в сторону домашней базы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pitcher pitched the ball fast to the batter.", "ru": "Питчер быстро подал мяч отбивающему." },
+        { "en": "She pitched the ball underarm to her little brother.", "ru": "Она бросила мяч снизу своему младшему брату." },
+        { "en": "He has pitched for the team since he was twelve.", "ru": "Он подаёт за команду с двенадцати лет." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["ставить (палатку)", "разбивать"],
+      "meaning": "Устанавливать палатку на земле, обычно в походе или в кемпинге.",
+      "examples": [
+        { "en": "They pitched a tent by the lake.", "ru": "Они поставили палатку у озера." },
+        { "en": "We pitched our tent before it got dark.", "ru": "Мы разбили палатку, пока не стемнело." },
+        { "en": "It is hard to pitch a tent in strong wind.", "ru": "Очень трудно ставить палатку при сильном ветре." }
+      ]
+    }
+  ]
+}

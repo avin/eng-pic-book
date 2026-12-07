@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-03-tinned-food",
+  "english": "tinned food",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["консервы", "консервированные продукты"],
+      "meaning": "Продукты в закрытой металлической банке, которые могут храниться долго, например фасоль или томаты.",
+      "inBook": true,
+      "examples": [
+        { "en": "We keep some tinned food in case of emergencies.", "ru": "Мы храним немного консервов на всякий случай." },
+        { "en": "Tinned tomatoes are useful for soups and sauces.", "ru": "Консервированные помидоры хороши для супов и соусов." }
+      ]
+    }
+  ],
+  "note": "В американском английском обычно говорят canned food; в британском — tinned food или просто tins."
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p198-13-sword",
+  "english": "sword",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "синаи",
+        "бамбуковый меч"
+      ],
+      "meaning": "Лёгкий бамбуковый меч для кэндо, которым наносят удары по защищённым частям тела соперника.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The kendoka lifted her bamboo sword.",
+          "ru": "Кендоистка подняла свой бамбуковый меч."
+        },
+        {
+          "en": "A bamboo sword is lighter than a steel one.",
+          "ru": "Бамбуковый меч легче стального."
+        },
+        {
+          "en": "Strike cleanly with the tip of your sword.",
+          "ru": "Наноси удары аккуратно, кончиком меча."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "меч"
+      ],
+      "meaning": "Холодное оружие с длинным клинком и рукоятью, которым рубят или колют.",
+      "examples": [
+        {
+          "en": "The knight drew his sword and charged.",
+          "ru": "Рыцарь выхватил меч и бросился в атаку."
+        },
+        {
+          "en": "The museum displays an ancient Roman sword.",
+          "ru": "В музее выставлен древнеримский меч."
+        },
+        {
+          "en": "She polished the old sword until it shone.",
+          "ru": "Она начистила старый меч, пока он не засиял."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "cross swords",
+      "ru": "скрестить шпаги, вступить в спор"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-11-poppy-seeds",
+  "english": "poppy seeds",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мак", "маковые семена"],
+      "meaning": "Мелкие тёмно-синие семена мака. Ими посыпают булочки, хлеб и кондитерские изделия; они придают ореховый вкус.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sprinkle some poppy seeds on top of the bagels.", "ru": "Посыпьте бублики маком." },
+        { "en": "Lemon drizzle cake often has poppy seeds in it.", "ru": "В лимонном кексе часто бывает мак." },
+        { "en": "The bread was topped with poppy seeds and sesame.", "ru": "Хлеб был посыпан маком и кунжутом." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-04-horse",
+  "english": "horse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лошадь", "конь"],
+      "meaning": "Крупное копытное животное с длинной гривой, на котором ездят верхом и которое используют для работы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The horse galloped across the field.", "ru": "Лошадь галопом проскакала через поле." },
+        { "en": "We went horse riding in the countryside.", "ru": "Мы поехали кататься верхом за городом." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["конь для прыжков", "козёл"],
+      "meaning": "Спортивный снаряд в гимнастике, через который спортсмены прыгают, опираясь на руки.",
+      "examples": [
+        { "en": "The gymnast vaulted over the horse with ease.", "ru": "Гимнастка легко перепрыгнула через коня." },
+        { "en": "The class practised jumps on the pommel horse.", "ru": "Класс отрабатывал прыжки на коне с ручками." }
+      ]
+    }
+  ]
+}

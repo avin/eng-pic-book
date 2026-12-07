@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-05-woodpecker",
+  "english": "woodpecker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дятел"],
+      "meaning": "Лесная птица, которая долбит клювом кору деревьев, чтобы достать насекомых.",
+      "inBook": true,
+      "examples": [
+        { "en": "A woodpecker was tapping on the old oak tree.", "ru": "Дятел стучал по старому дубу." },
+        { "en": "The woodpecker drilled a neat hole in the trunk.", "ru": "Дятел аккуратно проделал дыру в стволе." }
+      ]
+    }
+  ]
+}

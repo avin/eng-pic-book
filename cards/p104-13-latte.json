@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-13-latte",
+  "english": "latte",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["латте"],
+      "meaning": "Кофе из эспрессо с большим количеством горячего молока и тонким слоем пены. Вкус мягкий и молочный.",
+      "inBook": true,
+      "examples": [
+        { "en": "Can I get a latte with oat milk?", "ru": "Можно мне латте с овсяным молоком?" },
+        { "en": "She ordered a latte and a slice of cake.", "ru": "Она заказала латте и кусочек торта." },
+        { "en": "This latte is too hot to drink yet.", "ru": "Этот латте пока слишком горячий, чтобы его пить." }
+      ]
+    }
+  ]
+}

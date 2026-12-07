@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-12-golf-course",
+  "english": "golf course",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поле для гольфа"],
+      "meaning": "Большая территория с ровной травой, песчаными ловушками и лунками, где играют в гольф. Обычно состоит из восемнадцати лунок.",
+      "inBook": true,
+      "examples": [
+        { "en": "We spent the whole afternoon on the golf course.", "ru": "Мы провели весь день на поле для гольфа." },
+        { "en": "The club has a beautiful eighteen-hole golf course by the sea.", "ru": "У клуба есть красивое восемнадцатилуночное поле для гольфа у моря." },
+        { "en": "The golf course was closed because of the heavy rain.", "ru": "Поле для гольфа закрыли из-за сильного дождя." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-12-clover",
+  "english": "clover",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клевер"],
+      "meaning": "Низкое травянистое растение с трёхлистными листьями и круглыми головками цветов; часто растёт на лугах и газонах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The field was full of white clover in June.", "ru": "В июне поле было полно белого клевера." },
+        { "en": "Bees love the sweet smell of clover.", "ru": "Пчёлы любят сладкий запах клевера." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-02-sour-cream",
+  "english": "sour cream",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["сметана"],
+      "meaning": "Густой кисломолочный продукт с кисловатым вкусом; его добавляют в супы, соусы и к блюдам из картофеля.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a spoonful of sour cream with my soup.", "ru": "Я бы хотел ложку сметаны к супу." },
+        { "en": "Add a dollop of sour cream to the baked potato.", "ru": "Положите ложку сметаны на запечённую картошку." },
+        { "en": "Mix the sour cream with garlic and herbs for a dip.", "ru": "Смешайте сметану с чесноком и зеленью, получится соус для макания." }
+      ]
+    }
+  ]
+}

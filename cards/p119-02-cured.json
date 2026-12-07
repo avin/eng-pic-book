@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-02-cured",
+  "english": "cured",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["вяленый", "солёный", "засоленный"],
+      "meaning": "Обработанный солью, сахаром или специями и часто подсушенный, чтобы мясо или рыбу можно было долго хранить.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought some cured ham from the deli counter.", "ru": "В гастрономе мы купили вяленой ветчины." },
+        { "en": "Cured salmon is served thinly sliced on bread.", "ru": "Солёного лосося подают тонкими ломтиками на хлебе." },
+        { "en": "Salami is a cured sausage made from pork.", "ru": "Салями — это вяленая колбаса из свинины." }
+      ]
+    }
+  ]
+}

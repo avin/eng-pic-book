@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-08-xylophone",
+  "english": "xylophone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ксилофон"],
+      "meaning": "Ударный инструмент из ряда деревянных или металлических пластинок разной длины; по ним бьют маленькими палочками.",
+      "inBook": true,
+      "examples": [
+        { "en": "The little girl played a tune on the xylophone.", "ru": "Девочка сыграла мелодию на ксилофоне." },
+        { "en": "Each wooden bar on the xylophone makes a different note.", "ru": "Каждая деревянная пластинка ксилофона издаёт свой звук." }
+      ]
+    }
+  ]
+}

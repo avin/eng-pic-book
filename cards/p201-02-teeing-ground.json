@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-02-teeing-ground",
+  "english": "teeing ground",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["«тин граунд»", "площадка для первого удара"],
+      "meaning": "В гольфе — ровная площадка, с которой начинают игру на каждой лунке, ставя мяч на колышек (тии).",
+      "inBook": true,
+      "examples": [
+        { "en": "Walk to the teeing ground and check the wind.", "ru": "Подойди к площадке для первого удара и проверь ветер." },
+        { "en": "The players waited on the teeing ground for their turn.", "ru": "Игроки ждали своей очереди на площадке для первого удара." }
+      ]
+    }
+  ]
+}

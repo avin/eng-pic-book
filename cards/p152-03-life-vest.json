@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p152-03-life-vest",
+  "english": "life vest",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спасательный жилет"],
+      "meaning": "Жилет с плавучим наполнителем или надувной камерой, который помогает держаться на воде. Его надевают на лодке, корабле или самолёте.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please put on your life vest before the boat leaves the harbour.", "ru": "Пожалуйста, наденьте спасательный жилет, прежде чем лодка выйдет из гавани." },
+        { "en": "Every passenger must wear a life vest on deck.", "ru": "Каждый пассажир должен носить спасательный жилет на палубе." },
+        { "en": "The child floated easily in her bright orange life vest.", "ru": "Девочка легко держалась на воде в ярко-оранжевом спасательном жилете." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят life jacket."
+}

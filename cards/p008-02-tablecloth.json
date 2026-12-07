@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p008-02-tablecloth",
+  "english": "tablecloth",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скатерть"],
+      "meaning": "Ткань, которой накрывают стол, чтобы защитить его или украсить.",
+      "inBook": true,
+      "examples": [
+        { "en": "She spread a white tablecloth over the table.", "ru": "Она расстелила белую скатерть на столе." },
+        { "en": "The tablecloth has a coffee stain on it.", "ru": "На скатерти пятно от кофе." }
+      ]
+    }
+  ]
+}

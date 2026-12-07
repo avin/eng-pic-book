@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p174-10-penalty",
+  "english": "penalty",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пенальти"],
+      "meaning": "Удар с одиннадцатиметровой отметки по воротам, который назначается, если защитник совершил фол в своей штрафной площадке.",
+      "inBook": true,
+      "examples": [
+        { "en": "The referee pointed to the spot for a penalty.", "ru": "Судья указал на точку — назначил пенальти." },
+        { "en": "He scored the penalty with a calm, low shot.", "ru": "Он забил пенальти спокойным ударом низом." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["штраф"],
+      "meaning": "Наказание, обычно денежное, за нарушение правил или закона.",
+      "examples": [
+        { "en": "The company had to pay a large penalty.", "ru": "Компании пришлось заплатить крупный штраф." },
+        { "en": "There is a penalty for parking on this street.", "ru": "За парковку на этой улице полагается штраф." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "penalty shoot-out", "ru": "серия пенальти" }
+  ]
+}

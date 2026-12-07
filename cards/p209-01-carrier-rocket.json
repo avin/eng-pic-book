@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-01-carrier-rocket",
+  "english": "carrier rocket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ракета-носитель"],
+      "meaning": "Ракета, которая выводит космический корабль, спутник или станцию на орбиту.",
+      "inBook": true,
+      "examples": [
+        { "en": "The carrier rocket lifted the satellite into orbit.", "ru": "Ракета-носитель вывела спутник на орбиту." },
+        { "en": "This carrier rocket has three stages.", "ru": "У этой ракеты-носителя три ступени." },
+        { "en": "Engineers checked the carrier rocket before the launch.", "ru": "Инженеры проверили ракету-носитель перед стартом." }
+      ]
+    }
+  ]
+}

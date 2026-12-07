@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-03-sofa",
+  "english": "sofa",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["диван", "софа"],
+      "meaning": "Мягкая мебель для нескольких человек со спинкой и подлокотниками; обычно стоит в гостиной.",
+      "inBook": true,
+      "examples": [
+        { "en": "We sat on the sofa and watched a film.", "ru": "Мы сели на диван и посмотрели фильм." },
+        { "en": "The cat curled up on the sofa.", "ru": "Кошка свернулась калачиком на диване." },
+        { "en": "They bought a new three-seater sofa.", "ru": "Они купили новый трёхместный диван." }
+      ]
+    }
+  ]
+}

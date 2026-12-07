@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-07-crepes",
+  "english": "crêpes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["блинчики", "блины"],
+      "meaning": "Тонкие французские блинчики, которые сворачивают или складывают с начинкой, сладкой или солёной.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered crêpes with strawberries and cream.", "ru": "Мы заказали блинчики с клубникой и сливками." },
+        { "en": "Crêpes are thinner than American pancakes.", "ru": "Блинчики тоньше американских панкейков." },
+        { "en": "She filled the crêpes with ham and cheese.", "ru": "Она начинила блинчики ветчиной и сыром." }
+      ]
+    }
+  ],
+  "note": "Единственное число — crêpe (один блинчик)."
+}

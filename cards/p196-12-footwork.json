@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p196-12-footwork",
+  "english": "footwork",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "перемещение",
+        "работа ног"
+      ],
+      "meaning": "Умение быстро и легко двигаться по рингу, меняя положение ног. От него зависят и удары, и защита.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Good footwork keeps you balanced and ready to move.",
+          "ru": "Хорошая работа ног держит тебя в равновесии и готовности двигаться."
+        },
+        {
+          "en": "Boxers spend hours practising footwork in the gym.",
+          "ru": "Боксёры часами отрабатывают перемещение в спортзале."
+        },
+        {
+          "en": "His footwork let him circle around the slower fighter.",
+          "ru": "Его перемещение позволяло ему обходить более медленного бойца по кругу."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "ловкие движения ногами",
+        "ловкость"
+      ],
+      "meaning": "Ловкие и быстрые движения ногами, например при обводке соперника в футболе или в танце.",
+      "examples": [
+        {
+          "en": "The striker's footwork left the defender standing.",
+          "ru": "Ловкие движения ногами нападающего оставили защитника на месте."
+        },
+        {
+          "en": "Clever footwork got him past two defenders.",
+          "ru": "Ловкая работа ног помогла ему обойти двух защитников."
+        },
+        {
+          "en": "The dancer's footwork was fast and precise.",
+          "ru": "Движения ног танцовщицы были быстрыми и точными."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "light footwork",
+      "ru": "лёгкие перемещения"
+    }
+  ]
+}

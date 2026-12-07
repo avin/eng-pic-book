@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-06-fuel-tank",
+  "english": "fuel tank",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["топливный отсек", "топливный бак"],
+      "meaning": "Большая ёмкость для топлива. В ракете или космическом корабле это отсек, где хранится топливо для двигателей.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rocket's fuel tank was empty after the launch.", "ru": "Топливный отсек ракеты был пуст после запуска." },
+        { "en": "The fuel tank of the car is at the back.", "ru": "Топливный бак машины находится сзади." },
+        { "en": "Check the fuel tank before you leave.", "ru": "Проверь топливный бак, прежде чем уезжать." }
+      ]
+    }
+  ]
+}

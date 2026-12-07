@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p206-10-squat",
+  "english": "squat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["приседание"],
+      "meaning": "Упражнение: сгибая колени, опускаешь таз вниз и возвращаешься в исходное положение; нагружает ноги и ягодицы.",
+      "inBook": true,
+      "examples": [
+        { "en": "He does ten squats before every football match.", "ru": "Перед каждым футбольным матчем он делает десять приседаний." },
+        { "en": "Good squats keep your knees in line with your toes.", "ru": "При правильном приседании колени идут над носками." },
+        { "en": "Her squat with a heavy bar looks very strong.", "ru": "Её приседание с тяжёлой штангой выглядит очень мощно." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["приседать", "присесть"],
+      "meaning": "Сгибать колени и опускаться вниз, почти касаясь пола; так садятся на корточки.",
+      "examples": [
+        { "en": "I squat down to pick up the heavy box.", "ru": "Я присел, чтобы поднять тяжёлую коробку." },
+        { "en": "Squat with your back straight and your weight on your heels.", "ru": "Приседай, держа спину прямо и перенося вес на пятки." },
+        { "en": "The cat squatted low before it jumped onto the table.", "ru": "Кошка присела перед тем, как прыгнуть на стол." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p199-03-jump",
+  "english": "jump",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прыжок"],
+      "meaning": "Движение, при котором человек или животное резко отрывается от земли, чтобы оказаться выше или дальше.",
+      "inBook": true,
+      "examples": [
+        { "en": "She cleared the high jump with a perfect leap.", "ru": "Она взяла высоту безупречным прыжком." },
+        { "en": "The cat made a jump onto the kitchen table.", "ru": "Кошка одним прыжком запрыгнула на кухонный стол." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["прыгать", "подпрыгнуть"],
+      "meaning": "Резко оттолкнуться ногами от земли и оказаться в воздухе.",
+      "examples": [
+        { "en": "The children jumped into the swimming pool.", "ru": "Дети прыгнули в бассейн." },
+        { "en": "Can you jump over this low wall?", "ru": "Ты можешь перепрыгнуть через эту низкую стенку?" },
+        { "en": "He jumped up when he heard the news.", "ru": "Он подскочил, услышав новость." }
+      ]
+    }
+  ]
+}

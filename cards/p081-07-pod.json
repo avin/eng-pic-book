@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p081-07-pod",
+  "english": "pod",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стручок"],
+      "meaning": "Длинная оболочка, в которой растут семена бобовых, например гороха или фасоли. Её обычно раскрывают, чтобы достать семена.",
+      "inBook": true,
+      "examples": [
+        { "en": "Split the pod open and push the peas out with your thumb.", "ru": "Раскройте стручок и выдавите горошины большим пальцем." },
+        { "en": "Each pod held six or seven green peas.", "ru": "В каждом стручке было шесть-семь зелёных горошин." },
+        { "en": "The empty pods went straight into the compost bin.", "ru": "Пустые стручки сразу отправили в компостную кучу." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p185-06-rings",
+  "english": "rings",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кольца"],
+      "meaning": "Снаряд спортивной гимнастики: два подвешенных на ремнях кольца, на которых выполняют силовые упражнения.",
+      "inBook": true,
+      "examples": [
+        { "en": "He held a strong position on the rings for ten seconds.", "ru": "Он удерживал сильную позицию на кольцах десять секунд." },
+        { "en": "The rings swung slightly as she gripped them.", "ru": "Кольца слегка качнулись, когда она за них ухватилась." },
+        { "en": "Gymnasts need great upper-body strength for the rings.", "ru": "Гимнастам для колец нужна большая сила верхней части тела." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["звонить", "звенеть"],
+      "meaning": "Издавать звонкий звук, например о телефоне, звонке или колоколе.",
+      "examples": [
+        { "en": "The phone rings in the hall every evening.", "ru": "Каждый вечер в прихожей звонит телефон." },
+        { "en": "The church bell rings every Sunday morning.", "ru": "Церковный колокол звонит каждое воскресное утро." },
+        { "en": "When the bell rings, the lesson is over.", "ru": "Когда звенит звонок, урок окончен." }
+      ]
+    }
+  ]
+}

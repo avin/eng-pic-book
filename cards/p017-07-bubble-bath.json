@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-07-bubble-bath",
+  "english": "bubble bath",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пена для ванны"],
+      "meaning": "Средство, которое добавляют в воду, чтобы в ванне появилась пена; также сама такая ванна с пеной.",
+      "inBook": true,
+      "examples": [
+        { "en": "She ran a hot bath with plenty of bubble bath.", "ru": "Она набрала горячую ванну и добавила много пены." },
+        { "en": "A bubble bath is a lovely treat after a long day.", "ru": "Ванна с пеной — приятная награда после долгого дня." }
+      ]
+    }
+  ]
+}

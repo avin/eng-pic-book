@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-16-sail",
+  "english": "sail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парус"],
+      "meaning": "Большое полотнище на мачте судна, которое ловит ветер и толкает судно вперёд.",
+      "inBook": true,
+      "examples": [
+        { "en": "The wind filled the sail and pushed the boat forward.", "ru": "Ветер надул парус и подтолкнул лодку вперёд." },
+        { "en": "They mended a torn sail on the deck.", "ru": "Они починили порванный парус на палубе." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["плыть под парусами", "отплывать"],
+      "meaning": "Управлять судном под парусами или отправляться в плавание по воде.",
+      "examples": [
+        { "en": "The ship will sail at noon.", "ru": "Корабль отплывёт в полдень." },
+        { "en": "We sail to France every summer.", "ru": "Каждое лето мы плаваем под парусами во Францию." }
+      ]
+    }
+  ]
+}

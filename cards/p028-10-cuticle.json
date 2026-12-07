@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-10-cuticle",
+  "english": "cuticle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кутикула", "кожица у ногтя"],
+      "meaning": "Тонкая кожица у основания ногтя, которая защищает его от инфекции и воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Don't cut your cuticles, or they may bleed.", "ru": "Не срезайте кутикулу, иначе она может кровоточить." },
+        { "en": "She pushed back her cuticles before painting her nails.", "ru": "Перед покрытием лаком она отодвинула кутикулу." }
+      ]
+    }
+  ]
+}

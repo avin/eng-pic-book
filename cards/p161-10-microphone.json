@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p161-10-microphone",
+  "english": "microphone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "микрофон"
+      ],
+      "meaning": "Устройство, которое превращает звук голоса или инструмента в электрический сигнал для записи или усиления.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The singer held the microphone close to her mouth.",
+          "ru": "Певица держала микрофон близко ко рту."
+        },
+        {
+          "en": "Please speak clearly into the microphone.",
+          "ru": "Пожалуйста, говорите в микрофон чётко."
+        },
+        {
+          "en": "The microphone stopped working during the speech.",
+          "ru": "Во время речи микрофон перестал работать."
+        }
+      ]
+    }
+  ]
+}

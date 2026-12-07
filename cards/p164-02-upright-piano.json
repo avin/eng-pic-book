@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-02-upright-piano",
+  "english": "upright piano",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пианино"],
+      "meaning": "Фортепиано с вертикальными струнами в высоком корпусе; его ставят у стены, поэтому оно занимает мало места.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought an upright piano for the children's lessons.", "ru": "Мы купили пианино для детских уроков." },
+        { "en": "An upright piano fits easily against a wall.", "ru": "Пианино легко ставится у стены." },
+        { "en": "The upright piano needs tuning once a year.", "ru": "Пианино нужно настраивать раз в год." }
+      ]
+    }
+  ]
+}

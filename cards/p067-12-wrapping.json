@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p067-12-wrapping",
+  "english": "wrapping",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обёрточная бумага", "упаковочная бумага"],
+      "meaning": "Бумага или плёнка, в которую заворачивают подарок или букет, чтобы красиво упаковать.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wrapped the present in shiny wrapping paper.", "ru": "Она завернула подарок в блестящую упаковочную бумагу." },
+        { "en": "The florist used green wrapping around the flowers.", "ru": "Флорист обернул цветы зелёной упаковочной бумагой." }
+      ]
+    }
+  ]
+}

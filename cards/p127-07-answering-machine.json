@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-07-answering-machine",
+  "english": "answering machine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["автоответчик"],
+      "meaning": "Устройство, которое записывает голосовые сообщения, когда владелец телефона не может ответить.",
+      "inBook": true,
+      "examples": [
+        { "en": "Leave a message on the answering machine after the tone.", "ru": "Оставьте сообщение на автоответчике после сигнала." },
+        { "en": "I called her, but the answering machine picked up.", "ru": "Я позвонил ей, но сработал автоответчик." },
+        { "en": "The answering machine was blinking, so there were new messages.", "ru": "Автоответчик мигал, значит, появились новые сообщения." }
+      ]
+    }
+  ]
+}

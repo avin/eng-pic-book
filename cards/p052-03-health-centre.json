@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p052-03-health-centre",
+  "english": "health centre",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["оздоровительный комплекс", "спортивно-оздоровительный центр"],
+      "meaning": "Здание с бассейном, спортивным залом и другими помещениями для занятий физкультурой, плаванием и отдыха.",
+      "inBook": true,
+      "examples": [
+        { "en": "The school health centre has a pool and a gym.", "ru": "В оздоровительном комплексе школы есть бассейн и спортзал." },
+        { "en": "We go swimming at the local health centre on Fridays.", "ru": "По пятницам мы ходим плавать в местный оздоровительный комплекс." },
+        { "en": "The health centre runs yoga classes every morning.", "ru": "В оздоровительном комплексе каждое утро проходят занятия йогой." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поликлиника", "медицинский центр"],
+      "meaning": "Медицинское учреждение, где пациенты получают первичную помощь у врачей. В британском здравоохранении так называют местную поликлинику.",
+      "examples": [
+        { "en": "Take your child to the health centre if they are ill.", "ru": "Если ребёнок заболел, отведите его в поликлинику." },
+        { "en": "The doctor at the health centre gave me some tablets.", "ru": "Врач из медицинского центра выписал мне таблетки." },
+        { "en": "You can register with a new health centre after you move.", "ru": "После переезда можно прикрепиться к новой поликлинике." }
+      ]
+    }
+  ],
+  "note": "В британском английском health centre чаще значит «поликлиника» (часть системы NHS), а не спортивный комплекс."
+}

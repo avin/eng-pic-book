@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-05-cap",
+  "english": "cap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шапочка"],
+      "meaning": "Облегающая шапочка из резины или силикона, которую надевают на голову при плавании, чтобы волосы не мешали.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please wear a swimming cap in the pool.", "ru": "Пожалуйста, надевайте шапочку для плавания в бассейне." },
+        { "en": "She tucked her long hair under the cap.", "ru": "Она убрала длинные волосы под шапочку." },
+        { "en": "The cap kept my hair dry during the lesson.", "ru": "Шапочка не давала волосам намокнуть во время занятия." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кепка", "бейсболка"],
+      "meaning": "Головной убор с козырьком, обычно из ткани или кожи.",
+      "examples": [
+        { "en": "He wore a baseball cap to keep the sun out of his eyes.", "ru": "Он носил бейсболку, чтобы солнце не слепило глаза." },
+        { "en": "Put on your cap, it’s sunny outside.", "ru": "Надень кепку, на улице солнечно." },
+        { "en": "She bought a cap with the team’s logo on it.", "ru": "Она купила кепку с логотипом команды." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-05-baton",
+  "english": "baton",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дирижёрская палочка"],
+      "meaning": "Тонкая палочка, которой дирижёр задаёт темп и вступления оркестру.",
+      "inBook": true,
+      "examples": [
+        { "en": "The conductor raised his baton and the music began.", "ru": "Дирижёр поднял палочку, и музыка началась." },
+        { "en": "She tapped the baton on the music stand.", "ru": "Она постучала дирижёрской палочкой по пюпитру." },
+        { "en": "He held the baton firmly in his right hand.", "ru": "Он крепко держал палочку в правой руке." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["эстафетная палочка"],
+      "meaning": "Короткая палочка, которую передают друг другу участники эстафеты.",
+      "examples": [
+        { "en": "She dropped the baton during the relay race.", "ru": "Во время эстафеты она уронила эстафетную палочку." },
+        { "en": "The team passed the baton smoothly at each change.", "ru": "На каждой передаче команда ловко передавала эстафетную палочку." },
+        { "en": "Each runner must carry the baton around the track.", "ru": "Каждый бегун должен нести палочку по дорожке." }
+      ]
+    }
+  ]
+}

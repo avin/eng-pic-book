@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-03-set-square",
+  "english": "set square",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["угольник"],
+      "meaning": "Плоский чертёжный инструмент в форме треугольника с прямым углом. Им проводят прямые линии и откладывают углы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a set square to draw a perfect right angle.", "ru": "Используйте угольник, чтобы провести идеально прямой угол." },
+        { "en": "He lined up the set square with the edge of the paper.", "ru": "Он приложил угольник к краю листа." },
+        { "en": "Every student needs a set square for technical drawing.", "ru": "Каждому ученику нужен угольник для черчения." }
+      ]
+    }
+  ],
+  "note": "В британском английском — set square; в американском чаще говорят drafting triangle."
+}

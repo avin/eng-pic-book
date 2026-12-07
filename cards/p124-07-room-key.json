@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p124-07-room-key",
+  "english": "room key",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ключ от номера"],
+      "meaning": "Ключ или карточка, которыми гость открывает дверь своего номера в гостинице.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please leave your room key at reception when you go out.", "ru": "Оставляйте ключ от номера на ресепшене, когда уходите." },
+        { "en": "I've lost my room key again.", "ru": "Я опять потерял ключ от номера." },
+        { "en": "The room key is a plastic card with a magnetic strip.", "ru": "Ключ от номера — это пластиковая карточка с магнитной полосой." }
+      ]
+    }
+  ],
+  "note": "В современных гостиницах это чаще пластиковая карточка, а не металлический ключ."
+}

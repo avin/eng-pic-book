@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-15-porcupine",
+  "english": "porcupine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дикобраз"],
+      "meaning": "Грызун, покрытый длинными острыми иглами; при опасности поднимает их и может ими уколоть врага.",
+      "inBook": true,
+      "examples": [
+        { "en": "The porcupine rattled its quills when the fox came close.", "ru": "Дикобраз затряс иглами, когда к нему подошла лиса." },
+        { "en": "A porcupine has thousands of sharp quills on its back.", "ru": "У дикобраза на спине тысячи острых игл." },
+        { "en": "We saw a porcupine waddling across the road at night.", "ru": "Ночью мы видели, как дикобраз переваливался через дорогу." }
+      ]
+    }
+  ]
+}

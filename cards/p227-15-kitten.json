@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-15-kitten",
+  "english": "kitten",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["котёнок"],
+      "meaning": "Маленькая кошка, молодой котёнок до первого года жизни.",
+      "inBook": true,
+      "examples": [
+        { "en": "The kitten chased a piece of string across the rug.", "ru": "Котёнок гонялся за ниткой по ковру." },
+        { "en": "We adopted a tiny kitten from the animal shelter.", "ru": "Мы взяли маленького котёнка из приюта для животных." },
+        { "en": "Kittens sleep for most of the day.", "ru": "Котята спят большую часть дня." }
+      ]
+    }
+  ]
+}

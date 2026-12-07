@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-04-night-club",
+  "english": "night club",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ночной клуб"],
+      "meaning": "Заведение, где поздно вечером танцуют и слушают музыку.",
+      "inBook": true,
+      "examples": [
+        { "en": "They met in a night club in London.", "ru": "Они познакомились в ночном клубе в Лондоне." },
+        { "en": "The night club doesn't open until midnight.", "ru": "Ночной клуб открывается только в полночь." }
+      ]
+    }
+  ]
+}

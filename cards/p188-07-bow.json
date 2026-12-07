@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-07-bow",
+  "english": "bow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лук"],
+      "meaning": "Гибкая дуга с натянутой тетивой, из которой стреляют стрелами.",
+      "inBook": true,
+      "examples": [
+        { "en": "He drew the bow and released the arrow.", "ru": "Он натянул лук и выпустил стрелу." },
+        { "en": "The archer carried a bow over her shoulder.", "ru": "Лучница несла лук на плече." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бант"],
+      "meaning": "Петля из ленты с двумя концами, которой украшают волосы, подарок или одежду.",
+      "examples": [
+        { "en": "She tied a red bow in her hair.", "ru": "Она завязала красный бант в волосах." },
+        { "en": "He untied the bow on the gift box.", "ru": "Он развязал бант на подарочной коробке." }
+      ]
+    }
+  ]
+}

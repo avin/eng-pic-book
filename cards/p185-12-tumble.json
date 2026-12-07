@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p185-12-tumble",
+  "english": "tumble",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колесо"],
+      "meaning": "Акробатический элемент: переворот боком, при котором тело описывает круг через руки, как колесо.",
+      "inBook": true,
+      "examples": [
+        { "en": "She performed a perfect tumble across the floor.", "ru": "Она безупречно выполнила колесо по всему ковру." },
+        { "en": "The tumble ended with a neat landing on both feet.", "ru": "Колесо закончилось аккуратным приземлением на обе ноги." },
+        { "en": "Tumbles are part of the floor exercise routine.", "ru": "Колёса входят в программу вольных упражнений." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["падать", "кувыркаться"],
+      "meaning": "Упасть, покатившись или потеряв равновесие.",
+      "examples": [
+        { "en": "The child tumbled down the stairs but was fine.", "ru": "Ребёнок кубарем скатился с лестницы, но всё обошлось." },
+        { "en": "Pebbles tumbled down the hill after the rain.", "ru": "После дождя камешки покатились с холма." },
+        { "en": "She tripped and tumbled onto the wet grass.", "ru": "Она споткнулась и упала на мокрую траву." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p210-04-life-support-system-controls",
+  "english": "life support system controls",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пульт управления системой жизнеобеспечения"],
+      "meaning": "Панель с кнопками, индикаторами и регуляторами, которыми контролируют подачу кислорода, давление и температуру в скафандре или на станции.",
+      "inBook": true,
+      "examples": [
+        { "en": "The astronaut checked the life support system controls.", "ru": "Астронавт проверил пульт управления системой жизнеобеспечения." },
+        { "en": "The life support system controls show how much oxygen is left.", "ru": "Пульт показывает, сколько кислорода осталось." },
+        { "en": "A red light on the life support system controls means a fault.", "ru": "Красный индикатор на пульте означает неисправность." }
+      ]
+    }
+  ]
+}

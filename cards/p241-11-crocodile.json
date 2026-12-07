@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-11-crocodile",
+  "english": "crocodile",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крокодил"],
+      "meaning": "Крупная хищная рептилия с длинной узкой мордой и большим количеством зубов; живёт в реках и болотах тёплых стран.",
+      "inBook": true,
+      "examples": [
+        { "en": "A crocodile slid silently into the muddy river.", "ru": "Крокодил бесшумно соскользнул в мутную реку." },
+        { "en": "Crocodiles have longer, narrower snouts than alligators.", "ru": "У крокодилов морда длиннее и уже, чем у аллигаторов." }
+      ]
+    }
+  ]
+}

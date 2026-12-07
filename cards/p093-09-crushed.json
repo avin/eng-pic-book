@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-09-crushed",
+  "english": "crushed",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["толчёный", "измельчённый"],
+      "meaning": "Измельчённый в порошок или мелкие кусочки, обычно в ступке или с помощью ножа.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a teaspoon of crushed garlic to the sauce.", "ru": "Добавьте в соус чайную ложку толчёного чеснока." },
+        { "en": "Crushed ice keeps the drinks cold.", "ru": "Колотый лёд охлаждает напитки." },
+        { "en": "Mix the crushed biscuits with melted butter.", "ru": "Смешайте измельчённое печенье с растопленным маслом." }
+      ]
+    }
+  ]
+}

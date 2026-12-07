@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p124-03-porter",
+  "english": "porter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["носильщик"],
+      "meaning": "Служащий гостиницы или вокзала, который переносит багаж гостей и пассажиров.",
+      "inBook": true,
+      "examples": [
+        { "en": "The porter carried our bags up to the room.", "ru": "Носильщик отнёс наши сумки в номер." },
+        { "en": "Ask the porter to call you a taxi.", "ru": "Попросите носильщика вызвать вам такси." },
+        { "en": "The porter at the station helped with the heavy cases.", "ru": "Носильщик на вокзале помог с тяжёлыми чемоданами." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["привратник"],
+      "meaning": "Служащий, который дежурит у входа в здание, например в больнице или университете, и следит за посетителями.",
+      "examples": [
+        { "en": "The porter checks everyone who enters the hospital.", "ru": "Привратник проверяет всех, кто входит в больницу." },
+        { "en": "Ask the porter at the lodge where the office is.", "ru": "Спросите у привратника в сторожке, где находится офис." }
+      ]
+    }
+  ]
+}

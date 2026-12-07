@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p149-02-flight-attendant",
+  "english": "flight attendant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "бортпроводница",
+        "бортпроводник"
+      ],
+      "meaning": "Член экипажа самолёта, который обслуживает пассажиров и следит за их безопасностью на борту.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The flight attendant showed us how to fasten the seat belt.",
+          "ru": "Бортпроводница показала нам, как пристегнуть ремень безопасности."
+        },
+        {
+          "en": "A flight attendant brought me a cup of tea.",
+          "ru": "Бортпроводница принесла мне чашку чая."
+        }
+      ]
+    }
+  ]
+}

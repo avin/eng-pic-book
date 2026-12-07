@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-15-saiga",
+  "english": "saiga",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сайгак"],
+      "meaning": "Степная антилопа с необычным крупным носом, живущая в Центральной Азии.",
+      "inBook": true,
+      "examples": [
+        { "en": "Saigas gather in large herds on the open steppe.", "ru": "Сайгаки собираются в большие стада в открытой степи." },
+        { "en": "The saiga has a strange, swollen nose that filters dust.", "ru": "У сайгака странный раздутый нос, который фильтрует пыль." }
+      ]
+    }
+  ]
+}

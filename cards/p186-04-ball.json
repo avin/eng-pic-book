@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-04-ball",
+  "english": "ball",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "мяч"
+      ],
+      "meaning": "Круглый предмет, которым играют в спортивные игры; в теннисе — небольшой жёлтый мяч с войлочным покрытием.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The ball went over the net and landed out.",
+          "ru": "Мяч перелетел через сетку и упал за линию."
+        },
+        {
+          "en": "He hit the ball hard with his backhand.",
+          "ru": "Он сильно ударил по мячу бэкхендом."
+        },
+        {
+          "en": "Keep your eye on the ball when you serve.",
+          "ru": "Следите глазами за мячом, когда подаёте."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p146-06-window",
+  "english": "window",
+  "phrases": [
+    {
+      "en": "window shopping",
+      "ru": "разглядывание витрин без покупок"
+    }
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "окно"
+      ],
+      "meaning": "Проём в стене дома с застеклённой рамой, который пропускает свет и воздух.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She opened the window to let in some fresh air.",
+          "ru": "Она открыла окно, чтобы впустить свежий воздух."
+        },
+        {
+          "en": "The kitchen window looks out onto the garden.",
+          "ru": "Окно кухни выходит в сад."
+        },
+        {
+          "en": "Please close the window before you leave.",
+          "ru": "Пожалуйста, закройте окно перед уходом."
+        }
+      ]
+    }
+  ]
+}

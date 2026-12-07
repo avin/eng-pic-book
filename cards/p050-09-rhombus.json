@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-09-rhombus",
+  "english": "rhombus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ромб"],
+      "meaning": "Четырёхугольник, у которого все четыре стороны равны, а углы не прямые.",
+      "inBook": true,
+      "examples": [
+        { "en": "A rhombus has four sides of equal length.", "ru": "У ромба четыре стороны одинаковой длины." },
+        { "en": "The kite is shaped like a rhombus.", "ru": "Воздушный змей имеет форму ромба." },
+        { "en": "Draw a rhombus with a ruler.", "ru": "Нарисуйте ромб с помощью линейки." }
+      ]
+    }
+  ],
+  "note": "Во множественном числе: rhombuses или rhombi."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-04-singlet",
+  "english": "singlet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трико"],
+      "meaning": "Облегающий спортивный костюм без рукавов, который надевают борцы и тяжелоатлеты.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wore a red singlet at the competition.", "ru": "На соревнованиях он был в красном трико." },
+        { "en": "The wrestler pulled on his tight blue singlet.", "ru": "Борец натянул облегающее синее трико." },
+        { "en": "A singlet is cut close so it does not catch on anything.", "ru": "Трико шьют облегающим, чтобы оно ни за что не цеплялось." }
+      ]
+    }
+  ]
+}

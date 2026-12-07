@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-14-ladder",
+  "english": "ladder",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лестница", "пожарная лестница"],
+      "meaning": "Конструкция из двух длинных перекладин и ступенек между ними, по которой поднимаются вверх.",
+      "inBook": true,
+      "examples": [
+        { "en": "The firefighter climbed the ladder to reach the window.", "ru": "Пожарный поднялся по лестнице к окну." },
+        { "en": "Hold the ladder steady while I go up.", "ru": "Держи лестницу крепче, пока я буду подниматься." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стрелка на колготках"],
+      "meaning": "Вертикальная спущенная петля на колготках или чулках, которая тянется вдоль ноги.",
+      "examples": [
+        { "en": "She noticed a ladder in her tights on the bus.", "ru": "В автобусе она заметила стрелку на колготках." },
+        { "en": "A small ladder ran down the side of her stockings.", "ru": "По боку её чулка тянулась маленькая стрелка." }
+      ]
+    }
+  ],
+  "note": "Про стрелку на колготках в британском английском говорят ladder, в американском — run."
+}

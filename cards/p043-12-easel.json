@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-12-easel",
+  "english": "easel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "пюпитр",
+        "подставка для флипчарта",
+        "мольберт"
+      ],
+      "meaning": "Складная подставка на ножках, на которую ставят доску, флипчарт или большой лист бумаги, чтобы показать его группе; художники ставят на неё холст.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The presenter put the chart on the easel for everyone to see.",
+          "ru": "Докладчик поставил диаграмму на подставку, чтобы всем было видно."
+        },
+        {
+          "en": "The artist set up her easel by the window.",
+          "ru": "Художница установила мольберт у окна."
+        },
+        {
+          "en": "Write the key points on the flip chart on the easel.",
+          "ru": "Запишите главные пункты на флипчарт на подставке."
+        }
+      ]
+    }
+  ],
+  "note": "В книге «пюпитр», но в офисе easel — это подставка для флипчарта; мольберт тоже easel."
+}

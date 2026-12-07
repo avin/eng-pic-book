@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p152-12-captain",
+  "english": "captain",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["капитан"],
+      "meaning": "Человек, который командует судном или самолётом и отвечает за них.",
+      "inBook": true,
+      "examples": [
+        { "en": "The captain gave the order to set sail.", "ru": "Капитан отдал приказ поднять паруса." },
+        { "en": "Ask the captain for permission to go ashore.", "ru": "Спроси капитана, можно ли сойти на берег." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["капитан команды"],
+      "meaning": "Игрок, который руководит командой на поле или площадке во время игры.",
+      "examples": [
+        { "en": "Our captain scored the winning goal.", "ru": "Наш капитан забил решающий гол." },
+        { "en": "The team chose a new captain before the season.", "ru": "Перед сезоном команда выбрала нового капитана." }
+      ]
+    }
+  ]
+}

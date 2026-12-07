@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p022-10-kitchen-garden",
+  "english": "kitchen garden",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["овощной сад", "огород"],
+      "meaning": "Часть сада, где выращивают овощи и зелень для кухни; раньше это был главный источник еды для дома.",
+      "inBook": true,
+      "examples": [
+        { "en": "We grow tomatoes and lettuces in our kitchen garden.", "ru": "Мы выращиваем помидоры и салат в овощном саду." },
+        { "en": "The kitchen garden supplied vegetables to the whole house.", "ru": "Овощной сад снабжал овощами весь дом." },
+        { "en": "Grandad spends every Sunday weeding the kitchen garden.", "ru": "Дедушка каждое воскресенье полет огород." }
+      ]
+    }
+  ]
+}

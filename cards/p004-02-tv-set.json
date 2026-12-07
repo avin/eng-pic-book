@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-02-tv-set",
+  "english": "TV set",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["телевизор"],
+      "meaning": "Устройство, которое показывает телепередачи и фильмы на экране; в разговоре обычно говорят просто TV.",
+      "inBook": true,
+      "examples": [
+        { "en": "Turn off the TV set before you go to bed.", "ru": "Выключи телевизор перед сном." },
+        { "en": "The TV set in the lounge is quite old.", "ru": "Телевизор в гостиной довольно старый." },
+        { "en": "They bought a new flat-screen TV set last week.", "ru": "На прошлой неделе они купили новый плоский телевизор." }
+      ]
+    }
+  ]
+}

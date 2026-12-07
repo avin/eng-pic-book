@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p120-06-mixed-vegetables",
+  "english": "mixed vegetables",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["овощное рагу", "овощная смесь"],
+      "meaning": "Смесь разных овощей, которые варят или тушат вместе; подаётся как гарнир к мясу или рыбе.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had roast chicken with mixed vegetables and gravy.", "ru": "У нас была жареная курица с овощным рагу и подливой." },
+        { "en": "Frozen mixed vegetables are quick to cook.", "ru": "Замороженная овощная смесь готовится быстро." },
+        { "en": "She added mixed vegetables to the soup for colour.", "ru": "Она добавила в суп овощную смесь для цвета." }
+      ]
+    }
+  ]
+}

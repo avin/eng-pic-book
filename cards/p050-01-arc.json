@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-01-arc",
+  "english": "arc",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дуга"],
+      "meaning": "Часть окружности или изогнутой линии между двумя точками.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rainbow formed a perfect arc across the sky.", "ru": "Радуга образовала идеальную дугу на небе." },
+        { "en": "Draw an arc from point A to point B.", "ru": "Проведите дугу от точки A до точки B." },
+        { "en": "The ball flew in a high arc over the net.", "ru": "Мяч полетел высокой дугой над сеткой." }
+      ]
+    }
+  ]
+}

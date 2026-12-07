@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-09-glue-gun",
+  "english": "glue gun",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клеевой пистолет"],
+      "meaning": "Инструмент в виде пистолета, который плавит клеевой стержень и выдавливает горячий клей для быстрого склеивания.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a glue gun to fix the loose handle.", "ru": "Используйте клеевой пистолет, чтобы закрепить расшатанную ручку." },
+        { "en": "Be careful, the nozzle of a glue gun gets very hot.", "ru": "Будьте осторожны: сопло клеевого пистолета очень горячее." }
+      ]
+    }
+  ]
+}

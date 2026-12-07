@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p146-05-luggage-rack",
+  "english": "luggage rack",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["багажная полка"],
+      "meaning": "Полка или сетка в вагоне поезда, на которую кладут сумки и чемоданы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put her bag up on the luggage rack.", "ru": "Она положила сумку на багажную полку." },
+        { "en": "Please don't leave anything on the luggage rack.", "ru": "Пожалуйста, не оставляйте ничего на багажной полке." },
+        { "en": "Our suitcases fitted neatly on the luggage rack.", "ru": "Наши чемоданы аккуратно поместились на багажной полке." }
+      ]
+    }
+  ],
+  "note": "Слово luggage не употребляется во множественном числе: two pieces of luggage (два места багажа)."
+}

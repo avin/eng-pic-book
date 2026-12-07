@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p035-06-cramps",
+  "english": "cramps",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спазмы", "судороги"],
+      "meaning": "Резкая боль от внезапного непроизвольного сокращения мышц, например в животе или в ноге.",
+      "inBook": true,
+      "examples": [
+        { "en": "I've got stomach cramps after lunch.", "ru": "После обеда у меня спазмы в животе." },
+        { "en": "He woke up with cramps in his leg.", "ru": "Он проснулся с судорогами в ноге." },
+        { "en": "Stretching can help prevent muscle cramps.", "ru": "Растяжка может помочь предотвратить судороги мышц." }
+      ]
+    }
+  ]
+}

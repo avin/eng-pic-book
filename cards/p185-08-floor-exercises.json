@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p185-08-floor-exercises",
+  "english": "floor exercises",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вольные упражнения"],
+      "meaning": "Вид спортивной гимнастики: акробатические элементы и танцевальные движения на ковре без снарядов, под музыку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Her floor exercises were set to lively music.", "ru": "Её вольные упражнения были под весёлую музыку." },
+        { "en": "He practised his floor exercises with a partner.", "ru": "Он отрабатывал вольные упражнения с партнёром." },
+        { "en": "The floor exercises include somersaults and handstands.", "ru": "В вольные упражнения входят сальто и стойки на руках." }
+      ]
+    }
+  ]
+}

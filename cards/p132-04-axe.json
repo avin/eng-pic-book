@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-04-axe",
+  "english": "axe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["топор"],
+      "meaning": "Инструмент с тяжёлым металлическим лезвием на деревянной ручке, которым рубят дрова или деревья.",
+      "inBook": true,
+      "examples": [
+        { "en": "He split the logs with an axe.", "ru": "Он колол дрова топором." },
+        { "en": "Keep the axe in the shed, away from the children.", "ru": "Держите топор в сарае, подальше от детей." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["сократить", "закрыть"],
+      "meaning": "Резко урезать что-либо, например расходы, или отменить проект или рабочие места.",
+      "examples": [
+        { "en": "The council decided to axe the library budget.", "ru": "Совет решил урезать бюджет библиотеки." },
+        { "en": "Three hundred jobs were axed at the factory last year.", "ru": "В прошлом году на заводе сократили триста рабочих мест." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p159-02-body-stocking",
+  "english": "body stocking",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трико"],
+      "meaning": "Облегающий эластичный костюм, который закрывает тело целиком; его надевают танцоры и гимнасты, а также под сценический костюм.",
+      "inBook": true,
+      "examples": [
+        { "en": "The dancer wore a black body stocking under her costume.", "ru": "Танцовщица носила чёрное трико под костюмом." },
+        { "en": "The body stocking was made of soft, stretchy cotton.", "ru": "Трико было из мягкого эластичного хлопка." },
+        { "en": "Gymnasts often wear a body stocking for training.", "ru": "Гимнасты часто тренируются в трико." }
+      ]
+    }
+  ]
+}

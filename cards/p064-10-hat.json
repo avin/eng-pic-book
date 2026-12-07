@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p064-10-hat",
+  "english": "hat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шляпа", "фетровая шляпа"],
+      "meaning": "Головной убор с мягкими полями, обычно мужской. Его носят на улице, в городе и на торжественные случаи.",
+      "inBook": true,
+      "examples": [
+        { "en": "My grandad always goes out in a tweed hat.", "ru": "Мой дедушка всегда выходит на улицу в твидовой шляпе." },
+        { "en": "He took off his hat when he entered the church.", "ru": "Он снял шляпу, войдя в церковь." }
+      ]
+    }
+  ]
+}

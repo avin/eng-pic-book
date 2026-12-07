@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-03-shelves",
+  "english": "shelves",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["полки", "стеллаж"],
+      "meaning": "Горизонтальные доски, закреплённые на стене или в шкафу, на которых ставят или кладут вещи. Shelves — множественное число от shelf.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put the plates on the top shelves.", "ru": "Она поставила тарелки на верхние полки." },
+        { "en": "The books are arranged on the shelves by colour.", "ru": "Книги расставлены на полках по цвету." },
+        { "en": "We need to fix the shelves to the wall.", "ru": "Нужно прикрепить полки к стене." }
+      ]
+    }
+  ]
+}

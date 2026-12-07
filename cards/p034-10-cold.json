@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p034-10-cold",
+  "english": "cold",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["простуда"],
+      "meaning": "Распространённая вирусная инфекция носа и горла: насморк, кашель, иногда небольшая температура.",
+      "inBook": true,
+      "examples": [
+        { "en": "I've caught a cold and I feel awful.", "ru": "Я простудился и чувствую себя ужасно." },
+        { "en": "A cold usually lasts about a week.", "ru": "Простуда обычно длится около недели." },
+        { "en": "She stayed in bed with a bad cold.", "ru": "Она лежала в постели с сильной простудой." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["холодный"],
+      "meaning": "Имеющий низкую температуру; такой, от которого становится холодно.",
+      "examples": [
+        { "en": "Take off those cold, wet socks.", "ru": "Сними эти холодные мокрые носки." },
+        { "en": "It's cold outside, so wear a coat.", "ru": "На улице холодно, так что надень пальто." },
+        { "en": "I drank a glass of cold water.", "ru": "Я выпил стакан холодной воды." }
+      ]
+    }
+  ]
+}

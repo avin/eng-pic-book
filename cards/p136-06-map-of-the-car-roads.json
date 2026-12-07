@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p136-06-map-of-the-car-roads",
+  "english": "map of the car roads",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карта автомобильных дорог"],
+      "meaning": "Карта, на которой показаны автомобильные дороги и маршруты между городами.",
+      "inBook": true,
+      "examples": [
+        { "en": "We checked the map of the car roads before the trip.", "ru": "Перед поездкой мы посмотрели карту автомобильных дорог." },
+        { "en": "Can you find our route on the map of the car roads?", "ru": "Ты можешь найти наш маршрут на карте автомобильных дорог?" },
+        { "en": "The map of the car roads shows every motorway in the country.", "ru": "На карте автомобильных дорог показаны все автострады страны." }
+      ]
+    }
+  ]
+}

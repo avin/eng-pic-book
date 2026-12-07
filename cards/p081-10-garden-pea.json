@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p081-10-garden-pea",
+  "english": "garden pea",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зелёный горошек", "горох"],
+      "meaning": "Сладкий зелёный горошек, который выращивают в саду или на огороде. Его варят или добавляют в салаты, супы и гарниры.",
+      "inBook": true,
+      "examples": [
+        { "en": "Garden peas taste sweetest when they are very fresh.", "ru": "Горошек вкуснее всего, когда он очень свежий." },
+        { "en": "Add a handful of garden peas to the risotto.", "ru": "Добавьте в ризотто горсть зелёного горошка." },
+        { "en": "Shell the pods and cook the peas for about three minutes.", "ru": "Лущите стручки и варите горошек около трёх минут." }
+      ]
+    }
+  ]
+}

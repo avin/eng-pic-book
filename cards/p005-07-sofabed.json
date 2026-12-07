@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p005-07-sofabed",
+  "english": "sofabed",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["диван-кровать"],
+      "meaning": "Диван, который раскладывается в кровать; его используют, когда нужно уложить гостей на ночь.",
+      "inBook": true,
+      "examples": [
+        { "en": "We put the guests up on the sofabed.", "ru": "Мы уложили гостей спать на диване-кровати." },
+        { "en": "The sofabed folds out in less than a minute.", "ru": "Диван-кровать раскладывается меньше чем за минуту." }
+      ]
+    }
+  ]
+}

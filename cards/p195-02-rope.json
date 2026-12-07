@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p195-02-rope",
+  "english": "rope",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["канат", "верёвка"],
+      "meaning": "В боксе — один из толстых канатов, которыми огорожен ринг. Также так называют любую толстую верёвку.",
+      "inBook": true,
+      "examples": [
+        { "en": "He was pushed against the ropes by his opponent.", "ru": "Соперник прижал его к канатам." },
+        { "en": "Tie the rope tightly to the post.", "ru": "Крепко привяжи верёвку к столбу." },
+        { "en": "The sailor pulled the rope to raise the sail.", "ru": "Моряк потянул канат, чтобы поднять парус." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "The team was on the ropes after losing three games.", "ru": "После трёх поражений команда оказалась на грани провала." }
+  ]
+}

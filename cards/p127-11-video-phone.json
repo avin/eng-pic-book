@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-11-video-phone",
+  "english": "video phone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["видеофон", "видеотелефон"],
+      "meaning": "Телефон с камерой и экраном, который позволяет видеть собеседника во время разговора.",
+      "inBook": true,
+      "examples": [
+        { "en": "They talked to their grandchildren on the video phone.", "ru": "Они разговаривали с внуками по видеофону." },
+        { "en": "A video phone lets you see the person you are speaking to.", "ru": "Видеофон позволяет видеть собеседника во время разговора." },
+        { "en": "Our old video phone has a very small screen.", "ru": "У нашего старого видеофона очень маленький экран." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p194-04-swimming-pool",
+  "english": "swimming pool",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "бассейн"
+      ],
+      "meaning": "Искусственный водоём для плавания, обычно с ровным дном и дорожками; бывает в помещении или на открытом воздухе.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "There is an outdoor swimming pool behind the hotel.",
+          "ru": "За отелем есть открытый бассейн."
+        },
+        {
+          "en": "We swam twenty lengths in the swimming pool.",
+          "ru": "Мы проплыли двадцать дорожек в бассейне."
+        },
+        {
+          "en": "The swimming pool is closed today for cleaning.",
+          "ru": "Бассейн сегодня закрыт на уборку."
+        }
+      ]
+    }
+  ]
+}

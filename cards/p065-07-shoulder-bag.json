@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-07-shoulder-bag",
+  "english": "shoulder bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сумка на ремне", "сумка через плечо"],
+      "meaning": "Сумка с длинным ремешком, который вешают на плечо. Её удобно носить на улице, в поездках и в городе.",
+      "inBook": true,
+      "examples": [
+        { "en": "She carried a leather shoulder bag to work.", "ru": "На работу она носила кожаную сумку через плечо." },
+        { "en": "He slung his shoulder bag over his arm and left.", "ru": "Он закинул сумку на ремне на плечо и ушёл." }
+      ]
+    }
+  ]
+}

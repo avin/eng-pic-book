@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p222-02-town-hall",
+  "english": "town hall",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ратуша"],
+      "meaning": "Здание городского управления, где работают местные власти и проводятся заседания и церемонии.",
+      "inBook": true,
+      "examples": [
+        { "en": "The wedding ceremony took place at the town hall.", "ru": "Церемония бракосочетания прошла в ратуше." },
+        { "en": "The town hall is opposite the old market square.", "ru": "Ратуша стоит напротив старинной рыночной площади." }
+      ]
+    }
+  ]
+}

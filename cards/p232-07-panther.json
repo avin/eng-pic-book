@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-07-panther",
+  "english": "panther",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пантера"],
+      "meaning": "Крупная хищная кошка; так обычно называют чёрного леопарда или ягуара с тёмной шерстью.",
+      "inBook": true,
+      "examples": [
+        { "en": "The black panther crouched silently in the dark jungle.", "ru": "Чёрная пантера тихо присела в тёмных джунглях." },
+        { "en": "The zoo has a beautiful panther in a large enclosure.", "ru": "В зоопарке есть красивая пантера в просторном вольере." }
+      ]
+    }
+  ]
+}

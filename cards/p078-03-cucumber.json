@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-03-cucumber",
+  "english": "cucumber",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["огурец"],
+      "meaning": "Длинный зелёный овощ с водянистой мякотью и тонкой кожурой; его едят свежим в салатах и бутербродах.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sliced a cucumber for the salad.", "ru": "Она нарезала огурец для салата." },
+        { "en": "Cucumber sandwiches are a classic afternoon tea treat.", "ru": "Сэндвичи с огурцом — классическое угощение к чаю." },
+        { "en": "Put a few slices of cucumber in your water.", "ru": "Добавьте в воду несколько ломтиков огурца." }
+      ]
+    }
+  ]
+}

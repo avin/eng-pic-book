@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-14-kick",
+  "english": "kick",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["толчок", "удар ногами"],
+      "meaning": "В плавании — движение ног, при котором они попеременно сгибаются и выпрямляются и толкают пловца вперёд.",
+      "inBook": true,
+      "examples": [
+        { "en": "Keep a steady kick while you swim front crawl.", "ru": "Во время кроля держи ровный ритм ногами." },
+        { "en": "Her kick is too weak to move her forward.", "ru": "Её толчки ногами слишком слабые, чтобы двигаться вперёд." },
+        { "en": "Practise your kick by holding on to a float.", "ru": "Отрабатывай работу ногами, держась за доску." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["удар"],
+      "meaning": "Удар ногой по мячу, например в футболе или регби.",
+      "examples": [
+        { "en": "He scored with a powerful kick from thirty metres.", "ru": "Он забил мощным ударом с тридцати метров." },
+        { "en": "The goalkeeper made a long kick upfield.", "ru": "Вратарь выбил мяч далеко вперёд." },
+        { "en": "That was a lucky kick.", "ru": "Это был удачный удар." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["пинать", "ударить ногой"],
+      "meaning": "Ударить ногой, чтобы сдвинуть, задеть или отбросить что-либо.",
+      "examples": [
+        { "en": "He kicked the ball across the park.", "ru": "Он пнул мяч через весь парк." },
+        { "en": "Don’t kick the chair when you walk past.", "ru": "Не пинай стул, когда будешь проходить мимо." },
+        { "en": "She kicked off her shoes and ran into the sea.", "ru": "Она сбросила туфли и побежала к морю." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "The match will kick off at seven o’clock.", "ru": "Матч начнётся в семь часов." }
+  ]
+}

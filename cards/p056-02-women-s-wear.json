@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p056-02-women-s-wear",
+  "english": "women’s wear",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["женская одежда"],
+      "meaning": "Одежда для женщин и девушек; также отдел магазина, где её продают.",
+      "inBook": true,
+      "examples": [
+        { "en": "The women's wear section has a sale this week.", "ru": "В отделе женской одежды на этой неделе распродажа." },
+        { "en": "She spent an hour in women's wear, trying on dresses.", "ru": "Она провела час в отделе женской одежды, примеряя платья." },
+        { "en": "Most of the new coats are in women's wear.", "ru": "Большинство новых пальто находится в отделе женской одежды." }
+      ]
+    }
+  ]
+}

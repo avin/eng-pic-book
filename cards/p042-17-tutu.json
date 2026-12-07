@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-17-tutu",
+  "english": "tutu",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пачка"],
+      "meaning": "Короткая пышная юбка из нескольких слоёв тюля, которую носят балерины на сцене.",
+      "inBook": true,
+      "examples": [
+        { "en": "The little dancer wore a pink tutu for the show.", "ru": "Маленькая балерина выступала в розовой пачке." },
+        { "en": "Her tutu was covered in sparkly sequins.", "ru": "Её пачка была расшита блестящими пайетками." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p224-01-finial",
+  "english": "finial",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["флерон"],
+      "meaning": "Декоративное завершение на вершине шпиля, башенки, столба или крыши, часто в виде листа, шарика или цветка.",
+      "inBook": true,
+      "examples": [
+        { "en": "The gate posts end in a brass finial shaped like a ball.", "ru": "Столбы ворот венчают латунные флероны в виде шара." },
+        { "en": "A stone finial sits on top of the tallest gable.", "ru": "На вершине самого высокого фронтона стоит каменный флерон." }
+      ]
+    }
+  ]
+}

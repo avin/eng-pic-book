@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p120-05-pasta",
+  "english": "pasta",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["макаронные изделия", "паста", "макароны"],
+      "meaning": "Тесто из пшеничной муки и воды, которое формуют в разные фигурки или трубочки и варят; обычно подаётся с соусом.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have pasta with tomato sauce, please.", "ru": "Мне, пожалуйста, пасту с томатным соусом." },
+        { "en": "Pasta is cheap, quick and filling for a family dinner.", "ru": "Макароны дёшевы, готовятся быстро и сытны для семейного ужина." },
+        { "en": "Boil the pasta for ten minutes until it is soft.", "ru": "Варите пасту десять минут, пока она не станет мягкой." }
+      ]
+    }
+  ]
+}

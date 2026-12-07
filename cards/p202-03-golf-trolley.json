@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p202-03-golf-trolley",
+  "english": "golf trolley",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тележка для клюшек", "тележка для гольфа"],
+      "meaning": "Тележка на колёсах, на которую ставят сумку с клюшками и которую игрок везёт по полю.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pulled his golf trolley up the hill.", "ru": "Он тащил свою тележку для клюшек в гору." },
+        { "en": "Many players prefer a golf trolley to carrying the bag on their back.", "ru": "Многие игроки предпочитают тележку, а не сумку на спине." },
+        { "en": "Leave the golf trolley by the eighth tee, please.", "ru": "Пожалуйста, оставьте тележку у восьмой площадки." }
+      ]
+    }
+  ]
+}

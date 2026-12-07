@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p168-01-cycling",
+  "english": "cycling",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["катание на велосипеде", "велоспорт"],
+      "meaning": "Езда на велосипеде ради удовольствия, для здоровья или как спортивное соревнование.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cycling is a great way to get around the city.", "ru": "Велосипед — отличный способ передвигаться по городу." },
+        { "en": "He goes cycling in the countryside every Saturday.", "ru": "Каждую субботу он катается на велосипеде за городом." }
+      ]
+    }
+  ]
+}

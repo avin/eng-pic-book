@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-13-humerus",
+  "english": "humerus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плечевая кость", "плечевая"],
+      "meaning": "Длинная кость верхней части руки, от плечевого сустава до локтя.",
+      "inBook": true,
+      "examples": [
+        { "en": "The humerus is the long bone of the upper arm.", "ru": "Плечевая кость — длинная кость верхней части руки." },
+        { "en": "She fractured her humerus when she fell off her bike.", "ru": "Она сломала плечевую кость, упав с велосипеда." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p006-02-headboard",
+  "english": "headboard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спинка кровати", "изголовье"],
+      "meaning": "Верхняя часть кровати, к которой прислоняются, когда сидят или лежат.",
+      "inBook": true,
+      "examples": [
+        { "en": "She leaned against the headboard to read.", "ru": "Она прислонилась к спинке кровати, чтобы почитать." },
+        { "en": "The wooden headboard is carved with flowers.", "ru": "Деревянная спинка кровати украшена резьбой с цветами." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-04-scientist",
+  "english": "scientist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["учёный"],
+      "meaning": "Человек, который изучает природу и общество научными методами, ставит эксперименты и делает открытия.",
+      "inBook": true,
+      "examples": [
+        { "en": "The scientist carried out experiments in the laboratory for years.", "ru": "Учёный много лет проводил эксперименты в лаборатории." },
+        { "en": "A team of scientists discovered a new kind of plant.", "ru": "Группа учёных открыла новый вид растений." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p014-11-moses-basket",
+  "english": "moses basket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["переносная колыбель", "плетёная колыбель"],
+      "meaning": "Небольшая плетёная корзина с ручками, в которой новорождённый спит; её легко переносить с места на место.",
+      "inBook": true,
+      "examples": [
+        { "en": "The newborn sleeps in a moses basket beside our bed.", "ru": "Новорождённый спит в переносной колыбели рядом с нашей кроватью." },
+        { "en": "She carried the moses basket into the garden for some fresh air.", "ru": "Она вынесла переносную колыбель в сад, чтобы малыш подышал свежим воздухом." },
+        { "en": "The baby outgrew the moses basket after four months.", "ru": "Через четыре месяца малыш вырос из переносной колыбели." }
+      ]
+    }
+  ]
+}

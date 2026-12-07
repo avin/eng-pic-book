@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-11-stirrer",
+  "english": "stirrer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мешалка", "палочка для размешивания"],
+      "meaning": "Длинная тонкая палочка, которой размешивают напиток в стакане. Обычно её делают из пластика или дерева и кладут вместе с коктейлем.",
+      "inBook": true,
+      "examples": [
+        { "en": "She stirred her drink with a plastic stirrer.", "ru": "Она размешала напиток пластиковой мешалкой." },
+        { "en": "The barman handed me a stirrer with my cocktail.", "ru": "Бармен передал мне мешалку вместе с коктейлем." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p007-10-quilt",
+  "english": "quilt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стёганое одеяло"],
+      "meaning": "Одеяло из двух слоёв ткани, скреплённых прострочкой; часто его шьют из лоскутов с рисунком.",
+      "inBook": true,
+      "examples": [
+        { "en": "My grandmother sewed this quilt by hand.", "ru": "Это стёганое одеяло моя бабушка сшила вручную." },
+        { "en": "The bed was covered with a colourful patchwork quilt.", "ru": "Кровать была накрыта пёстрым лоскутным стёганым одеялом." }
+      ]
+    }
+  ]
+}

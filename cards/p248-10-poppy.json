@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-10-poppy",
+  "english": "poppy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мак"],
+      "meaning": "Яркий цветок с тонкими крупными лепестками, обычно красного цвета; из его семян получают масло.",
+      "inBook": true,
+      "examples": [
+        { "en": "A bright red poppy grew between the stones.", "ru": "Между камнями рос яркий красный мак." },
+        { "en": "Poppies often grow wild in fields of wheat.", "ru": "Маки часто растут дикими на полях пшеницы." }
+      ]
+    }
+  ]
+}

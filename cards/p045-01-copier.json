@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p045-01-copier",
+  "english": "copier",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ксерокс", "копировальный аппарат"],
+      "meaning": "Машина, которая быстро делает копии документов на бумаге.",
+      "inBook": true,
+      "examples": [
+        { "en": "The copier is out of paper again.", "ru": "В ксероксе опять закончилась бумага." },
+        { "en": "Could you make two copies on the copier, please?", "ru": "Не могли бы вы сделать две копии на ксероксе?" },
+        { "en": "The old copier makes a loud noise when it starts.", "ru": "Старый ксерокс громко шумит, когда включается." }
+      ]
+    }
+  ]
+}

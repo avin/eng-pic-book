@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-10-suitcase",
+  "english": "suitcase",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чемодан"],
+      "meaning": "Большой жёсткий или мягкий футляр на колёсиках или с ручкой, в котором везут одежду и вещи в поездку.",
+      "inBook": true,
+      "examples": [
+        { "en": "We packed our suitcases the night before the flight.", "ru": "Мы собрали чемоданы накануне вечером перед вылетом." },
+        { "en": "She pulled her suitcase through the airport.", "ru": "Она катила свой чемодан через аэропорт." }
+      ]
+    }
+  ]
+}

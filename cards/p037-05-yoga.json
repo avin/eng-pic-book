@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-05-yoga",
+  "english": "yoga",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["йога"],
+      "meaning": "Система упражнений для тела и дыхания с определёнными позами и медитацией; помогает гибкости и расслаблению.",
+      "inBook": true,
+      "examples": [
+        { "en": "She does yoga every morning before work.", "ru": "Она занимается йогой каждое утро перед работой." },
+        { "en": "Yoga helps me relax after a stressful day.", "ru": "Йога помогает мне расслабиться после напряжённого дня." },
+        { "en": "He's taking a yoga class at the leisure centre.", "ru": "Он ходит на занятия йогой в спортивный центр." }
+      ]
+    }
+  ]
+}

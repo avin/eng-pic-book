@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-05-protractor",
+  "english": "protractor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["транспортир"],
+      "meaning": "Полукруглый прозрачный инструмент с делениями в градусах. Им измеряют углы и откладывают их на бумаге.",
+      "inBook": true,
+      "examples": [
+        { "en": "Place the centre of the protractor on the corner.", "ru": "Поставьте центр транспортира в вершину угла." },
+        { "en": "The protractor shows that the angle is sixty degrees.", "ru": "Транспортир показывает, что угол равен шестидесяти градусам." },
+        { "en": "Students need a protractor and a ruler for this lesson.", "ru": "Для этого урока ученикам нужны транспортир и линейка." }
+      ]
+    }
+  ]
+}

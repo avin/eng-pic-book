@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p068-03-offers",
+  "english": "offers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спецпредложения", "акции", "скидки"],
+      "meaning": "Товары или услуги по сниженной цене на ограниченное время; в магазине их обычно отмечают специальным ценником.",
+      "inBook": true,
+      "examples": [
+        { "en": "There are some good offers on cereals this week.", "ru": "На этой неделе есть хорошие акции на сухие завтраки." },
+        { "en": "Check the offers on the front page of their website.", "ru": "Посмотрите спецпредложения на главной странице их сайта." }
+      ]
+    }
+  ]
+}

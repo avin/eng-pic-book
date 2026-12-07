@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p118-05-pork-chop",
+  "english": "pork chop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свиная отбивная", "свиная котлета"],
+      "meaning": "Кусок свинины с ребром, обычно около сантиметра толщиной; его жарят на гриле или на сковороде.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like the pork chop with apple sauce, please.", "ru": "Мне свиную отбивную с яблочным соусом, пожалуйста." },
+        { "en": "Grill the pork chops for about six minutes each side.", "ru": "Жарьте свиные отбивные примерно по шесть минут с каждой стороны." },
+        { "en": "The pork chop was crispy outside and juicy inside.", "ru": "Свиная отбивная была хрустящей снаружи и сочной внутри." }
+      ]
+    }
+  ]
+}

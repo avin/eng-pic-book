@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-13-scarf",
+  "english": "scarf",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "шарф"
+      ],
+      "meaning": "Длинный или квадратный кусок ткани, который носят на шее или на голове для тепла или украшения.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Wrap a warm scarf around your neck.",
+          "ru": "Обмотай шею тёплым шарфом."
+        },
+        {
+          "en": "She knitted a long woollen scarf for her brother.",
+          "ru": "Она связала брату длинный шерстяной шарф."
+        },
+        {
+          "en": "She tied a silk scarf over her hair.",
+          "ru": "Она повязала волосы шёлковым платком."
+        }
+      ]
+    }
+  ],
+  "note": "Множественное число чаще scarves."
+}

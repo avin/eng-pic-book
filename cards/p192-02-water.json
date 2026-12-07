@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-02-water",
+  "english": "water",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вода"],
+      "meaning": "Прозрачная жидкость без цвета и запаха, из которой состоят моря, реки и озёра.",
+      "inBook": true,
+      "examples": [
+        { "en": "The water in the pool is very cold today.", "ru": "Вода в бассейне сегодня очень холодная." },
+        { "en": "Could I have a glass of water, please?", "ru": "Можно стакан воды, пожалуйста?" },
+        { "en": "We jumped into the water at the end of the lesson.", "ru": "В конце занятия мы прыгнули в воду." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "He got into hot water for being late again.", "ru": "Он попал в беду из-за того, что снова опоздал." }
+  ]
+}

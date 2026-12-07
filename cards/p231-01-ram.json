@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-01-ram",
+  "english": "ram",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баран"],
+      "meaning": "Взрослый самец овцы; обычно у него большие изогнутые рога. Его держат на ферме для размножения стада.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ram had huge curled horns and a thick woolly coat.", "ru": "У барана были огромные закрученные рога и густая шерсть." },
+        { "en": "The farmer kept one ram for twenty ewes.", "ru": "Фермер держал одного барана на двадцать овцематок." },
+        { "en": "A ram butted the gate with its head.", "ru": "Баран боднул ворота головой." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["таранить", "врезаться"],
+      "meaning": "Сильно ударить или врезаться во что-то, часто с силой или намеренно.",
+      "examples": [
+        { "en": "The lorry rammed into the back of our car.", "ru": "Грузовик врезался в заднюю часть нашей машины." },
+        { "en": "The boat rammed the rocks and began to sink.", "ru": "Лодка налетела на скалы и начала тонуть." },
+        { "en": "The police rammed the door open with a heavy log.", "ru": "Полицейские высадили дверь тяжёлым бревном." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-06-hare",
+  "english": "hare",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["заяц"],
+      "meaning": "Животное, похожее на кролика, но крупнее, с более длинными ушами и ногами; живёт на открытых полях и не роет нор.",
+      "inBook": true,
+      "examples": [
+        { "en": "A hare ran across the field, leaving tracks in the frost.", "ru": "Заяц пробежал по полю, оставив следы на инее." },
+        { "en": "Hares are much bigger than rabbits, with longer ears.", "ru": "Зайцы намного крупнее кроликов и с более длинными ушами." },
+        { "en": "We watched a hare sitting still in the long grass.", "ru": "Мы наблюдали, как заяц неподвижно сидел в высокой траве." }
+      ]
+    }
+  ],
+  "note": "Заяц крупнее кролика, живёт на открытой местности и не роет нор, в отличие от rabbit."
+}

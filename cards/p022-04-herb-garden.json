@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p022-04-herb-garden",
+  "english": "herb garden",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["травяной сад", "сад с пряными травами"],
+      "meaning": "Участок с пряными и лекарственными растениями, такими как мята, розмарин и тимьян, которые выращивают для готовки.",
+      "inBook": true,
+      "examples": [
+        { "en": "I pick fresh basil from the herb garden every morning.", "ru": "Каждое утро я срываю свежий базилик в травяном саду." },
+        { "en": "Mint and thyme grow well in a herb garden.", "ru": "Мята и тимьян хорошо растут в травяном саду." },
+        { "en": "Plant the rosemary near the path in the herb garden.", "ru": "Посадите розмарин у дорожки в травяном саду." }
+      ]
+    }
+  ]
+}

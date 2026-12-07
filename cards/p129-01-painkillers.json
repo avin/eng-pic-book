@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-01-painkillers",
+  "english": "painkillers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обезболивающее средство", "обезболивающие", "болеутоляющее"],
+      "meaning": "Лекарство, которое снимает боль от головной боли, травмы или зубной боли. Обычно говорят во множественном числе.",
+      "inBook": true,
+      "examples": [
+        { "en": "I took two painkillers for my headache.", "ru": "Я принял две таблетки обезболивающего от головной боли." },
+        { "en": "Do you have any painkillers?", "ru": "У вас есть какое-нибудь обезболивающее?" },
+        { "en": "The painkillers didn’t work, so I went to see the doctor.", "ru": "Обезболивающее не помогло, и я пошёл к врачу." }
+      ]
+    }
+  ]
+}

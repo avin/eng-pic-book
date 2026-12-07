@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-09-marmoset",
+  "english": "marmoset",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мартышка", "игрунка"],
+      "meaning": "Одна из самых маленьких обезьян; живёт на деревьях в лесах Южной Америки, у неё острые когти и пушистый хвост.",
+      "inBook": true,
+      "examples": [
+        { "en": "A tiny marmoset clung to a branch in the rainforest.", "ru": "Крошечная игрунка цеплялась за ветку в тропическом лесу." },
+        { "en": "Marmosets are among the smallest monkeys in the world.", "ru": "Игрунки — одни из самых маленьких обезьян в мире." },
+        { "en": "The marmoset watched us with big curious eyes.", "ru": "Игрунка смотрела на нас большими любопытными глазами." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p076-15-sardine",
+  "english": "sardine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сардина"],
+      "meaning": "Небольшая морская рыбка с жирным мясом. Её чаще продают консервированной, в масле или в томатном соусе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sardines on toast make a cheap and easy snack.", "ru": "Сардины на тосте — недорогая и простая закуска." },
+        { "en": "Tinned sardines keep for years in the cupboard.", "ru": "Консервированные сардины хранятся годами в шкафу." },
+        { "en": "Grill fresh sardines with salt and lemon.", "ru": "Жарьте свежие сардины на гриле с солью и лимоном." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "packed like sardines", "ru": "набиты как сельди в бочке" }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p122-06-credit-card",
+  "english": "credit card",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "кредитная карта",
+        "кредитная карточка"
+      ],
+      "meaning": "Пластиковая карта, с помощью которой можно платить деньгами банка, а затем вернуть их, часто с процентами.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Can I pay by credit card, or only in cash?",
+          "ru": "Можно оплатить кредитной картой или только наличными?"
+        },
+        {
+          "en": "She paid for the shoes with her credit card.",
+          "ru": "Она заплатила за туфли кредитной картой."
+        },
+        {
+          "en": "Always pay off your credit card balance in full each month.",
+          "ru": "Всегда полностью погашай задолженность по кредитной карте каждый месяц."
+        }
+      ]
+    }
+  ],
+  "note": "Не путать с debit card — дебетовой картой, с которой деньги списываются прямо со счёта."
+}

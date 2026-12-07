@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-09-garbage-bin",
+  "english": "garbage bin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["урна"],
+      "meaning": "Контейнер на улице или в парке, куда бросают мелкий мусор.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please put your sandwich wrappers in the garbage bin.", "ru": "Пожалуйста, бросайте обёртки от бутербродов в урну." },
+        { "en": "There is a garbage bin next to every bench in the park.", "ru": "Рядом с каждой скамьёй в парке стоит урна." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят litter bin или rubbish bin; garbage bin — американизм."
+}

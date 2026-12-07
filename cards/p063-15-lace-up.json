@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p063-15-lace-up",
+  "english": "lace-up",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["туфли на шнуровке", "ботинки на шнуровке"],
+      "meaning": "Обувь, которую завязывают шнурками спереди, чтобы она плотно сидела на ноге. Носят как в городе, так и на работе.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore black lace-up shoes with her smart grey suit.", "ru": "Она надела чёрные туфли на шнуровке к строгому серому костюму." },
+        { "en": "My dad still wears his old brown lace-ups for gardening.", "ru": "Папа до сих пор носит старые коричневые туфли на шнуровке, когда работает в саду." }
+      ]
+    }
+  ]
+}

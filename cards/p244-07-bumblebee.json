@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-07-bumblebee",
+  "english": "bumblebee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шмель"],
+      "meaning": "Крупное мохнатое пчелоподобное насекомое с полосатым брюшком; собирает нектар и опыляет цветы, а в полёте громко жужжит.",
+      "inBook": true,
+      "examples": [
+        { "en": "A bumblebee buzzed loudly around the lavender.", "ru": "Шмель громко жужжал над лавандой." },
+        { "en": "Bumblebees are fat and furry.", "ru": "Шмели толстые и мохнатые." },
+        { "en": "The bumblebee flew from flower to flower in the garden.", "ru": "Шмель перелетал из одного цветка в другой в саду." }
+      ]
+    }
+  ]
+}

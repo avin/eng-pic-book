@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p052-02-refectory",
+  "english": "refectory",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["столовая"],
+      "meaning": "Зал для приёма пищи в школе, колледже или университете, где собираются обедать все учащиеся.",
+      "inBook": true,
+      "examples": [
+        { "en": "We eat lunch together in the refectory.", "ru": "Мы обедаем вместе в столовой." },
+        { "en": "The refectory serves hot meals at lunchtime.", "ru": "В столовой в обеденное время подают горячие блюда." },
+        { "en": "The refectory is always busy at twelve o’clock.", "ru": "В двенадцать часов в столовой всегда многолюдно." }
+      ]
+    }
+  ]
+}

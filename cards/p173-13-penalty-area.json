@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-13-penalty-area",
+  "english": "penalty area",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["штрафная площадка"],
+      "meaning": "Большая зона перед воротами, отмеченная линиями на поле; фол защитника внутри неё наказывается пенальти.",
+      "inBook": true,
+      "examples": [
+        { "en": "The defender fouled the striker inside the penalty area.", "ru": "Защитник сбил нападающего внутри штрафной площадки." },
+        { "en": "Nobody was allowed into the penalty area during the free kick.", "ru": "Во время штрафного никому не разрешалось заходить в штрафную площадку." }
+      ]
+    }
+  ]
+}

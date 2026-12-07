@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p085-03-redcurrant",
+  "english": "redcurrant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["красная смородина"],
+      "meaning": "Маленькая кисло-сладкая красная ягода, которая растёт гроздьями; её едят свежей или используют для желе и соусов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Redcurrants hang in bunches like tiny red beads.", "ru": "Красная смородина висит гроздьями, похожими на маленькие красные бусины." },
+        { "en": "She decorated the cake with fresh redcurrants.", "ru": "Она украсила торт свежей красной смородиной." },
+        { "en": "Redcurrant jelly goes well with roast lamb.", "ru": "Желе из красной смородины хорошо сочетается с жареной бараниной." }
+      ]
+    }
+  ]
+}

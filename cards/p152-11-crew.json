@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p152-11-crew",
+  "english": "crew",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["команда", "экипаж"],
+      "meaning": "Все люди, которые работают на корабле, самолёте или ином транспорте.",
+      "inBook": true,
+      "examples": [
+        { "en": "The crew cleaned the deck before dawn.", "ru": "Команда драила палубу перед рассветом." },
+        { "en": "The whole crew waved goodbye from the deck.", "ru": "Весь экипаж помахал на прощание с палубы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["съёмочная группа", "бригада"],
+      "meaning": "Группа людей, которые вместе работают над фильмом, телепередачей или другим проектом.",
+      "examples": [
+        { "en": "The film crew arrived at the studio early.", "ru": "Съёмочная группа приехала на студию рано." },
+        { "en": "A small crew filmed the documentary in two weeks.", "ru": "Небольшая группа снимала документальный фильм две недели." }
+      ]
+    }
+  ]
+}

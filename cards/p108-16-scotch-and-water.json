@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-16-scotch-and-water",
+  "english": "scotch and water",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["виски с содовой", "виски с водой"],
+      "meaning": "Шотландский виски, разбавленный водой или содовой. В британском английском scotch обычно означает просто виски.",
+      "inBook": true,
+      "examples": [
+        { "en": "My grandfather always ordered scotch and water.", "ru": "Мой дедушка всегда заказывал виски с содовой." },
+        { "en": "Would you like scotch and water, or just scotch?", "ru": "Вам виски с содовой или просто виски?" }
+      ]
+    }
+  ]
+}

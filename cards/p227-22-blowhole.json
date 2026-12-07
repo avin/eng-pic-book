@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-22-blowhole",
+  "english": "blowhole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дыхало"],
+      "meaning": "Отверстие на верхней части головы кита или дельфина, через которое они выдыхают и вдыхают воздух.",
+      "inBook": true,
+      "examples": [
+        { "en": "The whale blew water through its blowhole into the air.", "ru": "Кит выпустил воду через дыхало в воздух." },
+        { "en": "Dolphins must reach the surface to breathe through their blowhole.", "ru": "Дельфины должны подняться к поверхности, чтобы дышать через дыхало." },
+        { "en": "A fountain of spray burst from the whale's blowhole.", "ru": "Из дыхала кита взметнулся фонтан брызг." }
+      ]
+    }
+  ]
+}

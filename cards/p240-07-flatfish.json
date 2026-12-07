@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p240-07-flatfish",
+  "english": "flatfish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["камбала"],
+      "meaning": "Морская рыба с плоским телом, у которой оба глаза находятся на одной стороне головы; лежит на дне.",
+      "inBook": true,
+      "examples": [
+        { "en": "A flatfish lies camouflaged on the sea floor.", "ru": "Камбала лежит на морском дне, замаскировавшись." },
+        { "en": "Flatfish swim with one side turned upward.", "ru": "Камбалы плавают, повернувшись одним боком вверх." },
+        { "en": "Plaice is a flatfish often used for frying.", "ru": "Морская камбала — рыба, которую часто жарят." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p045-05-swivel-chair",
+  "english": "swivel chair",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вращающийся стул", "вращающееся кресло"],
+      "meaning": "Офисный стул или кресло, которое поворачивается вокруг своей оси на подставке.",
+      "inBook": true,
+      "examples": [
+        { "en": "He spun around in his swivel chair.", "ru": "Он развернулся на своём вращающемся кресле." },
+        { "en": "The manager sat in a black swivel chair.", "ru": "Менеджер сидел в чёрном вращающемся кресле." },
+        { "en": "This swivel chair has wheels and an adjustable height.", "ru": "У этого вращающегося стула есть колёсики и регулируемая высота." }
+      ]
+    }
+  ]
+}

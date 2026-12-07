@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-08-jigsaw",
+  "english": "jigsaw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["электролобзик"],
+      "meaning": "Электрическая пила с тонким узким полотном, которой выпиливают фигурные и криволинейные детали из дерева или металла.",
+      "inBook": true,
+      "examples": [
+        { "en": "Clamp the wood firmly before you cut it with a jigsaw.", "ru": "Крепко зажмите доску, прежде чем пилить её электролобзиком." },
+        { "en": "A jigsaw can cut curves that a circular saw cannot.", "ru": "Электролобзиком легко выпилить криволинейные детали." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пазл", "головоломка-пазл"],
+      "meaning": "Картинка, разрезанная на множество фигурных кусочков, которые нужно сложить обратно в единое целое. Чаще говорят «jigsaw puzzle».",
+      "examples": [
+        { "en": "We spent all evening on a thousand-piece jigsaw.", "ru": "Мы провели весь вечер над пазлом на тысячу деталей." },
+        { "en": "She finished the jigsaw with the last piece of sky.", "ru": "Она закончила пазл последним кусочком неба." }
+      ]
+    }
+  ]
+}

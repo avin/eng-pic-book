@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-02-motor-boat",
+  "english": "motor boat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["моторная лодка", "моторка"],
+      "meaning": "Лодка, которая движется с помощью подвесного или встроенного мотора, а не вёсел или парусов.",
+      "inBook": true,
+      "examples": [
+        { "en": "We hired a motor boat for the day to visit the islands.", "ru": "Мы взяли моторную лодку на день, чтобы съездить к островам." },
+        { "en": "The motor boat roared across the bay.", "ru": "Моторная лодка с рёвом пронеслась через залив." },
+        { "en": "Our neighbours keep a small motor boat at the marina.", "ru": "Наши соседи держат небольшую моторную лодку в марине." }
+      ]
+    }
+  ]
+}

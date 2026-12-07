@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-06-sunburn",
+  "english": "sunburn",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["солнечный ожог"],
+      "meaning": "Покраснение и болезненность кожи, которые появляются после слишком долгого пребывания на солнце.",
+      "inBook": true,
+      "examples": [
+        { "en": "I got sunburn on my shoulders at the beach.", "ru": "На пляже я обгорел, и плечи покраснели." },
+        { "en": "Use sun cream to avoid sunburn.", "ru": "Пользуйтесь солнцезащитным кремом, чтобы не получить солнечный ожог." },
+        { "en": "The sunburn was painful for three days.", "ru": "Солнечный ожог болел три дня." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "get sunburnt", "ru": "обгореть на солнце" }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p086-05-pecan",
+  "english": "pecan",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пекан", "орех пекан"],
+      "meaning": "Продолговатый гладкий коричневый орех со сладким маслянистым вкусом; растёт на дереве в Северной Америке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pecan pie is a popular dessert in America.", "ru": "Пекановый пирог — популярный десерт в Америке." },
+        { "en": "Pecans have a sweet, buttery flavour.", "ru": "Орехи пекан имеют сладкий, маслянистый вкус." },
+        { "en": "She sprinkled chopped pecans over the cake.", "ru": "Она посыпала торт измельчёнными орехами пекан." }
+      ]
+    }
+  ]
+}

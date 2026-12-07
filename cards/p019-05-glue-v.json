@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-05-glue-v",
+  "english": "glue (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["клеить", "приклеивать"],
+      "meaning": "Соединять два предмета или детали с помощью клея.",
+      "inBook": true,
+      "examples": [
+        { "en": "Glue the two pieces together and leave them to dry overnight.", "ru": "Склейте две детали и оставьте сохнуть на ночь." },
+        { "en": "She glued the broken handle back onto the mug.", "ru": "Она приклеила отбитую ручку обратно к кружке." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клей"],
+      "meaning": "Вещество, которым скрепляют материалы: дерево, бумагу, пластик или керамику.",
+      "examples": [
+        { "en": "Wipe off any extra glue before it dries.", "ru": "Вытрите лишний клей, пока он не высох." },
+        { "en": "This glue works on both wood and plastic.", "ru": "Этот клей подходит и для дерева, и для пластика." }
+      ]
+    }
+  ]
+}

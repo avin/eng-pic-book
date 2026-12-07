@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p092-09-cinnamon",
+  "english": "cinnamon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["корица"],
+      "meaning": "Ароматная кора тропического дерева, которую продают свёрнутой в трубочки или молотой; её добавляют в выпечку, кашу и горячие напитки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sprinkle a little cinnamon on top of the porridge.", "ru": "Посыпьте овсянку немного корицы." },
+        { "en": "Apple pie tastes wonderful with cinnamon.", "ru": "Яблочный пирог с корицей получается очень вкусным." },
+        { "en": "She stirred a cinnamon stick into her hot chocolate.", "ru": "Она помешала горячий шоколад палочкой корицы." }
+      ]
+    }
+  ]
+}

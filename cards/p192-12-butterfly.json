@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-12-butterfly",
+  "english": "butterfly",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баттерфляй"],
+      "meaning": "Стиль плавания: обе руки одновременно выносятся над водой и гребут вперёд, а тело волнообразно движется, как у дельфина.",
+      "inBook": true,
+      "examples": [
+        { "en": "Butterfly is the most tiring stroke to swim.", "ru": "Баттерфляй — самый утомительный стиль плавания." },
+        { "en": "She won the butterfly race by half a second.", "ru": "Она выиграла заплыв баттерфляем на полсекунды." },
+        { "en": "He can’t swim butterfly yet, only breaststroke.", "ru": "Он пока не умеет плавать баттерфляем, только брассом." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бабочка"],
+      "meaning": "Насекомое с большими яркими крыльями, покрытыми мелкими чешуйками.",
+      "examples": [
+        { "en": "A butterfly landed on the flower.", "ru": "На цветок села бабочка." },
+        { "en": "The children chased a yellow butterfly across the garden.", "ru": "Дети гонялись за жёлтой бабочкой по саду." },
+        { "en": "Butterflies have beautiful, colourful wings.", "ru": "У бабочек красивые, яркие крылья." }
+      ]
+    }
+  ]
+}

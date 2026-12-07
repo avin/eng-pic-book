@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-18-big-toe",
+  "english": "big toe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["большой палец ноги", "большой палец"],
+      "meaning": "Самый крупный палец стопы, расположенный с внутренней стороны.",
+      "inBook": true,
+      "examples": [
+        { "en": "She broke her big toe when she dropped a book on it.", "ru": "Она сломала большой палец ноги, уронив на него книгу." },
+        { "en": "He wears special socks to protect his big toe.", "ru": "Он носит специальные носки, чтобы защитить большой палец ноги." }
+      ]
+    }
+  ]
+}

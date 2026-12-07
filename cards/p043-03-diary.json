@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-03-diary",
+  "english": "diary",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ежедневник"],
+      "meaning": "Книжка с датами, в которую записывают встречи, дела и планы на каждый день.",
+      "inBook": true,
+      "examples": [
+        { "en": "I wrote the dentist appointment in my diary.", "ru": "Я записал приём у стоматолога в ежедневник." },
+        { "en": "Check your diary before you agree to the meeting.", "ru": "Проверь свой ежедневник, прежде чем соглашаться на встречу." },
+        { "en": "She keeps her diary on the desk next to the phone.", "ru": "Она держит ежедневник на столе рядом с телефоном." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дневник"],
+      "meaning": "Личная тетрадь, в которую человек каждый день записывает свои мысли и события жизни.",
+      "examples": [
+        { "en": "As a child, she wrote in her diary every night.", "ru": "В детстве она каждый вечер писала в дневник." },
+        { "en": "He found his teenage diary in a box and read it again.", "ru": "Он нашёл в коробке свой дневник подростка и перечитал его." }
+      ]
+    }
+  ]
+}

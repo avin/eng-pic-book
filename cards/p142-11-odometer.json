@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-11-odometer",
+  "english": "odometer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["счётчик пробега", "одометр"],
+      "meaning": "Счётчик на приборной панели, который показывает общий пробег автомобиля в милях или километрах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The odometer shows that the car has done 120,000 miles.", "ru": "Одометр показывает, что машина проехала 120 000 миль." },
+        { "en": "Check the odometer before you buy a used car.", "ru": "Проверьте счётчик пробега, прежде чем покупать подержанную машину." },
+        { "en": "She noted the odometer reading before starting the trip.", "ru": "Она записала показания одометра перед поездкой." }
+      ]
+    }
+  ]
+}

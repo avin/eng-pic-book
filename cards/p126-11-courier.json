@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p126-11-courier",
+  "english": "courier",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["курьер"],
+      "meaning": "Человек или компания, которые доставляют документы, посылки и срочные письма от одного адреса к другому.",
+      "inBook": true,
+      "examples": [
+        { "en": "The courier will deliver the parcel tomorrow morning.", "ru": "Курьер доставит посылку завтра утром." },
+        { "en": "I need to sign for the package when the courier arrives.", "ru": "Мне нужно расписаться за посылку, когда приедет курьер." },
+        { "en": "The documents were sent by courier to the office.", "ru": "Документы отправили в офис курьером." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-02-refrigerator",
+  "english": "refrigerator",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["холодильник"],
+      "meaning": "Бытовая техника, которая охлаждает продукты и не даёт им портиться.",
+      "inBook": true,
+      "examples": [
+        { "en": "Keep the milk in the refrigerator.", "ru": "Храните молоко в холодильнике." },
+        { "en": "The refrigerator is full of leftovers.", "ru": "В холодильнике полно остатков еды." },
+        { "en": "Our new refrigerator is very quiet.", "ru": "Наш новый холодильник работает очень тихо." }
+      ]
+    }
+  ],
+  "note": "В британском английском в разговоре чаще говорят fridge; refrigerator звучит официально."
+}

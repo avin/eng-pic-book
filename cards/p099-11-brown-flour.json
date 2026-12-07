@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p099-11-brown-flour",
+  "english": "brown flour",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "ржаная мука",
+        "мука грубого помола"
+      ],
+      "meaning": "Мука тёмного цвета из неочищенного зерна, с отрубями. В британских магазинах brown flour обычно пшеничная, а не ржаная.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "This recipe uses brown flour instead of white.",
+          "ru": "В этом рецепте вместо белой муки используется мука грубого помола."
+        },
+        {
+          "en": "Brown flour makes the bread heavier and more filling.",
+          "ru": "Мука грубого помола делает хлеб плотнее и сытнее."
+        },
+        {
+          "en": "I mixed brown flour with white for a lighter loaf.",
+          "ru": "Я смешал муку грубого помола с белой, чтобы хлеб получился легче."
+        }
+      ]
+    }
+  ],
+  "note": "Ржаная мука по-английски rye flour; brown flour в Британии чаще пшеничная."
+}

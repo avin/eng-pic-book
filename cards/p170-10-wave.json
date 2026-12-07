@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p170-10-wave",
+  "english": "wave",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["волна"],
+      "meaning": "Гребень воды, который поднимается и опускается на поверхности моря или озера.",
+      "inBook": true,
+      "examples": [
+        { "en": "The waves were huge, so we did not go in.", "ru": "Волны были огромными, поэтому мы не пошли в воду." },
+        { "en": "A big wave knocked the child over in the shallow water.", "ru": "Большая волна сбила ребёнка с ног на мелководье." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["махать", "помахать рукой"],
+      "meaning": "Поднимать руку и двигать ею из стороны в сторону в знак приветствия или прощания.",
+      "examples": [
+        { "en": "She waved at us from the window of the bus.", "ru": "Она помахала нам из окна автобуса." },
+        { "en": "Please wave goodbye to Granny before we leave.", "ru": "Помаши на прощание бабушке, прежде чем мы уйдём." }
+      ]
+    }
+  ]
+}

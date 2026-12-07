@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p071-07-chewing-gum",
+  "english": "chewing gum",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жевательная резинка", "жвачка"],
+      "meaning": "Мягкая масса с ароматом мяты или фруктов, которую жуют, но не глотают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please put your chewing gum in the bin before the lesson starts.", "ru": "Пожалуйста, не жуйте жвачку на уроке." },
+        { "en": "He blew a bubble with his chewing gum.", "ru": "Он надул пузырь из жвачки." },
+        { "en": "She stuck a piece of chewing gum under the desk.", "ru": "Она прилепила кусочек жвачки под парту." }
+      ]
+    }
+  ]
+}

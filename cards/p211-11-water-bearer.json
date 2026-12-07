@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-11-water-bearer",
+  "english": "Water-bearer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Водолей"],
+      "meaning": "Одиннадцатый знак зодиака, примерно с 20 января по 18 февраля; люди, родившиеся в это время, тоже называются водолеями.",
+      "inBook": true,
+      "examples": [
+        { "en": "Water-bearers are said to be independent and inventive.", "ru": "Говорят, Водолеи независимые и изобретательные." },
+        { "en": "My cousin was born in February, so he is a Water-bearer.", "ru": "Мой двоюродный брат родился в феврале, поэтому он Водолей." },
+        { "en": "Which sign is she? She's a Water-bearer.", "ru": "Какой у неё знак? Она Водолей." }
+      ]
+    }
+  ]
+}

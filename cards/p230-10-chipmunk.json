@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-10-chipmunk",
+  "english": "chipmunk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бурундук"],
+      "meaning": "Маленький полосатый грызун из семейства белок; прячет запасы еды в норах и за щеках.",
+      "inBook": true,
+      "examples": [
+        { "en": "A chipmunk stuffed its cheeks with nuts and seeds.", "ru": "Бурундук набил щёки орехами и семенами." },
+        { "en": "We saw a tiny chipmunk on the garden wall.", "ru": "Мы увидели маленького бурундука на садовой стене." },
+        { "en": "Chipmunks dig tunnels underground to hide their food.", "ru": "Бурундуки роют под землёй ходы, чтобы прятать еду." }
+      ]
+    }
+  ]
+}

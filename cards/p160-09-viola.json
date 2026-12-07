@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-09-viola",
+  "english": "viola",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["альт"],
+      "meaning": "Смычковый инструмент, немного больше скрипки и с более низким, теплым звуком.",
+      "inBook": true,
+      "examples": [
+        { "en": "She plays the viola in the school orchestra.", "ru": "Она играет на альте в школьном оркестре." },
+        { "en": "The viola sounds a little deeper than the violin.", "ru": "Альт звучит немного ниже скрипки." },
+        { "en": "He is learning to play the viola this year.", "ru": "В этом году он учится играть на альте." }
+      ]
+    }
+  ]
+}

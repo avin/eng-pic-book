@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p246-06-birch",
+  "english": "birch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["берёза"],
+      "meaning": "Лиственное дерево с белой тонкой корой и гибкими ветвями; часто растёт в северных лесах и в средней полосе.",
+      "inBook": true,
+      "examples": [
+        { "en": "A birch tree grew beside the river.", "ru": "У реки росла берёза." },
+        { "en": "The birch leaves are small and shiny.", "ru": "Листья берёзы маленькие и блестящие." },
+        { "en": "Silver birch trees line the village road.", "ru": "Вдоль деревенской дороги растут белоствольные берёзы." }
+      ]
+    }
+  ]
+}

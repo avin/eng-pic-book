@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p243-07-starfish",
+  "english": "starfish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["морская звезда"],
+      "meaning": "Морское животное с пятью (или больше) лучами, которое ползает по дну и живёт на камнях у берега.",
+      "inBook": true,
+      "examples": [
+        { "en": "A starfish clung to the rock in the rock pool.", "ru": "Морская звезда прилипла к камню в морской заводи." },
+        { "en": "Starfish can grow back an arm if they lose one.", "ru": "Морские звёзды могут отрастить руку, если потеряют её." }
+      ]
+    }
+  ]
+}

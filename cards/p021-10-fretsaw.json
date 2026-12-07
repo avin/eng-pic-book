@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-10-fretsaw",
+  "english": "fretsaw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лобзик"],
+      "meaning": "Тонкая пила с узким полотном в рамке, которой выпиливают фигурные детали из дерева или фанеры.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a fretsaw to cut curves in the plywood.", "ru": "Выпилите фигурные линии в фанере лобзиком." },
+        { "en": "She cut the pattern out with a fretsaw.", "ru": "Она выпилила узор лобзиком." },
+        { "en": "Replace the blade of the fretsaw when it gets blunt.", "ru": "Меняйте полотно лобзика, когда оно затупится." }
+      ]
+    }
+  ]
+}

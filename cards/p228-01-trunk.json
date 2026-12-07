@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-01-trunk",
+  "english": "trunk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хобот"],
+      "meaning": "Длинный подвижный нос слона, которым он дышит, пьёт воду и захватывает предметы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The elephant sprayed water over its back with its trunk.", "ru": "Слон хоботом облил себе спину водой." },
+        { "en": "A baby elephant held on to its mother's trunk.", "ru": "Слонёнок держался за хобот матери." },
+        { "en": "The elephant curled its trunk around the branch and pulled.", "ru": "Слон обвил ветку хоботом и дёрнул." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ствол"],
+      "meaning": "Основная часть дерева от земли до первых веток.",
+      "examples": [
+        { "en": "The old oak had a thick trunk and wide branches.", "ru": "У старого дуба был толстый ствол и широкие ветви." },
+        { "en": "Someone had carved their initials into the trunk of the tree.", "ru": "Кто-то вырезал свои инициалы на стволе дерева." },
+        { "en": "The squirrel ran up the trunk of the pine.", "ru": "Белка взбежала по стволу сосны." }
+      ]
+    }
+  ],
+  "note": "В британском английском багажник машины — boot; trunk — американский вариант."
+}

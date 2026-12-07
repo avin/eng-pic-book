@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-03-breast-bone",
+  "english": "breast bone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грудина", "грудная кость"],
+      "meaning": "Плоская кость в центре груди, к которой спереди крепятся рёбра.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ribs join the breast bone at the front of the chest.", "ru": "Рёбра спереди крепятся к грудине." },
+        { "en": "She felt bruising on her breast bone after the fall.", "ru": "После падения у неё появился синяк на грудине." }
+      ]
+    }
+  ]
+}

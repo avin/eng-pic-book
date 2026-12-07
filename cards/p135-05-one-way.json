@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-05-one-way",
+  "english": "one-way",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["одностороннее движение", "односторонний"],
+      "meaning": "О дороге или улице: по ней можно ехать только в одном направлении.",
+      "inBook": true,
+      "examples": [
+        { "en": "This is a one-way road, so we had to go round the block.", "ru": "Это дорога с односторонним движением, поэтому нам пришлось объехать квартал." },
+        { "en": "The one-way system confused us in the city centre.", "ru": "Система одностороннего движения запутала нас в центре города." },
+        { "en": "Only buses are allowed on this one-way section.", "ru": "На этом участке с односторонним движением разрешено ездить только автобусам." }
+      ]
+    }
+  ]
+}

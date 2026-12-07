@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-06-face-cream",
+  "english": "face cream",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крем для лица"],
+      "meaning": "Косметический крем, который наносят на кожу лица для увлажнения или ухода за ней.",
+      "inBook": true,
+      "examples": [
+        { "en": "I put on face cream before going to bed.", "ru": "Я наношу крем для лица перед сном." },
+        { "en": "This face cream is suitable for dry skin.", "ru": "Этот крем для лица подходит для сухой кожи." }
+      ]
+    }
+  ]
+}

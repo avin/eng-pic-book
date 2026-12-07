@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-06-home-furnishings",
+  "english": "home furnishings",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мебель", "предметы интерьера"],
+      "meaning": "Мебель, шторы, ковры, подушки и другие вещи, которыми обставляют и украшают дом; также отдел магазина.",
+      "inBook": true,
+      "examples": [
+        { "en": "The home furnishings department has new sofas and rugs.", "ru": "В отделе мебели и предметов интерьера появились новые диваны и ковры." },
+        { "en": "We are looking for home furnishings for our new flat.", "ru": "Мы ищем мебель и предметы интерьера для новой квартиры." },
+        { "en": "The shop sells home furnishings, from cushions to curtains.", "ru": "Магазин продаёт предметы интерьера: от подушек до штор." }
+      ]
+    }
+  ]
+}

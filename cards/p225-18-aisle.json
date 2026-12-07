@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-18-aisle",
+  "english": "aisle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боковой неф"],
+      "meaning": "Боковой продольный проход церкви, отделённый от центрального нефа рядом колонн.",
+      "inBook": true,
+      "examples": [
+        { "en": "We sat in a pew in the north aisle of the church.", "ru": "Мы сели на скамью в северном боковом нефе церкви." },
+        { "en": "The side aisle is lined with stone pillars.", "ru": "Боковой неф выстроен в ряд каменных колонн." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["проход", "ряд"],
+      "meaning": "Узкий проход между рядами мест, полок или стеллажей, например в зале, театре или магазине.",
+      "examples": [
+        { "en": "We found the cereal on aisle five.", "ru": "Мы нашли хлопья в пятом ряду." },
+        { "en": "Please keep the aisle clear for the wheelchair.", "ru": "Пожалуйста, не загораживайте проход для инвалидной коляски." }
+      ]
+    }
+  ]
+}

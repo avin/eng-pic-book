@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p238-03-tadpole",
+  "english": "tadpole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["головастик"],
+      "meaning": "Личинка лягушки или жабы, живущая в воде: у неё есть хвост, но ещё нет лап. Со временем головастик превращается во взрослое земноводное.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hundreds of tadpoles swam in the shallow pond.", "ru": "В мелком пруду плавали сотни головастиков." },
+        { "en": "The tadpole slowly grows legs over several weeks.", "ru": "Головастик за несколько недель постепенно отращивает лапы." },
+        { "en": "We kept a tadpole in a jar at school.", "ru": "В школе мы держали головастика в банке." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p122-07-account-number",
+  "english": "account number",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "номер счёта",
+        "номер банковского счёта"
+      ],
+      "meaning": "Набор цифр, который однозначно определяет банковский счёт клиента; его указывают при переводе денег.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Please write your account number on the form.",
+          "ru": "Пожалуйста, напишите номер вашего счёта в бланке."
+        },
+        {
+          "en": "Your account number is printed on your statement.",
+          "ru": "Номер вашего счёта напечатан в выписке."
+        },
+        {
+          "en": "I gave the clerk my account number for the transfer.",
+          "ru": "Я дал операционисту номер своего счёта для перевода."
+        }
+      ]
+    }
+  ],
+  "note": "В Великобритании для переводов также нужен sort code — код отделения банка."
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p144-05-driver",
+  "english": "driver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["водитель"],
+      "meaning": "Человек, который управляет автомобилем, автобусом, поездом или другим транспортным средством.",
+      "inBook": true,
+      "examples": [
+        { "en": "The driver stopped the bus and opened the doors.", "ru": "Водитель остановил автобус и открыл двери." },
+        { "en": "He is a careful driver who never speeds.", "ru": "Он осторожный водитель и никогда не превышает скорость." },
+        { "en": "My uncle worked as a lorry driver for twenty years.", "ru": "Мой дядя двадцать лет работал водителем грузовика." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["драйвер"],
+      "meaning": "Программа, которая позволяет компьютеру работать с подключённым устройством, например принтером или видеокартой.",
+      "examples": [
+        { "en": "Install the printer driver before you connect the printer.", "ru": "Установите драйвер принтера, прежде чем подключать принтер." },
+        { "en": "The graphics driver needs updating to fix the screen problem.", "ru": "Драйвер видеокарты нужно обновить, чтобы исправить проблему с экраном." },
+        { "en": "Our laptop had no sound until I reinstalled the audio driver.", "ru": "На ноутбуке не было звука, пока я не переустановил аудиодрайвер." }
+      ]
+    }
+  ]
+}

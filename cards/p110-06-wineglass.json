@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p110-06-wineglass",
+  "english": "wineglass",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рюмка", "бокал для вина"],
+      "meaning": "Стеклянный бокал на ножке для подачи вина. Обычно вмещает около 150–200 миллилитров.",
+      "inBook": true,
+      "examples": [
+        { "en": "She filled a wineglass with red wine.", "ru": "Она налила в бокал красного вина." },
+        { "en": "Be careful, the wineglass is very thin.", "ru": "Осторожно, бокал очень тонкий." }
+      ]
+    }
+  ]
+}

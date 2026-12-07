@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p056-01-men-s-wear",
+  "english": "men’s wear",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мужская одежда"],
+      "meaning": "Одежда для мужчин и мальчиков; также отдел магазина, где её продают.",
+      "inBook": true,
+      "examples": [
+        { "en": "The men's wear department is on the third floor.", "ru": "Отдел мужской одежды находится на третьем этаже." },
+        { "en": "He always buys his shirts in the men's wear section.", "ru": "Рубашки он всегда покупает в отделе мужской одежды." },
+        { "en": "We need men's wear for a suit for my father.", "ru": "Нам нужен отдел мужской одежды, чтобы найти костюм для отца." }
+      ]
+    }
+  ]
+}

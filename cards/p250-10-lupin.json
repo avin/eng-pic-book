@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-10-lupin",
+  "english": "lupin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["люпин"],
+      "meaning": "Садовое растение с высокими колосовидными соцветиями из ярких цветков разных цветов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Blue and purple lupins grew along the garden path.", "ru": "Вдоль садовой дорожки росли синие и фиолетовые люпины." },
+        { "en": "The lupin is a tall plant with spikes of colourful flowers.", "ru": "Люпин — высокое растение с колосьями пёстрых цветков." },
+        { "en": "Lupins look beautiful in a summer border.", "ru": "Люпины красиво смотрятся на летней клумбе." }
+      ]
+    }
+  ]
+}

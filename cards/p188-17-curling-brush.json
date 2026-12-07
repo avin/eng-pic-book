@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-17-curling-brush",
+  "english": "curling brush",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["щётка", "щётка для керлинга"],
+      "meaning": "Щётка с длинной ручкой, которой игроки в керлинг подметают лёд перед движущимся камнем, чтобы он скользил дальше и точнее.",
+      "inBook": true,
+      "examples": [
+        { "en": "The players swept the ice with their curling brushes.", "ru": "Игроки подметали лёд своими щётками." },
+        { "en": "She held the curling brush and shouted instructions to her team.", "ru": "Она держала щётку и кричала команде указания." },
+        { "en": "A good curling brush helps the stone travel further.", "ru": "Хорошая щётка помогает камню проехать дальше." }
+      ]
+    }
+  ]
+}

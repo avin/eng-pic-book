@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p063-13-lace",
+  "english": "lace",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "шнурок"
+      ],
+      "meaning": "Длинная тонкая лента или шнур, которым стягивают и завязывают обувь.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The lace on my left shoe has come undone.",
+          "ru": "Шнурок на левой туфле развязался."
+        },
+        {
+          "en": "Use a new lace, the old one has snapped.",
+          "ru": "Возьми новый шнурок, старый порвался."
+        },
+        {
+          "en": "Tie the laces in a double knot so they stay put.",
+          "ru": "Завяжи шнурки двойным узлом, чтобы они не развязывались."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": [
+        "зашнуровывать",
+        "завязывать шнурки"
+      ],
+      "meaning": "Стягивать и завязывать шнурки на обуви.",
+      "examples": [
+        {
+          "en": "She laced up her trainers before the run.",
+          "ru": "Она зашнуровала кроссовки перед пробежкой."
+        },
+        {
+          "en": "Lace your boots tightly before the hike.",
+          "ru": "Туго зашнуруй ботинки перед походом."
+        }
+      ]
+    }
+  ],
+  "note": "Не путать с lace в значении «кружево» (ткань для одежды)."
+}

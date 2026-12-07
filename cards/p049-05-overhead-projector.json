@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-05-overhead-projector",
+  "english": "overhead projector",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["проекционный аппарат", "проектор"],
+      "meaning": "Устройство, которое выводит на экран изображение или текст с прозрачной плёнки; учитель пишет на плёнке во время урока.",
+      "inBook": true,
+      "examples": [
+        { "en": "The teacher switched on the overhead projector.", "ru": "Учитель включил проекционный аппарат." },
+        { "en": "We copied the diagram from the overhead projector.", "ru": "Мы переписали схему с проекционного аппарата." },
+        { "en": "The overhead projector made a loud humming sound.", "ru": "Проекционный аппарат громко гудел." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-04-stretchers",
+  "english": "stretchers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["носилки"],
+      "meaning": "Лёгкое приспособление с ручками и полотнищем, на котором переносят больных или раненых.",
+      "inBook": true,
+      "examples": [
+        { "en": "The paramedics carried him out on stretchers.", "ru": "Фельдшеры вынесли его на носилках." },
+        { "en": "The ambulance crew arrived with two stretchers.", "ru": "Бригада скорой помощи приехала с двумя носилками." },
+        { "en": "She was gently lifted onto a stretcher.", "ru": "Её аккуратно переложили на носилки." }
+      ]
+    }
+  ],
+  "note": "Единственное число — «stretcher»."
+}

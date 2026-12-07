@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-09-hull",
+  "english": "hull",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "корпус",
+        "корпус судна"
+      ],
+      "meaning": "Основная часть корабля или лодки, её наружная оболочка и каркас, которые держатся на воде.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Waves battered the hull of the old fishing boat.",
+          "ru": "Волны били в корпус старой рыбацкой лодки."
+        },
+        {
+          "en": "The hull was painted bright red and white.",
+          "ru": "Корпус выкрасили в ярко-красный и белый цвета."
+        },
+        {
+          "en": "A crack in the hull let water into the cabin.",
+          "ru": "Трещина в корпусе пропустила воду в каюту."
+        }
+      ]
+    }
+  ]
+}

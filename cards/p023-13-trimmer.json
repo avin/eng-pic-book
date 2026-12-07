@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-13-trimmer",
+  "english": "trimmer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["триммер", "кусторез"],
+      "meaning": "Ручной садовый инструмент с мотором и тонкой леской или ножом, которым подстригают траву и кусты в труднодоступных местах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use the trimmer to cut the grass along the fence.", "ru": "Используйте триммер, чтобы подстричь траву вдоль забора." },
+        { "en": "The trimmer is very noisy, so wear ear defenders.", "ru": "Триммер очень шумит, поэтому наденьте наушники для защиты слуха." },
+        { "en": "He bought a new trimmer for the back garden.", "ru": "Он купил новый триммер для заднего сада." }
+      ]
+    }
+  ]
+}

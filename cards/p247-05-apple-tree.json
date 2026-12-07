@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-05-apple-tree",
+  "english": "apple tree",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["яблоня"],
+      "meaning": "Фруктовое дерево, на котором растут яблоки. Весной оно покрыто белыми или розовыми цветами.",
+      "inBook": true,
+      "examples": [
+        { "en": "We planted an apple tree at the bottom of the garden.", "ru": "Мы посадили яблоню в дальнем конце сада." },
+        { "en": "The apple tree is full of fruit this year.", "ru": "В этом году яблоня полна плодов." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-05-mortar",
+  "english": "mortar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ступка", "ступа"],
+      "meaning": "Чаша с толстыми стенками, в которой растирают специи, травы или чеснок пестиком.",
+      "inBook": true,
+      "examples": [
+        { "en": "Crush the peppercorns in a mortar.", "ru": "Растолките перец горошком в ступке." },
+        { "en": "She ground the cumin seeds in a mortar and pestle.", "ru": "Она растёрла семена кумина в ступке с пестиком." },
+        { "en": "The garlic is ready once it is crushed in the mortar.", "ru": "Чеснок готов, когда он растёрт в ступке." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["строительный раствор"],
+      "meaning": "Смесь цемента или извести с песком и водой, которой скрепляют кирпичи или камни.",
+      "examples": [
+        { "en": "The builders spread mortar between the bricks.", "ru": "Строители наносили раствор между кирпичами." },
+        { "en": "Mix the sand with cement to make mortar.", "ru": "Смешайте песок с цементом, чтобы получить раствор." },
+        { "en": "The old wall needs new mortar.", "ru": "Старой стене нужен новый раствор." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "mortar and pestle", "ru": "ступка с пестиком" }
+  ]
+}

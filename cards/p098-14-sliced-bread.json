@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-14-sliced-bread",
+  "english": "sliced bread",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": [
+        "нарезанный хлеб",
+        "нарезной хлеб"
+      ],
+      "meaning": "Хлеб, который продают уже нарезанным на ломтики, обычно в упаковке. Самый распространённый в магазинах.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I always buy sliced bread for the children's packed lunches.",
+          "ru": "Я всегда покупаю нарезной хлеб для детских обедов с собой."
+        },
+        {
+          "en": "Sliced bread is handy, but it goes stale quickly.",
+          "ru": "Нарезной хлеб удобен, но быстро черствеет."
+        },
+        {
+          "en": "The shop sells both sliced bread and unsliced loaves.",
+          "ru": "В магазине продают и нарезной, и целый хлеб."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "This new kettle is the best thing since sliced bread.",
+      "ru": "Этот новый чайник — очень удобная и полезная вещь."
+    }
+  ]
+}

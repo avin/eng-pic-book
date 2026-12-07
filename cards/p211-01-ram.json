@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-01-ram",
+  "english": "Ram",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Овен"],
+      "meaning": "Первый знак зодиака, соответствующий периоду примерно с 21 марта по 19 апреля; люди, родившиеся в это время, тоже называются овнами.",
+      "inBook": true,
+      "examples": [
+        { "en": "My brother is a Ram, born in early April.", "ru": "Мой брат Овен, он родился в начале апреля." },
+        { "en": "Rams are said to be brave and energetic.", "ru": "Говорят, Овны смелые и энергичные." },
+        { "en": "Are you a Ram or a Bull?", "ru": "Ты Овен или Телец?" }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баран"],
+      "meaning": "Взрослый самец овцы, у которого большие закрученные рога.",
+      "examples": [
+        { "en": "The farmer keeps a ram with his flock of sheep.", "ru": "Фермер держит барана вместе со стадом овец." },
+        { "en": "The ram butted the gate with its horns.", "ru": "Баран боднул ворота рогами." },
+        { "en": "A ram has large, curled horns.", "ru": "У барана большие закрученные рога." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-06-aircraft-carrier",
+  "english": "aircraft carrier",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["авианосец"],
+      "meaning": "Большой военный корабль с длинной палубой, с которой взлетают и садятся самолёты.",
+      "inBook": true,
+      "examples": [
+        { "en": "The aircraft carrier launched fighter jets at dawn.", "ru": "Авианосец поднял истребители на рассвете." },
+        { "en": "My cousin serves on an aircraft carrier.", "ru": "Мой двоюродный брат служит на авианосце." }
+      ]
+    }
+  ]
+}

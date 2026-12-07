@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-11-sailboat",
+  "english": "sailboat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парусник", "парусная лодка"],
+      "meaning": "Небольшое судно с парусами, которое движется под действием ветра.",
+      "inBook": true,
+      "examples": [
+        { "en": "We rented a sailboat for the afternoon.", "ru": "Мы арендовали парусную лодку на вторую половину дня." },
+        { "en": "The sailboat tipped sideways in the strong wind.", "ru": "Парусник накренился от сильного ветра." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят sailing boat; sailboat — американский вариант."
+}

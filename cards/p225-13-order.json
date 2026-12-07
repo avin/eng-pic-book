@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-13-order",
+  "english": "order",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ордер"],
+      "meaning": "Архитектурный ордер: сочетание колонны, её основания, капители и антаблемента, задающее стиль (дорический, ионический, коринфский).",
+      "inBook": true,
+      "examples": [
+        { "en": "The temple is built in the Doric order, with plain columns.", "ru": "Храм построен в дорическом ордере с простыми колоннами." },
+        { "en": "Each classical order has its own style of capital.", "ru": "У каждого классического ордера свой стиль капители." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["заказ", "приказ"],
+      "meaning": "Просьба или распоряжение: заказ товара или услуги либо официальное указание выполнить что-либо.",
+      "examples": [
+        { "en": "I placed an order for two pizzas online.", "ru": "Я сделала заказ на две пиццы онлайн." },
+        { "en": "The judge gave an order to stop the building work.", "ru": "Судья вынес приказ остановить строительные работы." }
+      ]
+    }
+  ]
+}

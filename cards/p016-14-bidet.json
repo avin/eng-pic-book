@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-14-bidet",
+  "english": "bidet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["биде"],
+      "meaning": "Низкая раковина в ванной, из которой омывают нижнюю часть тела; обычно стоит рядом с унитазом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bidet sits right next to the toilet.", "ru": "Биде стоит прямо рядом с унитазом." },
+        { "en": "Many people in Europe use a bidet every day.", "ru": "Многие люди в Европе пользуются биде каждый день." },
+        { "en": "Clean the bidet with a damp cloth.", "ru": "Протрите биде влажной тряпкой." }
+      ]
+    }
+  ]
+}

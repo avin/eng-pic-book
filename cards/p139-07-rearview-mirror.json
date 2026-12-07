@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-07-rearview-mirror",
+  "english": "rearview mirror",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зеркало заднего вида"],
+      "meaning": "Зеркало внутри салона, над лобовым стеклом; позволяет водителю видеть дорогу позади машины.",
+      "inBook": true,
+      "examples": [
+        { "en": "He glanced at the rearview mirror and pulled out.", "ru": "Он посмотрел в зеркало заднего вида и выехал." },
+        { "en": "A small air freshener hangs from the rearview mirror.", "ru": "С зеркала заднего вида свисает маленький ароматизатор." },
+        { "en": "Adjust the rearview mirror before you start the engine.", "ru": "Отрегулируйте зеркало заднего вида, прежде чем заводить двигатель." }
+      ]
+    }
+  ]
+}

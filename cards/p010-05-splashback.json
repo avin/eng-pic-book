@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-05-splashback",
+  "english": "splashback",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["защитная панель", "стеновая панель"],
+      "meaning": "Панель на стене за раковиной или плитой, которая защищает стену от брызг и воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "The glass splashback is easy to wipe clean.", "ru": "Стеклянную защитную панель легко протереть." },
+        { "en": "We chose a tiled splashback behind the hob.", "ru": "За варочной панелью мы выбрали защитную панель из плитки." },
+        { "en": "Oil spots have stained the splashback.", "ru": "Жирные пятна испортили стеновую панель." }
+      ]
+    }
+  ],
+  "note": "В британском английском — splashback, в американском — backsplash."
+}

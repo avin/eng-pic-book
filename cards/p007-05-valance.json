@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p007-05-valance",
+  "english": "valance",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подзор", "ламбрекен"],
+      "meaning": "Узкая полоса ткани, которой закрывают низ кровати или верх окна.",
+      "inBook": true,
+      "examples": [
+        { "en": "The valance hides the space under the bed.", "ru": "Подзор скрывает пространство под кроватью." },
+        { "en": "A frilly valance hung across the top of the window.", "ru": "Над окном висел оборчатый ламбрекен." }
+      ]
+    }
+  ]
+}

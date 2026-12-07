@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-08-bus-driver",
+  "english": "bus driver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["водитель автобуса", "автобусный водитель"],
+      "meaning": "Водитель, который управляет автобусом на городском или междугородном маршруте.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bus driver waved and pulled away from the stop.", "ru": "Водитель автобуса помахал рукой и отъехал от остановки." },
+        { "en": "Our bus driver knows every passenger by name.", "ru": "Водитель нашего автобуса знает каждого пассажира по имени." }
+      ]
+    }
+  ]
+}

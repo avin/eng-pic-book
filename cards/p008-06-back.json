@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p008-06-back",
+  "english": "back",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спинка"],
+      "meaning": "Задняя часть стула или кресла, к которой прислоняются спиной.",
+      "inBook": true,
+      "examples": [
+        { "en": "Lean against the back of the chair.", "ru": "Откинься на спинку стула." },
+        { "en": "The back of this chair is broken.", "ru": "Спинка этого стула сломана." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спина"],
+      "meaning": "Задняя часть тела человека, от шеи до талии.",
+      "examples": [
+        { "en": "I have a pain in my back.", "ru": "У меня болит спина." },
+        { "en": "He hurt his back lifting the heavy box.", "ru": "Он потянул спину, поднимая тяжёлую коробку." }
+      ]
+    },
+    {
+      "partOfSpeech": "adverb",
+      "translations": ["назад", "обратно"],
+      "meaning": "В сторону, которая находится позади, или обратно туда, где уже были.",
+      "examples": [
+        { "en": "Step back, please, the door is opening.", "ru": "Отойдите назад, пожалуйста, дверь открывается." },
+        { "en": "I'll be back in ten minutes.", "ru": "Я вернусь через десять минут." }
+      ]
+    }
+  ]
+}

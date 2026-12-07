@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-05-pipe-cutter",
+  "english": "pipe cutter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["труборез"],
+      "meaning": "Инструмент с режущим роликом, которым аккуратно перерезают металлическую или пластиковую трубу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a pipe cutter to cut the copper pipe neatly.", "ru": "Используйте труборез, чтобы аккуратно перерезать медную трубу." },
+        { "en": "Clamp the pipe cutter around the tube and turn it.", "ru": "Зажмите труборез вокруг трубы и поверните его." },
+        { "en": "The pipe cutter leaves a clean, smooth edge.", "ru": "Труборез оставляет ровный, гладкий край." }
+      ]
+    }
+  ]
+}

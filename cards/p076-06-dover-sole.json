@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p076-06-dover-sole",
+  "english": "Dover sole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["морской язык"],
+      "meaning": "Ценная плоская морская рыба с нежным белым мясом. Считается одной из лучших рыб в ресторанной кухне и стоит дорого.",
+      "inBook": true,
+      "examples": [
+        { "en": "Dover sole is the most expensive fish on the menu.", "ru": "Морской язык — самая дорогая рыба в меню." },
+        { "en": "We had Dover sole meunière to celebrate our anniversary.", "ru": "Мы ели морской язык по-меньеровски, чтобы отпраздновать годовщину." },
+        { "en": "Dover sole is best cooked simply, with butter and lemon.", "ru": "Морской язык лучше всего готовить просто, с маслом и лимоном." }
+      ]
+    }
+  ],
+  "note": "Не путать с lemon sole (камбала европейская): это другой вид, и Dover sole ценится выше."
+}

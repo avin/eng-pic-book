@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-12-high-tech",
+  "english": "high-tech",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хай-тек"],
+      "meaning": "Стиль в архитектуре и интерьере второй половины XX века: стекло, сталь и открытые инженерные элементы, трубы и конструкции напоказ.",
+      "inBook": true,
+      "examples": [
+        { "en": "The office block has a high-tech design with exposed pipes and glass.", "ru": "У офисного здания дизайн хай-тек: открытые трубы и стекло." },
+        { "en": "He likes the high-tech look of his kitchen, with steel shelves.", "ru": "Ему нравится стиль хай-тек на кухне со стальными полками." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["высокотехнологичный"],
+      "meaning": "Основанный на сложных современных технологиях; о новейших, передовых разработках.",
+      "examples": [
+        { "en": "The company makes high-tech medical equipment.", "ru": "Компания выпускает высокотехнологичное медицинское оборудование." },
+        { "en": "They are building a high-tech factory outside the city.", "ru": "Они строят высокотехнологичный завод за городом." }
+      ]
+    }
+  ]
+}

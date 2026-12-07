@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p174-02-throw-in",
+  "english": "throw-in",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вбрасывание"],
+      "meaning": "Ввод мяча в игру руками из-за боковой линии, когда мяч вышел за пределы поля.",
+      "inBook": true,
+      "examples": [
+        { "en": "The throw-in went straight to a teammate.", "ru": "Вбрасывание сразу попало к партнёру по команде." },
+        { "en": "Take the throw-in with both hands behind your head.", "ru": "Вбрасывай мяч обеими руками из-за головы." }
+      ]
+    }
+  ]
+}

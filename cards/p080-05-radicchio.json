@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p080-05-radicchio",
+  "english": "radicchio",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["радичио", "радиккио"],
+      "meaning": "Итальянский салат с тёмно-бордовыми листьями и горьковатым вкусом; его едят сырым в салатах или запекают и обжаривают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add some shredded radicchio to the leaf salad.", "ru": "Добавьте немного нашинкованного радичио в листовой салат." },
+        { "en": "Radicchio has a bitter taste that goes well with cheese.", "ru": "У радичио горьковатый вкус, который хорошо сочетается с сыром." },
+        { "en": "Grill the radicchio until the leaves turn soft and charred.", "ru": "Обжарьте радичио на гриле, пока листья не станут мягкими и слегка подпалёнными." }
+      ]
+    }
+  ]
+}

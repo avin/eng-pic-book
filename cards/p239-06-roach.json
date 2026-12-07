@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-06-roach",
+  "english": "roach",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плотва"],
+      "meaning": "Небольшая пресноводная рыба серебристого цвета, очень распространённая в реках и озёрах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Roach are common in slow, muddy rivers.", "ru": "Плотва распространена в медленных мутных реках." },
+        { "en": "The fisherman pulled out several roach.", "ru": "Рыбак вытащил несколько плотвичек." },
+        { "en": "Fried roach make a tasty, simple meal.", "ru": "Жареная плотва — вкусное и простое блюдо." }
+      ]
+    }
+  ],
+  "note": "В британском английском roach — это плотва, а таракан — cockroach."
+}

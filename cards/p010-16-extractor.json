@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-16-extractor",
+  "english": "extractor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вытяжка", "кухонная вытяжка"],
+      "meaning": "Устройство над плитой, которое втягивает пар, запахи и жир во время готовки и выводит их наружу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Turn on the extractor when you fry fish.", "ru": "Включайте вытяжку, когда жарите рыбу." },
+        { "en": "The extractor is very noisy on the highest setting.", "ru": "На максимальной мощности вытяжка очень шумит." },
+        { "en": "Clean the grease filter in the extractor once a month.", "ru": "Раз в месяц чистите жировой фильтр вытяжки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-09-sleeve",
+  "english": "sleeve",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рукав"],
+      "meaning": "Часть одежды, которая закрывает руку; рукава бывают длинными, короткими или без них.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sleeves of this jumper are too long for me.", "ru": "Рукава этого джемпера мне слишком длинные." },
+        { "en": "She rolled up her sleeves and started washing up.", "ru": "Она закатала рукава и начала мыть посуду." },
+        { "en": "The dress has short puffed sleeves.", "ru": "У платья короткие пышные рукава." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "She always has a surprise up her sleeve.", "ru": "У неё всегда припасён сюрприз." }
+  ]
+}

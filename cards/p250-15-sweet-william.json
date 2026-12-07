@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-15-sweet-william",
+  "english": "sweet william",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["турецкая гвоздика"],
+      "meaning": "Садовый цветок с густыми круглыми соцветиями из мелких душистых цветков разных оттенков.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sweet William grew in a bright border by the path.", "ru": "У дорожки в яркой клумбе росла турецкая гвоздика." },
+        { "en": "Sweet William has small flowers with a lovely, spicy scent.", "ru": "У турецкой гвоздики мелкие цветки с приятным пряным ароматом." },
+        { "en": "We planted sweet william in pink and white.", "ru": "Мы посадили турецкую гвоздику розовой и белой." }
+      ]
+    }
+  ]
+}

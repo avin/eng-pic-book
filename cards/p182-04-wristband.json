@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-04-wristband",
+  "english": "wristband",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["напульсник"],
+      "meaning": "Эластичная повязка на запястье, которая впитывает пот, чтобы он не попадал на руку и ракетку.",
+      "inBook": true,
+      "examples": [
+        { "en": "She always wears a wristband when she plays tennis.", "ru": "Она всегда надевает напульсник, когда играет в теннис." },
+        { "en": "The wristband soaked up the sweat from his arm.", "ru": "Напульсник впитал пот с его руки." },
+        { "en": "Buy a new wristband before the tournament.", "ru": "Купите новый напульсник перед турниром." }
+      ]
+    }
+  ]
+}

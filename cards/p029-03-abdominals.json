@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-03-abdominals",
+  "english": "abdominals",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["брюшные мышцы", "пресс"],
+      "meaning": "Мышцы живота, которые укрепляют корпус и поддерживают позвоночник.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sit-ups are good for strengthening the abdominals.", "ru": "Упражнения на пресс хорошо укрепляют брюшные мышцы." },
+        { "en": "After weeks of training, his abdominals were much firmer.", "ru": "После недель тренировок его пресс стал гораздо крепче." }
+      ]
+    }
+  ],
+  "note": "В разговорной речи чаще говорят abs."
+}

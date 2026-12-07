@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-11-serving-spoon",
+  "english": "serving spoon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сервировочная ложка", "большая ложка для подачи"],
+      "meaning": "Большая ложка, которой кладут еду из общего блюда на тарелки гостей.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use the serving spoon to put rice on each plate.", "ru": "Положите рис на каждую тарелку сервировочной ложкой." },
+        { "en": "Please pass the serving spoon for the salad.", "ru": "Передайте, пожалуйста, сервировочную ложку для салата." },
+        { "en": "The serving spoon is still in the pot.", "ru": "Сервировочная ложка всё ещё в кастрюле." }
+      ]
+    }
+  ]
+}

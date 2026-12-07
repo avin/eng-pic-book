@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p140-02-saloon",
+  "english": "saloon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["седан"],
+      "meaning": "Легковой автомобиль с закрытым кузовом, отдельным багажником и обычно четырьмя дверями.",
+      "inBook": true,
+      "examples": [
+        { "en": "My father drives a silver saloon.", "ru": "Мой отец ездит на серебристом седане." },
+        { "en": "A saloon is more comfortable for long trips.", "ru": "Седан удобнее для длинных поездок." },
+        { "en": "The taxi was an old saloon with worn seats.", "ru": "Такси было старым седаном с потёртыми сиденьями." }
+      ]
+    }
+  ],
+  "note": "В американском английском говорят sedan."
+}

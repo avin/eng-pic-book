@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-21-pup",
+  "english": "pup",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["детёныш тюленя", "белёк"],
+      "meaning": "Детёныш тюленя, моржа или морского котика; часто рождается на льду или на берегу и первое время покрыт светлым пухом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The seal pup lay alone on the beach while its mother fished.", "ru": "Белёк лежал один на пляже, пока мать ловила рыбу." },
+        { "en": "A white pup was born on the ice last spring.", "ru": "Прошлой весной на льду родился белый детёныш." },
+        { "en": "The pup will learn to swim within a few weeks.", "ru": "Детёныш научится плавать через несколько недель." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["щенок"],
+      "meaning": "Разговорное слово: молодая собака, щенок.",
+      "examples": [
+        { "en": "The farmer's pup followed us all the way home.", "ru": "Щенок фермера бежал за нами всю дорогу домой." },
+        { "en": "That little pup chases everything that moves.", "ru": "Этот маленький щенок гоняется за всем, что движется." },
+        { "en": "He got a pup for his birthday.", "ru": "На день рождения ему подарили щенка." }
+      ]
+    }
+  ],
+  "note": "Так называют детёнышей тюленей и моржей; щенка собаки обычно называют puppy."
+}

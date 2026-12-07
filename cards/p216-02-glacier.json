@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-02-glacier",
+  "english": "glacier",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ледник"],
+      "meaning": "Огромная масса льда, которая медленно движется по горной долине или суше под действием собственного веса.",
+      "inBook": true,
+      "examples": [
+        { "en": "The glacier moves slowly down the mountain valley.", "ru": "Ледник медленно спускается по горной долине." },
+        { "en": "We hiked across a glacier in the Alps.", "ru": "Мы прошли по леднику в Альпах." },
+        { "en": "Glaciers have shrunk a lot in the last century.", "ru": "За последний век ледники сильно уменьшились." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-06-strawberry-milkshake",
+  "english": "strawberry milkshake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клубничный молочный коктейль", "клубничный милкшейк"],
+      "meaning": "Холодный напиток из молока, мороженого и клубники, взбитый до густой пенистой консистенции.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sipped a strawberry milkshake through a straw.", "ru": "Она потягивала клубничный молочный коктейль через трубочку." },
+        { "en": "A strawberry milkshake is a favourite treat in summer.", "ru": "Клубничный молочный коктейль — любимое лакомство летом." },
+        { "en": "Two strawberry milkshakes, please, with extra cream.", "ru": "Два клубничных молочных коктейля, пожалуйста, с дополнительными сливками." }
+      ]
+    }
+  ]
+}

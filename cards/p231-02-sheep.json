@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-02-sheep",
+  "english": "sheep",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["овца"],
+      "meaning": "Домашнее животное с густой шерстью, которое разводят ради шерсти и мяса.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sheep grazed on the hillside all summer.", "ru": "Овцы всё лето паслись на склоне холма." },
+        { "en": "A sheep gave birth to twin lambs in the barn.", "ru": "Одна овца родила двойню в хлеву." },
+        { "en": "Herding sheep is hard work for a border collie.", "ru": "Пасти овец — тяжёлая работа для бордер-колли." }
+      ]
+    }
+  ],
+  "note": "Во множественном числе слово не меняется: one sheep, two sheep."
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-13-fruit-juice",
+  "english": "fruit juice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "фруктовый сок"
+      ],
+      "meaning": "Напиток из выжатых фруктов или из концентрата; его пьют холодным, часто на завтрак.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Would you like a glass of fresh fruit juice?",
+          "ru": "Хотите стакан свежевыжатого фруктового сока?"
+        },
+        {
+          "en": "She poured a glass of fruit juice for each child.",
+          "ru": "Она налила каждому ребёнку по стакану фруктового сока."
+        },
+        {
+          "en": "He mixed fruit juice with sparkling water.",
+          "ru": "Он смешал фруктовый сок с газированной водой."
+        }
+      ]
+    }
+  ]
+}

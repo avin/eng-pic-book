@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p045-07-drawer-unit",
+  "english": "drawer unit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тумба"],
+      "meaning": "Небольшой шкаф с выдвижными ящиками, который ставят под стол или рядом с ним.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the files in the drawer unit under the desk.", "ru": "Положите папки в тумбу под столом." },
+        { "en": "The drawer unit has three deep drawers.", "ru": "В тумбе три глубоких ящика." },
+        { "en": "We bought a matching drawer unit for the office.", "ru": "Мы купили подходящую по цвету тумбу для офиса." }
+      ]
+    }
+  ]
+}

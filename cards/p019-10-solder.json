@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-10-solder",
+  "english": "solder",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["припой"],
+      "meaning": "Сплав металлов с низкой температурой плавления, которым соединяют провода и детали. Его расплавляют и наносят на место соединения.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a little solder to join the two wires.", "ru": "Используйте немного припоя, чтобы соединить два провода." },
+        { "en": "The solder had melted and the joint looked shiny.", "ru": "Припой расплавился, и место соединения блестело." },
+        { "en": "Buy a reel of solder from the hardware shop.", "ru": "Купите катушку припоя в хозяйственном магазине." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["паять"],
+      "meaning": "Соединять детали металлическим припоем, расплавляя его паяльником или горелкой.",
+      "examples": [
+        { "en": "He soldered the broken wire back together.", "ru": "Он спаял оборванный провод." },
+        { "en": "You need a hot iron to solder copper pipes.", "ru": "Чтобы паять медные трубы, нужен горячий паяльник." },
+        { "en": "She soldered the circuit board carefully.", "ru": "Она аккуратно запаяла плату." }
+      ]
+    }
+  ]
+}

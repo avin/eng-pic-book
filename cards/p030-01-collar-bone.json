@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-01-collar-bone",
+  "english": "collar bone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ключица"],
+      "meaning": "Длинная изогнутая кость, которая соединяет грудину с лопаткой.",
+      "inBook": true,
+      "examples": [
+        { "en": "She broke her collar bone in a cycling accident.", "ru": "Она сломала ключицу, попав в аварию на велосипеде." },
+        { "en": "You can feel your collar bone just below the neck.", "ru": "Ключицу можно нащупать сразу под шеей." }
+      ]
+    }
+  ]
+}

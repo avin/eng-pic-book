@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-16-bow",
+  "english": "bow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нос"],
+      "meaning": "Передняя часть судна, которая рассекает воду при движении вперёд.",
+      "inBook": true,
+      "examples": [
+        { "en": "The waves crashed against the bow of the boat.", "ru": "Волны ударялись о нос лодки." },
+        { "en": "Stand at the bow and look out for rocks.", "ru": "Встань на нос и смотри, нет ли камней." },
+        { "en": "The yacht’s bow lifted high over the waves.", "ru": "Нос яхты поднимался высоко над волнами." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лук"],
+      "meaning": "Оружие для стрельбы стрелами: изогнутая упругая дуга с натянутой тетивой.",
+      "examples": [
+        { "en": "She practised with a bow and arrow every morning.", "ru": "Каждое утро она тренировалась с луком и стрелами." },
+        { "en": "The archer drew the bow and fired.", "ru": "Лучник натянул лук и выстрелил." },
+        { "en": "Robin Hood was famous for his bow.", "ru": "Робин Гуд был известен своим луком." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["кланяться", "поклониться"],
+      "meaning": "Наклонить голову или корпус в знак уважения, благодарности или приветствия.",
+      "examples": [
+        { "en": "The actors bowed to the audience at the end.", "ru": "В конце актёры поклонились публике." },
+        { "en": "He bowed slightly and said goodbye.", "ru": "Он слегка поклонился и попрощался." },
+        { "en": "Everyone bowed their heads during the prayer.", "ru": "Все склонили головы во время молитвы." }
+      ]
+    }
+  ],
+  "note": "«Нос» судна и глагол «кланяться» читаются [баʊ], а «лук» (оружие) — [бəʊ]."
+}

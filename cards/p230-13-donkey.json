@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-13-donkey",
+  "english": "donkey",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["осёл"],
+      "meaning": "Домашнее животное, похожее на лошадь, но меньше ростом, с длинными ушами; его используют для перевозки тяжестей.",
+      "inBook": true,
+      "examples": [
+        { "en": "The donkey carried heavy sacks up the hill.", "ru": "Осёл тащил тяжёлые мешки на холм." },
+        { "en": "Children gave rides on a donkey along the beach.", "ru": "По пляжу детей катали на осле." },
+        { "en": "The donkey brayed loudly at the farm gate.", "ru": "Осёл громко заревел у ворот фермы." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Checking all the invoices is donkey work.", "ru": "Проверка всех счетов — нудная рутинная работа." }
+  ]
+}

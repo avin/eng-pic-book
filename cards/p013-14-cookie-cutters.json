@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-14-cookie-cutters",
+  "english": "cookie cutters",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["формочки для печенья"],
+      "meaning": "Металлические или пластиковые формочки разной формы, которыми вырезают фигурки из теста для печенья.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children used cookie cutters to make stars and hearts.", "ru": "Дети вырезали формочками для печенья звёздочки и сердечки." },
+        { "en": "We keep the cookie cutters in the top drawer.", "ru": "Формочки для печенья мы храним в верхнем ящике." },
+        { "en": "Dip the cookie cutters in flour so the dough does not stick.", "ru": "Обмакните формочки в муку, чтобы тесто к ним не прилипало." }
+      ]
+    }
+  ]
+}

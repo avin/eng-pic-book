@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-07-dahlia",
+  "english": "dahlia",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["георгин"],
+      "meaning": "Яркий садовый цветок с крупными пышными головками; цветёт до первых заморозков.",
+      "inBook": true,
+      "examples": [
+        { "en": "The garden was full of red and yellow dahlias in late summer.", "ru": "В конце лета сад был полон красных и жёлтых георгинов." },
+        { "en": "Dahlias must be dug up before the winter frost.", "ru": "Георгины нужно выкопать до зимних заморозков." }
+      ]
+    }
+  ]
+}

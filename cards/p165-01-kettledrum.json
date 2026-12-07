@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-01-kettledrum",
+  "english": "kettledrum",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["литавры", "литавра"],
+      "meaning": "Большой медный барабан с полусферическим корпусом; высоту звука меняют натяжением кожи, и он издаёт низкий глухой звук.",
+      "inBook": true,
+      "examples": [
+        { "en": "The kettledrums boomed at the climax of the symphony.", "ru": "Литавры загрохотали в кульминации симфонии." },
+        { "en": "He tuned the kettledrum before the performance.", "ru": "Перед выступлением он настроил литавру." },
+        { "en": "Two kettledrums sat at the back of the orchestra.", "ru": "Две литавры стояли в глубине оркестра." }
+      ]
+    }
+  ],
+  "note": "В единственном числе — «литавра»; так же называют ударные такого типа, которые в английском чаще называют timpani."
+}

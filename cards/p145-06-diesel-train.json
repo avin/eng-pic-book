@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-06-diesel-train",
+  "english": "diesel train",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дизельный поезд", "дизель-поезд"],
+      "meaning": "Поезд, который работает на дизельном топливе, а не на электричестве или угле.",
+      "inBook": true,
+      "examples": [
+        { "en": "The diesel train is slower than the electric trains on this line.", "ru": "Дизельный поезд на этой линии едет медленнее, чем электрички." },
+        { "en": "We travelled to the seaside on a diesel train with wooden seats.", "ru": "Мы поехали к морю на дизельном поезде с деревянными сиденьями." },
+        { "en": "Diesel trains still run on many rural lines in Britain.", "ru": "Дизельные поезда до сих пор ходят по многим сельским линиям в Британии." }
+      ]
+    }
+  ]
+}

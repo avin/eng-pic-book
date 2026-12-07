@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-04-gardener",
+  "english": "gardener",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["садовник"],
+      "meaning": "Человек, который ухаживает за садом или парком: стрижёт газон, сажает цветы, пропалывает грядки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The gardener cuts the lawn every Friday.", "ru": "Садовник стрижёт газон каждую пятницу." },
+        { "en": "She hired a gardener to plant new roses.", "ru": "Она наняла садовника, чтобы посадить новые розы." }
+      ]
+    }
+  ]
+}

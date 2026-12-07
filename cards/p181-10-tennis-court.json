@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-10-tennis-court",
+  "english": "tennis court",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["теннисный корт"],
+      "meaning": "Площадка для игры в теннис с сеткой посередине и разметкой линий.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tennis court is booked until six o'clock.", "ru": "Теннисный корт занят до шести часов." },
+        { "en": "They painted new lines on the tennis court.", "ru": "На теннисном корте нарисовали новую разметку." },
+        { "en": "We walked to the tennis court after lunch.", "ru": "После обеда мы пошли на теннисный корт." }
+      ]
+    }
+  ]
+}

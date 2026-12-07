@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-14-scoop",
+  "english": "scoop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шарик"],
+      "meaning": "Один шарик мороженого, который накладывают ложкой-черпаком. Мороженое обычно продают шариками.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like two scoops of vanilla ice cream, please.", "ru": "Мне, пожалуйста, два шарика ванильного мороженого." },
+        { "en": "The cone comes with one scoop as standard.", "ru": "В рожок по умолчанию кладут один шарик." },
+        { "en": "She topped her sundae with a scoop of pistachio.", "ru": "Она украсила своё мороженое шариком фисташкового." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["зачерпывать", "накладывать ложкой"],
+      "meaning": "Набирать или накладывать что-то ложкой или черпаком, обычно мягкий продукт, например мороженое или фрукты.",
+      "examples": [
+        { "en": "He scooped the ice cream into the bowls.", "ru": "Он разложил мороженое по мискам ложкой." },
+        { "en": "Scoop the flour into the measuring jug.", "ru": "Зачерпните муку в мерный стакан." },
+        { "en": "Can you scoop out the seeds from the melon?", "ru": "Можешь выскрести ложкой семечки из дыни?" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-01-forward",
+  "english": "forward",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нападающий"],
+      "meaning": "Игрок, который играет в атаке и старается забить гол в ворота соперника.",
+      "inBook": true,
+      "examples": [
+        { "en": "The forward scored twice in the second half.", "ru": "Нападающий забил два гола во втором тайме." },
+        { "en": "He is a fast forward who loves to run at defenders.", "ru": "Он быстрый нападающий, который любит обыгрывать защитников." }
+      ]
+    },
+    {
+      "partOfSpeech": "adverb",
+      "translations": ["вперёд"],
+      "meaning": "Направление движения от себя, в сторону того, что впереди; противоположно back (назад).",
+      "examples": [
+        { "en": "Take one step forward and stop.", "ru": "Сделай шаг вперёд и остановись." },
+        { "en": "The car rolled slowly forward down the hill.", "ru": "Машина медленно покатилась вперёд по склону." }
+      ]
+    }
+  ]
+}

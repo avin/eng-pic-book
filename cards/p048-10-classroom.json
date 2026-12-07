@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-10-classroom",
+  "english": "classroom",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["классная комната", "класс"],
+      "meaning": "Комната в школе, где учитель проводит уроки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The classroom was bright and full of pictures.", "ru": "Классная комната была светлой и полной рисунков." },
+        { "en": "Please tidy the classroom before you leave.", "ru": "Пожалуйста, наведите порядок в классе перед уходом." },
+        { "en": "Our classroom is on the second floor.", "ru": "Наш класс находится на втором этаже." }
+      ]
+    }
+  ]
+}

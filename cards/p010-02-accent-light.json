@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-02-accent-light",
+  "english": "accent light",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подсветка", "акцентный светильник"],
+      "meaning": "Светильник, который подчёркивает отдельный предмет или зону в комнате, например полку, картину или столешницу.",
+      "inBook": true,
+      "examples": [
+        { "en": "We added an accent light above the worktop.", "ru": "Мы добавили подсветку над рабочей поверхностью." },
+        { "en": "The accent light makes the shelves look elegant.", "ru": "Подсветка делает полки элегантными." },
+        { "en": "Switch on the accent lights when we have guests.", "ru": "Включайте акцентные светильники, когда ждём гостей." }
+      ]
+    }
+  ]
+}

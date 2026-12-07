@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-04-clamp",
+  "english": "clamp",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["струбцина"],
+      "meaning": "Приспособление с винтом, которым крепко зажимают детали, например к верстаку, пока их пилят, клеят или сверлят.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fix the board to the bench with a clamp.", "ru": "Закрепите доску на верстаке струбциной." },
+        { "en": "The clamp slipped and the wood moved.", "ru": "Струбцина соскользнула, и доска сдвинулась." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["зажимать", "закреплять"],
+      "meaning": "Крепко зажимать что-либо, чтобы оно не двигалось.",
+      "examples": [
+        { "en": "Clamp the two pieces together while the glue dries.", "ru": "Зажмите две детали вместе, пока клей сохнет." },
+        { "en": "She clamped the lid shut with her hand.", "ru": "Она крепко зажала крышку ладонью." }
+      ]
+    }
+  ]
+}

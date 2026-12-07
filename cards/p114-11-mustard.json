@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-11-mustard",
+  "english": "mustard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["горчица"],
+      "meaning": "Острый соус из семян горчицы жёлтого или коричневого цвета. Его добавляют в бутерброды, сосиски и мясо.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could I have some mustard with my sausages?", "ru": "Можно горчицу к моим сосискам?" },
+        { "en": "English mustard is far hotter than the French variety.", "ru": "Английская горчица намного острее французской." },
+        { "en": "Spread a little mustard on the bread.", "ru": "Намажьте немного горчицы на хлеб." }
+      ]
+    }
+  ]
+}

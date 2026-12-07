@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p116-05-toast",
+  "english": "toast",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тосты", "тост"],
+      "meaning": "Ломтики хлеба, подрумяненные в тостере или на сковороде; их обычно едят с маслом или джемом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Butter the toast while it's still hot.", "ru": "Намажьте тост маслом, пока он горячий." },
+        { "en": "Two slices of toast, please, with marmalade.", "ru": "Два тоста, пожалуйста, с конфитюром." },
+        { "en": "The toast went cold while we were talking.", "ru": "Тост остыл, пока мы разговаривали." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["поджаривать", "подрумянивать"],
+      "meaning": "Подогревать хлеб или булочки до хрустящей корочки в тостере, на гриле или на сковороде.",
+      "examples": [
+        { "en": "I'll toast some bread for the children.", "ru": "Я поджарю детям хлеба." },
+        { "en": "Can you toast the bagels, please?", "ru": "Можешь поджарить бейглы?" },
+        { "en": "He toasted the muffins under the grill.", "ru": "Он подрумянил маффины под грилем." }
+      ]
+    }
+  ]
+}

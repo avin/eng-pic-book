@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p085-04-blueberry",
+  "english": "blueberry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["черника"],
+      "meaning": "Маленькая сладкая ягода синевато-чёрного цвета с гладкой кожицей, растущая на кустах; её едят свежей или используют в выпечке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Blueberries are full of antioxidants.", "ru": "Черника богата антиоксидантами." },
+        { "en": "We picked blueberries in the forest in July.", "ru": "В июле мы собирали чернику в лесу." },
+        { "en": "She stirred blueberries into her porridge.", "ru": "Она добавила чернику в овсянку." }
+      ]
+    }
+  ]
+}

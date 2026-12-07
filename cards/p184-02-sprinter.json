@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p184-02-sprinter",
+  "english": "sprinter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спринтер"],
+      "meaning": "Спортсмен, который бежит короткие дистанции на очень высокой скорости.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sprinter won the hundred-metre final by a tenth of a second.", "ru": "Спринтер выиграл финал стометровки с разницей в одну десятую секунды." },
+        { "en": "Our school sprinter trains twice a week.", "ru": "Наш школьный спринтер тренируется дважды в неделю." },
+        { "en": "She has been a sprinter since she was ten.", "ru": "Она бегает спринт с десяти лет." }
+      ]
+    }
+  ]
+}

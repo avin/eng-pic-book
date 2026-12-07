@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-06-cousin",
+  "english": "cousin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["двоюродный брат", "двоюродная сестра"],
+      "meaning": "Ребёнок брата или сестры твоего отца или матери. Слово одинаково для мальчика и девочки.",
+      "inBook": true,
+      "examples": [
+        { "en": "My cousin Tom lives in Bristol.", "ru": "Мой двоюродный брат Том живёт в Бристоле." },
+        { "en": "We see our cousins every Christmas.", "ru": "Мы видим наших двоюродных братьев и сестёр каждое Рождество." },
+        { "en": "Her cousin is a doctor in Glasgow.", "ru": "Её двоюродный брат работает врачом в Глазго." }
+      ]
+    }
+  ],
+  "note": "В английском одно слово и для двоюродного брата, и для двоюродной сестры."
+}

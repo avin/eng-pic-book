@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-01-dried-fruit",
+  "english": "dried fruit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сухофрукты"],
+      "meaning": "Фрукты, из которых удалили влагу сушкой; их едят как лакомство или добавляют в кашу и выпечку.",
+      "inBook": true,
+      "examples": [
+        { "en": "I like to add dried fruit to my porridge.", "ru": "Я люблю добавлять сухофрукты в овсянку." },
+        { "en": "Raisins and dates are types of dried fruit.", "ru": "Изюм и финики — это виды сухофруктов." },
+        { "en": "She bought a bag of dried fruit for the hike.", "ru": "Она купила пакет сухофруктов для похода." }
+      ]
+    }
+  ]
+}

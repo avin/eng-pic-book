@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-02-alligator",
+  "english": "alligator",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аллигатор"],
+      "meaning": "Крупная хищная рептилия из семейства крокодилов с широкой, округлой мордой; живёт в пресных водоёмах Америки и Китая.",
+      "inBook": true,
+      "examples": [
+        { "en": "An alligator lay motionless on the riverbank.", "ru": "Аллигатор неподвижно лежал на берегу реки." },
+        { "en": "Alligators have broader snouts than crocodiles.", "ru": "У аллигаторов морды шире, чем у крокодилов." }
+      ]
+    }
+  ]
+}

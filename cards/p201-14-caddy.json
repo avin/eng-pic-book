@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-14-caddy",
+  "english": "caddy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кэдди", "помощник игрока в гольф"],
+      "meaning": "Помощник игрока в гольфе, который несёт его сумку с клюшками и советует, какой клюшкой лучше ударить.",
+      "inBook": true,
+      "examples": [
+        { "en": "The caddy carried my golf clubs all the way around the course.", "ru": "Кэдди нёс мои клюшки по всему полю." },
+        { "en": "Our caddy suggested using a wedge for the short shot.", "ru": "Наш кэдди посоветовал для короткого удара использовать клин." },
+        { "en": "A good caddy knows every bunker on the course.", "ru": "Хороший кэдди знает каждую песчаную ловушку на поле." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чайница"],
+      "meaning": "Небольшая коробка или банка для хранения чая. Слово в британском английском.",
+      "examples": [
+        { "en": "Grandma kept the biscuits in a tea caddy on the shelf.", "ru": "Бабушка держала печенье в чайнице на полке." },
+        { "en": "The tea caddy is empty, so we need to buy more tea.", "ru": "Чайница пуста, поэтому нужно купить ещё чая." },
+        { "en": "She bought an old silver caddy at the antique market.", "ru": "Она купила старую серебряную чайницу на блошином рынке." }
+      ]
+    }
+  ]
+}

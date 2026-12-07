@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p168-11-river-rafting",
+  "english": "river rafting",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рафтинг"],
+      "meaning": "Спуск по быстрой реке на надувной лодке (рафте) с инструктором, преодолевая пороги.",
+      "inBook": true,
+      "examples": [
+        { "en": "We spent the afternoon river rafting down the rapids.", "ru": "Весь день мы сплавлялись на рафте по порогам." },
+        { "en": "River rafting is great fun, but you will get completely soaked.", "ru": "Рафтинг — отличное развлечение, но вы промокнете до нитки." }
+      ]
+    }
+  ]
+}

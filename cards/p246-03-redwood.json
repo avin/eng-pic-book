@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p246-03-redwood",
+  "english": "redwood",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["секвойя"],
+      "meaning": "Очень высокое хвойное дерево с красноватой корой, которое растёт на западном побережье США; некоторые секвойи — самые высокие деревья на Земле.",
+      "inBook": true,
+      "examples": [
+        { "en": "Redwood trees can grow over a hundred metres tall.", "ru": "Секвойи могут вырастать больше ста метров в высоту." },
+        { "en": "We walked among ancient redwoods in California.", "ru": "Мы бродили среди древних секвой в Калифорнии." },
+        { "en": "The redwood forest was cool and very quiet.", "ru": "В секвойном лесу было прохладно и очень тихо." }
+      ]
+    }
+  ]
+}

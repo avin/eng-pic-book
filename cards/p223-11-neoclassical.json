@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-11-neoclassical",
+  "english": "neoclassical",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["неоклассицизм", "неоклассический"],
+      "meaning": "Относящийся к направлению XVIII–XIX веков, которое возрождает формы Античности: колонны, портики, строгая симметрия.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bank has a neoclassical front with six tall columns.", "ru": "У банка неоклассический фасад с шестью высокими колоннами." },
+        { "en": "The museum was designed in a neoclassical style.", "ru": "Музей спроектирован в неоклассическом стиле." }
+      ]
+    }
+  ]
+}

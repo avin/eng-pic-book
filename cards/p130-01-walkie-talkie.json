@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-01-walkie-talkie",
+  "english": "walkie-talkie",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "рация",
+        "портативная рация"
+      ],
+      "meaning": "Небольшой переносной приёмопередатчик, с помощью которого люди разговаривают друг с другом на коротком расстоянии без телефонной сети.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The security team kept in touch by walkie-talkie.",
+          "ru": "Охрана была на связи по рации."
+        },
+        {
+          "en": "Can you pass me the walkie-talkie, please?",
+          "ru": "Передай мне рацию, пожалуйста."
+        },
+        {
+          "en": "The children played spies with toy walkie-talkies.",
+          "ru": "Дети играли в шпионов с игрушечными рациями."
+        }
+      ]
+    }
+  ]
+}

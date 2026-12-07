@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-07-baseman",
+  "english": "baseman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бейсмен", "игрок у базы"],
+      "meaning": "Игрок защиты в бейсболе, который стоит у одной из баз (первой, второй или третьей) и ловит мячи, летящие в его сторону. Обычно употребляется с названием базы: first baseman, second baseman.",
+      "inBook": true,
+      "examples": [
+        { "en": "The first baseman caught the ball and tagged the runner out.", "ru": "Игрок первой базы поймал мяч и осалил бегуна." },
+        { "en": "A good second baseman needs quick hands and fast feet.", "ru": "Хороший игрок второй базы должен быстро работать руками и ногами." },
+        { "en": "The third baseman threw the ball across the diamond to first.", "ru": "Игрок третьей базы бросил мяч через поле на первую базу." }
+      ]
+    }
+  ]
+}

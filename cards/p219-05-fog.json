@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p219-05-fog",
+  "english": "fog",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["туман"],
+      "meaning": "Густой туман у земли, из-за которого плохо видно вокруг. Плотнее, чем дымка.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fog was so thick that we couldn't see the road.", "ru": "Туман был такой густой, что мы не видели дороги." },
+        { "en": "Flights were delayed because of fog at the airport.", "ru": "Рейсы задержали из-за тумана в аэропорту." }
+      ]
+    }
+  ]
+}

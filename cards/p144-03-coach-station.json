@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p144-03-coach-station",
+  "english": "coach station",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["автовокзал"],
+      "meaning": "Место, откуда отправляются и где прибывают междугородные автобусы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The coach station is just behind the train station.", "ru": "Автовокзал находится прямо за железнодорожным вокзалом." },
+        { "en": "Our coach leaves the coach station at seven o'clock.", "ru": "Наш автобус отправляется с автовокзала в семь часов." },
+        { "en": "Meet me at the coach station when you arrive.", "ru": "Встретимся на автовокзале, когда приедете." }
+      ]
+    }
+  ]
+}

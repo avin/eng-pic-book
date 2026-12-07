@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-19-footballer",
+  "english": "footballer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["футболист"],
+      "meaning": "Человек, который играет в футбол — профессионально или в любительской команде.",
+      "inBook": true,
+      "examples": [
+        { "en": "He became a footballer after leaving school.", "ru": "Он стал футболистом после окончания школы." },
+        { "en": "My brother is a footballer for a local club.", "ru": "Мой брат играет футболистом в местном клубе." }
+      ]
+    }
+  ]
+}

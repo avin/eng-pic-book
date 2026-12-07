@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p089-02-brown-rice",
+  "english": "brown rice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коричневый рис", "бурый рис"],
+      "meaning": "Рис с сохранённой наружной оболочкой; он коричневый, жёстче и дольше варится, зато в нём больше клетчатки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Brown rice takes about forty minutes to cook.", "ru": "Коричневый рис варится около сорока минут." },
+        { "en": "I prefer brown rice because it has more fibre.", "ru": "Я предпочитаю коричневый рис, потому что в нём больше клетчатки." },
+        { "en": "The salad is made with brown rice and beans.", "ru": "Салат готовят с коричневым рисом и фасолью." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-08-palm",
+  "english": "palm",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ладонь"],
+      "meaning": "Внутренняя сторона кисти руки от запястья до основания пальцев; ею держат и захватывают предметы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She held the coin in the palm of her hand.", "ru": "Она держала монетку на ладони." },
+        { "en": "He pressed his palm flat against the cold window.", "ru": "Он прижал ладонь к холодному окну." },
+        { "en": "My palms were sweaty before the exam.", "ru": "Перед экзаменом у меня вспотели ладони." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пальма"],
+      "meaning": "Высокое дерево с крупными перистыми листьями, которое растёт в тёплых странах.",
+      "examples": [
+        { "en": "We relaxed under a palm tree on the beach.", "ru": "Мы отдыхали под пальмой на пляже." },
+        { "en": "Tall palms line the road to the harbour.", "ru": "Высокие пальмы выстроились вдоль дороги к гавани." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "grease someone's palm", "ru": "подмазать кому-то, дать взятку" }
+  ]
+}

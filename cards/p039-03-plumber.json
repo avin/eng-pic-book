@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-03-plumber",
+  "english": "plumber",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сантехник"],
+      "meaning": "Мастер, который устанавливает и чинит водопровод, трубы, раковины и котлы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The plumber came to fix the leaking pipe under the sink.", "ru": "Сантехник пришёл починить протекающую трубу под раковиной." },
+        { "en": "Our boiler broke, so we called a plumber.", "ru": "Котёл сломался, поэтому мы вызвали сантехника." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-14-pediment",
+  "english": "pediment",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фронтон"],
+      "meaning": "Треугольный или полукруглый верх фасада над колоннами или входом в классическом здании, часто украшенный скульптурой.",
+      "inBook": true,
+      "examples": [
+        { "en": "A triangular pediment sits above the entrance of the bank.", "ru": "Над входом в банк возвышается треугольный фронтон." },
+        { "en": "The temple's pediment is covered in carved statues.", "ru": "Фронтон храма украшен резными статуями." }
+      ]
+    }
+  ],
+  "note": "Pediment — классический фронтон, украшенный колоннами и скульптурой. Gable — простой скатный фронтон торцевой стены жилого дома."
+}

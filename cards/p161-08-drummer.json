@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p161-08-drummer",
+  "english": "drummer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ударник", "барабанщик"],
+      "meaning": "Музыкант, который играет на барабанах и задаёт ритм группе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The drummer kept a steady beat all evening.", "ru": "Ударник весь вечер держал ровный ритм." },
+        { "en": "Our school has a very talented drummer.", "ru": "В нашей школе очень талантливый барабанщик." },
+        { "en": "He is the drummer in a jazz band that plays on Fridays.", "ru": "Он барабанщик в джазовой группе, которая играет по пятницам." }
+      ]
+    }
+  ]
+}

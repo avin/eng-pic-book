@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-08-dinner-plate",
+  "english": "dinner plate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["порционная тарелка", "обеденная тарелка"],
+      "meaning": "Большая плоская тарелка, на которую кладут основное блюдо во время обеда или ужина.",
+      "inBook": true,
+      "examples": [
+        { "en": "Serve the steak on warm dinner plates.", "ru": "Подавайте стейк на подогретых обеденных тарелках." },
+        { "en": "Put the dinner plates away after the meal.", "ru": "Уберите обеденные тарелки после еды." },
+        { "en": "The dinner plates are white with a gold rim.", "ru": "Обеденные тарелки белые, с золотой каёмкой." }
+      ]
+    }
+  ]
+}

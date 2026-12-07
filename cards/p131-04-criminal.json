@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p131-04-criminal",
+  "english": "criminal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["преступник"],
+      "meaning": "Человек, который совершил преступление или регулярно нарушает закон.",
+      "inBook": true,
+      "examples": [
+        { "en": "The criminal escaped from prison through a window.", "ru": "Преступник сбежал из тюрьмы через окно." },
+        { "en": "Two criminals stole a car from the car park.", "ru": "Два преступника угнали машину с парковки." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["преступный", "криминальный"],
+      "meaning": "Относящийся к преступлению или нарушающий закон; также о чём-то очень неправильном или расточительном.",
+      "examples": [
+        { "en": "It was a criminal waste of public money.", "ru": "Это было преступной растратой общественных денег." },
+        { "en": "The gang was involved in criminal activity for years.", "ru": "Банда много лет занималась преступной деятельностью." }
+      ]
+    }
+  ]
+}

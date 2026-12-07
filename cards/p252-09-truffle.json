@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p252-09-truffle",
+  "english": "truffle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "трюфель"
+      ],
+      "meaning": "Редкий подземный съедобный гриб с сильным землистым ароматом; очень дорогой, его тонко стругают на готовые блюда.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Shave a little black truffle over the risotto.",
+          "ru": "Натрите немного чёрного трюфеля на ризотто."
+        },
+        {
+          "en": "Truffles grow underground, usually near tree roots.",
+          "ru": "Трюфели растут под землёй, обычно у корней деревьев."
+        },
+        {
+          "en": "Truffle oil gives pasta a strong, earthy flavour.",
+          "ru": "Трюфельное масло придаёт пасте сильный землистый вкус."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "шоколадный трюфель",
+        "трюфель"
+      ],
+      "meaning": "Круглая шоколадная конфета с мягкой кремовой начинкой, обычно обсыпанная какао или крошкой.",
+      "examples": [
+        {
+          "en": "She gave me a box of chocolate truffles for my birthday.",
+          "ru": "Она подарила мне коробку шоколадных трюфелей на день рождения."
+        },
+        {
+          "en": "Each truffle is coated in cocoa powder.",
+          "ru": "Каждый трюфель обсыпан какао-порошком."
+        },
+        {
+          "en": "These dark chocolate truffles melt in your mouth.",
+          "ru": "Эти трюфели из тёмного шоколада тают во рту."
+        }
+      ]
+    }
+  ]
+}

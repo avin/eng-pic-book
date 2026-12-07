@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p224-02-spire",
+  "english": "spire",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шпиль"],
+      "meaning": "Высокая остроконечная надстройка на башне церкви или собора, сужающаяся кверху; видна издалека.",
+      "inBook": true,
+      "examples": [
+        { "en": "You can see the church spire from miles away.", "ru": "Шпиль церкви видно за много миль." },
+        { "en": "The cathedral spire rises high above the rooftops.", "ru": "Шпиль собора высоко возвышается над крышами." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-09-tarragon",
+  "english": "tarragon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["эстрагон"],
+      "meaning": "Пряное растение с узкими длинными листьями и мягким анисовым вкусом; его используют в соусах, особенно к курице и рыбе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a spoon of chopped tarragon to the sauce.", "ru": "Добавьте в соус ложку нарубленного эстрагона." },
+        { "en": "Tarragon gives the chicken a faint aniseed taste.", "ru": "Эстрагон придаёт курице слабый анисовый привкус." },
+        { "en": "Béarnaise sauce is flavoured with tarragon.", "ru": "Соус беарнез ароматизируют эстрагоном." }
+      ]
+    }
+  ]
+}

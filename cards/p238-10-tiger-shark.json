@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p238-10-tiger-shark",
+  "english": "tiger shark",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тигровая акула"],
+      "meaning": "Крупная акула с тёмными полосами на сером теле; живёт в тёплых морях и ест разную добычу.",
+      "inBook": true,
+      "examples": [
+        { "en": "A tiger shark circled slowly beneath the boat.", "ru": "Тигровая акула медленно кружила под лодкой." },
+        { "en": "Tiger sharks have dark stripes along their bodies.", "ru": "У тигровых акул вдоль тела тёмные полосы." },
+        { "en": "Divers watched a tiger shark from a safe distance.", "ru": "Дайверы наблюдали за тигровой акулой с безопасного расстояния." }
+      ]
+    }
+  ]
+}

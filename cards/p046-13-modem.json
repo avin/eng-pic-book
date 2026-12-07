@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-13-modem",
+  "english": "modem",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["модем"],
+      "meaning": "Устройство, которое связывает компьютер с интернетом по телефонной или кабельной линии.",
+      "inBook": true,
+      "examples": [
+        { "en": "The modem flashes green when the internet works.", "ru": "Модем мигает зелёным, когда интернет работает." },
+        { "en": "Our modem is in the hall, next to the router.", "ru": "Наш модем стоит в коридоре, рядом с роутером." },
+        { "en": "Turn off the modem for a minute and then restart it.", "ru": "Выключите модем на минуту, а потом перезапустите его." }
+      ]
+    }
+  ]
+}

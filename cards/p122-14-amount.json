@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p122-14-amount",
+  "english": "amount",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сумма", "количество"],
+      "meaning": "Количество денег, товара или чего-либо, выраженное в числах или оцениваемое по объёму.",
+      "inBook": true,
+      "examples": [
+        { "en": "What amount would you like to withdraw?", "ru": "Какую сумму вы хотите снять?" },
+        { "en": "A large amount of money was spent on the new roof.", "ru": "На новую крышу ушла большая сумма денег." },
+        { "en": "Only a small amount of rain fell overnight.", "ru": "За ночь выпало лишь немного дождя." }
+      ]
+    }
+  ]
+}

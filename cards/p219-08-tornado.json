@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p219-08-tornado",
+  "english": "tornado",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["торнадо", "смерч"],
+      "meaning": "Быстро вращающийся воронкообразный вихрь, который спускается из грозового облака к земле и разрушает всё на своём пути.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tornado tore the roof off the old barn.", "ru": "Торнадо сорвал крышу со старого амбара." },
+        { "en": "Thankfully, nobody was hurt when the tornado hit the village.", "ru": "К счастью, никто не пострадал, когда торнадо обрушился на деревню." }
+      ]
+    }
+  ]
+}
