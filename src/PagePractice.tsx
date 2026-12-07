@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { KeyboardEvent, TouchEvent } from "react";
-import { Cards, CaretLeft, CaretRight, SpeakerHigh, SpeakerSlash } from "@phosphor-icons/react";
+import { CaretLeft, CaretRight, GraduationCap, SpeakerHigh, SpeakerSlash } from "@phosphor-icons/react";
 import type { Page, Word } from "./book";
 import { loadCard } from "./card";
 import type { Example } from "./card";
@@ -223,7 +223,7 @@ export function PagePractice({ page, words, settings, updateSettings }: {
     <>
       <button type="button" className="icon-button" aria-label="Тренировка перевода" title="Тренировка перевода"
         aria-haspopup="dialog" disabled={wordIds.length === 0} onClick={() => { start("words"); setOpen(true); }}>
-        <Cards weight="bold" aria-hidden="true" />
+        <GraduationCap weight="bold" aria-hidden="true" />
       </button>
       <Modal open={open} onClose={() => setOpen(false)} onKeyDown={onKeyDown}
         title="Тренировка перевода" className="practice" headerContent={(

@@ -26,7 +26,7 @@ function VoiceSettings({ language, voice, updateVoice }: {
   const voiceId = `settings-${language}-voice`;
 
   return (
-    <fieldset className="settings__language">
+    <fieldset className="settings__group">
       <legend>{title}</legend>
       <div className="settings__field">
         <label htmlFor={voiceId}>Голос</label>
@@ -133,6 +133,20 @@ export function SettingsDialog({
         </label>
         <p className="settings__note">Карточку также открывает долгое нажатие на английское слово.</p>
       </div>
+
+      <fieldset className="settings__group">
+        <legend>Цвета</legend>
+        <label className="settings__row">
+          <span>Цвет маскировки</span>
+          <input type="color" className="settings__color" value={settings.maskColor}
+            onChange={(event) => updateSettings({ maskColor: event.target.value })} />
+        </label>
+        <label className="settings__row">
+          <span>Цвет перевода в тренировке</span>
+          <input type="color" className="settings__color" value={settings.practiceAnswerColor}
+            onChange={(event) => updateSettings({ practiceAnswerColor: event.target.value })} />
+        </label>
+      </fieldset>
 
       <VoiceSettings language="en" voice={settings} updateVoice={updateSettings} />
       <VoiceSettings language="ru" voice={settings.russianVoice}

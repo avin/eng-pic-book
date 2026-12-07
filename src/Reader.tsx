@@ -266,7 +266,10 @@ export function Reader({ pages, words }: ReaderProps) {
   }, [hasNext, hasPrevious, pageIndex]);
 
   return (
-    <main className="reader">
+    <main className="reader" style={{
+      "--mask-color": settings.maskColor,
+      "--practice-answer-color": settings.practiceAnswerColor,
+    } as CSSProperties}>
       <nav className="floating floating--left" aria-label="Навигация по книге">
         <button type="button" className="icon-button" disabled={!hasPrevious}
           onClick={() => openPage(pageIndex - 1)} aria-label="Предыдущая страница" title="Предыдущая страница (←)">

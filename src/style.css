@@ -120,7 +120,7 @@ button:focus-visible,
   justify-content: center;
 }
 
-.answer--masked { background: var(--accent); }
+.answer--masked { background: var(--mask-color); }
 .answer--masked:focus-visible { outline-offset: 1px; }
 
 .answer--revealed {
@@ -325,17 +325,17 @@ button:focus-visible,
   border: 0;
   border-radius: 6px;
   background: transparent;
-  color: inherit;
+  color: var(--practice-answer-color);
   overflow-wrap: anywhere;
 }
 
-.practice__answer--masked { background: var(--accent); }
+.practice__answer--masked { background: var(--mask-color); }
 .practice__answer--masked span { visibility: hidden; }
 .practice__status { margin: 0; color: var(--muted); font-size: 16px; }
 
 .settings { max-height: calc(100dvh - 24px); }
 
-.settings__language {
+.settings__group {
   display: grid;
   min-width: 0;
   gap: 12px;
@@ -345,7 +345,7 @@ button:focus-visible,
   border-radius: 6px;
 }
 
-.settings__language legend { padding-inline: 5px; font-size: 14px; font-weight: 650; }
+.settings__group legend { padding-inline: 5px; font-size: 14px; font-weight: 650; }
 
 .settings__row {
   display: flex;
@@ -353,6 +353,17 @@ button:focus-visible,
   justify-content: space-between;
   gap: 16px;
   font-size: 14px;
+  cursor: pointer;
+}
+
+.settings__color {
+  flex: none;
+  width: 38px;
+  height: 28px;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: white;
   cursor: pointer;
 }
 
@@ -434,6 +445,7 @@ button:focus-visible,
 .switch:disabled { cursor: default; opacity: .46; }
 
 .switch:focus-visible,
+.settings__color:focus-visible,
 .settings__slider:focus-visible,
 .settings__voice select:focus-visible {
   outline: 2px solid var(--focus);

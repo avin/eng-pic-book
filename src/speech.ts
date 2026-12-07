@@ -21,6 +21,8 @@ export interface Settings extends Voice {
   practiceAutoSpeak: boolean;
   /** Show a "…" button beside a revealed word on hover that opens its card. */
   showCardButton: boolean;
+  maskColor: string;
+  practiceAnswerColor: string;
   russianVoice: Voice;
 }
 
@@ -29,6 +31,7 @@ export const DEFAULT_VOICE: Voice = { voiceURI: null, rate: 1, pitch: 1 };
 const STORAGE_KEY = "eng-pic-book:settings";
 const DEFAULT_SETTINGS: Settings = {
   maskOnOpen: true, speakOnReveal: true, practiceAutoSpeak: true, showCardButton: true,
+  maskColor: "#c73e3a", practiceAnswerColor: "#ad3e3a",
   ...DEFAULT_VOICE, russianVoice: DEFAULT_VOICE,
 };
 
