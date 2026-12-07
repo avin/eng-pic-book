@@ -1,13 +1,9 @@
 import { useCallback, useEffect, useState } from "react";
 
-export interface Settings {
-  /** Open every page with all answers masked; when off, a page opens with them all revealed. */
-  maskOnOpen: boolean;
-  /** Read the English word aloud when its answer is revealed. */
-  speakOnReveal: boolean;
-  /** Show a "…" button beside a revealed word on hover that opens its card. */
-  showCardButton: boolean;
-  /** `voiceURI` of the chosen speech-synthesis voice; null picks a default English one. */
+export type SpeechLanguage = "en" | "ru";
+
+export interface Voice {
+  /** `voiceURI` of the chosen speech-synthesis voice; null uses the language default. */
   voiceURI: string | null;
   /** Speaking rate: 1 is normal; the browser accepts 0.1–10. */
   rate: number;
@@ -15,13 +11,26 @@ export interface Settings {
   pitch: number;
 }
 
-/** How a word is spoken: the parts of Settings that speak() needs. */
-export type Voice = Pick<Settings, "voiceURI" | "rate" | "pitch">;
+/** The top-level voice fields store the English voice settings. */
+export interface Settings extends Voice {
+  /** Open every page with all answers masked; when off, a page opens with them all revealed. */
+  maskOnOpen: boolean;
+  /** Read the English word aloud when its answer is revealed. */
+  speakOnReveal: boolean;
+  /** Read the visible side of a practice card automatically. */
+  practiceAutoSpeak: boolean;
+  /** Show a "…" button beside a revealed word on hover that opens its card. */
+  showCardButton: boolean;
+  russianVoice: Voice;
+}
 
 export const DEFAULT_VOICE: Voice = { voiceURI: null, rate: 1, pitch: 1 };
 
 const STORAGE_KEY = "eng-pic-book:settings";
-const DEFAULT_SETTINGS: Settings = { maskOnOpen: true, speakOnReveal: true, showCardButton: true, ...DEFAULT_VOICE };
+const DEFAULT_SETTINGS: Settings = {
+  maskOnOpen: true, speakOnReveal: true, practiceAutoSpeak: true, showCardButton: true,
+  ...DEFAULT_VOICE, russianVoice: DEFAULT_VOICE,
+};
 
 function loadSettings(): Settings {
   try {
@@ -77,32 +86,27 @@ function byPreference(a: SpeechSynthesisVoice, b: SpeechSynthesisVoice) {
   return voiceRank(a) - voiceRank(b) || a.lang.localeCompare(b.lang);
 }
 
-/**
- * English voices, best first (see voiceRank): the book's transcriptions are British.
- * Browsers load voices asynchronously, so the list fills in after `voiceschanged`.
- */
-export function useEnglishVoices() {
+function voicesFor(language: SpeechLanguage) {
+  const voices = synth?.getVoices() ?? [];
+  if (language === "en") return voices.filter(isEnglish).sort(byPreference);
+  return voices.filter((voice) => /^ru(?:[-_]|$)/i.test(voice.lang));
+}
+
+/** Browsers load voices asynchronously, so the list fills in after `voiceschanged`. */
+export function useVoices(language: SpeechLanguage) {
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
 
   useEffect(() => {
     if (!synth) return;
     function update() {
-      const english = synth!.getVoices().filter(isEnglish);
-      english.sort(byPreference);
-      setVoices(english);
+      setVoices(voicesFor(language));
     }
     update();
     synth.addEventListener("voiceschanged", update);
     return () => synth.removeEventListener("voiceschanged", update);
-  }, []);
+  }, [language]);
 
   return voices;
-}
-
-function findVoice(voiceURI: string | null) {
-  const voices = synth?.getVoices() ?? [];
-  return voices.find((voice) => voice.voiceURI === voiceURI)
-    ?? voices.filter(isEnglish).sort(byPreference)[0];
 }
 
 /** Drops grammar notes such as "(v)" that should not be read aloud. */
@@ -110,14 +114,19 @@ function spokenText(english: string) {
   return english.replace(/\([^)]*\)/g, " ").replace(/\s+/g, " ").trim();
 }
 
-/** Reads an English word aloud, interrupting whatever is being read. */
-export function speak(english: string, { voiceURI, rate, pitch }: Voice) {
+export function stopSpeaking() {
+  synth?.cancel();
+}
+
+/** Reads text aloud, interrupting whatever is being read. */
+export function speak(text: string, { voiceURI, rate, pitch }: Voice, language: SpeechLanguage = "en") {
   if (!synth) return;
-  synth.cancel();
-  const utterance = new SpeechSynthesisUtterance(spokenText(english));
-  const voice = findVoice(voiceURI);
+  stopSpeaking();
+  const utterance = new SpeechSynthesisUtterance(language === "en" ? spokenText(text) : text);
+  const voices = voicesFor(language);
+  const voice = voices.find((item) => item.voiceURI === voiceURI) ?? voices[0];
   if (voice) utterance.voice = voice;
-  utterance.lang = voice?.lang ?? "en-GB";
+  utterance.lang = voice?.lang ?? (language === "en" ? "en-GB" : "ru-RU");
   utterance.rate = rate;
   utterance.pitch = pitch;
   synth.speak(utterance);

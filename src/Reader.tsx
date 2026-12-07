@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { CSSProperties } from "react";
 import { ArrowCounterClockwise, CaretLeft, CaretRight, DotsThree, ExclamationMark, MagnifyingGlass, SlidersHorizontal } from "@phosphor-icons/react";
 import type { Label, Page, Region, Word } from "./book";
+import { PagePractice } from "./PagePractice";
 import { usePanZoom } from "./usePanZoom";
 import { SettingsDialog } from "./SettingsDialog";
 import { SearchDialog } from "./SearchDialog";
@@ -302,6 +303,7 @@ export function Reader({ pages, words }: ReaderProps) {
             <ArrowCounterClockwise weight="bold" />
           </button>
         )}
+        <PagePractice key={page.number} page={page} words={words} settings={settings} updateSettings={updateSettings} />
         <button type="button" className="icon-button" onClick={() => setSearchOpen(true)}
           aria-label="Поиск слова" title="Поиск слова (/)" aria-haspopup="dialog">
           <MagnifyingGlass weight="bold" />

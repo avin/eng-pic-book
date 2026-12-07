@@ -1,9 +1,12 @@
 import { Modal } from "./Modal";
-import type { Settings } from "./speech";
-import { speak, speechSupported, useEnglishVoices } from "./speech";
+import type { Settings, SpeechLanguage, Voice } from "./speech";
+import { speak, speechSupported, useVoices } from "./speech";
 import { SpeakerIcon } from "./WordCardDialog";
 
-const SAMPLE_WORD = "chimney";
+const VOICE_LABELS = {
+  en: { title: "Английская речь", sample: "chimney", defaultVoice: "По умолчанию (британский)" },
+  ru: { title: "Русская речь", sample: "В доме открыто окно.", defaultVoice: "По умолчанию" },
+};
 
 type Tuning = "rate" | "pitch";
 
@@ -12,6 +15,70 @@ const TUNINGS: { key: Tuning; label: string; min: number; max: number; step: num
   { key: "rate", label: "Скорость", min: 0.5, max: 2, step: 0.05, format: (value) => `×${value.toFixed(2)}` },
   { key: "pitch", label: "Высота тона", min: 0, max: 2, step: 0.05, format: (value) => value.toFixed(2) },
 ];
+
+function VoiceSettings({ language, voice, updateVoice }: {
+  language: SpeechLanguage;
+  voice: Voice;
+  updateVoice: (change: Partial<Voice>) => void;
+}) {
+  const voices = useVoices(language);
+  const { title, sample, defaultVoice } = VOICE_LABELS[language];
+  const voiceId = `settings-${language}-voice`;
+
+  return (
+    <fieldset className="settings__language">
+      <legend>{title}</legend>
+      <div className="settings__field">
+        <label htmlFor={voiceId}>Голос</label>
+        <div className="settings__voice">
+          <select
+            id={voiceId}
+            value={voice.voiceURI ?? ""}
+            disabled={!speechSupported}
+            onChange={(event) => updateVoice({ voiceURI: event.target.value || null })}
+          >
+            <option value="">{defaultVoice}</option>
+            {voices.map((voice) => (
+              <option key={voice.voiceURI} value={voice.voiceURI}>
+                {voice.name} ({voice.lang})
+              </option>
+            ))}
+          </select>
+          <button type="button" className="settings__listen" disabled={!speechSupported}
+            title="Прослушать" aria-label="Прослушать"
+            onClick={() => speak(sample, voice, language)}>
+            <SpeakerIcon className="settings__listen-icon" />
+          </button>
+        </div>
+      </div>
+
+      <div className="settings__sliders">
+        {TUNINGS.map(({ key, label, min, max, step, format }) => {
+          const sliderId = `settings-${language}-${key}`;
+          return (
+            <div key={key} className="settings__field">
+              <div className="settings__slider-label">
+                <label htmlFor={sliderId}>{label}</label>
+                <output htmlFor={sliderId}>{format(voice[key])}</output>
+              </div>
+              <input
+                id={sliderId}
+                type="range"
+                className="settings__slider"
+                min={min}
+                max={max}
+                step={step}
+                value={voice[key]}
+                disabled={!speechSupported}
+                onChange={(event) => updateVoice({ [key]: Number(event.target.value) })}
+              />
+            </div>
+          );
+        })}
+      </div>
+    </fieldset>
+  );
+}
 
 export function SettingsDialog({
   open,
@@ -24,8 +91,6 @@ export function SettingsDialog({
   settings: Settings;
   updateSettings: (change: Partial<Settings>) => void;
 }) {
-  const voices = useEnglishVoices();
-
   return (
     <Modal open={open} onClose={onClose} title="Настройки" className="settings">
       {!speechSupported && (
@@ -69,51 +134,9 @@ export function SettingsDialog({
         <p className="settings__note">Карточку также открывает долгое нажатие на английское слово.</p>
       </div>
 
-      <div className="settings__field">
-        <label htmlFor="settings-voice">Голос</label>
-        <div className="settings__voice">
-          <select
-            id="settings-voice"
-            value={settings.voiceURI ?? ""}
-            disabled={!speechSupported}
-            onChange={(event) => updateSettings({ voiceURI: event.target.value || null })}
-          >
-            <option value="">По умолчанию (британский)</option>
-            {voices.map((voice) => (
-              <option key={voice.voiceURI} value={voice.voiceURI}>
-                {voice.name} ({voice.lang})
-              </option>
-            ))}
-          </select>
-          <button type="button" className="settings__listen" disabled={!speechSupported}
-            title="Прослушать" aria-label="Прослушать"
-            onClick={() => speak(SAMPLE_WORD, settings)}>
-            <SpeakerIcon className="settings__listen-icon" />
-          </button>
-        </div>
-      </div>
-
-      <div className="settings__sliders">
-        {TUNINGS.map(({ key, label, min, max, step, format }) => (
-          <div key={key} className="settings__field">
-            <div className="settings__slider-label">
-              <label htmlFor={`settings-${key}`}>{label}</label>
-              <output htmlFor={`settings-${key}`}>{format(settings[key])}</output>
-            </div>
-            <input
-              id={`settings-${key}`}
-              type="range"
-              className="settings__slider"
-              min={min}
-              max={max}
-              step={step}
-              value={settings[key]}
-              disabled={!speechSupported}
-              onChange={(event) => updateSettings({ [key]: Number(event.target.value) })}
-            />
-          </div>
-        ))}
-      </div>
+      <VoiceSettings language="en" voice={settings} updateVoice={updateSettings} />
+      <VoiceSettings language="ru" voice={settings.russianVoice}
+        updateVoice={(change) => updateSettings({ russianVoice: { ...settings.russianVoice, ...change } })} />
     </Modal>
   );
 }

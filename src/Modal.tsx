@@ -1,18 +1,22 @@
 import { useEffect, useId, useRef } from "react";
-import type { ReactNode } from "react";
+import type { KeyboardEventHandler, ReactNode } from "react";
 import { X } from "@phosphor-icons/react";
 
 /** A modal <dialog>: closes on Esc, the close button, or a click on the backdrop. */
 export function Modal({
   open,
   onClose,
+  onKeyDown,
   title,
+  headerContent,
   className,
   children,
 }: {
   open: boolean;
   onClose: () => void;
+  onKeyDown?: KeyboardEventHandler<HTMLDialogElement>;
   title: ReactNode;
+  headerContent?: ReactNode;
   className?: string;
   children: ReactNode;
 }) {
@@ -34,6 +38,7 @@ export function Modal({
       className={className ? `modal ${className}` : "modal"}
       aria-labelledby={titleId}
       onClose={onClose}
+      onKeyDown={onKeyDown}
       // A press on the backdrop lands on the dialog element itself.
       onPointerDown={(event) => { pressedOnBackdrop.current = event.target === event.currentTarget; }}
       onClick={(event) => {
@@ -43,7 +48,8 @@ export function Modal({
     >
       <div className="modal__body">
         <header className="modal__header">
-          <h2 id={titleId}>{title}</h2>
+          <h2 id={titleId} hidden={headerContent !== undefined}>{title}</h2>
+          {headerContent}
           <button type="button" className="icon-button" onClick={onClose} aria-label="Закрыть">
             <X weight="bold" aria-hidden="true" />
           </button>

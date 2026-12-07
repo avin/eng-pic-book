@@ -247,6 +247,106 @@ button:focus-visible,
 
 .modal__header h2 { margin: 0; font-size: 17px; }
 
+.practice {
+  width: 90vw;
+  height: 90dvh;
+  max-width: none;
+  max-height: none;
+}
+
+.practice .modal__body {
+  height: 100%;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 12px;
+  padding-inline: clamp(8px, 2vw, 18px);
+}
+
+.practice .modal__header { align-items: flex-start; gap: 8px; }
+
+.practice__toolbar {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  font-size: 14px;
+}
+
+.practice__toolbar select {
+  min-height: 32px;
+  padding-inline: 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: white;
+  color: inherit;
+}
+
+.practice__toolbar select:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+.practice__progress {
+  margin-left: auto;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.practice__exercise {
+  display: grid;
+  grid-template-columns: clamp(36px, 7vw, 76px) minmax(0, 1fr) clamp(36px, 7vw, 76px);
+  align-items: center;
+  gap: clamp(4px, 2vw, 24px);
+}
+
+.practice__arrow { height: min(100%, 112px); min-height: 44px; }
+
+.practice__arrow svg { width: clamp(22px, 4vw, 44px); height: auto; }
+
+.practice__card {
+  display: grid;
+  align-self: stretch;
+  align-content: safe center;
+  justify-self: center;
+  width: min(100%, 54rem);
+  min-height: 0;
+  padding: 6px;
+  overflow: auto;
+  outline: none;
+  text-align: center;
+  font-size: clamp(20px, 3.8vw, 42px);
+  overflow-wrap: anywhere;
+  touch-action: pan-y pinch-zoom;
+}
+
+.practice__prompt { margin: 0 0 clamp(12px, 3dvh, 30px); }
+
+.practice__answer {
+  width: 100%;
+  padding: 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  overflow-wrap: anywhere;
+}
+
+.practice__answer--masked { background: var(--accent); }
+.practice__answer--masked span { visibility: hidden; }
+.practice__status { margin: 0; color: var(--muted); font-size: 16px; }
+
+.settings { max-height: calc(100dvh - 24px); }
+
+.settings__language {
+  display: grid;
+  min-width: 0;
+  gap: 12px;
+  margin: 0;
+  padding: 8px 10px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.settings__language legend { padding-inline: 5px; font-size: 14px; font-weight: 650; }
+
 .settings__row {
   display: flex;
   align-items: center;
