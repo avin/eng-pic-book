@@ -8,7 +8,6 @@ import { Modal } from "./Modal";
 import { speak, speechSupported, stopSpeaking } from "./speech";
 import type { Settings, SpeechLanguage } from "./speech";
 
-type Mode = "words" | "sentences";
 type Deck = Example[] | "loading" | "error";
 
 const ROUND_PAUSE = 1800;
@@ -63,7 +62,7 @@ export function PagePractice({ page, words, settings, updateSettings }: {
 }) {
   const wordIds = useMemo(() => [...new Set(page.labels.map((label) => label.wordId))], [page]);
   const [open, setOpen] = useState(false);
-  const [mode, setMode] = useState<Mode>("words");
+  const mode = settings.practiceMode;
   const [deck, setDeck] = useState<Deck>([]);
   const [index, setIndex] = useState(0);
   const [roundPending, setRoundPending] = useState(false);
@@ -120,8 +119,8 @@ export function PagePractice({ page, words, settings, updateSettings }: {
     cardArea.current?.scrollTo(0, 0);
   }
 
-  function start(nextMode: Mode) {
-    setMode(nextMode);
+  function start(nextMode: Settings["practiceMode"]) {
+    if (nextMode !== mode) updateSettings({ practiceMode: nextMode });
     setDeck(nextMode === "sentences" ? "loading" : shuffle(wordIds.map((id) => ({
       ru: words[id].russian, en: words[id].english,
     }))));
@@ -222,7 +221,7 @@ export function PagePractice({ page, words, settings, updateSettings }: {
   return (
     <>
       <button type="button" className="icon-button" aria-label="Тренировка перевода" title="Тренировка перевода"
-        aria-haspopup="dialog" disabled={wordIds.length === 0} onClick={() => { start("words"); setOpen(true); }}>
+        aria-haspopup="dialog" disabled={wordIds.length === 0} onClick={() => { start(mode); setOpen(true); }}>
         <GraduationCap weight="bold" aria-hidden="true" />
       </button>
       <Modal open={open} onClose={() => setOpen(false)} onKeyDown={onKeyDown}

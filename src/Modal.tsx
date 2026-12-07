@@ -37,7 +37,10 @@ export function Modal({
       ref={dialogRef}
       className={className ? `modal ${className}` : "modal"}
       aria-labelledby={titleId}
-      onClose={onClose}
+      onClose={(event) => {
+        // A queued close event can arrive after the dialog has reopened.
+        if (!event.currentTarget.open) onClose();
+      }}
       onKeyDown={onKeyDown}
       // A press on the backdrop lands on the dialog element itself.
       onPointerDown={(event) => { pressedOnBackdrop.current = event.target === event.currentTarget; }}
