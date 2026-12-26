@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p126-12-package",
+  "english": "package",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бандероль", "посылка"],
+      "meaning": "Пакет или коробка с вещами, которые отправляют по почте или доставляют курьером.",
+      "inBook": true,
+      "examples": [
+        { "en": "A package arrived for you this morning.", "ru": "Сегодня утром для вас пришла бандероль." },
+        { "en": "The package is too big to go through the letterbox.", "ru": "Посылка слишком большая, чтобы пролезть в почтовый ящик." },
+        { "en": "She opened the package and found a book inside.", "ru": "Она открыла посылку и нашла внутри книгу." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["упаковывать", "упаковать"],
+      "meaning": "Положить товар в упаковку, обычно для продажи или отправки.",
+      "examples": [
+        { "en": "The biscuits are packaged in small paper boxes.", "ru": "Печенье упаковано в маленькие бумажные коробочки." },
+        { "en": "They package the gifts in red paper.", "ru": "Они упаковывают подарки в красную бумагу." },
+        { "en": "The company packages its tea in tins.", "ru": "Компания упаковывает свой чай в жестяные банки." }
+      ]
+    }
+  ]
+}

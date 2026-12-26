@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-14-canoeing",
+  "english": "canoeing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гребля на каноэ"],
+      "meaning": "Гребля на каноэ — как отдых на воде, так и вид спорта; гребец сидит или стоит на коленях и гребёт веслом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Canoeing is a great way to explore quiet rivers and lakes.", "ru": "Гребля на каноэ — отличный способ исследовать тихие реки и озёра." },
+        { "en": "We went canoeing on the lake all afternoon.", "ru": "Мы весь день катались на каноэ по озеру." },
+        { "en": "The school offers canoeing as part of its summer camp.", "ru": "В летнем лагере школы есть гребля на каноэ." }
+      ]
+    }
+  ]
+}

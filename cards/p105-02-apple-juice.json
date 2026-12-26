@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-02-apple-juice",
+  "english": "apple juice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["яблочный сок"],
+      "meaning": "Сок, выжатый из яблок. Один из самых распространённых соков для детей.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children asked for apple juice with their lunch.", "ru": "Дети попросили яблочный сок к обеду." },
+        { "en": "Apple juice is a healthy drink for kids.", "ru": "Яблочный сок — полезный напиток для детей." },
+        { "en": "She spilled apple juice on the new carpet.", "ru": "Она пролила яблочный сок на новый ковёр." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-02-silver-fur",
+  "english": "silver fur",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пихта"],
+      "meaning": "Высокое хвойное дерево с мягкими плоскими иглами, которые снизу светлее; растёт в горах и на севере и кажется серебристым.",
+      "inBook": true,
+      "examples": [
+        { "en": "A silver fur stood at the edge of the mountain forest.", "ru": "На краю горного леса росла пихта." },
+        { "en": "The silver fur trees have soft, flat needles.", "ru": "У пихт мягкие плоские иглы." },
+        { "en": "The silver fur was tall and perfectly straight.", "ru": "Пихта была высокой и очень прямой." }
+      ]
+    }
+  ],
+  "note": "В английском для пихты обычно используют слово fir."
+}

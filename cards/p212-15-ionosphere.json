@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-15-ionosphere",
+  "english": "ionosphere",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ионосфера"],
+      "meaning": "Слой верхней атмосферы, насыщенный заряженными частицами (ионами), который отражает и пропускает радиоволны.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ionosphere helps radio signals travel around the world.", "ru": "Ионосфера помогает радиосигналам распространяться по всему миру." },
+        { "en": "Solar storms can disturb the ionosphere.", "ru": "Солнечные бури могут нарушать работу ионосферы." },
+        { "en": "Satellite signals pass through the ionosphere on their way to Earth.", "ru": "Сигналы спутников проходят через ионосферу на пути к Земле." }
+      ]
+    }
+  ]
+}

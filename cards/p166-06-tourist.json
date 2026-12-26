@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p166-06-tourist",
+  "english": "tourist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["турист"],
+      "meaning": "Человек, который путешествует ради отдыха и знакомства с другими местами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The square was full of tourists taking photographs.", "ru": "Площадь была полна туристов, которые фотографировались." },
+        { "en": "As a tourist, you can buy a day pass for the buses.", "ru": "Как турист, вы можете купить проездной на день на автобусы." }
+      ]
+    }
+  ]
+}

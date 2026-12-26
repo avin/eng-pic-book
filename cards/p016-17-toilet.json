@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-17-toilet",
+  "english": "toilet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["унитаз"],
+      "meaning": "Фарфоровое сантехническое приспособление с чашей и сиденьем, которым пользуются в туалетной комнате или ванной.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please put the lid down after you use the toilet.", "ru": "Пожалуйста, опускайте крышку после того, как воспользуетесь унитазом." },
+        { "en": "The toilet keeps running, so we need a plumber.", "ru": "Из унитаза постоянно течёт вода, нужен сантехник." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["туалет", "уборная"],
+      "meaning": "Помещение, где находится унитаз; туалетная комната. В разговоре часто говорят просто «туалет», спрашивая, где его найти.",
+      "examples": [
+        { "en": "The toilet is at the end of the corridor.", "ru": "Туалет находится в конце коридора." },
+        { "en": "Could you tell me where the toilet is, please?", "ru": "Скажите, пожалуйста, где здесь туалет?" }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "go to the toilet", "ru": "сходить в туалет" }
+  ],
+  "note": "В британском разговорном английском туалет часто называют «loo»."
+}

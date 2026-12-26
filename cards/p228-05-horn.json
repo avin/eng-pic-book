@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-05-horn",
+  "english": "horn",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рог"],
+      "meaning": "Твёрдый изогнутый выступ на голове некоторых животных, например быков, коз и носорогов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The goat has two curved horns on its head.", "ru": "У козы на голове два изогнутых рога." },
+        { "en": "The bull lowered its horns and charged at the fence.", "ru": "Бык опустил рога и бросился на изгородь." },
+        { "en": "A rhinoceros has a horn on the end of its nose.", "ru": "У носорога рог на конце носа." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клаксон", "гудок"],
+      "meaning": "Устройство в автомобиле, которое издаёт громкий сигнал, чтобы предупредить других водителей или пешеходов.",
+      "examples": [
+        { "en": "The driver sounded the horn to warn the cyclist.", "ru": "Водитель нажал на клаксон, чтобы предупредить велосипедиста." },
+        { "en": "Please don't use your car horn in the middle of the night.", "ru": "Пожалуйста, не сигналите машиной посреди ночи." },
+        { "en": "A lorry's horn sounded loudly behind us.", "ru": "Позади нас громко загудел грузовик." }
+      ]
+    }
+  ]
+}

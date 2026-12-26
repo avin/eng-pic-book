@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-09-shears",
+  "english": "shears",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["садовые ножницы", "ножницы для стрижки"],
+      "meaning": "Большие ножницы с двумя длинными лезвиями, которыми стригут траву, кусты и живую изгородь.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use shears to trim the edges of the lawn.", "ru": "Используйте садовые ножницы, чтобы подстричь края газона." },
+        { "en": "The hedge needs cutting with shears twice a year.", "ru": "Живую изгородь нужно стричь садовыми ножницами два раза в год." },
+        { "en": "Grandma's shears are older than my mum.", "ru": "Бабушкины садовые ножницы старше моей мамы." }
+      ]
+    }
+  ],
+  "note": "Слово обычно используется во множественном числе: «пара ножниц», «a pair of shears»."
+}

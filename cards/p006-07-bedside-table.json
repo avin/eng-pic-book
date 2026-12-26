@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p006-07-bedside-table",
+  "english": "bedside table",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прикроватная тумбочка", "тумбочка"],
+      "meaning": "Небольшой столик рядом с кроватью, на котором держат лампу, часы, очки или книгу.",
+      "inBook": true,
+      "examples": [
+        { "en": "He put his glasses on the bedside table.", "ru": "Он положил очки на прикроватную тумбочку." },
+        { "en": "There is a glass of water on the bedside table.", "ru": "На прикроватной тумбочке стоит стакан воды." }
+      ]
+    }
+  ]
+}

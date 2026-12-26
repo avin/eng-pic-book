@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-16-belt",
+  "english": "belt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пояс", "ремень"],
+      "meaning": "Полоска кожи или ткани, которую надевают на талию, чтобы держать брюки или платье.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pulled his belt tighter around his waist.", "ru": "Он затянул пояс потуже на талии." },
+        { "en": "Buy a new leather belt for those jeans.", "ru": "Купи новый кожаный ремень к этим джинсам." },
+        { "en": "She wore a wide belt with her dress.", "ru": "С платьем она носила широкий пояс." }
+      ]
+    }
+  ]
+}

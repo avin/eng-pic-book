@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p035-07-patient",
+  "english": "patient",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пациент", "больной"],
+      "meaning": "Человек, который лечится у врача или находится на лечении в больнице.",
+      "inBook": true,
+      "examples": [
+        { "en": "The patient is waiting to see the doctor.", "ru": "Пациент ждёт приёма у врача." },
+        { "en": "The nurse took the patient's temperature.", "ru": "Медсестра измерила пациенту температуру." },
+        { "en": "Patients often wait about twenty minutes in the waiting room.", "ru": "Пациентам часто приходится ждать около двадцати минут в приёмной." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["терпеливый"],
+      "meaning": "Спокойно переносящий ожидание, трудности или раздражение, не теряя выдержки.",
+      "examples": [
+        { "en": "Be patient, the bus will be here soon.", "ru": "Будь терпелив, автобус скоро придёт." },
+        { "en": "She is very patient with young children.", "ru": "Она очень терпелива с маленькими детьми." },
+        { "en": "He waited patiently in the queue.", "ru": "Он терпеливо ждал в очереди." }
+      ]
+    }
+  ]
+}

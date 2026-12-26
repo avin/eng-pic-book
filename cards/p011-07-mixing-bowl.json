@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-07-mixing-bowl",
+  "english": "mixing bowl",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чаша", "миска"],
+      "meaning": "Большая глубокая посуда, в которой смешивают ингредиенты при приготовлении еды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Whisk the eggs and sugar in a large mixing bowl.", "ru": "Взбейте яйца с сахаром в большой миске." },
+        { "en": "She poured the flour into the mixing bowl.", "ru": "Она высыпала муку в миску." },
+        { "en": "Wash the mixing bowl before you start the cake.", "ru": "Вымойте миску, прежде чем начинать готовить торт." }
+      ]
+    }
+  ]
+}

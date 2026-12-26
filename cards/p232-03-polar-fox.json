@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-03-polar-fox",
+  "english": "polar fox",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["песец"],
+      "meaning": "Небольшая северная лисица с густым белым мехом, живущая в тундре и в Арктике.",
+      "inBook": true,
+      "examples": [
+        { "en": "The polar fox has thick white fur to keep it warm.", "ru": "Песец согревается густым белым мехом." },
+        { "en": "We saw a polar fox near the edge of the ice.", "ru": "Мы увидели песца у края льдины." }
+      ]
+    }
+  ]
+}

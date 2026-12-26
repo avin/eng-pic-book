@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p014-13-nappy-rash-cream",
+  "english": "nappy rash cream",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крем против сыпи", "крем от опрелостей"],
+      "meaning": "Мазь или крем, которым смазывают кожу малыша, если её раздражает подгузник.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put a thin layer of nappy rash cream on her bottom after each change.", "ru": "После каждой смены подгузника наносите тонкий слой крема от опрелостей на попку малышки." },
+        { "en": "The nappy rash cream cleared up the redness in two days.", "ru": "Крем от опрелостей убрал покраснение за два дня." },
+        { "en": "Ask the pharmacist which nappy rash cream is safe for newborns.", "ru": "Спросите в аптеке, какой крем против сыпи безопасен для новорождённых." }
+      ]
+    }
+  ],
+  "note": "В британском английском подгузник называется nappy, в американском — diaper, поэтому и крем называется nappy rash cream."
+}

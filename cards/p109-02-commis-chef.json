@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p109-02-commis-chef",
+  "english": "commis chef",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["младший повар", "помощник повара"],
+      "meaning": "Начинающий повар на кухне ресторана, который работает под руководством шеф-повара и готовит простые блюда или гарниры.",
+      "inBook": true,
+      "examples": [
+        { "en": "The commis chef prepared the vegetables for the main course.", "ru": "Младший повар приготовил овощи для основного блюда." },
+        { "en": "She started as a commis chef and is now head chef.", "ru": "Она начинала младшим поваром, а теперь она шеф-повар." }
+      ]
+    }
+  ]
+}

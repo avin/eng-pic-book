@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-11-serenade",
+  "english": "serenade",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["серенада"],
+      "meaning": "Лирическая песня или мелодия о любви, которую исполняют обычно под окном возлюбленной.",
+      "inBook": true,
+      "examples": [
+        { "en": "The musician played a romantic serenade on his violin.", "ru": "Музыкант сыграл романтическую серенаду на скрипке." },
+        { "en": "They danced to a soft serenade by the orchestra.", "ru": "Они танцевали под мягкую серенаду в исполнении оркестра." },
+        { "en": "The lovers listened to a serenade at sunset.", "ru": "Влюблённые слушали серенаду на закате." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["исполнять серенаду"],
+      "meaning": "Петь или играть для кого-то, обычно под окном или на балконе, в знак любви.",
+      "examples": [
+        { "en": "He serenaded her with a guitar under the window.", "ru": "Он пел ей под окном, аккомпанируя себе на гитаре." },
+        { "en": "The band serenaded the newlyweds at the wedding.", "ru": "На свадьбе группа исполнила серенаду молодожёнам." },
+        { "en": "Friends gathered to serenade the old couple.", "ru": "Друзья собрались, чтобы спеть серенаду пожилой паре." }
+      ]
+    }
+  ]
+}

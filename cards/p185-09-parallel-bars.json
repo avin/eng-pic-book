@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p185-09-parallel-bars",
+  "english": "parallel bars",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["параллельные брусья"],
+      "meaning": "Снаряд спортивной гимнастики: два параллельных бруса одинаковой высоты, на которых выполняют упражнения в упоре.",
+      "inBook": true,
+      "examples": [
+        { "en": "The gymnast swung between the parallel bars.", "ru": "Гимнастка качалась между параллельными брусьями." },
+        { "en": "She balanced on the parallel bars with straight arms.", "ru": "Она держала равновесие на параллельных брусьях, выпрямив руки." },
+        { "en": "He trained on the parallel bars three times a week.", "ru": "Он тренировался на параллельных брусьях три раза в неделю." }
+      ]
+    }
+  ]
+}

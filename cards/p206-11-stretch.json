@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p206-11-stretch",
+  "english": "stretch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["растяжка", "растягивание"],
+      "meaning": "Медленное упражнение, при котором мышцу тянут в крайнее положение и удерживают его, чтобы стать гибче.",
+      "inBook": true,
+      "examples": [
+        { "en": "I do a five-minute stretch before going to bed.", "ru": "Перед сном я делаю пятиминутную растяжку." },
+        { "en": "A gentle stretch after running helps your muscles relax.", "ru": "Лёгкая растяжка после бега помогает мышцам расслабиться." },
+        { "en": "I felt a stretch across my chest as I raised my arms.", "ru": "Когда я поднял руки, почувствовал натяжение в груди." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["растягивать", "потянуться"],
+      "meaning": "Вытягивать мышцы или тело в длину, например во время разминки или после тренировки.",
+      "examples": [
+        { "en": "Stretch your arms above your head and hold for five seconds.", "ru": "Потянись руками вверх и задержись на пять секунд." },
+        { "en": "Always stretch your legs before you start running.", "ru": "Перед бегом всегда растягивай ноги." },
+        { "en": "The cat stretched lazily in the sun.", "ru": "Кошка лениво потянулась на солнце." }
+      ]
+    }
+  ]
+}

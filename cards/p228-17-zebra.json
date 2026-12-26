@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-17-zebra",
+  "english": "zebra",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зебра"],
+      "meaning": "Африканское копытное животное, похожее на лошадь, с чёрно-белыми полосами по всему телу.",
+      "inBook": true,
+      "examples": [
+        { "en": "A zebra ran across the grassy plain with the herd.", "ru": "Зебра бежала по травянистой равнине вместе со стадом." },
+        { "en": "Each zebra has its own pattern of stripes.", "ru": "У каждой зебры свой рисунок полос." },
+        { "en": "Zebras are related to horses and donkeys.", "ru": "Зебры родственны лошадям и ослам." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Use the zebra crossing to get across the road.", "ru": "Переходите дорогу по пешеходному переходу." }
+  ]
+}

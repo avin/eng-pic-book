@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-02-froth",
+  "english": "froth",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пена", "пенка"],
+      "meaning": "Пена из мелких пузырьков, например на взбитом молоке, пиве или капучино.",
+      "inBook": true,
+      "examples": [
+        { "en": "The froth on her cappuccino was thick and creamy.", "ru": "Пенка на её капучино была густой и кремовой." },
+        { "en": "Blow gently on the froth to cool it down.", "ru": "Осторожно подуйте на пенку, чтобы остудить напиток." },
+        { "en": "The beer had a thick white froth on top.", "ru": "У пива сверху была густая белая пена." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["взбивать", "вспенивать"],
+      "meaning": "Взбивать молоко или сливки паром или миксером, чтобы получилась пена, например для капучино.",
+      "examples": [
+        { "en": "Froth the milk until it doubles in volume.", "ru": "Взбейте молоко, пока его объём не удвоится." },
+        { "en": "The barista frothed the milk with steam.", "ru": "Бариста вспенил молоко паром." },
+        { "en": "Frothing milk takes only a few seconds with this machine.", "ru": "Вспенивание молока занимает всего несколько секунд в этой машине." }
+      ]
+    }
+  ]
+}

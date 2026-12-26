@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-04-rib",
+  "english": "rib",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ребро"],
+      "meaning": "Одна из изогнутых костей, которые образуют грудную клетку и защищают лёгкие и сердце.",
+      "inBook": true,
+      "examples": [
+        { "en": "He cracked a rib when he fell off the ladder.", "ru": "Он сломал ребро, упав с лестницы." },
+        { "en": "You can feel your ribs when you breathe deeply.", "ru": "При глубоком вдохе можно почувствовать свои рёбра." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["подшучивать", "дразнить"],
+      "meaning": "Разговорное: дразнить кого-либо, обычно беззлобно, подшучивая над ним.",
+      "examples": [
+        { "en": "My friends always rib me about my accent.", "ru": "Друзья всегда подшучивают над моим акцентом." },
+        { "en": "Don't rib him too much, he takes things seriously.", "ru": "Не дразни его слишком сильно, он всё воспринимает всерьёз." }
+      ]
+    }
+  ]
+}

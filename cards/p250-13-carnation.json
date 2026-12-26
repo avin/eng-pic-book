@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-13-carnation",
+  "english": "carnation",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гвоздика"],
+      "meaning": "Садовый или срезанный цветок с плотными махровыми лепестками с бахромой по краю; часто дарят на праздники.",
+      "inBook": true,
+      "examples": [
+        { "en": "He gave her a bunch of pink carnations.", "ru": "Он подарил ей букет розовых гвоздик." },
+        { "en": "Carnations last a long time in a vase of water.", "ru": "Гвоздики долго стоят в вазе с водой." },
+        { "en": "The florist sells white and red carnations.", "ru": "Флорист продаёт белые и красные гвоздики." }
+      ]
+    }
+  ]
+}

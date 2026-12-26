@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p175-08-ice-hockey-rink",
+  "english": "ice hockey rink",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хоккейная площадка", "хоккейная коробка"],
+      "meaning": "Ледовая площадка для игры в хоккей, которую с четырёх сторон ограждают высокие борта.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ice hockey rink was full of cheering fans.", "ru": "Хоккейная площадка была полна кричащих болельщиков." },
+        { "en": "We spent the afternoon skating around the ice hockey rink.", "ru": "Мы провели день, катаясь по хоккейной площадке." }
+      ]
+    }
+  ]
+}

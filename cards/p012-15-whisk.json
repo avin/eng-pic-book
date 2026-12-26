@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-15-whisk",
+  "english": "whisk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["венчик"],
+      "meaning": "Кухонный инструмент из проволочных петель на ручке, которым взбивают яйца, сливки и соусы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a whisk to beat the eggs until smooth.", "ru": "Взбейте яйца венчиком до однородности." },
+        { "en": "This metal whisk is great for making custard.", "ru": "Этим металлическим венчиком удобно готовить заварной крем." },
+        { "en": "Wash the whisk well after you use it.", "ru": "Хорошо промойте венчик после использования." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["взбивать", "взбить"],
+      "meaning": "Быстро перемешивать яйца, сливки или смесь, чтобы они стали густыми и воздушными.",
+      "examples": [
+        { "en": "Whisk the egg whites until they are stiff.", "ru": "Взбивайте белки, пока они не станут густыми." },
+        { "en": "Whisk the cream with the sugar for two minutes.", "ru": "Взбейте сливки с сахаром в течение двух минут." },
+        { "en": "She whisked the sauce to remove the lumps.", "ru": "Она взбила соус, чтобы убрать комочки." }
+      ]
+    }
+  ]
+}

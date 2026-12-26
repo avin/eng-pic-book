@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-03-saddle",
+  "english": "saddle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["седло"],
+      "meaning": "Кожаное сиденье, которое крепят на спине лошади, чтобы ездить верхом; также седло велосипеда.",
+      "inBook": true,
+      "examples": [
+        { "en": "The leather saddle was old but very comfortable.", "ru": "Кожаное седло было старым, но очень удобным." },
+        { "en": "He adjusted the stirrups on the saddle before riding.", "ru": "Перед поездкой он подогнал стремена на седле." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["оседлать", "седлать"],
+      "meaning": "Надеть седло на лошадь перед верховой ездой.",
+      "examples": [
+        { "en": "The groom saddled the horse before the race.", "ru": "Конюх оседлал лошадь перед скачками." },
+        { "en": "Can you saddle the pony for me?", "ru": "Можешь оседлать для меня пони?" }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "saddle someone with something", "ru": "взвалить на кого-то что-то (неприятное)" }
+  ]
+}

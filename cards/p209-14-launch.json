@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-14-launch",
+  "english": "launch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["запуск"],
+      "meaning": "Старт ракеты или космического аппарата с Земли.",
+      "inBook": true,
+      "examples": [
+        { "en": "The launch was delayed by bad weather.", "ru": "Запуск отложили из-за плохой погоды." },
+        { "en": "Thousands of people watched the launch on television.", "ru": "Тысячи людей смотрели запуск по телевизору." },
+        { "en": "The launch of the new satellite is next week.", "ru": "Запуск нового спутника состоится на следующей неделе." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["запускать", "спускать на воду", "выпускать"],
+      "meaning": "Отправить ракету или аппарат в полёт; также спустить корабль на воду или вывести на рынок новый продукт.",
+      "examples": [
+        { "en": "They will launch the rocket at dawn.", "ru": "Ракету запустят на рассвете." },
+        { "en": "The company will launch a new phone in March.", "ru": "Компания выпустит новый телефон в марте." },
+        { "en": "The crew launched the lifeboat into the sea.", "ru": "Экипаж спустил спасательную шлюпку на воду." }
+      ]
+    }
+  ]
+}

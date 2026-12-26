@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-16-eclipse",
+  "english": "eclipse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["затмение"],
+      "meaning": "Момент, когда одно небесное тело закрывает собой другое: Луна — Солнце или Земля — Луну.",
+      "inBook": true,
+      "examples": [
+        { "en": "A total solar eclipse turned the day into night.", "ru": "Полное солнечное затмение превратило день в ночь." },
+        { "en": "We watched the lunar eclipse through a telescope.", "ru": "Мы наблюдали лунное затмение в телескоп." },
+        { "en": "The eclipse lasted about three minutes.", "ru": "Затмение длилось около трёх минут." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["затмевать", "превосходить"],
+      "meaning": "Делать что-то менее заметным или значимым на фоне другого; также значит превзойти кого-то.",
+      "examples": [
+        { "en": "Her success eclipsed all of her earlier achievements.", "ru": "Её успех затмил все прежние достижения." },
+        { "en": "The new film eclipsed the others at the awards.", "ru": "Новый фильм на церемонии награждения превзошёл остальные." },
+        { "en": "The noise of the crowd almost eclipsed the music.", "ru": "Шум толпы почти полностью заглушил музыку." }
+      ]
+    }
+  ]
+}

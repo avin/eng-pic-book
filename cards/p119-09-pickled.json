@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-09-pickled",
+  "english": "pickled",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["маринованный", "солёный"],
+      "meaning": "Законсервированный в уксусе или рассоле с солью и специями; так обычно делают огурцы, лук и яйца.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pickled onions go well with cheese and crusty bread.", "ru": "Маринованный лук отлично сочетается с сыром и хрустящим хлебом." },
+        { "en": "She ate a pickled egg from the jar at the pub.", "ru": "Она съела маринованное яйцо из банки в пабе." },
+        { "en": "Pickled gherkins are often served with a cheese platter.", "ru": "Маринованные корнишоны часто подают к сырной тарелке." }
+      ]
+    }
+  ]
+}

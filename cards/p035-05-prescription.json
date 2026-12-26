@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p035-05-prescription",
+  "english": "prescription",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рецепт"],
+      "meaning": "Письменное указание врача о лекарстве, его дозе и способе приёма; по нему лекарство выдают в аптеке.",
+      "inBook": true,
+      "examples": [
+        { "en": "The doctor gave me a prescription for antibiotics.", "ru": "Врач выписал мне рецепт на антибиотики." },
+        { "en": "You need a prescription to buy this medicine.", "ru": "Чтобы купить это лекарство, нужен рецепт." },
+        { "en": "I'll collect my prescription from the chemist's.", "ru": "Я заберу лекарство по рецепту в аптеке." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "on prescription", "ru": "по рецепту" }
+  ]
+}

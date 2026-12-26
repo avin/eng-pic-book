@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-03-chest",
+  "english": "chest",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грудь", "грудная клетка"],
+      "meaning": "Передняя часть туловища между шеей и животом, где находятся лёгкие и сердце.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put her hand on her chest and took a deep breath.", "ru": "Она положила руку на грудь и глубоко вздохнула." },
+        { "en": "He has a sore chest from coughing all night.", "ru": "У него болит грудь от кашля всю ночь." },
+        { "en": "The swimmer's chest was red from the cold water.", "ru": "Грудь пловца покраснела от холодной воды." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сундук"],
+      "meaning": "Большой деревянный или металлический ящик с крышкой для хранения вещей.",
+      "examples": [
+        { "en": "He keeps his old letters in a wooden chest.", "ru": "Он хранит старые письма в деревянном сундуке." },
+        { "en": "The chest is full of old blankets.", "ru": "Сундук полон старых одеял." },
+        { "en": "Grandma's treasures are locked inside a heavy chest.", "ru": "Бабушкины сокровища заперты в тяжёлом сундуке." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Get something off your chest.", "ru": "Выговориться, облегчить душу." }
+  ]
+}

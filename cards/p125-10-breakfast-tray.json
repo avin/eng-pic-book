@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p125-10-breakfast-tray",
+  "english": "breakfast tray",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поднос с завтраком"],
+      "meaning": "Поднос с едой на завтрак, который приносят гостю прямо в номер.",
+      "inBook": true,
+      "examples": [
+        { "en": "The breakfast tray arrived at half past eight.", "ru": "Поднос с завтраком принесли в половине девятого." },
+        { "en": "She ate her toast from the breakfast tray in bed.", "ru": "Она ела тост с подноса с завтраком, лёжа в постели." },
+        { "en": "Ask for a breakfast tray if you want to eat in your room.", "ru": "Закажите поднос с завтраком, если хотите поесть в номере." }
+      ]
+    }
+  ]
+}

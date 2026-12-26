@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-11-schoolbag",
+  "english": "schoolbag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["портфель"],
+      "meaning": "Сумка, в которой ученики носят учебники и тетради в школу.",
+      "inBook": true,
+      "examples": [
+        { "en": "She packed her schoolbag before breakfast.", "ru": "Она собрала портфель перед завтраком." },
+        { "en": "He left his schoolbag on the bus.", "ru": "Он оставил портфель в автобусе." },
+        { "en": "My schoolbag is heavy with all these books.", "ru": "Мой портфель тяжёлый от всех этих книг." }
+      ]
+    }
+  ]
+}

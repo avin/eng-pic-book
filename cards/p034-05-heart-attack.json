@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p034-05-heart-attack",
+  "english": "heart attack",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сердечный приступ"],
+      "meaning": "Внезапное нарушение кровоснабжения сердца, при котором повреждается часть сердечной мышцы; требует срочной помощи.",
+      "inBook": true,
+      "examples": [
+        { "en": "He had a heart attack at the age of fifty.", "ru": "У него случился сердечный приступ в пятьдесят лет." },
+        { "en": "Call an ambulance straight away if someone has a heart attack.", "ru": "Если у кого-то случился сердечный приступ, сразу вызывайте скорую." },
+        { "en": "Smoking greatly increases the risk of a heart attack.", "ru": "Курение сильно повышает риск сердечного приступа." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "give someone a heart attack", "ru": "напугать до смерти" }
+  ]
+}

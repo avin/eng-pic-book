@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-01-romanesque",
+  "english": "Romanesque",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["романский стиль", "романский"],
+      "meaning": "Относится к архитектурному стилю Европы X–XII веков: массивные стены, полукруглые арки, небольшие окна. Обычно говорят о зданиях и церквях.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cathedral has thick walls and round arches in the Romanesque style.", "ru": "У собора толстые стены и круглые арки в романском стиле." },
+        { "en": "Many village churches in England are Romanesque.", "ru": "Многие сельские церкви в Англии построены в романском стиле." }
+      ]
+    }
+  ]
+}

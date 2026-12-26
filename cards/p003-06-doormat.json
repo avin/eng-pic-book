@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-06-doormat",
+  "english": "doormat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коврик", "придверный коврик"],
+      "meaning": "Небольшой коврик перед входной дверью, на котором вытирают обувь.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wipe your feet on the doormat before you come in.", "ru": "Вытрите ноги о коврик, прежде чем войти." },
+        { "en": "The parcel was left on the doormat.", "ru": "Посылку оставили на придверном коврике." },
+        { "en": "The doormat says Welcome in big letters.", "ru": "На коврике крупными буквами написано «Добро пожаловать»." }
+      ]
+    }
+  ]
+}

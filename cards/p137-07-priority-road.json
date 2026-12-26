@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p137-07-priority-road",
+  "english": "priority road",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["главная дорога", "дорога с преимущественным правом проезда"],
+      "meaning": "Дорога, на которой водители имеют преимущество: на пересечении со второстепенной дорогой им не нужно уступать дорогу.",
+      "inBook": true,
+      "examples": [
+        { "en": "We were on a priority road, so we did not have to give way.", "ru": "Мы ехали по главной дороге, поэтому не нужно было уступать." },
+        { "en": "The sign shows that this is a priority road.", "ru": "Знак показывает, что это главная дорога." },
+        { "en": "Give way to the traffic when you leave a side road onto the priority road.", "ru": "Выезжая со второстепенной дороги на главную, уступайте дорогу." }
+      ]
+    }
+  ]
+}

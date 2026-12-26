@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-04-roll",
+  "english": "roll",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рулон"],
+      "meaning": "Бумага, фольга, плёнка или ткань, намотанные на картонную или пластиковую трубку.",
+      "inBook": true,
+      "examples": [
+        { "en": "We need a new roll of kitchen towel.", "ru": "Нам нужен новый рулон бумажных полотенец." },
+        { "en": "She bought a roll of gift wrap for her sister's birthday.", "ru": "Она купила рулон подарочной бумаги на день рождения сестры." },
+        { "en": "The roll of tape was almost empty.", "ru": "Рулон скотча почти закончился." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["булочка", "булка"],
+      "meaning": "Небольшая круглая или продолговатая булочка из хлеба, иногда с начинкой; её едят как закуску или на обед.",
+      "examples": [
+        { "en": "He ate a cheese roll for lunch.", "ru": "На обед он съел булочку с сыром." },
+        { "en": "A sausage roll and a cup of tea, please.", "ru": "Пожалуйста, одну булочку с сосиской и чашку чая." },
+        { "en": "The bakery sells fresh rolls every morning.", "ru": "Пекарня каждое утро продаёт свежие булочки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-14-video-and-audiogoods",
+  "english": "video and audiogoods",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аудио- и видеотовары"],
+      "meaning": "Отдел или магазин, где продают телевизоры, плееры, наушники и другую технику для записи и воспроизведения звука и изображения.",
+      "inBook": true,
+      "examples": [
+        { "en": "The video and audiogoods department has the latest headphones.", "ru": "В отделе аудио- и видеотоваров есть новейшие наушники." },
+        { "en": "We bought a new television in video and audiogoods.", "ru": "Новый телевизор мы купили в отделе аудио- и видеотоваров." },
+        { "en": "Video and audiogoods are on the top floor, next to the camera shop.", "ru": "Аудио- и видеотовары находятся на верхнем этаже, рядом с фотомагазином." }
+      ]
+    }
+  ]
+}

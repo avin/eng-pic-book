@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-18-browband",
+  "english": "browband",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["налобный ремень"],
+      "meaning": "Ремень уздечки, который проходит над глазами лошади, по лбу, и поддерживает остальную часть оголовья.",
+      "inBook": true,
+      "examples": [
+        { "en": "The browband sits just above the horse's eyes.", "ru": "Налобный ремень проходит прямо над глазами лошади." },
+        { "en": "Check that the browband is not twisted before riding.", "ru": "Перед поездкой проверь, не перекручен ли налобный ремень." }
+      ]
+    }
+  ]
+}

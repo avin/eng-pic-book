@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-09-serve-v",
+  "english": "serve (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["подавать", "подавать мяч"],
+      "meaning": "В теннисе: начинать розыгрыш, ударяя мяч над сеткой в сторону соперника.",
+      "inBook": true,
+      "examples": [
+        { "en": "He served an ace to win the first game.", "ru": "Он подал эйс и выиграл первый гейм." },
+        { "en": "She serves hard, so her opponents find it difficult.", "ru": "Она подаёт сильно, поэтому соперницам трудно её принимать." },
+        { "en": "Who serves first in the doubles match?", "ru": "Кто подаёт первым в парном матче?" }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["обслуживать", "подавать на стол"],
+      "meaning": "Подавать еду или напитки гостям, а также обслуживать клиентов в магазине или кафе.",
+      "examples": [
+        { "en": "The restaurant serves breakfast until eleven o'clock.", "ru": "Ресторан подаёт завтрак до одиннадцати часов." },
+        { "en": "The waiter served us soup and bread.", "ru": "Официант подал нам суп и хлеб." },
+        { "en": "The bus serves several villages along the coast.", "ru": "Автобус обслуживает несколько деревень на побережье." }
+      ]
+    }
+  ]
+}

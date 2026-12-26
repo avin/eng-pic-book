@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-13-minutes",
+  "english": "minutes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "протокол",
+        "протокол собрания"
+      ],
+      "meaning": "Письменная запись того, что было сказано и решено на собрании или совещании.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The secretary wrote the minutes of the meeting.",
+          "ru": "Секретарь записал протокол совещания."
+        },
+        {
+          "en": "Could you send me the minutes by email?",
+          "ru": "Не могли бы вы прислать мне протокол по электронной почте?"
+        },
+        {
+          "en": "The minutes show that we agreed to delay the project.",
+          "ru": "В протоколе записано, что мы решили отложить проект."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "минуты"
+      ],
+      "meaning": "Единицы времени, равные шестидесяти секундам; во множественном числе обозначают отрезок времени.",
+      "examples": [
+        {
+          "en": "The bus will be here in five minutes.",
+          "ru": "Автобус будет здесь через пять минут."
+        },
+        {
+          "en": "The meeting lasts about forty minutes.",
+          "ru": "Совещание длится около сорока минут."
+        }
+      ]
+    }
+  ],
+  "note": "В значении «протокол» слово употребляется только во множественном числе."
+}

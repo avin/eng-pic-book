@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-12-fish-slice",
+  "english": "fish slice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лопатка для рыбы", "лопатка"],
+      "meaning": "Плоская лопатка с прорезями, которой переворачивают и снимают рыбу или другую хрупкую еду со сковороды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Turn the fillet over carefully with a fish slice.", "ru": "Аккуратно переверните филе лопаткой для рыбы." },
+        { "en": "Lift the salmon out of the pan with a fish slice.", "ru": "Снимите лосось со сковороды лопаткой." },
+        { "en": "This fish slice is thin enough to slide under the fish.", "ru": "Эта лопатка достаточно тонкая, чтобы подсунуть её под рыбу." }
+      ]
+    }
+  ],
+  "note": "В британском английском такую лопатку называют fish slice; в американском — spatula."
+}

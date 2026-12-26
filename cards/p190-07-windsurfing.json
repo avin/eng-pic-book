@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-07-windsurfing",
+  "english": "windsurfing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["виндсёрфинг"],
+      "meaning": "Вид водного спорта и отдыха: катание на доске с парусом, которым управляют руками и наклонами тела.",
+      "inBook": true,
+      "examples": [
+        { "en": "Windsurfing is much harder than it looks at first.", "ru": "Виндсёрфинг гораздо сложнее, чем кажется на первый взгляд." },
+        { "en": "We took a windsurfing lesson on the lake.", "ru": "Мы взяли урок виндсёрфинга на озере." },
+        { "en": "Strong winds make windsurfing exciting but dangerous for beginners.", "ru": "Сильный ветер делает виндсёрфинг захватывающим, но опасным для новичков." }
+      ]
+    }
+  ]
+}

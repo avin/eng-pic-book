@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-13-tip",
+  "english": "tip",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["наконечник", "кончик"],
+      "meaning": "Самая верхняя или заострённая часть предмета, например зонтика, карандаша или ботинка.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tip of the pencil has broken again.", "ru": "Кончик карандаша снова сломался." },
+        { "en": "Be careful, the metal tip of the umbrella is sharp.", "ru": "Осторожно, металлический наконечник зонта острый." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чаевые"],
+      "meaning": "Небольшая сумма денег, которую оставляют официанту, таксисту или другому работнику сверх оплаты за услугу, как благодарность.",
+      "examples": [
+        { "en": "We left a tip of ten per cent for the waiter.", "ru": "Мы оставили официанту чаевые в десять процентов." },
+        { "en": "Taxi drivers in London don't always expect a tip.", "ru": "Таксисты в Лондоне не всегда ждут чаевых." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["совет", "полезный совет"],
+      "meaning": "Короткое практическое указание, которое помогает быстрее или лучше что-то сделать.",
+      "examples": [
+        { "en": "Here's a useful tip: check the oil before a long drive.", "ru": "Вот полезный совет: проверь масло перед долгой поездкой." },
+        { "en": "She gave me a good tip for cooking rice.", "ru": "Она дала мне хороший совет, как готовить рис." }
+      ]
+    }
+  ]
+}

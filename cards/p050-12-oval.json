@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-12-oval",
+  "english": "oval",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["овал"],
+      "meaning": "Замкнутая плавная фигура, похожая на вытянутый круг или яйцо.",
+      "inBook": true,
+      "examples": [
+        { "en": "Draw a large oval on the paper.", "ru": "Нарисуйте на листе большой овал." },
+        { "en": "The running track is an oval with two straight sides.", "ru": "Беговая дорожка — овал с двумя прямыми сторонами." },
+        { "en": "She traced an oval around the photo.", "ru": "Она обвела фотографию овалом." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["овальный"],
+      "meaning": "Имеющий форму овала, вытянутый и округлый.",
+      "examples": [
+        { "en": "The mirror has an oval frame.", "ru": "У зеркала овальная рама." },
+        { "en": "She has an oval face and blue eyes.", "ru": "У неё овальное лицо и голубые глаза." },
+        { "en": "He kicked the oval ball across the field.", "ru": "Он пнул овальный мяч через поле." }
+      ]
+    }
+  ]
+}

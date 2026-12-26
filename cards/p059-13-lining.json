@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-13-lining",
+  "english": "lining",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подкладка"],
+      "meaning": "Внутренний слой ткани в пальто, куртке или сумке, который делает вещь аккуратнее и теплее.",
+      "inBook": true,
+      "examples": [
+        { "en": "The coat has a warm lining inside.", "ru": "Внутри пальто тёплая подкладка." },
+        { "en": "The lining of the jacket is torn near the pocket.", "ru": "Подкладка куртки порвалась около кармана." },
+        { "en": "She chose a silk lining for the dress.", "ru": "Для платья она выбрала шёлковую подкладку." }
+      ]
+    }
+  ]
+}

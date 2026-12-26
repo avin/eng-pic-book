@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p090-03-red-kidney-beans",
+  "english": "red kidney beans",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["красная фасоль"],
+      "meaning": "Крупная красная фасоль почковидной формы; перед едой её обязательно хорошо проваривают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Chilli con carne is made with red kidney beans.", "ru": "Чили кон карне готовят с красной фасолью." },
+        { "en": "Soak the red kidney beans overnight before cooking.", "ru": "Замочите красную фасоль на ночь перед готовкой." },
+        { "en": "Add a tin of red kidney beans to the salad.", "ru": "Добавьте банку красной фасоли в салат." }
+      ]
+    }
+  ],
+  "note": "Сырая красная фасоль ядовита, поэтому её всегда нужно хорошо проварить."
+}

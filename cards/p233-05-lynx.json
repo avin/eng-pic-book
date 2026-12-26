@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p233-05-lynx",
+  "english": "lynx",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рысь"],
+      "meaning": "Дикая кошка с густым мехом и кисточками на ушах, живущая в лесах Европы, Азии и Северной Америки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lynx has tufts of hair on the tips of its ears.", "ru": "У рыси на концах ушей есть кисточки из волос." },
+        { "en": "A lynx hid in the snow and waited for a rabbit.", "ru": "Рысь спряталась в снегу и ждала кролика." }
+      ]
+    }
+  ]
+}

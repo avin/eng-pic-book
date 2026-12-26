@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p002-08-shutter",
+  "english": "shutter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ставня"],
+      "meaning": "Деревянная или металлическая створка на окне снаружи дома; её закрывают для защиты от солнца, холода или взлома.",
+      "inBook": true,
+      "examples": [
+        { "en": "The shutters on the windows were closed against the sun.", "ru": "Ставни на окнах были закрыты от солнца." },
+        { "en": "She opened the shutters to let in the morning light.", "ru": "Она открыла ставни, впуская утренний свет." },
+        { "en": "The old house had green wooden shutters.", "ru": "У старого дома были зелёные деревянные ставни." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["затвор"],
+      "meaning": "Деталь фотоаппарата, которая на долю секунды открывает доступ света к плёнке или матрице при съёмке.",
+      "examples": [
+        { "en": "Press the shutter button to take the photo.", "ru": "Нажмите кнопку затвора, чтобы сделать снимок." },
+        { "en": "The camera's shutter clicked softly.", "ru": "Затвор камеры тихо щёлкнул." },
+        { "en": "Use a faster shutter speed for moving cars.", "ru": "Для движущихся машин используйте более короткую выдержку." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p080-07-jerusalem-artichoke",
+  "english": "Jerusalem artichoke",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["топинамбур", "земляная груша"],
+      "meaning": "Клубень растения подсолнечникового семейства с бугристой кожурой и хрустящей белой мякотью, похожей на имбирь. Его варят, жарят или запекают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Jerusalem artichokes taste a little like potatoes when roasted.", "ru": "Запечённый топинамбур по вкусу немного напоминает картофель." },
+        { "en": "I made a creamy soup with Jerusalem artichokes and leeks.", "ru": "Я сварил кремовый суп из топинамбура и лука-порея." },
+        { "en": "Jerusalem artichokes need only a quick scrub before cooking.", "ru": "Клубни с буграми нужно лишь быстро помыть перед готовкой." }
+      ]
+    }
+  ]
+}

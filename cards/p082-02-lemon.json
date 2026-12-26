@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-02-lemon",
+  "english": "lemon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лимон"],
+      "meaning": "Овальный жёлтый цитрусовый плод с кислым соком. Сок и цедру используют в готовке, выпечке и напитках.",
+      "inBook": true,
+      "examples": [
+        { "en": "Squeeze the juice of half a lemon over the fish.", "ru": "Выжмите сок половины лимона на рыбу." },
+        { "en": "Add a slice of lemon to your tea.", "ru": "Добавьте ломтик лимона в чай." },
+        { "en": "The lemon zest gives the cake a fresh flavour.", "ru": "Цедра лимона придаёт пирогу свежий вкус." }
+      ]
+    }
+  ]
+}

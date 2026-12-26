@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-07-floor",
+  "english": "floor",
+  "note": "В британском английском ground floor — это уровень улицы (первый этаж), а first floor — следующий за ним этаж над ним.",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пол"],
+      "meaning": "Нижняя поверхность комнаты, по которой ходят.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the books on the floor by the sofa.", "ru": "Положите книги на пол у дивана." },
+        { "en": "The floor was covered with a soft rug.", "ru": "Пол был покрыт мягким ковром." },
+        { "en": "Mind the wet floor, it has just been mopped.", "ru": "Осторожно, пол мокрый, его только что вымыли шваброй." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["этаж"],
+      "meaning": "Уровень здания, на котором расположены комнаты или квартиры.",
+      "examples": [
+        { "en": "Their flat is on the third floor.", "ru": "Их квартира находится на третьем этаже." },
+        { "en": "The lift stops on every floor.", "ru": "Лифт останавливается на каждом этаже." },
+        { "en": "The shop has three floors and a café.", "ru": "В магазине три этажа и кафе." }
+      ]
+    }
+  ]
+}

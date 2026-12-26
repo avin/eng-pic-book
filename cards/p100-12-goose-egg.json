@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-12-goose-egg",
+  "english": "goose egg",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гусиное яйцо"],
+      "meaning": "Яйцо гуся; оно заметно крупнее куриного и имеет более плотный белок.",
+      "inBook": true,
+      "examples": [
+        { "en": "Goose eggs are much larger than hen’s eggs.", "ru": "Гусиные яйца намного крупнее куриных." },
+        { "en": "The farmer sold a basket of goose eggs.", "ru": "Фермер продал корзину гусиных яиц." },
+        { "en": "One goose egg makes a very large omelette.", "ru": "Одно гусиное яйцо — это очень большой омлет." }
+      ]
+    }
+  ]
+}

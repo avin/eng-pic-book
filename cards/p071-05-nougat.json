@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p071-05-nougat",
+  "english": "nougat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нуга", "нугат"],
+      "meaning": "Мягкая сладость из взбитой карамели с орехами или фруктами; её часто кладут внутрь шоколадных батончиков.",
+      "inBook": true,
+      "examples": [
+        { "en": "The chocolate bar has a layer of nougat in the middle.", "ru": "В середине шоколадного батончика есть слой нуги." },
+        { "en": "I love the soft, chewy nougat in this box.", "ru": "Мне нравится мягкая, тягучая нуга из этой коробки." },
+        { "en": "Nougat often contains nuts, so check the label first.", "ru": "В нуге часто есть орехи, поэтому сначала проверьте этикетку." }
+      ]
+    }
+  ]
+}

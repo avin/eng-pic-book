@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-04-parallel",
+  "english": "parallel",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["параллельный"],
+      "meaning": "О прямых и плоскостях: лежащих на одинаковом расстоянии друг от друга и никогда не пересекающихся.",
+      "inBook": true,
+      "examples": [
+        { "en": "The two lines are parallel and never meet.", "ru": "Эти две прямые параллельны и никогда не пересекаются." },
+        { "en": "Draw parallel lines across the page.", "ru": "Проведите параллельные линии по всему листу." },
+        { "en": "The railway tracks run parallel to the road.", "ru": "Железнодорожные пути идут параллельно дороге." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["параллель"],
+      "meaning": "Сопоставление двух похожих явлений или сходство между ними. В географии так называют также линию широты на карте.",
+      "examples": [
+        { "en": "There is a clear parallel between the two stories.", "ru": "Между этими двумя историями есть явная параллель." },
+        { "en": "She drew a parallel between education and farming.", "ru": "Она провела параллель между образованием и сельским хозяйством." },
+        { "en": "The fortieth parallel runs across the middle of the map.", "ru": "Сороковая параллель проходит через середину карты." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "draw a parallel", "ru": "провести параллель" }
+  ]
+}

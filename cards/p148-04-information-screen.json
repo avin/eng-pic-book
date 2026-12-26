@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p148-04-information-screen",
+  "english": "information screen",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["информационное табло"],
+      "meaning": "Большой экран в аэропорту или на вокзале, где показывают время рейсов или поездов, номера выходов и платформ.",
+      "inBook": true,
+      "examples": [
+        { "en": "Check the information screen for the gate number.", "ru": "Посмотрите номер выхода на информационном табло." },
+        { "en": "The information screen shows that our flight is delayed.", "ru": "Информационное табло показывает, что наш рейс задержан." },
+        { "en": "The information screens in the hall are updated every minute.", "ru": "Информационные табло в зале обновляются каждую минуту." }
+      ]
+    }
+  ]
+}

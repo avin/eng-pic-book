@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-13-handle",
+  "english": "handle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "ручка",
+        "рукоятка"
+      ],
+      "meaning": "Часть инструмента, двери или ящика, за которую их держат или открывают.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Hold the handle firmly when you use the spade.",
+          "ru": "Крепко держите ручку, когда работаете лопатой."
+        },
+        {
+          "en": "The door handle is loose again.",
+          "ru": "Дверная ручка снова расшаталась."
+        },
+        {
+          "en": "The wooden handle of the rake has broken.",
+          "ru": "Деревянная ручка грабель сломалась."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": [
+        "справляться с",
+        "обращаться с",
+        "управлять"
+      ],
+      "meaning": "Уметь справиться с задачей, ситуацией или предметом; брать что-то в руки и работать с ним.",
+      "examples": [
+        {
+          "en": "Can you handle the heavy boxes on your own?",
+          "ru": "Ты справишься с тяжёлыми коробками один?"
+        },
+        {
+          "en": "She handles difficult customers very calmly.",
+          "ru": "Она спокойно справляется с трудными клиентами."
+        },
+        {
+          "en": "He did not know how to handle the new machine.",
+          "ru": "Он не знал, как обращаться с новой машиной."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "Fly off the handle.",
+      "ru": "Выйти из себя."
+    }
+  ]
+}

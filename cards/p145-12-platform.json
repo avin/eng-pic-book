@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-12-platform",
+  "english": "platform",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перрон", "платформа"],
+      "meaning": "Приподнятая площадка вдоль путей на вокзале, где пассажиры ждут поезд и садятся в него.",
+      "inBook": true,
+      "examples": [
+        { "en": "The train to London leaves from platform five.", "ru": "Поезд в Лондон отправляется с пятой платформы." },
+        { "en": "Please stand behind the yellow line on the platform.", "ru": "Пожалуйста, встаньте за жёлтой линией на перроне." },
+        { "en": "We waited on the platform for twenty minutes.", "ru": "Мы ждали на перроне двадцать минут." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["помост", "платформа"],
+      "meaning": "Приподнятая площадка, на которую поднимаются, чтобы выступать или стоять на виду.",
+      "examples": [
+        { "en": "The speaker stood on a wooden platform at the front.", "ru": "Выступающий стоял на деревянном помосте в передней части зала." },
+        { "en": "The band played on a platform in the park.", "ru": "Группа играла на помосте в парке." }
+      ]
+    }
+  ]
+}

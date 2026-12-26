@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-16-heel",
+  "english": "heel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "пятка"
+      ],
+      "meaning": "Задняя часть стопы, на которую опирается человек.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He got a blister on his heel from the new trainers.",
+          "ru": "От новых кроссовок у него натёрлась пятка."
+        },
+        {
+          "en": "She rubbed cream into her cracked heels.",
+          "ru": "Она втирала крем в потрескавшиеся пятки."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "каблук"
+      ],
+      "meaning": "Задняя, приподнятая часть подошвы обуви под пяткой.",
+      "examples": [
+        {
+          "en": "These shoes have heels that are too high for walking.",
+          "ru": "У этих туфель каблуки слишком высокие для ходьбы."
+        },
+        {
+          "en": "The heel of my boot came off in the rain.",
+          "ru": "Под дождём у моего ботинка отвалился каблук."
+        }
+      ]
+    }
+  ]
+}

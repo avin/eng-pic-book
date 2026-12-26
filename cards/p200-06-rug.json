@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-06-rug",
+  "english": "rug",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["попона"],
+      "meaning": "Покрывало, которое надевают на лошадь, чтобы укрыть её от холода или дождя.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put a warm rug on the horse before the cold night.", "ru": "Накинь тёплую попону на лошадь перед холодной ночью." },
+        { "en": "The rug kept the pony dry in the rain.", "ru": "Попона уберегла пони от дождя." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коврик", "половичок"],
+      "meaning": "Небольшой ковёр или коврик, который кладут на пол у двери, у кровати или у камина.",
+      "examples": [
+        { "en": "Wipe your feet on the rug before you come in.", "ru": "Вытри ноги о коврик, прежде чем войти." },
+        { "en": "The cat slept on a soft rug by the fire.", "ru": "Кошка спала на мягком коврике у камина." }
+      ]
+    }
+  ]
+}

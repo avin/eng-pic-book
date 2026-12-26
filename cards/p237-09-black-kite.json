@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-09-black-kite",
+  "english": "black kite",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коршун"],
+      "meaning": "Хищная птица семейства ястребиных с вильчатым хвостом; часто подолгу парит в воздухе, высматривая добычу.",
+      "inBook": true,
+      "examples": [
+        { "en": "A black kite circled slowly above the motorway.", "ru": "Коршун медленно кружил над автомагистралью." },
+        { "en": "We saw a black kite hunting for mice in the field.", "ru": "Мы видели, как коршун охотился на мышей в поле." },
+        { "en": "The black kite uses its forked tail to steer in the wind.", "ru": "Коршун управляет полётом с помощью вильчатого хвоста." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-07-leaf",
+  "english": "leaf",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лист"],
+      "meaning": "Плоская зелёная часть растения, которая растёт на ветке или стебле; через неё растение дышит и получает энергию от солнца.",
+      "inBook": true,
+      "examples": [
+        { "en": "A red leaf fell from the maple tree.", "ru": "С клёна упал красный лист." },
+        { "en": "The leaves turn yellow in autumn.", "ru": "Осенью листья желтеют." },
+        { "en": "Each leaf of the plant catches the sunlight.", "ru": "Каждый лист растения ловит солнечный свет." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лист бумаги", "страница"],
+      "meaning": "Отдельный лист бумаги, особенно страница в тетради или книге.",
+      "examples": [
+        { "en": "She tore a leaf out of her notebook.", "ru": "Она вырвала лист из своей тетради." },
+        { "en": "Write your name on the top leaf of the paper.", "ru": "Напиши своё имя на верхнем листе бумаги." },
+        { "en": "The old book had thin, yellow leaves.", "ru": "У старой книги были тонкие жёлтые страницы." }
+      ]
+    }
+  ]
+}

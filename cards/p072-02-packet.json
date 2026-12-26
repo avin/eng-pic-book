@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-02-packet",
+  "english": "packet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бумажный пакет", "пакетик", "пачка"],
+      "meaning": "Небольшая упаковка из бумаги, картона или пластика для сыпучих продуктов, чипсов, печенья, семян.",
+      "inBook": true,
+      "examples": [
+        { "en": "I bought a packet of crisps for the journey.", "ru": "Я купил пакетик чипсов в дорогу." },
+        { "en": "The sugar is sold in a paper packet.", "ru": "Сахар продаётся в бумажном пакете." },
+        { "en": "Open the packet carefully so the biscuits don't break.", "ru": "Открывайте пакет осторожно, чтобы печенье не сломалось." }
+      ]
+    }
+  ]
+}

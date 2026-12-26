@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-06-side-plate",
+  "english": "side plate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пирожковая тарелка", "маленькая тарелка"],
+      "meaning": "Небольшая тарелка, которую ставят слева от основной тарелки, чтобы положить хлеб, масло или десерт.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put your bread roll on the side plate.", "ru": "Положите булочку на пирожковую тарелку." },
+        { "en": "The cake came on a small side plate.", "ru": "Торт подали на маленькой тарелке." },
+        { "en": "There is a knife on the side plate for the butter.", "ru": "На пирожковой тарелке лежит нож для масла." }
+      ]
+    }
+  ]
+}

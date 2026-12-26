@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-14-bolt",
+  "english": "bolt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["засов"],
+      "meaning": "Металлическая задвижка на двери; её задвигают в скобу, чтобы дверь нельзя было открыть.",
+      "inBook": true,
+      "examples": [
+        { "en": "Slide the bolt across to lock the back door.", "ru": "Задвиньте засов, чтобы запереть заднюю дверь." },
+        { "en": "The bolt on the bathroom door was stuck.", "ru": "Засов на двери ванной заел." },
+        { "en": "Always slide the bolt before you go to bed.", "ru": "Всегда задвигайте засов перед сном." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["болт"],
+      "meaning": "Металлический стержень с резьбой и гайкой или головкой, которым скрепляют детали.",
+      "examples": [
+        { "en": "Tighten the bolts on the bike seat with a spanner.", "ru": "Затяните болты на сиденье велосипеда ключом." },
+        { "en": "The bolt has rusted and will not turn.", "ru": "Болт заржавел и не поворачивается." },
+        { "en": "Fix the shelf to the wall with two bolts.", "ru": "Прикрепите полку к стене двумя болтами." }
+      ]
+    }
+  ]
+}

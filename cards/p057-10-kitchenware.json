@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-10-kitchenware",
+  "english": "kitchenware",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["товары для кухни", "кухонная утварь"],
+      "meaning": "Посуда, сковородки, кастрюли, ножи и другие предметы для приготовления и подачи еды.",
+      "inBook": true,
+      "examples": [
+        { "en": "The kitchenware department has a sale on frying pans.", "ru": "В отделе товаров для кухни распродажа сковородок." },
+        { "en": "We bought a set of knives and kitchenware for the new flat.", "ru": "Для новой квартиры мы купили набор ножей и кухонной утвари." },
+        { "en": "Good kitchenware lasts for many years.", "ru": "Хорошая кухонная утварь служит много лет." }
+      ]
+    }
+  ]
+}

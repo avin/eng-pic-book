@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p177-06-endline",
+  "english": "endline",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лицевая линия", "задняя линия"],
+      "meaning": "Короткая линия в конце баскетбольной площадки; если мяч выходит за неё, он считается вышедшим из игры.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ball went out over the endline.", "ru": "Мяч вылетел за лицевую линию." },
+        { "en": "Players must not step over the endline when they shoot.", "ru": "Игроки не должны наступать на лицевую линию при броске." }
+      ]
+    }
+  ]
+}

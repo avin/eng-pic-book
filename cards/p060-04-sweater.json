@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-04-sweater",
+  "english": "sweater",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пуловер", "свитер", "джемпер"],
+      "meaning": "Тёплая трикотажная кофта, которую надевают через голову; обычно шерстяная, для прохладной погоды.",
+      "inBook": true,
+      "examples": [
+        { "en": "She knitted a green sweater for her brother.", "ru": "Она связала брату зелёный свитер." },
+        { "en": "It is cold, so wear a warm sweater.", "ru": "Холодно, так что надень тёплый свитер." },
+        { "en": "The wool sweater is itchy around my neck.", "ru": "Шерстяной свитер колет мне шею." }
+      ]
+    }
+  ]
+}

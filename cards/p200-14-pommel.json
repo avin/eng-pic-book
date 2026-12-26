@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-14-pommel",
+  "english": "pommel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лука седла", "лука"],
+      "meaning": "Передняя высокая часть седла, за которую всадник может держаться.",
+      "inBook": true,
+      "examples": [
+        { "en": "She gripped the pommel as the horse jumped.", "ru": "Когда лошадь прыгнула, она ухватилась за луку седла." },
+        { "en": "The saddle's pommel is made of polished wood.", "ru": "Лука седла сделана из полированного дерева." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["набалдашник"],
+      "meaning": "Утолщённый конец рукояти меча, ножа или кинжала, который удерживает руку.",
+      "examples": [
+        { "en": "The sword had a silver pommel set with a red stone.", "ru": "У меча была серебряная рукоять с набалдашником, украшенным красным камнем." },
+        { "en": "He tapped the pommel of his dagger nervously.", "ru": "Он нервно постукивал по набалдашнику своего кинжала." }
+      ]
+    }
+  ]
+}

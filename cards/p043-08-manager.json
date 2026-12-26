@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-08-manager",
+  "english": "manager",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["руководитель", "менеджер"],
+      "meaning": "Человек, который управляет работой других сотрудников, отделом или организацией и принимает решения.",
+      "inBook": true,
+      "examples": [
+        { "en": "The manager asked us to finish the report by Friday.", "ru": "Руководитель попросил нас закончить отчёт к пятнице." },
+        { "en": "She is the manager of the marketing team.", "ru": "Она руководитель отдела маркетинга." },
+        { "en": "A good manager listens to the people in her team.", "ru": "Хороший руководитель слушает людей в своей команде." }
+      ]
+    }
+  ]
+}

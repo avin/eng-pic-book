@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-02-rose-window",
+  "english": "rose window",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["роза", "окно-роза"],
+      "meaning": "Большое круглое окно с расходящимися от центра переплётами, часто со витражом; характерно для готических соборов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cathedral's rose window glows with red and blue light.", "ru": "Окно-роза собора светится красным и синим светом." },
+        { "en": "Sunlight poured through the huge rose window above the door.", "ru": "Солнечный свет лился через огромную розу над дверью." }
+      ]
+    }
+  ]
+}

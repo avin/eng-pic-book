@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p166-05-tour-bus",
+  "english": "tour bus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["туристический автобус", "экскурсионный автобус"],
+      "meaning": "Автобус, на котором туристов возят по городу и его достопримечательностям, часто с гидом.",
+      "inBook": true,
+      "examples": [
+        { "en": "We hopped on a tour bus to see the main sights.", "ru": "Мы сели в туристический автобус, чтобы посмотреть главные достопримечательности." },
+        { "en": "The open-top tour bus stops at every major landmark.", "ru": "Экскурсионный автобус с открытым верхом останавливается у каждого главного памятника." }
+      ]
+    }
+  ]
+}

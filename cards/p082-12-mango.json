@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-12-mango",
+  "english": "mango",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["манго"],
+      "meaning": "Тропический фрукт овальной формы с оранжевой сладкой мякотью и крупной плоской косточкой внутри.",
+      "inBook": true,
+      "examples": [
+        { "en": "Peel the mango and cut the flesh away from the stone.", "ru": "Очистите манго и срежьте мякоть с косточки." },
+        { "en": "A ripe mango smells sweet and gives slightly when pressed.", "ru": "Спелое манго сладко пахнет и немного поддаётся нажатию." },
+        { "en": "Mango lassi is a refreshing yoghurt drink.", "ru": "Манго-ласси — освежающий напиток на основе йогурта." }
+      ]
+    }
+  ]
+}

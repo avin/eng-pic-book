@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-16-cup-of-tea",
+  "english": "cup of tea",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чашка чая"],
+      "meaning": "Чай, налитый в чашку; в Британии чай — традиционный напиток, который пьют в любое время дня.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd love a cup of tea before we start.", "ru": "Я бы с удовольствием выпил чашку чая, прежде чем начнём." },
+        { "en": "She made us a cup of tea and some biscuits.", "ru": "Она заварила нам чашку чая и принесла печенье." },
+        { "en": "Would you like a cup of tea or a coffee?", "ru": "Хотите чашку чая или кофе?" }
+      ]
+    }
+  ]
+}

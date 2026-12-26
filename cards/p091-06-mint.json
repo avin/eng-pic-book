@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-06-mint",
+  "english": "mint",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мята"],
+      "meaning": "Пряное растение со свежим освежающим вкусом; его листья используют в чае, напитках, десертах и соусе к ягнёнку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a few leaves of mint to the lemonade.", "ru": "Добавьте в лимонад несколько листиков мяты." },
+        { "en": "Mint sauce is traditionally served with lamb.", "ru": "Мятный соус традиционно подают с бараниной." },
+        { "en": "The garden is full of wild mint.", "ru": "В саду много дикой мяты." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мятная конфетка", "мятный леденец"],
+      "meaning": "Небольшая конфета с мятным вкусом, которую кладут в рот, чтобы освежить дыхание.",
+      "examples": [
+        { "en": "She sucked a mint after her coffee.", "ru": "После кофе она положила в рот мятную конфетку." },
+        { "en": "The hotel left a mint on each pillow.", "ru": "В отеле на каждой подушке лежала конфетка." },
+        { "en": "Take a mint if you want fresher breath.", "ru": "Возьмите мятную конфетку, если хотите посвежеть." }
+      ]
+    }
+  ]
+}

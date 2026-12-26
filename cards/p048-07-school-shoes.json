@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-07-school-shoes",
+  "english": "school shoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сменная обувь", "школьная обувь"],
+      "meaning": "Удобная обувь, которую ученики носят в школе как часть школьной формы или для занятий в помещении.",
+      "inBook": true,
+      "examples": [
+        { "en": "My daughter needs new school shoes for September.", "ru": "Моей дочери к сентябрю нужна новая школьная обувь." },
+        { "en": "He polished his school shoes before the first day.", "ru": "Он начистил школьные туфли перед первым днём." },
+        { "en": "Put your school shoes in your bag tonight.", "ru": "Положи сегодня вечером сменную обувь в сумку." }
+      ]
+    }
+  ]
+}

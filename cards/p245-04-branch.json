@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-04-branch",
+  "english": "branch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ветвь", "ветка"],
+      "meaning": "Часть дерева, которая отходит от ствола; на ветвях растут листья, цветы и плоды.",
+      "inBook": true,
+      "examples": [
+        { "en": "A bird sat on a branch of the oak tree.", "ru": "Птица сидела на ветке дуба." },
+        { "en": "The branch snapped off in the storm.", "ru": "Во время бури ветка отломилась." },
+        { "en": "Some branches of the apple tree were full of fruit.", "ru": "Некоторые ветки яблони были усыпаны плодами." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["филиал", "отделение"],
+      "meaning": "Отделение компании, банка или организации, которое находится в другом месте и относится к главному.",
+      "examples": [
+        { "en": "The bank has a new branch in our town.", "ru": "В нашем городе у банка открылось новое отделение." },
+        { "en": "Our company opened a branch in Manchester.", "ru": "Наша компания открыла филиал в Манчестере." },
+        { "en": "That shop is a branch of a large chain.", "ru": "Этот магазин — филиал крупной сети." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-13-chocolate",
+  "english": "chocolate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шоколад"],
+      "meaning": "Сладкое лакомство из какао-бобов с сахаром и маслом какао. Бывает тёмным, молочным и белым.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a bar of dark chocolate, please.", "ru": "Мне, пожалуйста, плитку тёмного шоколада." },
+        { "en": "Melt the chocolate in a bowl over hot water.", "ru": "Растопите шоколад в миске на горячей воде." },
+        { "en": "The children were covered in chocolate after the party.", "ru": "После праздника дети были перемазаны шоколадом." }
+      ]
+    }
+  ]
+}

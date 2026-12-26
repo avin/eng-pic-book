@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p196-01-jab",
+  "english": "jab",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["джеб"],
+      "meaning": "Короткий прямой удар ведущей рукой. Им держат соперника на расстоянии и готовят более сильный удар.",
+      "inBook": true,
+      "examples": [
+        { "en": "Her jab kept the opponent at a distance.", "ru": "Её джеб держал соперника на расстоянии." },
+        { "en": "A good jab is quick, sharp and straight.", "ru": "Хороший джеб быстрый, резкий и прямой." },
+        { "en": "He threw a jab to test his opponent's guard.", "ru": "Он нанёс джеб, чтобы проверить защиту соперника." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["наносить джеб", "быстро бить джебом"],
+      "meaning": "Коротко и резко ударить прямой рукой, обычно ведущей, в боксе.",
+      "examples": [
+        { "en": "The boxer jabbed twice, then stepped back.", "ru": "Боксёр дважды нанёс джеб и отступил." },
+        { "en": "The coach told him to jab more often.", "ru": "Тренер велел ему чаще наносить джеб." },
+        { "en": "Keep jabbing and you will control the round.", "ru": "Продолжай бить джебом, и ты будешь контролировать раунд." }
+      ]
+    }
+  ]
+}

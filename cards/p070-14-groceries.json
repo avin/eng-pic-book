@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-14-groceries",
+  "english": "groceries",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бакалея", "продукты"],
+      "meaning": "Продукты питания для дома, которые покупают в магазине: крупы, макароны, консервы, масло, чай, молоко.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need to do the groceries before the shops close.", "ru": "Мне нужно купить продукты, пока магазины не закрылись." },
+        { "en": "We carried the groceries from the car into the kitchen.", "ru": "Мы перенесли продукты из машины на кухню." },
+        { "en": "She spends a lot on groceries every week.", "ru": "Она тратит много денег на продукты каждую неделю." }
+      ]
+    }
+  ]
+}

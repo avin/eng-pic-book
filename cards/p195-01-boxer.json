@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p195-01-boxer",
+  "english": "boxer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боксёр"],
+      "meaning": "Спортсмен, который участвует в боксёрских поединках и бьёт соперника кулаками.",
+      "inBook": true,
+      "examples": [
+        { "en": "The young boxer trained at the gym every morning.", "ru": "Молодой боксёр тренировался в спортзале каждое утро." },
+        { "en": "He is a professional boxer with twenty wins.", "ru": "Он профессиональный боксёр с двадцатью победами." },
+        { "en": "The boxer threw a fast punch at his opponent.", "ru": "Боксёр нанёс сопернику быстрый удар." }
+      ]
+    }
+  ]
+}

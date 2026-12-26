@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p221-10-tower",
+  "english": "tower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["башня"],
+      "meaning": "Высокое узкое сооружение, которое стоит отдельно или является частью замка или церкви.",
+      "inBook": true,
+      "examples": [
+        { "en": "The castle has a tall tower with a view over the valley.", "ru": "У замка высокая башня с видом на долину." },
+        { "en": "We climbed the church tower to see the whole city.", "ru": "Мы поднялись на башню церкви, чтобы посмотреть на весь город." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-08-school-bell",
+  "english": "school bell",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["школьный звонок"],
+      "meaning": "Звонок, который сигналит о начале или конце урока или перемены.",
+      "inBook": true,
+      "examples": [
+        { "en": "The school bell rang, and the children ran outside.", "ru": "Прозвенел школьный звонок, и дети выбежали на улицу." },
+        { "en": "We always wait for the school bell before going in.", "ru": "Мы всегда ждём школьного звонка, прежде чем зайти внутрь." },
+        { "en": "I didn't hear the school bell over the noise.", "ru": "Я не услышал школьного звонка из-за шума." }
+      ]
+    }
+  ]
+}

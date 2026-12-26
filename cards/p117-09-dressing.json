@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p117-09-dressing",
+  "english": "dressing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["заправка для салата", "соус для салата"],
+      "meaning": "Жидкий соус из масла, уксуса или лимонного сока и специй, которым поливают салат.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pour the French dressing over the salad.", "ru": "Полейте салат французской заправкой." },
+        { "en": "Add the dressing just before serving, so the leaves stay crisp.", "ru": "Добавьте заправку непосредственно перед подачей, чтобы листья остались хрустящими." },
+        { "en": "I prefer a light dressing on a green salad.", "ru": "Я предпочитаю лёгкую заправку для зелёного салата." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["повязка", "перевязочный материал"],
+      "meaning": "Стерильная марлевая накладка, которой закрывают рану, чтобы остановить кровь и защитить её от инфекции.",
+      "examples": [
+        { "en": "The nurse changed the dressing on his knee.", "ru": "Медсестра сменила повязку на его колене." },
+        { "en": "Keep the wound covered with a clean dressing.", "ru": "Закройте рану чистой повязкой." }
+      ]
+    }
+  ]
+}

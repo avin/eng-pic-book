@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p184-12-hammer-throw",
+  "english": "hammer throw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["метание молота"],
+      "meaning": "Вид лёгкой атлетики: спортсмен раскручивает тяжёлый металлический шар на проволоке и бросает его как можно дальше.",
+      "inBook": true,
+      "examples": [
+        { "en": "He broke the national record in the hammer throw.", "ru": "Он побил национальный рекорд в метании молота." },
+        { "en": "The hammer throw needs strength and good balance.", "ru": "Метание молота требует силы и хорошего равновесия." },
+        { "en": "She spun round three times before releasing the hammer.", "ru": "Она три раза развернулась, прежде чем отпустить молот." }
+      ]
+    }
+  ]
+}

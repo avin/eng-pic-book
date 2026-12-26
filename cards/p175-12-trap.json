@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p175-12-trap",
+  "english": "trap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ловушка"],
+      "meaning": "Устройство или скрытая западня, с помощью которой ловят животное или ставят человека в невыгодное положение.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fox fell into the hunter's trap.", "ru": "Лиса попала в ловушку охотника." },
+        { "en": "We set a trap for the mice in the kitchen.", "ru": "Мы поставили ловушку на мышей на кухне." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["ловить", "остановить мяч"],
+      "meaning": "В спорте: принять мяч или шайбу и удержать их под контролем, не давая сопернику отобрать.",
+      "examples": [
+        { "en": "She trapped the ball with her foot and passed it.", "ru": "Она остановила мяч ногой и отдала пас." },
+        { "en": "The forward trapped the puck against the boards.", "ru": "Нападающий прижал шайбу к борту и остановил её." }
+      ]
+    }
+  ]
+}

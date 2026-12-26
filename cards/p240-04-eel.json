@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p240-04-eel",
+  "english": "eel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["угорь"],
+      "meaning": "Длинная рыба, похожая на змею, без брюшных плавников; живёт в реках и морях.",
+      "inBook": true,
+      "examples": [
+        { "en": "An eel wriggled out of the net.", "ru": "Угорь выскользнул из сети." },
+        { "en": "Eels travel thousands of kilometres to breed.", "ru": "Угри проплывают тысячи километров, чтобы размножаться." },
+        { "en": "We had smoked eel for lunch.", "ru": "На обед мы ели копчёного угря." }
+      ]
+    }
+  ]
+}

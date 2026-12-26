@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-05-father",
+  "english": "father",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отец"],
+      "meaning": "Мужчина, который является родителем ребёнка или воспитывает его.",
+      "inBook": true,
+      "examples": [
+        { "en": "My father works as an engineer in Leeds.", "ru": "Мой отец работает инженером в Лидсе." },
+        { "en": "Her father drives a blue van for the bakery.", "ru": "Её отец водит синий фургон пекарни." },
+        { "en": "His father taught him to play the guitar.", "ru": "Его отец научил его играть на гитаре." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["священник"],
+      "meaning": "Обращение к католическому или англиканскому священнику.",
+      "examples": [
+        { "en": "Father Thomas leads the service every Sunday morning.", "ru": "Отец Томас проводит службу каждое воскресное утро." },
+        { "en": "Please ask Father Michael to visit her.", "ru": "Пожалуйста, попросите отца Майкла навестить её." },
+        { "en": "The old priest was known to everyone as Father Joe.", "ru": "Старого священника все знали как отца Джо." }
+      ]
+    }
+  ]
+}

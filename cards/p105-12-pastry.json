@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-12-pastry",
+  "english": "pastry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["выпечка", "кондитерское изделие"],
+      "meaning": "Сладкие или солёные изделия из теста, выпеченные в духовке: пирожные, слойки, пироги. Продаются в булочных и кондитерских.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bakery sells fresh pastry every morning.", "ru": "Пекарня каждое утро продаёт свежую выпечку." },
+        { "en": "She bought a sweet pastry with her coffee.", "ru": "Она купила сладкую выпечку к кофе." },
+        { "en": "This flaky pastry melts in your mouth.", "ru": "Эта слоёная выпечка тает во рту." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тесто", "тесто для выпечки"],
+      "meaning": "Смесь муки, масла и воды, из которой готовят основу для пирогов, тарталеток и слоёных изделий.",
+      "examples": [
+        { "en": "Roll out the pastry on a floured board.", "ru": "Раскатайте тесто на доске, присыпанной мукой." },
+        { "en": "Chill the pastry in the fridge for half an hour.", "ru": "Охладите тесто в холодильнике полчаса." },
+        { "en": "Use ready-made pastry to make the pie quickly.", "ru": "Используйте готовое тесто, чтобы быстро приготовить пирог." }
+      ]
+    }
+  ]
+}

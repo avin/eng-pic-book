@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p090-10-noodles",
+  "english": "noodles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лапша"],
+      "meaning": "Длинные полоски теста из муки и воды или яиц; их варят и подают с бульоном, соусом или овощами.",
+      "inBook": true,
+      "examples": [
+        { "en": "Boil the noodles for four minutes, then drain them.", "ru": "Сварите лапшу четыре минуты, затем откиньте на дуршлаг." },
+        { "en": "I ordered a bowl of noodles with chicken.", "ru": "Я заказал миску лапши с курицей." },
+        { "en": "Egg noodles are lovely in a creamy sauce.", "ru": "Яичная лапша хорошо сочетается с кремовым соусом." }
+      ]
+    }
+  ]
+}

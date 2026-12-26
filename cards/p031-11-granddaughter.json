@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-11-granddaughter",
+  "english": "granddaughter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["внучка"],
+      "meaning": "Дочь твоего сына или твоей дочери.",
+      "inBook": true,
+      "examples": [
+        { "en": "Their granddaughter started school this year.", "ru": "Их внучка в этом году пошла в школу." },
+        { "en": "My granddaughter is learning to play the violin.", "ru": "Моя внучка учится играть на скрипке." },
+        { "en": "Grandad taught his granddaughter to swim.", "ru": "Дедушка научил свою внучку плавать." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p079-11-kohlrabi",
+  "english": "kohlrabi",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кольраби"],
+      "meaning": "Капуста с утолщённым шаровидным стеблем, похожим на репу; его едят сырым, тонко нарезанным, или варёным.",
+      "inBook": true,
+      "examples": [
+        { "en": "Peel the kohlrabi and slice it thinly for a salad.", "ru": "Очистите кольраби и тонко нарежьте для салата." },
+        { "en": "Kohlrabi tastes like a mild cross between cabbage and turnip.", "ru": "Кольраби по вкусу напоминает мягкий гибрид капусты и репы." },
+        { "en": "Kohlrabi is rare in British supermarkets.", "ru": "Кольраби редко встречается в британских супермаркетах." }
+      ]
+    }
+  ]
+}

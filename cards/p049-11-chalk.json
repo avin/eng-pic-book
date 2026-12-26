@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-11-chalk",
+  "english": "chalk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мел", "мелок"],
+      "meaning": "Мягкий брусок, которым пишут на школьной доске или рисуют на асфальте.",
+      "inBook": true,
+      "examples": [
+        { "en": "The teacher wrote the date on the board with chalk.", "ru": "Учитель написал дату на доске мелом." },
+        { "en": "The children drew a hopscotch grid in coloured chalk.", "ru": "Дети нарисовали классики цветными мелками." },
+        { "en": "Chalk dust covered his jacket after the lesson.", "ru": "После урока мел покрыл его пиджак." }
+      ]
+    }
+  ]
+}

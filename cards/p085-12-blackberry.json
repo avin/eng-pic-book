@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p085-12-blackberry",
+  "english": "blackberry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ежевика"],
+      "meaning": "Тёмная сочная ягода, состоящая из мелких зёрнышек; растёт на колючих кустах в лесах и вдоль изгородей.",
+      "inBook": true,
+      "examples": [
+        { "en": "We picked blackberries from the hedge in September.", "ru": "В сентябре мы собирали ежевику с живой изгороди." },
+        { "en": "Blackberry and apple crumble is delicious with custard.", "ru": "Крамбл с ежевикой и яблоком очень вкусный с заварным кремом." },
+        { "en": "The blackberries stained my fingers purple.", "ru": "Ежевика окрасила мои пальцы в фиолетовый цвет." }
+      ]
+    }
+  ]
+}

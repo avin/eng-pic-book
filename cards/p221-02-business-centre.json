@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p221-02-business-centre",
+  "english": "business centre",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["деловой центр"],
+      "meaning": "Часть города или здание, где сосредоточено много офисов и компаний.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bank has its head office in the business centre.", "ru": "Главный офис банка находится в деловом центре." },
+        { "en": "Traffic is always heavy in the business centre at rush hour.", "ru": "В час пик в деловом центре всегда пробки." }
+      ]
+    }
+  ]
+}

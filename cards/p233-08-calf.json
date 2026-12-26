@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p233-08-calf",
+  "english": "calf",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["телёнок"],
+      "meaning": "Детёныш коровы или другого крупного животного, например слона или кита.",
+      "inBook": true,
+      "examples": [
+        { "en": "The calf followed its mother across the field.", "ru": "Телёнок шёл за мамой через поле." },
+        { "en": "A newborn calf can stand up within an hour.", "ru": "Новорождённый телёнок может встать на ноги в течение часа." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["икра", "икроножная мышца"],
+      "meaning": "Задняя часть ноги между коленом и ступнёй, мышца в этом месте.",
+      "examples": [
+        { "en": "He pulled a muscle in his calf during the football match.", "ru": "Он потянул мышцу в икре во время футбольного матча." },
+        { "en": "My calf still aches after yesterday's long walk.", "ru": "Икра до сих пор болит после вчерашней долгой прогулки." }
+      ]
+    }
+  ]
+}

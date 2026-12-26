@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-03-yoghurt",
+  "english": "yoghurt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["йогурт"],
+      "meaning": "Густой кисломолочный продукт, приготовленный сквашиванием молока; его часто едят на завтрак с фруктами или мёдом.",
+      "inBook": true,
+      "examples": [
+        { "en": "I have natural yoghurt with honey for breakfast.", "ru": "На завтрак я ем натуральный йогурт с мёдом." },
+        { "en": "Strawberry yoghurt is the children's favourite.", "ru": "Клубничный йогурт — любимый у детей." },
+        { "en": "Add a little yoghurt to the smoothie for creaminess.", "ru": "Добавьте в смузи немного йогурта, чтобы он был кремовее." }
+      ]
+    }
+  ],
+  "note": "В британском написании — yoghurt, в американском — yogurt."
+}

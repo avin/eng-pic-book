@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-06-falcon",
+  "english": "falcon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сокол"],
+      "meaning": "Быстрая хищная птица, которая охотится на других птиц в воздухе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The falcon dived at great speed to catch the pigeon.", "ru": "Сокол на огромной скорости спикировал, чтобы поймать голубя." },
+        { "en": "The falconer trained the bird to return to his glove.", "ru": "Сокольничий приучил птицу возвращаться к нему на перчатку." }
+      ]
+    }
+  ]
+}

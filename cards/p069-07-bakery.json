@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p069-07-bakery",
+  "english": "bakery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хлебобулочные изделия", "пекарня", "отдел выпечки"],
+      "meaning": "Отдел в супермаркете или отдельная лавка, где продают хлеб, булочки, пирожные и другую выпечку.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought fresh bread from the bakery.", "ru": "Мы купили свежий хлеб в пекарне." },
+        { "en": "The bakery sells cakes and sandwiches in the morning.", "ru": "С утра пекарня продаёт пирожные и сэндвичи." }
+      ]
+    }
+  ]
+}

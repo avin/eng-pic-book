@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-13-stretcher",
+  "english": "stretcher",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["носилки"],
+      "meaning": "Плоская рама с ручками, на которой переносят больного или раненого лёжа.",
+      "inBook": true,
+      "examples": [
+        { "en": "Two paramedics carried him out on a stretcher.", "ru": "Двое фельдшеров вынесли его на носилках." },
+        { "en": "The injured player was taken off the pitch on a stretcher.", "ru": "Травмированного игрока унесли с поля на носилках." },
+        { "en": "Please put the stretcher into the ambulance.", "ru": "Пожалуйста, поставьте носилки в машину скорой помощи." }
+      ]
+    }
+  ]
+}

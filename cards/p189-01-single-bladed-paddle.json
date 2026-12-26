@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-01-single-bladed-paddle",
+  "english": "single-bladed paddle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["весло-гребок"],
+      "meaning": "Весло с одной лопастью на конце; гребец опускает его в воду то с одного, то с другого борта лодки.",
+      "inBook": true,
+      "examples": [
+        { "en": "He steered the canoe across the lake with a single-bladed paddle.", "ru": "Он управлял каноэ на озере однолопастным веслом." },
+        { "en": "Beginners often find a single-bladed paddle easier to handle.", "ru": "Новичкам часто легче управлять веслом с одной лопастью." },
+        { "en": "Keep the blade of the single-bladed paddle in the water as you pull back.", "ru": "Держите лопасть в воде, когда тяните весло назад." }
+      ]
+    }
+  ]
+}

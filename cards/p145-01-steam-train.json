@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-01-steam-train",
+  "english": "steam train",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["паровоз", "паровой поезд"],
+      "meaning": "Поезд, который тянет паровоз, работающий на угле или дровах и выпускающий пар.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children waved at the steam train as it chugged past.", "ru": "Дети помахали паровозу, когда он пыхтя проехал мимо." },
+        { "en": "We rode a steam train through the countryside on holiday.", "ru": "На отдыхе мы прокатились на паровозе по сельской местности." },
+        { "en": "Volunteers still run old steam trains on some heritage lines.", "ru": "На некоторых исторических линиях старые паровозы до сих пор водят волонтёры." }
+      ]
+    }
+  ]
+}

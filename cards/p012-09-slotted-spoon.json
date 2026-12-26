@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-09-slotted-spoon",
+  "english": "slotted spoon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шумовка"],
+      "meaning": "Ложка с прорезями или отверстиями, которой вынимают продукты из жидкости и оставляют воду или жир.",
+      "inBook": true,
+      "examples": [
+        { "en": "Lift the dumplings out of the water with a slotted spoon.", "ru": "Выньте пельмени из воды шумовкой." },
+        { "en": "Use a slotted spoon to remove the cooked vegetables.", "ru": "Достаньте готовые овощи шумовкой." },
+        { "en": "Lift the fried onions out with a slotted spoon so the oil drains off.", "ru": "Выложите жареный лук шумовкой, чтобы масло стекло." }
+      ]
+    }
+  ]
+}

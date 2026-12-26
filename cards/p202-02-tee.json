@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p202-02-tee",
+  "english": "tee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прицельный колышек", "колышек для мяча"],
+      "meaning": "Небольшая подставка из дерева или пластика, на которую кладут мяч перед первым ударом на лунке.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pushed the tee into the ground and placed the ball on top.", "ru": "Он воткнул колышек в землю и положил на него мяч." },
+        { "en": "Golfers usually leave the tee in the bag after the first shot.", "ru": "После первого удара игроки обычно убирают колышек в сумку." },
+        { "en": "The plastic tee broke when he pushed it into the hard ground.", "ru": "Пластиковый колышек сломался, когда он воткнул его в твёрдую землю." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["площадка для первого удара"],
+      "meaning": "Место на каждой лунке, откуда игрок делает первый удар. Оттуда мяч начинает свой путь к лунке.",
+      "examples": [
+        { "en": "Everyone lined up on the tee before the first hole.", "ru": "Перед первой лункой все выстроились на площадке для первого удара." },
+        { "en": "She waited on the tee until the group in front had finished.", "ru": "Она ждала на площадке, пока группа впереди закончит игру." },
+        { "en": "The tee is higher than the fairway on this hole.", "ru": "На этой лунке площадка для первого удара выше фервея." }
+      ]
+    }
+  ]
+}

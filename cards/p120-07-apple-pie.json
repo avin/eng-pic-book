@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p120-07-apple-pie",
+  "english": "apple pie",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["яблочный пирог"],
+      "meaning": "Пирог с начинкой из яблок и сахара в тесте; его подают тёплым, часто с заварным кремом или мороженым.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grandma's apple pie is the best I have ever tasted.", "ru": "Яблочный пирог бабушки — самый вкусный из всех, что я пробовал." },
+        { "en": "We had warm apple pie with custard for dessert.", "ru": "На десерт был тёплый яблочный пирог с заварным кремом." },
+        { "en": "The bakery sells apple pie by the slice.", "ru": "В пекарне продают яблочный пирог на куски." }
+      ]
+    }
+  ]
+}

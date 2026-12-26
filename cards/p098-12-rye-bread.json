@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-12-rye-bread",
+  "english": "rye bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ржаной хлеб", "ржаной"],
+      "meaning": "Тёмный хлеб из ржаной муки с плотным мякишем и кисловатым вкусом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Rye bread is popular in Russia and Scandinavia.", "ru": "Ржаной хлеб популярен в России и Скандинавии." },
+        { "en": "The sandwich was made with thick slices of rye bread.", "ru": "Сэндвич приготовили из толстых ломтей ржаного хлеба." },
+        { "en": "I like the sour taste of rye bread with herring.", "ru": "Мне нравится кисловатый вкус ржаного хлеба с сельдью." }
+      ]
+    }
+  ]
+}

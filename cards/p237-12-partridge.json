@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-12-partridge",
+  "english": "partridge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куропатка"],
+      "meaning": "Небольшая полевая птица с коричнево-серым оперением; водится в открытой местности и на полях, часто бывает объектом охоты.",
+      "inBook": true,
+      "examples": [
+        { "en": "We saw a pair of partridges in the field.", "ru": "В поле мы увидели пару куропаток." },
+        { "en": "The hunter shot a partridge early in the morning.", "ru": "Охотник подстрелил куропатку рано утром." },
+        { "en": "Roast partridge is a traditional Christmas dish.", "ru": "Жареная куропатка — традиционное рождественское блюдо." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-04-pansies",
+  "english": "pansies",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["анютины глазки"],
+      "meaning": "Садовый цветок с крупными бархатистыми лепестками разных цветов, чаще жёлтых и фиолетовых. Название обычно употребляется во множественном числе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The window boxes were full of yellow and purple pansies.", "ru": "Ящики на окнах были полны анютиных глазок жёлтого и фиолетового цвета." },
+        { "en": "Pansies flower for much of the spring.", "ru": "Анютины глазки цветут почти всю весну." }
+      ]
+    }
+  ]
+}

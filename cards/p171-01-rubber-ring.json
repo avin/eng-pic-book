@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p171-01-rubber-ring",
+  "english": "rubber ring",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["надувной круг"],
+      "meaning": "Надувной резиновый круг, в который садятся или который надевают на тело, чтобы держаться на воде.",
+      "inBook": true,
+      "examples": [
+        { "en": "The little boy floated in the pool on a rubber ring.", "ru": "Маленький мальчик плавал в бассейне на надувном круге." },
+        { "en": "Don't take the rubber ring too far from the shore.", "ru": "Не отплывай на надувном круге слишком далеко от берега." }
+      ]
+    }
+  ]
+}

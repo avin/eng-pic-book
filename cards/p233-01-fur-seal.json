@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p233-01-fur-seal",
+  "english": "fur seal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["морской котик"],
+      "meaning": "Морское млекопитающее с густым мехом, которое живёт в холодных океанах и хорошо плавает.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fur seal swam gracefully along the rocky coast.", "ru": "Морской котик грациозно плыл вдоль скалистого берега." },
+        { "en": "Fur seals rest on the beach in big groups.", "ru": "Морские котики отдыхают на пляже большими группами." }
+      ]
+    }
+  ]
+}

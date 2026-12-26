@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-11-magma",
+  "english": "magma",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["магма"],
+      "meaning": "Расплавленная горная порода глубоко под землёй; когда она выходит на поверхность, становится лавой.",
+      "inBook": true,
+      "examples": [
+        { "en": "Magma rises from deep inside the Earth.", "ru": "Магма поднимается из глубин Земли." },
+        { "en": "When magma reaches the surface, it becomes lava.", "ru": "Когда магма выходит на поверхность, она становится лавой." },
+        { "en": "Scientists measured the heat of the magma below.", "ru": "Учёные измерили температуру магмы, лежащей глубже." }
+      ]
+    }
+  ]
+}

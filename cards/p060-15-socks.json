@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-15-socks",
+  "english": "socks",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["носки"],
+      "meaning": "Мягкие трикотажные чулки, которые надевают на ноги под обувь; доходят до щиколотки или выше.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need a clean pair of socks for school.", "ru": "Мне нужна чистая пара носков для школы." },
+        { "en": "She knitted thick woollen socks for winter.", "ru": "Она связала толстые шерстяные носки на зиму." },
+        { "en": "Put on your socks before you wear your shoes.", "ru": "Надень носки, прежде чем обуть туфли." }
+      ]
+    }
+  ]
+}

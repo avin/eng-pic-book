@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p007-01-duvet",
+  "english": "duvet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пуховое одеяло", "одеяло"],
+      "meaning": "Мягкое стёганое одеяло, набитое пухом или синтетикой; его кладут в пододеяльник.",
+      "inBook": true,
+      "examples": [
+        { "en": "I feel so warm under my duvet.", "ru": "Мне так тепло под пуховым одеялом." },
+        { "en": "Wash the duvet cover once a week.", "ru": "Стирай пододеяльник раз в неделю." }
+      ]
+    }
+  ]
+}

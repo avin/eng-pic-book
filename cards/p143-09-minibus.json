@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p143-09-minibus",
+  "english": "minibus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["микроавтобус", "маршрутка"],
+      "meaning": "Небольшой автобус на 8–16 мест, который используют для групповых поездок, перевозки гостей или как маршрутное такси.",
+      "inBook": true,
+      "examples": [
+        { "en": "We hired a minibus for the whole family trip.", "ru": "Мы наняли микроавтобус для поездки всей семьёй." },
+        { "en": "The hotel sent a minibus to collect us from the airport.", "ru": "Отель прислал микроавтобус, чтобы забрать нас из аэропорта." },
+        { "en": "She drives a minibus for the local football team.", "ru": "Она водит микроавтобус для местной футбольной команды." }
+      ]
+    }
+  ]
+}

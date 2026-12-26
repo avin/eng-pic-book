@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p143-03-double-decker-bus",
+  "english": "double-decker bus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["двухэтажный автобус"],
+      "meaning": "Городской автобус с двумя этажами пассажирских мест; в Лондоне такие автобусы красного цвета стали символом города.",
+      "inBook": true,
+      "examples": [
+        { "en": "We sat on the top deck of the double-decker bus.", "ru": "Мы сели на верхний этаж двухэтажного автобуса." },
+        { "en": "The children waved at the driver of the red double-decker bus.", "ru": "Дети помахали водителю красного двухэтажного автобуса." },
+        { "en": "Double-decker buses are a common sight in London.", "ru": "Двухэтажные автобусы — обычное зрелище в Лондоне." }
+      ]
+    }
+  ]
+}

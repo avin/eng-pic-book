@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-08-propeller",
+  "english": "propeller",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["винт", "пропеллер"],
+      "meaning": "Вращающийся механизм с несколькими лопастями; он создаёт движущую силу для самолёта или корабля.",
+      "inBook": true,
+      "examples": [
+        { "en": "The propeller spun faster as the plane started to move.", "ru": "Винт вращался быстрее, когда самолёт начал двигаться." },
+        { "en": "The boat's propeller got tangled in a fishing net.", "ru": "Винт лодки запутался в рыболовной сети." },
+        { "en": "Be careful near the propeller when the engine is running.", "ru": "Будьте осторожны возле винта, когда работает двигатель." }
+      ]
+    }
+  ]
+}

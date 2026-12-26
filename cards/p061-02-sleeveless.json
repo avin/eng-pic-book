@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-02-sleeveless",
+  "english": "sleeveless",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["без рукавов"],
+      "meaning": "Об одежде: без рукавов, так что плечи и руки остаются открытыми.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a sleeveless top because it was so hot.", "ru": "Она надела топ без рукавов, потому что было очень жарко." },
+        { "en": "This sleeveless dress is perfect for summer evenings.", "ru": "Это платье без рукавов идеально для летних вечеров." },
+        { "en": "He bought a sleeveless vest for the gym.", "ru": "Он купил жилет без рукавов для спортзала." }
+      ]
+    }
+  ]
+}

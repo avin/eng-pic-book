@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-10-glutton",
+  "english": "glutton",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["росомаха"],
+      "meaning": "Крупный хищный зверь семейства куньих, живущий в холодных северных лесах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A glutton can attack animals much bigger than itself.", "ru": "Росомаха может напасть на животных намного крупнее себя." },
+        { "en": "Gluttons live in the cold forests of the far north.", "ru": "Росомахи живут в холодных лесах крайнего севера." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обжора"],
+      "meaning": "Человек, который много и жадно ест; слово обычно звучит неодобрительно.",
+      "examples": [
+        { "en": "My cousin is a real glutton for chocolate biscuits.", "ru": "Мой двоюродный брат — настоящий обжора, когда дело касается шоколадного печенья." },
+        { "en": "Don't be such a glutton, leave some cake for the others!", "ru": "Не будь таким обжорой, оставь торт и остальным!" }
+      ]
+    }
+  ]
+}

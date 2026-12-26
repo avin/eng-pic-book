@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-14-cheddar",
+  "english": "cheddar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чеддер"],
+      "meaning": "Твёрдый британский сыр белого или оранжевого цвета с насыщенным вкусом; назван по деревне Чеддер в Сомерсете.",
+      "inBook": true,
+      "examples": [
+        { "en": "A cheese sandwich made with mature cheddar is delicious.", "ru": "Бутерброд с сыром из выдержанного чеддера очень вкусный." },
+        { "en": "Cheddar is the most popular cheese in Britain.", "ru": "Чеддер — самый популярный сыр в Британии." },
+        { "en": "Grate some cheddar over the cauliflower cheese.", "ru": "Натрите чеддер поверх запечённой капусты цветной под сыром." }
+      ]
+    }
+  ]
+}

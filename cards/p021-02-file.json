@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-02-file",
+  "english": "file",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["напильник"],
+      "meaning": "Стальной брусок с насечками, которым обтачивают и сглаживают металл, дерево или пластик.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a file to smooth the rough edge of the metal.", "ru": "Сгладьте грубый край металла напильником." },
+        { "en": "He ran the file along the edge of the blade.", "ru": "Он провёл напильником по краю лезвия." },
+        { "en": "This file has fine teeth for delicate work.", "ru": "У этого напильника мелкие зубцы для тонкой работы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["файл"],
+      "meaning": "Документ или набор данных, сохранённые на компьютере под одним именем.",
+      "examples": [
+        { "en": "Save the file before you close the laptop.", "ru": "Сохраните файл, прежде чем закрыть ноутбук." },
+        { "en": "I've sent you the file by email.", "ru": "Я отправил тебе файл по электронной почте." },
+        { "en": "The photos are stored in one large file.", "ru": "Фотографии хранятся в одном большом файле." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["подпиливать", "обрабатывать напильником"],
+      "meaning": "Обрабатывать поверхность напильником, чтобы сгладить или подогнать деталь.",
+      "examples": [
+        { "en": "File the edges until they are smooth.", "ru": "Подпилите края напильником, пока они не станут гладкими." },
+        { "en": "He filed the key so that it fitted the lock.", "ru": "Он подпилил ключ, чтобы тот подошёл к замку." },
+        { "en": "She filed her nails before the party.", "ru": "Перед вечеринкой она подпилила ногти." }
+      ]
+    }
+  ]
+}

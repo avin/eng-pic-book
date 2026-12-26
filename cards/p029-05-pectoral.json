@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-05-pectoral",
+  "english": "pectoral",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["грудная", "грудной"],
+      "meaning": "Относящийся к груди; грудная мышца — крупная мышца на груди, которая двигает руку к центру тела.",
+      "inBook": true,
+      "examples": [
+        { "en": "Bench presses strengthen the pectoral muscles.", "ru": "Жим лёжа укрепляет грудные мышцы." },
+        { "en": "He felt a sharp pain in his pectoral area after lifting the box.", "ru": "После подъёма коробки он почувствовал резкую боль в области грудной мышцы." }
+      ]
+    }
+  ]
+}

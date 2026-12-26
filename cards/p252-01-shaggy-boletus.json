@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p252-01-shaggy-boletus",
+  "english": "shaggy boletus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подберёзовик"],
+      "meaning": "Съедобный гриб с серо-коричневой шляпкой и чешуйчатой ножкой; растёт в лесу рядом с берёзами.",
+      "inBook": true,
+      "examples": [
+        { "en": "We found a shaggy boletus under the birch tree.", "ru": "Под берёзой мы нашли подберёзовик." },
+        { "en": "The shaggy boletus has a grey-brown cap and a scaly stem.", "ru": "У подберёзовика серо-коричневая шляпка и чешуйчатая ножка." },
+        { "en": "My grandfather always picks shaggy boletus in late summer.", "ru": "Мой дедушка всегда собирает подберёзовики в конце лета." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-07-roll-neck",
+  "english": "roll-neck",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "водолазка"
+      ],
+      "meaning": "Джемпер или свитер с высоким отворотом, который закрывает шею.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He wore a black roll-neck under his jacket.",
+          "ru": "Он надел чёрную водолазку под пиджак."
+        },
+        {
+          "en": "A roll-neck jumper keeps your neck warm in winter.",
+          "ru": "Водолазка зимой согревает шею."
+        },
+        {
+          "en": "She finds roll-necks itchy, so she prefers cotton tops.",
+          "ru": "Водолазки её раздражают, поэтому она предпочитает хлопковые топы."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском также часто говорят polo neck."
+}

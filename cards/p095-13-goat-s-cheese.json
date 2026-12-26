@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-13-goat-s-cheese",
+  "english": "goat’s cheese",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["козий сыр"],
+      "meaning": "Сыр из козьего молока; обычно у него свежий, слегка кисловатый вкус и мягкая текстура.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered a goat’s cheese salad as a starter.", "ru": "Мы заказали салат с козьим сыром в качестве закуски." },
+        { "en": "I love the tangy taste of goat’s cheese.", "ru": "Я обожаю слегка кисловатый вкус козьего сыра." },
+        { "en": "Crumble some goat’s cheese over the roasted beetroot.", "ru": "Раскрошите козий сыр на запечённую свёклу." }
+      ]
+    }
+  ]
+}

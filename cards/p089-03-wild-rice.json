@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p089-03-wild-rice",
+  "english": "wild rice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дикий рис"],
+      "meaning": "Длинные тёмные семена водного злака из Северной Америки; у них ореховый вкус, и варятся они дольше обычного риса.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wild rice has a nutty flavour and a chewy texture.", "ru": "Дикий рис имеет ореховый вкус и плотную, жевательную текстуру." },
+        { "en": "Add wild rice to the mushroom soup.", "ru": "Добавьте дикий рис в грибной суп." },
+        { "en": "Wild rice is often mixed with white rice.", "ru": "Дикий рис часто смешивают с белым." }
+      ]
+    }
+  ]
+}

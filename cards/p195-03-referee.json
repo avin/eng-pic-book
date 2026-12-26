@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p195-03-referee",
+  "english": "referee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["судья на ринге", "рефери"],
+      "meaning": "Судья, который находится на ринге вместе с боксёрами, следит за соблюдением правил и может остановить бой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The referee stopped the fight after the third round.", "ru": "Рефери остановил бой после третьего раунда." },
+        { "en": "The referee counted to ten over the fallen boxer.", "ru": "Рефери отсчитал до десяти над упавшим боксёром." },
+        { "en": "Both boxers shook hands when the referee called them to the centre.", "ru": "Боксёры пожали друг другу руки, когда рефери вызвал их в центр ринга." }
+      ]
+    }
+  ]
+}

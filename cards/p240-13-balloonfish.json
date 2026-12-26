@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p240-13-balloonfish",
+  "english": "balloonfish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рыба-ёж", "рыба-шар"],
+      "meaning": "Тропическая рыба, покрытая колючками; при опасности заглатывает воду и раздувается, становясь похожей на шар.",
+      "inBook": true,
+      "examples": [
+        { "en": "When threatened, the balloonfish puffs up like a ball.", "ru": "При опасности рыба-ёж раздувается, как шар." },
+        { "en": "Balloonfish are covered in sharp spines.", "ru": "Рыбы-ёжи покрыты острыми колючками." },
+        { "en": "The balloonfish drifted slowly around the rocks.", "ru": "Рыба-ёж медленно плавала вокруг камней." }
+      ]
+    }
+  ]
+}

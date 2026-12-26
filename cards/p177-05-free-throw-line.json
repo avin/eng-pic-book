@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p177-05-free-throw-line",
+  "english": "free-throw line",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["линия штрафного броска"],
+      "meaning": "Линия на баскетбольной площадке, с которой игрок выполняет штрафной бросок в кольцо после фола соперника.",
+      "inBook": true,
+      "examples": [
+        { "en": "He stepped up to the free-throw line.", "ru": "Он встал на линию штрафного броска." },
+        { "en": "She missed two shots from the free-throw line.", "ru": "Она промахнулась дважды со штрафной линии." }
+      ]
+    }
+  ]
+}

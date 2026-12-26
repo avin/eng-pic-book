@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-11-knuckle",
+  "english": "knuckle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сустав пальца", "костяшка"],
+      "meaning": "Сустав, в котором палец соединяется с кистью или с другой фалангой; при сжатии кулака он выступает.",
+      "inBook": true,
+      "examples": [
+        { "en": "He cracked his knuckles while he was thinking.", "ru": "Он хрустнул пальцами, пока думал." },
+        { "en": "She scraped her knuckles on the rough brick wall.", "ru": "Она ободрала костяшки о шершавую кирпичную стену." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "knuckle down", "ru": "взяться за дело, засесть за работу" }
+  ]
+}

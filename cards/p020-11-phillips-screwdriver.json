@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-11-phillips-screwdriver",
+  "english": "phillips screwdriver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фигурная отвёртка", "крестовая отвёртка"],
+      "meaning": "Отвёртка с крестообразным наконечником для винтов с крестообразным шлицем.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a phillips screwdriver for the cross-head screws.", "ru": "Для винтов с крестообразным шлицем используйте фигурную отвёртку." },
+        { "en": "The shelf is held together by small phillips screws.", "ru": "Полку скрепляют маленькие винты под крестовую отвёртку." },
+        { "en": "I forgot to bring a phillips screwdriver with me.", "ru": "Я забыл взять с собой крестовую отвёртку." }
+      ]
+    }
+  ]
+}

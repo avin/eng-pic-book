@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-04-non-stick",
+  "english": "non-stick",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["антипригарный", "с антипригарным покрытием"],
+      "meaning": "Имеющий специальное покрытие, к которому не пристаёт пища; такую посуду легко мыть.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a non-stick pan so the eggs don't stick.", "ru": "Используйте антипригарную сковороду, чтобы яйца не прилипали." },
+        { "en": "This non-stick frying pan is very easy to clean.", "ru": "Эта антипригарная сковорода очень легко моется." },
+        { "en": "Don't use metal spoons on a non-stick surface.", "ru": "Не используйте металлические ложки на антипригарном покрытии." }
+      ]
+    }
+  ]
+}

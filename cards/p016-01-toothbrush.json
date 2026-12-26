@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-01-toothbrush",
+  "english": "toothbrush",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зубная щётка"],
+      "meaning": "Щётка с ручкой и пучками жёстких щетинок, которой чистят зубы.",
+      "inBook": true,
+      "examples": [
+        { "en": "He brushes his teeth with a new toothbrush every few months.", "ru": "Он чистит зубы новой зубной щёткой каждые несколько месяцев." },
+        { "en": "Rinse your toothbrush after use and let it dry.", "ru": "После использования ополосните зубную щётку и дайте ей высохнуть." },
+        { "en": "Her electric toothbrush has a timer on it.", "ru": "У её электрической зубной щётки есть таймер." }
+      ]
+    }
+  ]
+}

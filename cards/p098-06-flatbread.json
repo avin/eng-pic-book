@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-06-flatbread",
+  "english": "flatbread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лепёшка", "плоский хлеб"],
+      "meaning": "Тонкий плоский хлеб, который пекут или жарят на сковороде. Его делают во многих кухнях мира.",
+      "inBook": true,
+      "examples": [
+        { "en": "We wrapped the kebab in warm flatbread.", "ru": "Мы завернули шашлык в тёплую лепёшку." },
+        { "en": "She made a flatbread with olive oil and herbs.", "ru": "Она испекла лепёшку с оливковым маслом и травами." },
+        { "en": "Flatbread is quick to make at home.", "ru": "Лепёшку дома готовить быстро." }
+      ]
+    }
+  ]
+}

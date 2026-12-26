@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p204-09-slide-v",
+  "english": "slide (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["совершить подкат", "скользить по полю"],
+      "meaning": "В бейсболе: скользить по земле на базу, падая вперёд или назад, чтобы не быть осаленным.",
+      "inBook": true,
+      "examples": [
+        { "en": "The runner slid into second base just before the ball arrived.", "ru": "Бегун подкатился ко второй базе как раз перед тем, как прилетел мяч." },
+        { "en": "He slid head first into home plate.", "ru": "Он вошёл в домашнюю базу головой вперёд." },
+        { "en": "She slid across the wet grass and got her uniform muddy.", "ru": "Она проехалась по мокрой траве и испачкала форму." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["скользить", "двигаться плавно"],
+      "meaning": "Плавно двигаться по поверхности, обычно легко и без усилий.",
+      "examples": [
+        { "en": "The drawer slid open with a squeak.", "ru": "Ящик выдвинулся со скрипом." },
+        { "en": "Please slide the door shut when you leave.", "ru": "Пожалуйста, задвиньте дверь, когда будете уходить." },
+        { "en": "The cat slid off the sofa and walked away.", "ru": "Кошка спрыгнула с дивана и ушла." }
+      ]
+    }
+  ]
+}

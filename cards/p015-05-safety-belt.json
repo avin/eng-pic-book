@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p015-05-safety-belt",
+  "english": "safety belt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ремень безопасности", "ремень"],
+      "meaning": "Ремень, которым пристёгивают человека или ребёнка к сиденью, чтобы он не упал и не выпал при резкой остановке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fasten the safety belt around the baby's waist.", "ru": "Застегните ремень безопасности на талии малыша." },
+        { "en": "Please do up your safety belt before we take off.", "ru": "Пожалуйста, пристегните ремень безопасности перед взлётом." },
+        { "en": "The safety belt is too tight for the little boy.", "ru": "Ремень безопасности слишком тугой для маленького мальчика." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["страховочный пояс"],
+      "meaning": "Пояс с тросом или карабином, которым пристёгиваются при работе на высоте, чтобы не упасть.",
+      "examples": [
+        { "en": "The window cleaner wore a safety belt on the roof.", "ru": "Мойщик окон работал на крыше в страховочном поясе." },
+        { "en": "Always clip your safety belt to the rope before you climb.", "ru": "Перед подъёмом всегда пристёгивайте страховочный пояс к верёвке." }
+      ]
+    }
+  ]
+}

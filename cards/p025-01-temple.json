@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-01-temple",
+  "english": "temple",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["висок"],
+      "meaning": "Боковая часть головы между глазом и ухом, над скулой; здесь может болеть при головной боли.",
+      "inBook": true,
+      "examples": [
+        { "en": "He rubbed his temple because of the headache.", "ru": "Он потёр висок от головной боли." },
+        { "en": "She has a small scar on her left temple.", "ru": "У неё маленький шрам на левом виске." },
+        { "en": "Sweat ran down his temple in the heat.", "ru": "В жару пот стекал по его виску." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["храм"],
+      "meaning": "Здание для религиозных обрядов, особенно в религиях Востока или в древности.",
+      "examples": [
+        { "en": "The ancient temple stands on a hill outside the city.", "ru": "Древний храм стоит на холме за городом." },
+        { "en": "We visited a Buddhist temple in Thailand.", "ru": "Мы посетили буддийский храм в Таиланде." },
+        { "en": "Tourists take photos of the temple every day.", "ru": "Туристы каждый день фотографируют храм." }
+      ]
+    }
+  ]
+}

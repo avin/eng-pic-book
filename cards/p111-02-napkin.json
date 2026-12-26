@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p111-02-napkin",
+  "english": "napkin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "салфетка"
+      ],
+      "meaning": "Кусок ткани или бумаги, которым вытирают рот и руки во время еды.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Put the napkin on your lap before you start eating.",
+          "ru": "Положите салфетку на колени, прежде чем начать есть."
+        },
+        {
+          "en": "He wiped the sauce off his chin with a paper napkin.",
+          "ru": "Он вытер соус с подбородка бумажной салфеткой."
+        },
+        {
+          "en": "The waiter folded the napkins into little triangles.",
+          "ru": "Официант сложил салфетки маленькими треугольниками."
+        }
+      ]
+    }
+  ]
+}

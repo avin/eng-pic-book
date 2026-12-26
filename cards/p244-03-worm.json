@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-03-worm",
+  "english": "worm",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["червь"],
+      "meaning": "Длинное мягкое беспозвоночное без ног, которое живёт в земле и питается почвой; дождевые черви делают почву рыхлой и плодородной.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bird pulled a worm out of the soil.", "ru": "Птица вытащила червя из земли." },
+        { "en": "Worms come up to the surface after it rains.", "ru": "После дождя черви выползают на поверхность." },
+        { "en": "Gardeners like worms because they make the soil healthy.", "ru": "Садоводы любят червей, потому что они делают почву здоровой." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-10-iced-coffee",
+  "english": "iced coffee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кофе глясе", "холодный кофе"],
+      "meaning": "Холодный кофе со льдом, часто с молоком и сахаром. Его пьют в жаркую погоду.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could I have an iced coffee with no sugar?", "ru": "Можно мне холодный кофе со льдом без сахара?" },
+        { "en": "We sat outside and shared two iced coffees.", "ru": "Мы сидели на улице и разделили два холодных кофе." },
+        { "en": "Iced coffee is refreshing on a hot summer afternoon.", "ru": "Холодный кофе со льдом освежает жарким летним днём." }
+      ]
+    }
+  ]
+}

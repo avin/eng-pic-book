@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-09-gallery",
+  "english": "gallery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["галерея", "трибуна"],
+      "meaning": "Крытый проход или ярус над боковым нефом собора, обычно с аркадами и окнами.",
+      "inBook": true,
+      "examples": [
+        { "en": "Visitors can walk along the gallery above the nave.", "ru": "Посетители могут пройти по галерее над нефом." },
+        { "en": "The gallery is lined with narrow arches and small windows.", "ru": "Галерея выстроена из узких арок с маленькими окнами." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["картинная галерея", "музей"],
+      "meaning": "Здание или зал, где выставляют картины, скульптуры и другие произведения искусства.",
+      "examples": [
+        { "en": "We spent the afternoon at the National Gallery.", "ru": "Мы провели день в Национальной галерее." },
+        { "en": "The local gallery has a free exhibition this month.", "ru": "В местной галерее в этом месяце бесплатная выставка." }
+      ]
+    }
+  ]
+}

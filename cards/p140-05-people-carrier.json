@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p140-05-people-carrier",
+  "english": "people carrier",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["микроавтобус", "минивэн"],
+      "meaning": "Просторный легковой автомобиль, в котором помещаются семь или восемь человек и много вещей.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought a people carrier for the whole family.", "ru": "Мы купили микроавтобус на всю семью." },
+        { "en": "Our people carrier seats seven, so there is room for everyone.", "ru": "В нашем микроавтобусе семь мест, всем хватает места." },
+        { "en": "The school ran a people carrier for the football team.", "ru": "Школа выделила микроавтобус для футбольной команды." }
+      ]
+    }
+  ]
+}

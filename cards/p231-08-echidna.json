@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-08-echidna",
+  "english": "echidna",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ехидна"],
+      "meaning": "Австралийское млекопитающее, покрытое колючками, с длинным тонким клювом; откладывает яйца и питается муравьями и термитами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The echidna uses its long snout to dig for ants.", "ru": "Ехидна длинным рылом роет землю в поисках муравьёв." },
+        { "en": "Echidnas lay eggs, unlike most other mammals.", "ru": "Ехидны откладывают яйца, в отличие от большинства млекопитающих." },
+        { "en": "The spiny echidna curled into a ball when frightened.", "ru": "Колючая ехидна сворачивается в клубок, когда её пугают." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p184-10-discus",
+  "english": "discus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["метание диска"],
+      "meaning": "Вид лёгкой атлетики: спортсмен вращается внутри круга и бросает тяжёлый плоский диск как можно дальше.",
+      "inBook": true,
+      "examples": [
+        { "en": "He threw the discus further than anyone else.", "ru": "Он метнул диск дальше всех." },
+        { "en": "She trains in the discus cage every afternoon.", "ru": "Она тренируется в метании диска в сетчатом секторе каждый день после обеда." },
+        { "en": "The discus went flying over the grass.", "ru": "Диск улетел над травой." }
+      ]
+    }
+  ]
+}

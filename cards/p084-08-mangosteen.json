@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p084-08-mangosteen",
+  "english": "mangosteen",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мангостан"],
+      "meaning": "Тропический фрукт с толстой тёмно-фиолетовой кожурой и сладкой белой мякотью, разделённой на дольки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Mangosteen has a thick purple skin and white flesh.", "ru": "У мангостана толстая фиолетовая кожура и белая мякоть." },
+        { "en": "She cracked open a mangosteen and ate the segments.", "ru": "Она разломила мангостан и съела дольки." },
+        { "en": "Mangosteen is one of the sweetest tropical fruits.", "ru": "Мангостан — один из самых сладких тропических фруктов." }
+      ]
+    }
+  ]
+}

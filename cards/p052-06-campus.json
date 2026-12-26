@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p052-06-campus",
+  "english": "campus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["студенческий городок", "кампус"],
+      "meaning": "Территория университета или колледжа с учебными корпусами, общежитиями, библиотекой и другими зданиями.",
+      "inBook": true,
+      "examples": [
+        { "en": "The university campus is a ten-minute walk from the station.", "ru": "Территория университета находится в десяти минутах ходьбы от станции." },
+        { "en": "Students can use the library anywhere on campus.", "ru": "Студенты могут пользоваться библиотекой в любой части кампуса." },
+        { "en": "There are cafés, shops and a gym on campus.", "ru": "На территории кампуса есть кафе, магазины и спортзал." }
+      ]
+    }
+  ]
+}

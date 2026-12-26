@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-17-football-strip",
+  "english": "football strip",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["футбольная гетра", "футбольная форма"],
+      "meaning": "Гетры футболиста — длинные гольфы, которые надевают поверх щитков. В британском английском strip обычно означает всю игровую форму команды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our new football strip arrived in the post today.", "ru": "Наша новая футбольная форма пришла сегодня по почте." },
+        { "en": "The players changed into their strip in the dressing room.", "ru": "Игроки переоделись в форму в раздевалке." }
+      ]
+    }
+  ]
+}

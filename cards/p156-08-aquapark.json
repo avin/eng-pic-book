@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-08-aquapark",
+  "english": "aquapark",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аквапарк"],
+      "meaning": "Место отдыха с бассейнами, водными горками и аттракционами, где можно весь день плескаться в воде.",
+      "inBook": true,
+      "examples": [
+        { "en": "The kids spent all day at the aquapark.", "ru": "Дети провели в аквапарке весь день." },
+        { "en": "The new aquapark has a huge water slide.", "ru": "В новом аквапарке огромная водная горка." },
+        { "en": "Tickets to the aquapark include a locker.", "ru": "В билеты на аквапарк входит ячейка для вещей." }
+      ]
+    }
+  ]
+}

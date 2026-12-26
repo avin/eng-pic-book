@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-07-rechargeable-drill",
+  "english": "rechargeable drill",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аккумуляторная дрель"],
+      "meaning": "Дрель с встроенным аккумулятором, которая работает без провода и заряжается от сети.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rechargeable drill lasts about an hour on one charge.", "ru": "Аккумуляторная дрель работает около часа от одного заряда." },
+        { "en": "Put the rechargeable drill on its base when you are not using it.", "ru": "Ставьте аккумуляторную дрель на подставку, когда не пользуетесь ей." }
+      ]
+    }
+  ]
+}

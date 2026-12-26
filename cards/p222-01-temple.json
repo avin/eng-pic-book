@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p222-01-temple",
+  "english": "temple",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["храм"],
+      "meaning": "Здание для молитвы и религиозных обрядов в буддизме, индуизме и других традициях, а также в древних религиях.",
+      "inBook": true,
+      "examples": [
+        { "en": "Visitors take off their shoes before entering the temple.", "ru": "Посетители снимают обувь, прежде чем войти в храм." },
+        { "en": "The ancient temple stands on top of a hill.", "ru": "Древний храм стоит на вершине холма." }
+      ]
+    }
+  ]
+}

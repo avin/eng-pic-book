@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p015-03-playhouse",
+  "english": "playhouse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["игровой домик", "домик для игр"],
+      "meaning": "Маленький домик, в котором дети играют; его ставят в саду или делают внутри дома.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children have a little playhouse at the bottom of the garden.", "ru": "В дальнем конце сада у детей есть маленький игровой домик." },
+        { "en": "They spent all afternoon in the playhouse with their dolls.", "ru": "Весь день они провели в игровом домике с куклами." },
+        { "en": "We painted the playhouse bright yellow.", "ru": "Мы покрасили игровой домик в яркий жёлтый цвет." }
+      ]
+    }
+  ]
+}

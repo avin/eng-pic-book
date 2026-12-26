@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-11-mocha",
+  "english": "mocha",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мокка", "кофе мокка"],
+      "meaning": "Кофе с шоколадом и молоком, часто со взбитыми сливками сверху. Вкус сладкий и мягкий, мягче, чем у эспрессо.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have a mocha with whipped cream, please.", "ru": "Мне, пожалуйста, мокка со взбитыми сливками." },
+        { "en": "The mocha tastes of chocolate and coffee.", "ru": "Мокка на вкус как шоколад и кофе." },
+        { "en": "Mocha is my favourite drink on cold mornings.", "ru": "Мокка — мой любимый напиток холодным утром." }
+      ]
+    }
+  ]
+}

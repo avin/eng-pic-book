@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-01-glove",
+  "english": "glove",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крага", "хоккейная перчатка"],
+      "meaning": "В хоккее: большая защитная перчатка с мягкой накладкой на кисть, которую игрок надевает на руку с клюшкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The goalkeeper wore thick gloves to catch the puck.", "ru": "Вратарь надел толстые краги, чтобы ловить шайбу." },
+        { "en": "He caught the puck in his glove and held it.", "ru": "Он поймал шайбу краге и удержал её." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перчатка", "рукавица"],
+      "meaning": "Предмет одежды для кисти с отдельными пальцами, который надевают, чтобы согреть руки или защитить их.",
+      "examples": [
+        { "en": "She bought a pair of woollen gloves for winter.", "ru": "Она купила пару шерстяных перчаток на зиму." },
+        { "en": "Put your gloves on, it is freezing outside.", "ru": "Надень перчатки, на улице ужасный холод." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p171-06-swimming-cap",
+  "english": "swimming cap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шапочка для плавания"],
+      "meaning": "Резиновая или силиконовая шапочка, которую надевают на голову, чтобы волосы не мешали при плавании.",
+      "inBook": true,
+      "examples": [
+        { "en": "You must wear a swimming cap in the pool.", "ru": "В бассейне нужно надевать шапочку для плавания." },
+        { "en": "She tucked her hair into a swimming cap before her swim.", "ru": "Перед заплывом она убрала волосы под шапочку для плавания." }
+      ]
+    }
+  ]
+}

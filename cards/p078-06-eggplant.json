@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-06-eggplant",
+  "english": "eggplant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баклажан"],
+      "meaning": "Овощ с тёмно-фиолетовой блестящей кожурой и светлой мякотью; его жарят, запекают или тушат, часто в средиземноморских блюдах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Slice the eggplant and grill it until soft.", "ru": "Нарежьте баклажан и жарьте на гриле, пока он не станет мягким." },
+        { "en": "Moussaka is a Greek dish with layers of eggplant and mince.", "ru": "Мусака — греческое блюдо со слоями баклажана и фарша." },
+        { "en": "She roasted an eggplant with garlic and olive oil.", "ru": "Она запекла баклажан с чесноком и оливковым маслом." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят aubergine; eggplant — американский вариант."
+}

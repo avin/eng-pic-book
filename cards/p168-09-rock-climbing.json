@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p168-09-rock-climbing",
+  "english": "rock climbing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скалолазание"],
+      "meaning": "Спорт, при котором человек поднимается по скалам или искусственной стене, используя руки и ноги и страховку.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went rock climbing in the Peak District at the weekend.", "ru": "На выходных мы ходили на скалолазание в Пик-Дистрикт." },
+        { "en": "Rock climbing needs strength, balance and a lot of patience.", "ru": "Скалолазание требует силы, равновесия и большого терпения." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p243-12-louse",
+  "english": "louse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вошь"],
+      "meaning": "Маленькое бескрылое насекомое, которое паразитирует на людях и животных, живя в волосах или одежде.",
+      "inBook": true,
+      "examples": [
+        { "en": "The nurse found a louse in my daughter's hair.", "ru": "Моя дочь пришла из школы с вшами." },
+        { "en": "A louse can spread quickly among children in a classroom.", "ru": "Вши быстро распространяются среди детей в классе." }
+      ]
+    }
+  ],
+  "note": "Во множественном числе — lice."
+}

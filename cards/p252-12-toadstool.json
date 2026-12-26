@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p252-12-toadstool",
+  "english": "toadstool",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поганка"],
+      "meaning": "Несъедобный или ядовитый гриб; в отличие от съедобных грибов его не собирают.",
+      "inBook": true,
+      "examples": [
+        { "en": "That toadstool is poisonous, so don’t touch it.", "ru": "Эта поганка ядовита, не трогай её." },
+        { "en": "Toadstools grow in the damp corner of the wood.", "ru": "Поганки растут в сыром углу леса." },
+        { "en": "Children should be taught never to eat a toadstool.", "ru": "Детей нужно учить никогда не есть поганки." }
+      ]
+    }
+  ]
+}

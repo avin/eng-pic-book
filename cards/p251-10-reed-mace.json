@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-10-reed-mace",
+  "english": "reed mace",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рогоз"],
+      "meaning": "Высокое болотное растение с длинными листьями и бархатистыми коричневыми соцветиями в форме колбасок.",
+      "inBook": true,
+      "examples": [
+        { "en": "Reed mace grows at the edge of the pond.", "ru": "Рогоз растёт у края пруда." },
+        { "en": "The brown velvet heads of reed mace look like sausages.", "ru": "Коричневые бархатистые головки рогоза похожи на колбаски." },
+        { "en": "Ducks often nest in the thick reed mace.", "ru": "Утки часто гнездятся в густом рогозе." }
+      ]
+    }
+  ],
+  "note": "Не путайте с reed (тростник) и rush (камыш)."
+}

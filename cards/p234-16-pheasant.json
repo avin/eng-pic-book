@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-16-pheasant",
+  "english": "pheasant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фазан"],
+      "meaning": "Крупная птица с ярким оперением и длинным хвостом, которая живёт на полях и в лесных опушках.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pheasant ran into the bushes when it heard the dog.", "ru": "Фазан побежал в кусты, услышав собаку." },
+        { "en": "We spotted a pheasant in the field at the edge of the wood.", "ru": "Мы заметили фазана в поле у опушки леса." }
+      ]
+    }
+  ]
+}

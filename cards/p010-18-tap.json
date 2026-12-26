@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-18-tap",
+  "english": "tap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кран", "водопроводный кран"],
+      "meaning": "Устройство на раковине или в ванне, которым открывают и закрывают подачу воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Turn off the tap when you brush your teeth.", "ru": "Закручивайте кран, когда чистите зубы." },
+        { "en": "The cold tap has been dripping all night.", "ru": "Холодный кран капал всю ночь." },
+        { "en": "Fill the jug from the tap.", "ru": "Наполните кувшин из-под крана." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["постукивать", "стучать"],
+      "meaning": "Легко касаться чего-то несколько раз, чтобы привлечь внимание или обозначить ритм.",
+      "examples": [
+        { "en": "She tapped her pen on the desk while she thought.", "ru": "Она постукивала ручкой по столу, думая." },
+        { "en": "He tapped me on the shoulder to say hello.", "ru": "Он тронул меня за плечо, чтобы поздороваться." },
+        { "en": "Tap the screen twice to open the app.", "ru": "Дважды коснитесь экрана, чтобы открыть приложение." }
+      ]
+    }
+  ],
+  "note": "В американском английском то же самое называется faucet."
+}

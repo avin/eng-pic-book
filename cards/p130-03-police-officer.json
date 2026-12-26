@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-03-police-officer",
+  "english": "police officer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["полицейский"],
+      "meaning": "Сотрудник полиции, который патрулирует улицы, следит за порядком и помогает людям.",
+      "inBook": true,
+      "examples": [
+        { "en": "The police officer stopped us at the traffic lights.", "ru": "Полицейский остановил нас на светофоре." },
+        { "en": "She wants to become a police officer when she grows up.", "ru": "Она хочет стать полицейским, когда вырастет." },
+        { "en": "A police officer helped the old man cross the road.", "ru": "Полицейский помог старику перейти дорогу." }
+      ]
+    }
+  ]
+}

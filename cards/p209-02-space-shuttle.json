@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-02-space-shuttle",
+  "english": "space shuttle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["космический шаттл", "космический челнок"],
+      "meaning": "Многоразовый космический корабль, который поднимался на орбиту и возвращался на Землю, приземляясь как самолёт; программа завершилась в 2011 году.",
+      "inBook": true,
+      "examples": [
+        { "en": "The space shuttle carried astronauts and cargo into orbit.", "ru": "Космический шаттл доставлял на орбиту астронавтов и грузы." },
+        { "en": "The space shuttle landed on a runway like an aeroplane.", "ru": "Космический шаттл садился на полосу, как самолёт." },
+        { "en": "The last space shuttle flight took place in 2011.", "ru": "Последний полёт космического шаттла состоялся в 2011 году." }
+      ]
+    }
+  ]
+}

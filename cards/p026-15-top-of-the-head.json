@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-15-top-of-the-head",
+  "english": "top of the head",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["темя", "макушка"],
+      "meaning": "Самая верхняя точка головы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has a bald patch on the top of her head.", "ru": "У него на макушке проплешина." },
+        { "en": "He is so tall that he hits his head on the top of the doorway.", "ru": "Он такой высокий, что ударяется темечком о верх дверного проёма." }
+      ]
+    }
+  ]
+}

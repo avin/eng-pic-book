@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p133-02-jumping-sheet",
+  "english": "jumping sheet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спасательное полотно", "спасательная простыня"],
+      "meaning": "Большое прочное полотно, которое спасатели держат внизу, чтобы поймать людей, прыгающих из окна при пожаре.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rescue team unrolled a jumping sheet at the bottom of the building.", "ru": "Спасатели развернули спасательное полотно у основания здания." },
+        { "en": "Firefighters held the jumping sheet tightly below the window.", "ru": "Пожарные крепко держали спасательное полотно под окном." }
+      ]
+    }
+  ]
+}

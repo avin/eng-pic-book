@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-10-seal",
+  "english": "seal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тюлень"],
+      "meaning": "Морское млекопитающее с ластами, которое любит лежать на камнях и льдинах и хорошо плавает.",
+      "inBook": true,
+      "examples": [
+        { "en": "A seal lay sunbathing on the rocks by the harbour.", "ru": "Тюлень лежал и грелся на солнце на камнях у гавани." },
+        { "en": "The seal dived under the water and disappeared.", "ru": "Тюлень нырнул под воду и исчез." },
+        { "en": "Seals hunt fish in the cold northern sea.", "ru": "Тюлени охотятся на рыбу в холодном северном море." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["печать", "штамп"],
+      "meaning": "Металлический или резиновый штамп, которым ставят оттиск на документах; также знак, подтверждающий подлинность.",
+      "examples": [
+        { "en": "The letter had the official seal of the council on it.", "ru": "На письме была официальная печать совета." },
+        { "en": "Put the company seal on the contract before you sign it.", "ru": "Поставьте печать компании на договор, прежде чем подписывать его." },
+        { "en": "The wax seal kept the envelope closed.", "ru": "Восковая печать не давала конверту открыться." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["запечатать", "закрыть"],
+      "meaning": "Плотно закрыть что-то так, чтобы внутрь не попадали воздух, вода или пыль.",
+      "examples": [
+        { "en": "Seal the jar tightly so the jam stays fresh.", "ru": "Плотно закройте банку, чтобы варенье не испортилось." },
+        { "en": "Please seal the envelope before you post it.", "ru": "Пожалуйста, запечатайте конверт, прежде чем отправлять." },
+        { "en": "The builders sealed the cracks in the wall with foam.", "ru": "Строители заделали трещины в стене пеной." }
+      ]
+    }
+  ]
+}

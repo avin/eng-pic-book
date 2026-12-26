@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-12-musical",
+  "english": "musical",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мюзикл"],
+      "meaning": "Театральный спектакль, в котором актёры поют и танцуют, а сюжет рассказывают песни и диалоги.",
+      "inBook": true,
+      "examples": [
+        { "en": "We are going to see a musical in London next week.", "ru": "На следующей неделе мы идём на мюзикл в Лондоне." },
+        { "en": "The musical has songs that everyone knows by heart.", "ru": "В мюзикле есть песни, которые все знают наизусть." },
+        { "en": "My favourite musical is set in New York.", "ru": "Мой любимый мюзикл происходит в Нью-Йорке." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["музыкальный"],
+      "meaning": "Связанный с музыкой или имеющий способности к музыке; о человеке, который хорошо поёт или играет.",
+      "examples": [
+        { "en": "She is very musical and plays three instruments.", "ru": "Она очень музыкальна и играет на трёх инструментах." },
+        { "en": "He has a musical voice that fills the room.", "ru": "У него музыкальный голос, который наполняет комнату." },
+        { "en": "The school is known for its musical events.", "ru": "Школа известна своими музыкальными мероприятиями." }
+      ]
+    }
+  ]
+}

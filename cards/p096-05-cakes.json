@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p096-05-cakes",
+  "english": "cakes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пирожные"],
+      "meaning": "Небольшие сладкие пирожные, обычно украшенные кремом или глазурью; их подают к чаю или кофе.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought some cakes for the tea party.", "ru": "Мы купили пирожные для чаепития." },
+        { "en": "The bakery sells fresh cakes every morning.", "ru": "В булочной каждое утро продают свежие пирожные." },
+        { "en": "Too many cakes are bad for your teeth.", "ru": "Слишком много пирожных вредно для зубов." }
+      ]
+    }
+  ]
+}

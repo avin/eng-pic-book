@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p144-08-underground",
+  "english": "underground",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["метро", "метрополитен"],
+      "meaning": "Городская железная дорога, которая идёт в тоннелях под землёй; в Лондоне так называют метро.",
+      "inBook": true,
+      "examples": [
+        { "en": "We took the underground from Victoria to King's Cross.", "ru": "Мы доехали на метро от Виктории до Кингс-Кросс." },
+        { "en": "The underground is the quickest way to cross London.", "ru": "Метро — самый быстрый способ пересечь Лондон." },
+        { "en": "The underground was very crowded during the rush hour.", "ru": "В час пик в метро было очень многолюдно." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["подземный"],
+      "meaning": "Находящийся под землёй, в отличие от наземного; например, подземная парковка или переход.",
+      "examples": [
+        { "en": "There is an underground car park beneath the shopping centre.", "ru": "Под торговым центром есть подземная парковка." },
+        { "en": "They found an underground stream while digging the foundations.", "ru": "При рытье фундамента нашли подземный ручей." },
+        { "en": "The station has an underground passage to the other platform.", "ru": "На станции есть подземный переход к другой платформе." }
+      ]
+    }
+  ]
+}

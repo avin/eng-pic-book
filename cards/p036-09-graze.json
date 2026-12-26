@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-09-graze",
+  "english": "graze",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ссадина"],
+      "meaning": "Неглубокая царапина, при которой содрана верхний слой кожи.",
+      "inBook": true,
+      "examples": [
+        { "en": "He got a graze on his knee when he fell over.", "ru": "Когда он упал, у него появилась ссадина на колене." },
+        { "en": "A graze can get infected if it isn't cleaned properly.", "ru": "Ссадина может воспалиться, если её плохо обработать." },
+        { "en": "The graze on her elbow was red and sore.", "ru": "Ссадина на её локте была красной и болела." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["ссадить", "оцарапать"],
+      "meaning": "Поцарапать или содрать кожу о твёрдую поверхность.",
+      "examples": [
+        { "en": "She grazed her elbow on the wall.", "ru": "Она ссадила локоть о стену." },
+        { "en": "The bike grazed my leg as it passed.", "ru": "Велосипед, проезжая мимо, задел мою ногу и поцарапал её." },
+        { "en": "He grazed his cheek when he slid along the pavement.", "ru": "Он ссадил щёку, когда проехался по асфальту." }
+      ]
+    }
+  ]
+}

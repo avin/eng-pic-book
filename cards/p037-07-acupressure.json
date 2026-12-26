@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-07-acupressure",
+  "english": "acupressure",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["точечный массаж", "акупрессура"],
+      "meaning": "Нажатие пальцами на определённые точки тела по методам восточной медицины; действует без игл, в отличие от акупунктуры.",
+      "inBook": true,
+      "examples": [
+        { "en": "She uses acupressure to ease her headaches.", "ru": "Она использует точечный массаж, чтобы облегчить головную боль." },
+        { "en": "He learned acupressure from a book.", "ru": "Он научился акупрессуре по книге." },
+        { "en": "Acupressure is like acupuncture, but without needles.", "ru": "Акупрессура похожа на акупунктуру, только без игл." }
+      ]
+    }
+  ]
+}

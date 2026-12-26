@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p218-11-mist",
+  "english": "mist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дымка"],
+      "meaning": "Лёгкий туман, из-за которого воздух кажется влажным, а видно хуже обычного. Чаще всего бывает над водой или полями.",
+      "inBook": true,
+      "examples": [
+        { "en": "A thin mist hung over the fields this morning.", "ru": "Этим утром над полями висела тонкая дымка." },
+        { "en": "We could barely see the hills through the mist.", "ru": "Сквозь дымку едва были видны холмы." }
+      ]
+    }
+  ]
+}

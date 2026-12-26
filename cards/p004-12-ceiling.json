@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-12-ceiling",
+  "english": "ceiling",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["потолок"],
+      "meaning": "Верхняя поверхность комнаты, которая находится над головой.",
+      "inBook": true,
+      "examples": [
+        { "en": "A lamp hung from the ceiling.", "ru": "С потолка свисала лампа." },
+        { "en": "There is a crack in the bedroom ceiling.", "ru": "В потолке спальни есть трещина." },
+        { "en": "The room has high ceilings and tall windows.", "ru": "В комнате высокие потолки и большие окна." }
+      ]
+    }
+  ]
+}

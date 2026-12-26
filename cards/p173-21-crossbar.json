@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-21-crossbar",
+  "english": "crossbar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перекладина"],
+      "meaning": "Горизонтальная перекладина, которая соединяет верхние концы штанг ворот.",
+      "inBook": true,
+      "examples": [
+        { "en": "The striker's header bounced off the crossbar.", "ru": "Удар головой отскочил от перекладины." },
+        { "en": "The shot went just over the crossbar.", "ru": "Удар пролетел чуть выше перекладины." }
+      ]
+    }
+  ]
+}

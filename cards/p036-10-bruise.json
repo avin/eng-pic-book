@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-10-bruise",
+  "english": "bruise",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ушиб", "синяк"],
+      "meaning": "Синее или фиолетовое пятно на коже, возникающее из-за удара: под кожей повреждаются мелкие сосуды.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has a big bruise on her leg from the table.", "ru": "У неё большой синяк на ноге от стола." },
+        { "en": "A cold pack can help a bruise go down.", "ru": "Холодный компресс может помочь синяку быстрее пройти." },
+        { "en": "The bruise turned purple and then yellow.", "ru": "Синяк сначала стал фиолетовым, а потом жёлтым." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["ушибить", "помять"],
+      "meaning": "Получить ушиб или ударить так, что останется синяк; о фруктах — повредить, помять их.",
+      "examples": [
+        { "en": "I bruised my knee when I slipped on the ice.", "ru": "Я ушиб колено, поскользнувшись на льду." },
+        { "en": "Handle the peaches carefully so you don't bruise them.", "ru": "Обращайтесь с персиками аккуратно, чтобы не помять их." },
+        { "en": "The fall bruised his ribs badly.", "ru": "От падения у него сильно ушибло рёбра." }
+      ]
+    }
+  ]
+}

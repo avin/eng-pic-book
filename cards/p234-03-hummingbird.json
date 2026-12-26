@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-03-hummingbird",
+  "english": "hummingbird",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колибри"],
+      "meaning": "Очень маленькая яркая птица, которая может зависать в воздухе, быстро махая крыльями.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hummingbird hovered over the red flowers.", "ru": "Колибри зависла над красными цветами." },
+        { "en": "A hummingbird can beat its wings many times a second.", "ru": "Колибри может взмахивать крыльями много раз в секунду." }
+      ]
+    }
+  ]
+}

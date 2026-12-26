@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-10-squeezer",
+  "english": "squeezer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["соковыжималка"],
+      "meaning": "Прибор для выжимания сока из фруктов, например из апельсинов или лимонов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cut the orange in half and press it in the squeezer.", "ru": "Разрежьте апельсин пополам и выжмите его в соковыжималке." },
+        { "en": "We bought a new squeezer for fresh orange juice.", "ru": "Мы купили новую соковыжималку для свежего апельсинового сока." },
+        { "en": "The squeezer is in the top drawer, next to the knives.", "ru": "Соковыжималка лежит в верхнем ящике, рядом с ножами." }
+      ]
+    }
+  ]
+}

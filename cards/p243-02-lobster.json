@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p243-02-lobster",
+  "english": "lobster",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "омар"
+      ],
+      "meaning": "Крупное морское ракообразное с длинным телом и большими клешнями. Считается дорогим деликатесом.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Lobster thermidor is an expensive restaurant dish.",
+          "ru": "Омар по-термидорски — дорогое блюдо в ресторанах."
+        },
+        {
+          "en": "We cracked open the lobster claws with a hammer.",
+          "ru": "Мы разбили клешни омара молотком."
+        },
+        {
+          "en": "Boiled lobster with melted butter is a summer treat.",
+          "ru": "Варёный омар с растопленным маслом — летнее лакомство."
+        }
+      ]
+    }
+  ]
+}

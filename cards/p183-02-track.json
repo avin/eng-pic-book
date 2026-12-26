@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p183-02-track",
+  "english": "track",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трек", "беговая дорожка"],
+      "meaning": "Дорожка, по которой бегают на стадионе или где проходят велогонки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The runners warmed up on the track before the race.", "ru": "Бегуны разминались на дорожке перед стартом." },
+        { "en": "The cyclists raced around the indoor track.", "ru": "Велосипедисты гоняли по закрытому велотреку." },
+        { "en": "The athletics track was covered in red rubber.", "ru": "Беговая дорожка была покрыта красной резиной." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["след", "колея"],
+      "meaning": "Отпечаток ног, колёс или лап на земле, по которому можно понять, кто или что здесь прошёл.",
+      "examples": [
+        { "en": "We followed the animal tracks through the snow.", "ru": "Мы шли по следам животных через снег." },
+        { "en": "The police found tyre tracks near the gate.", "ru": "Полиция нашла следы шин у ворот." },
+        { "en": "A deer track led down to the river.", "ru": "Тропа с оленьими следами вела вниз к реке." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["выслеживать", "следить"],
+      "meaning": "Идти по следу и находить того, кого ищешь, или наблюдать за чьим-то перемещением.",
+      "examples": [
+        { "en": "The hunter tracked the deer for three hours.", "ru": "Охотник выслеживал оленя три часа." },
+        { "en": "They tracked the missing hiker using his phone.", "ru": "Они нашли пропавшего туриста по его телефону." },
+        { "en": "Scientists track the birds with tiny sensors.", "ru": "Учёные следят за птицами с помощью крошечных датчиков." }
+      ]
+    }
+  ]
+}

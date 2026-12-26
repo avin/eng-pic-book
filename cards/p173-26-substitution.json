@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-26-substitution",
+  "english": "substitution",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["замена"],
+      "meaning": "Замена игрока, который выходит с поля, игроком из запасных во время матча.",
+      "inBook": true,
+      "examples": [
+        { "en": "The coach made a substitution in the sixtieth minute.", "ru": "Тренер сделал замену на шестидесятой минуте." },
+        { "en": "The substitution gave the team fresh legs.", "ru": "Замена дала команде свежие силы." }
+      ]
+    }
+  ]
+}

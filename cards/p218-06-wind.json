@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p218-06-wind",
+  "english": "wind",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ветер"],
+      "meaning": "Движение воздуха вдоль земли, возникающее из-за разницы давления; ощущается на лице и может быть сильным или слабым.",
+      "inBook": true,
+      "examples": [
+        { "en": "A cold wind blew across the beach.", "ru": "Холодный ветер дул над пляжем." },
+        { "en": "The wind was strong enough to knock over the bins.", "ru": "Ветер был настолько сильным, что опрокинул мусорные баки." },
+        { "en": "We could feel the wind on our faces.", "ru": "Мы чувствовали ветер на лицах." }
+      ]
+    }
+  ],
+  "note": "Существительное читается [уинд]; глагол wind («заводить», «наматывать») читается [уайнд]."
+}

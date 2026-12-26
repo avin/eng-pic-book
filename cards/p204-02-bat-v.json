@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p204-02-bat-v",
+  "english": "bat (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["отбивать", "бить битой"],
+      "meaning": "В бейсболе и крикете: ударять по мячу битой, чтобы отправить его в поле.",
+      "inBook": true,
+      "examples": [
+        { "en": "She batted the ball over the fence.", "ru": "Она отбила мяч за ограждение." },
+        { "en": "The next player is ready to bat.", "ru": "Следующий игрок готов отбивать." },
+        { "en": "He bats fourth in the team line-up.", "ru": "Он отбивает четвёртым в составе команды." }
+      ]
+    }
+  ]
+}

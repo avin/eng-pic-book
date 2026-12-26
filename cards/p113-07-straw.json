@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-07-straw",
+  "english": "straw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["соломинка", "трубочка"],
+      "meaning": "Тонкая трубочка, через которую пьют напиток. Обычно её делают из бумаги или пластика.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could I have a straw for my milkshake, please?", "ru": "Можно мне соломинку для молочного коктейля?" },
+        { "en": "Plastic straws are being replaced with paper ones.", "ru": "Пластиковые трубочки заменяют бумажными." },
+        { "en": "He drank his lemonade through a bendy straw.", "ru": "Он пил лимонад через гибкую трубочку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["солома"],
+      "meaning": "Сухие стебли злаков, например пшеницы или ржи, после уборки урожая. Их используют для подстилки, корма или крыш.",
+      "examples": [
+        { "en": "The horse was sleeping on a bed of straw.", "ru": "Лошадь спала на подстилке из соломы." },
+        { "en": "The roof was thatched with straw.", "ru": "Крыша была покрыта соломой." },
+        { "en": "Bales of straw were stacked against the barn.", "ru": "У сарая были сложены тюки соломы." }
+      ]
+    }
+  ]
+}

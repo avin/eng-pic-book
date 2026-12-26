@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p067-11-stem",
+  "english": "stem",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стебель"],
+      "meaning": "Тонкая длинная часть растения, которая держит листья и цветы и проводит воду от корней.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cut the stem at an angle before you put the roses in water.", "ru": "Срежьте стебель под углом, прежде чем ставить розы в воду." },
+        { "en": "The tulip's stem bent under the weight of the flower.", "ru": "Стебель тюльпана согнулся под тяжестью цветка." }
+      ]
+    }
+  ]
+}

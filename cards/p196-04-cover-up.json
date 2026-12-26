@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p196-04-cover-up",
+  "english": "cover-up",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подставка", "прикрытие"],
+      "meaning": "Защитная поза: руки подняты к лицу и голове, чтобы прикрыть их от ударов соперника.",
+      "inBook": true,
+      "examples": [
+        { "en": "When the punches came, he dropped into a cover-up.", "ru": "Когда посыпались удары, он перешёл в подставку." },
+        { "en": "Hold a tight cover-up until the round ends.", "ru": "Держи плотную подставку до конца раунда." },
+        { "en": "A good cover-up protects the face from hooks.", "ru": "Хорошая подставка защищает лицо от хуков." }
+      ]
+    }
+  ]
+}

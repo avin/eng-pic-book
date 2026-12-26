@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p185-01-beam",
+  "english": "beam",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бревно"],
+      "meaning": "Узкое приподнятое бревно, по которому гимнасты выполняют упражнения на равновесие.",
+      "inBook": true,
+      "examples": [
+        { "en": "She walked along the beam with her arms out wide.", "ru": "Она прошла по бревну, широко расставив руки." },
+        { "en": "The gymnast fell off the beam during her routine.", "ru": "Во время программы гимнастка упала с бревна." },
+        { "en": "The balance beam is one of the hardest events.", "ru": "Бревно — один из самых сложных снарядов." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["луч"],
+      "meaning": "Узкий пучок света, исходящий из одной точки.",
+      "examples": [
+        { "en": "A beam of sunlight came through the window.", "ru": "В окно проник луч солнечного света." },
+        { "en": "The torch cast a bright beam across the room.", "ru": "Фонарик отбрасывал яркий луч по комнате." },
+        { "en": "The lighthouse sends a beam far out to sea.", "ru": "Маяк посылает луч далеко в море." }
+      ]
+    }
+  ]
+}

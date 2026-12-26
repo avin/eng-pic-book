@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-15-griffon",
+  "english": "griffon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гриф"],
+      "meaning": "Крупная хищная птица из семейства стервятников с широкими крыльями; питается падалью и парит высоко в горах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A griffon vulture circled high above the mountains.", "ru": "Гриф кружил высоко над горами." },
+        { "en": "Griffons feed mostly on dead animals.", "ru": "Грифы питаются в основном мёртвыми животными." },
+        { "en": "We watched the griffon soaring over the canyon.", "ru": "Мы смотрели, как гриф парит над каньоном." }
+      ]
+    }
+  ]
+}

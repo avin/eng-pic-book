@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p106-06-bar-stool",
+  "english": "bar stool",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["барный стул", "высокий табурет"],
+      "meaning": "Высокий стул или табурет у барной стойки, на котором сидят гости.",
+      "inBook": true,
+      "examples": [
+        { "en": "He sat on a bar stool and ordered a pint.", "ru": "Он сел на барный стул и заказал пинту." },
+        { "en": "These bar stools are too high for my children.", "ru": "Эти барные стулья слишком высокие для моих детей." },
+        { "en": "She turned round on the bar stool to see the band.", "ru": "Она повернулась на барном стуле, чтобы посмотреть на группу." }
+      ]
+    }
+  ]
+}

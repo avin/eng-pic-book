@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-01-scales",
+  "english": "scales",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["костная чешуя"],
+      "meaning": "Твёрдые пластинки, которыми покрыта кожа рыб, змей и ящериц; они защищают тело.",
+      "inBook": true,
+      "examples": [
+        { "en": "The snake's scales glittered in the sunlight.", "ru": "Чешуя змеи блестела на солнце." },
+        { "en": "Fish scales stuck to my hands while I cleaned the fish.", "ru": "Пока я чистил рыбу, рыбья чешуя прилипла к рукам." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["весы"],
+      "meaning": "Прибор для взвешивания предметов или людей.",
+      "examples": [
+        { "en": "Put the potatoes on the scales, please.", "ru": "Положите картошку на весы, пожалуйста." },
+        { "en": "She stood on the bathroom scales every morning.", "ru": "Каждое утро она вставала на напольные весы в ванной." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "tip the scales", "ru": "перевесить чашу весов" }
+  ]
+}

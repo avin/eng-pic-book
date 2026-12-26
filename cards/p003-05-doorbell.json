@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-05-doorbell",
+  "english": "doorbell",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дверной звонок"],
+      "meaning": "Кнопка у входной двери, при нажатии которой внутри дома звенит звонок и хозяева понимают, что к ним пришли.",
+      "inBook": true,
+      "examples": [
+        { "en": "Someone rang the doorbell twice.", "ru": "Кто-то дважды позвонил в дверной звонок." },
+        { "en": "Press the doorbell and wait a moment.", "ru": "Нажмите на звонок и немного подождите." },
+        { "en": "The doorbell woke the baby up.", "ru": "Звонок разбудил малыша." }
+      ]
+    }
+  ]
+}

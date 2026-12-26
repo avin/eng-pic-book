@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p133-03-fire-hose",
+  "english": "fire hose",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пожарный рукав", "пожарный шланг"],
+      "meaning": "Прочный длинный шланг, по которому пожарные подают воду под высоким давлением на огонь.",
+      "inBook": true,
+      "examples": [
+        { "en": "The firefighter pulled the fire hose across the road.", "ru": "Пожарный протянул рукав через дорогу." },
+        { "en": "Water poured out of the fire hose at high pressure.", "ru": "Вода била из пожарного рукава под высоким давлением." }
+      ]
+    }
+  ]
+}

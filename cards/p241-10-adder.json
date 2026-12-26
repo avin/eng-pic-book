@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-10-adder",
+  "english": "adder",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гадюка"],
+      "meaning": "Небольшая ядовитая змея с зигзагообразной полосой на спине; встречается в Европе, в том числе в Британии.",
+      "inBook": true,
+      "examples": [
+        { "en": "An adder lay coiled up in the heather.", "ru": "Гадюка свернулась клубком в вереске." },
+        { "en": "The adder is the only venomous snake in Britain.", "ru": "Гадюка — единственная ядовитая змея в Британии." }
+      ]
+    }
+  ]
+}

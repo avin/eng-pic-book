@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p111-10-toothpicks",
+  "english": "toothpicks",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зубочистки"],
+      "meaning": "Тонкие деревянные или пластиковые палочки. Ими достают застрявшую между зубами еду или накалывают закуски.",
+      "inBook": true,
+      "examples": [
+        { "en": "The waiter brought a jar of toothpicks to the table.", "ru": "Официант принёс на стол банку с зубочистками." },
+        { "en": "Several cocktail sausages were speared with toothpicks.", "ru": "Несколько мини-сосисок были наколоты на зубочистки." },
+        { "en": "Please don't leave toothpicks lying around on the table.", "ru": "Пожалуйста, не оставляйте зубочистки валяться на столе." }
+      ]
+    }
+  ]
+}

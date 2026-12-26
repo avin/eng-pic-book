@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p140-12-lorry",
+  "english": "lorry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "грузовик"
+      ],
+      "meaning": "Большая машина для перевозки грузов.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "A lorry blocked the narrow road for ten minutes.",
+          "ru": "Грузовик перегородил узкую дорогу на десять минут."
+        },
+        {
+          "en": "The lorry was carrying bricks to the building site.",
+          "ru": "Грузовик вёз кирпичи на стройку."
+        },
+        {
+          "en": "My uncle drives a lorry across Europe.",
+          "ru": "Мой дядя водит грузовик по всей Европе."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском — «lorry», в американском — «truck»."
+}

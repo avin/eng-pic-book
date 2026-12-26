@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-01-belt",
+  "english": "belt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ремень", "пояс"],
+      "meaning": "Полоса ткани или кожи, которую носят на талии, чтобы поддерживать брюки или юбку. Пряжка застёгивается на нужном отверстии.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pulled his belt tight and fastened the buckle.", "ru": "Он затянул ремень и застегнул пряжку." },
+        { "en": "She bought a thin leather belt to go with her dress.", "ru": "Она купила тонкий кожаный ремень к платью." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["полоса", "пояс", "зона"],
+      "meaning": "Полоса, территория или район, отличающийся от окружающего чем-то общим, например растительностью или климатом.",
+      "examples": [
+        { "en": "The city is surrounded by a green belt of parks and fields.", "ru": "Город окружён зелёным поясом парков и полей." },
+        { "en": "The storm moved across a wide belt of rain.", "ru": "Буря прошла через широкую полосу дождя." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "fasten your seat belt", "ru": "пристегните ремень безопасности" }
+  ]
+}

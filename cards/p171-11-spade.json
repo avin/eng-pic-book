@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p171-11-spade",
+  "english": "spade",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["совок"],
+      "meaning": "Маленькая детская лопатка с коротким черенком, которой роют и набирают песок на пляже или в песочнице.",
+      "inBook": true,
+      "examples": [
+        { "en": "The toddler scooped sand into the bucket with a red spade.", "ru": "Малыш черпал песок в ведёрко красным совком." },
+        { "en": "Lend me your spade, I want to dig a moat.", "ru": "Дай мне свой совок, я хочу выкопать ров." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лопата"],
+      "meaning": "Садовая или строительная лопата с плоским металлическим концом и длинной ручкой для копания земли.",
+      "examples": [
+        { "en": "Push the spade into the soil and lift it.", "ru": "Воткни лопату в землю и подними её." },
+        { "en": "He left his spade leaning against the shed.", "ru": "Он оставил лопату, прислонённую к сараю." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "call a spade a spade", "ru": "называть вещи своими именами" }
+  ]
+}

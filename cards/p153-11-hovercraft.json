@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-11-hovercraft",
+  "english": "hovercraft",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["судно на воздушной подушке"],
+      "meaning": "Транспортное средство, которое скользит над водой или сушей на воздушной подушке, создаваемой мощным вентилятором.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hovercraft crossed the Channel in under an hour.", "ru": "Судно на воздушной подушке пересекло Ла-Манш меньше чем за час." },
+        { "en": "A hovercraft can travel over mud and sand.", "ru": "Судно на воздушной подушке может двигаться по грязи и песку." }
+      ]
+    }
+  ]
+}

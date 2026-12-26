@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p086-09-walnut",
+  "english": "walnut",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грецкий орех"],
+      "meaning": "Съедобный орех с морщинистой светлой скорлупой; его едят в свежем виде и добавляют в выпечку и салаты.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sprinkled chopped walnuts over the salad.", "ru": "Она посыпала салат измельчёнными грецкими орехами." },
+        { "en": "Walnuts are full of healthy oils.", "ru": "Грецкие орехи богаты полезными маслами." },
+        { "en": "He cracked a walnut with the nutcracker.", "ru": "Он расколол грецкий орех щипцами." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ореховая древесина", "ореховое дерево"],
+      "meaning": "Тёмная, плотная древесина грецкого ореха; из неё делают дорогую мебель и отделку.",
+      "examples": [
+        { "en": "This dining table is made of polished walnut.", "ru": "Этот обеденный стол сделан из полированного ореха." },
+        { "en": "The piano has a beautiful walnut veneer.", "ru": "У пианино красивый шпон из ореховой древесины." }
+      ]
+    }
+  ]
+}

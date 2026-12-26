@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-10-bear",
+  "english": "bear",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["медведь"],
+      "meaning": "Крупное лесное млекопитающее с густым мехом и сильными лапами; может стоять на задних лапах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A brown bear caught a fish in the river.", "ru": "Бурый медведь поймал рыбу в реке." },
+        { "en": "The bear climbed a tree to escape the hunters.", "ru": "Медведь залез на дерево, чтобы спастись от охотников." },
+        { "en": "Bears spend the winter asleep in dens.", "ru": "Медведи проводят зиму в берлогах, погружённые в сон." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["терпеть", "выносить"],
+      "meaning": "Выдерживать что-то неприятное или трудное; также нести тяжесть или выдерживать нагрузку.",
+      "examples": [
+        { "en": "I can't bear the noise of the drill next door.", "ru": "Я не выношу шум дрели у соседей." },
+        { "en": "She could hardly bear to watch the sad film.", "ru": "Она с трудом выдерживала, глядя на грустный фильм." },
+        { "en": "The old bridge can bear heavy lorries.", "ru": "Старый мост выдерживает тяжёлые грузовики." }
+      ]
+    }
+  ]
+}

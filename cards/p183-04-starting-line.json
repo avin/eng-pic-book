@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p183-04-starting-line",
+  "english": "starting line",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стартовая линия"],
+      "meaning": "Линия, с которой начинают бег, заплыв или другую гонку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The runners lined up behind the starting line.", "ru": "Бегуны выстроились за стартовой линией." },
+        { "en": "Wait at the starting line for the whistle.", "ru": "Ждите у стартовой линии свистка." },
+        { "en": "She stepped up to the starting line, nervous but ready.", "ru": "Она подошла к стартовой линии, волнуясь, но готовая." }
+      ]
+    }
+  ]
+}

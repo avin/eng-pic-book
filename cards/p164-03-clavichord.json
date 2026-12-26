@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-03-clavichord",
+  "english": "clavichord",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клавикорды"],
+      "meaning": "Старинный клавишный инструмент, предшественник фортепиано; звук тихий, нежный, и его можно тихо регулировать пальцами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The clavichord is much quieter than a harpsichord.", "ru": "Клавикорды звучат гораздо тише клавесина." },
+        { "en": "Bach wrote many pieces for the clavichord.", "ru": "Бах написал много пьес для клавикордов." },
+        { "en": "The museum displays a clavichord from the eighteenth century.", "ru": "В музее выставлены клавикорды XVIII века." }
+      ]
+    }
+  ]
+}

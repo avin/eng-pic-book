@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-06-aster",
+  "english": "aster",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["астра"],
+      "meaning": "Осенний садовый цветок с ромашковидными соцветиями белого, розового или фиолетового цвета.",
+      "inBook": true,
+      "examples": [
+        { "en": "Purple asters bloomed along the garden path in September.", "ru": "В сентябре вдоль садовой дорожки цвели фиолетовые астры." },
+        { "en": "She cut a bunch of asters for the kitchen table.", "ru": "Она срезала букет астр для кухонного стола." }
+      ]
+    }
+  ]
+}

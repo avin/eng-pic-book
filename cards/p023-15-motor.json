@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-15-motor",
+  "english": "motor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мотор", "двигатель"],
+      "meaning": "Машина, которая превращает электрическую или другую энергию в движение; в саду — часть газонокосилки, триммера или пилы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The motor of the mower stopped suddenly.", "ru": "Мотор газонокосилки внезапно заглох." },
+        { "en": "We heard the motor starting up in the garage.", "ru": "Мы услышали, как в гараже запускается мотор." },
+        { "en": "An electric motor is much quieter than a petrol one.", "ru": "Электрический мотор намного тише бензинового." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-13-flute",
+  "english": "flute",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["флейта"],
+      "meaning": "Духовой инструмент без трости: звук получают, дуя через отверстие сбоку; обычно изготовлен из металла.",
+      "inBook": true,
+      "examples": [
+        { "en": "He learnt to play the flute at primary school.", "ru": "Он научился играть на флейте в начальной школе." },
+        { "en": "The flute sounds bright and clear above the orchestra.", "ru": "Флейта звучит ярко и чисто над оркестром." }
+      ]
+    }
+  ]
+}

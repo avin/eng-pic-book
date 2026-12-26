@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p146-03-sleeping-compartment",
+  "english": "sleeping compartment",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спальное купе"],
+      "meaning": "Небольшое отдельное купе в ночном поезде с полками или кроватями для сна.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our sleeping compartment had two bunks and a small sink.", "ru": "В нашем спальном купе были две полки и маленькая раковина." },
+        { "en": "We booked a sleeping compartment for the overnight journey.", "ru": "Мы забронировали спальное купе на ночную поездку." },
+        { "en": "I slept well in the sleeping compartment.", "ru": "В спальном купе я хорошо выспался." }
+      ]
+    }
+  ]
+}

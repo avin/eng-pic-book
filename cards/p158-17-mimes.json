@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-17-mimes",
+  "english": "mimes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мимы", "пантомимисты"],
+      "meaning": "Артисты, которые выступают без слов и передают смысл жестами, движениями и мимикой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The mimes in the square made the children laugh.", "ru": "Мимы на площади смешили детей." },
+        { "en": "Two mimes pretended to be trapped inside a box.", "ru": "Два мима изображали, что заперты в коробке." },
+        { "en": "The mimes performed without saying a single word.", "ru": "Мимы выступали, не сказав ни единого слова." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пантомима"],
+      "meaning": "Вид театрального искусства, в котором сюжет передают только движениями тела и жестами, без слов.",
+      "examples": [
+        { "en": "She studied mime for three years at drama school.", "ru": "Она три года училась пантомиме в театральной школе." },
+        { "en": "Mime is a silent art that relies on body movement.", "ru": "Пантомима — безмолвное искусство, которое опирается на движения тела." },
+        { "en": "The show combined dance, mime and live music.", "ru": "В шоу сочетались танец, пантомима и живая музыка." }
+      ]
+    }
+  ]
+}

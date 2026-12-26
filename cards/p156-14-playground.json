@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-14-playground",
+  "english": "playground",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["детская площадка"],
+      "meaning": "Открытое место во дворе или в парке с качелями, горками и другим оборудованием для игр детей.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children are playing in the playground.", "ru": "Дети играют на детской площадке." },
+        { "en": "There are swings and a slide in the playground.", "ru": "На детской площадке есть качели и горка." },
+        { "en": "We met our neighbours at the playground after school.", "ru": "После школы мы встретили соседей на детской площадке." }
+      ]
+    }
+  ]
+}

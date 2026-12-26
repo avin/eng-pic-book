@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-01-trout",
+  "english": "trout",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["форель"],
+      "meaning": "Ценная речная и озёрная рыба с пятнистой кожей; её часто ловят удочкой и едят.",
+      "inBook": true,
+      "examples": [
+        { "en": "We caught a trout in the mountain stream.", "ru": "Мы поймали форель в горном ручье." },
+        { "en": "Trout is served with lemon and fresh herbs.", "ru": "Форель подают с лимоном и свежей зеленью." },
+        { "en": "Brown trout live in clean, cold rivers.", "ru": "Ручьевая форель живёт в чистых холодных реках." }
+      ]
+    }
+  ]
+}

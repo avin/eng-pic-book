@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p007-02-blanket",
+  "english": "blanket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шерстяное одеяло", "одеяло"],
+      "meaning": "Тёплое одеяло, обычно из шерсти или флиса, которым укрываются, чтобы согреться.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wrapped the baby in a soft blanket.", "ru": "Она завернула ребёнка в мягкое одеяло." },
+        { "en": "Put an extra blanket on the bed, it's cold tonight.", "ru": "Положи на кровать ещё одно одеяло, сегодня холодно." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["покрывать сплошным слоем"],
+      "meaning": "Полностью покрыть что-либо слоем, например снегом, пылью или туманом.",
+      "examples": [
+        { "en": "Fog blanketed the town all morning.", "ru": "Туман окутывал город всё утро." },
+        { "en": "Ash blanketed the car after the fire.", "ru": "После пожара пепел покрыл машину сплошным слоем." }
+      ]
+    }
+  ]
+}

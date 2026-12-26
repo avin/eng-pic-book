@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p149-04-air-vent",
+  "english": "air vent",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вентилятор", "вентиляционное отверстие"],
+      "meaning": "Небольшое отверстие с регулятором над сиденьем в самолёте или машине, через которое поступает свежий воздух.",
+      "inBook": true,
+      "examples": [
+        { "en": "Turn the air vent towards you if you feel hot.", "ru": "Если вам жарко, направьте вентиляционное отверстие на себя." },
+        { "en": "The air vent above my seat was stuck shut.", "ru": "Вентиляционное отверстие над моим сиденьем не открывалось." },
+        { "en": "Cold air blew from the vents on the ceiling.", "ru": "Холодный воздух шёл из отверстий в потолке." }
+      ]
+    }
+  ]
+}

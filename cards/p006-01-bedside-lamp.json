@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p006-01-bedside-lamp",
+  "english": "bedside lamp",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лампа", "прикроватная лампа"],
+      "meaning": "Небольшая лампа на прикроватной тумбочке, которой удобно пользоваться перед сном, например чтобы почитать в кровати.",
+      "inBook": true,
+      "examples": [
+        { "en": "I read in bed with the bedside lamp on.", "ru": "Я читаю в кровати с включённой прикроватной лампой." },
+        { "en": "Switch off the bedside lamp, please.", "ru": "Выключи, пожалуйста, прикроватную лампу." }
+      ]
+    }
+  ]
+}

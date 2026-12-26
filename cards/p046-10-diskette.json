@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-10-diskette",
+  "english": "diskette",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дискета"],
+      "meaning": "Старый гибкий магнитный диск в пластиковом корпусе для хранения данных. Сейчас почти не используется.",
+      "inBook": true,
+      "examples": [
+        { "en": "I saved my school project on a diskette.", "ru": "Я сохранил школьный проект на дискете." },
+        { "en": "Old computers used to read diskettes like these.", "ru": "Старые компьютеры читали такие дискеты." },
+        { "en": "This diskette is too small for the photos.", "ru": "Эта дискета слишком мала для фотографий." }
+      ]
+    }
+  ]
+}

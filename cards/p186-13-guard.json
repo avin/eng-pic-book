@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-13-guard",
+  "english": "guard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["эфес", "гарда"],
+      "meaning": "Металлическая перекладина или чашка между клинком и рукоятью, которая защищает руку от ударов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The guard protects the fencer's hand from the opponent's blade.", "ru": "Гарда защищает руку фехтовальщика от клинка соперника." },
+        { "en": "He polished the brass guard until it shone.", "ru": "Он начистил латунный эфес до блеска." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["охранник", "страж"],
+      "meaning": "Человек, который охраняет здание, людей или территорию.",
+      "examples": [
+        { "en": "A security guard stood at the entrance of the bank.", "ru": "У входа в банк стоял охранник." },
+        { "en": "The prison guard unlocked the heavy door.", "ru": "Тюремный надзиратель открыл тяжёлую дверь." }
+      ]
+    }
+  ]
+}

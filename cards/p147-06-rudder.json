@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-06-rudder",
+  "english": "rudder",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["руль направления"],
+      "meaning": "Подвижная пластина на хвосте самолёта или лодки, которая поворачивает их влево и вправо.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pilot moved the rudder to turn the plane left.", "ru": "Пилот повернул руль направления, чтобы развернуть самолёт влево." },
+        { "en": "The boat's rudder sits under the water at the back.", "ru": "Руль лодки находится под водой, в её задней части." },
+        { "en": "A broken rudder made steering very difficult.", "ru": "Из-за сломанного руля управлять было очень трудно." }
+      ]
+    }
+  ]
+}

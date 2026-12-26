@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-12-motorway",
+  "english": "motorway",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["автострада"],
+      "meaning": "Скоростная дорога с несколькими рядами в каждом направлении, без светофоров и пешеходных переходов.",
+      "inBook": true,
+      "examples": [
+        { "en": "We drove on the motorway for three hours.", "ru": "Мы ехали по автостраде три часа." },
+        { "en": "The motorway was closed after the accident.", "ru": "Автостраду закрыли после аварии." },
+        { "en": "We joined the motorway at junction nine.", "ru": "Мы выехали на автостраду на девятой развязке." }
+      ]
+    }
+  ],
+  "note": "В британском английском — «motorway», в американском — «highway» или «freeway»."
+}

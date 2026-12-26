@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-10-grandson",
+  "english": "grandson",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["внук"],
+      "meaning": "Сын твоего сына или твоей дочери.",
+      "inBook": true,
+      "examples": [
+        { "en": "Their grandson visits them every summer.", "ru": "Их внук приезжает к ним каждое лето." },
+        { "en": "My grandson loves dinosaurs and football.", "ru": "Мой внук любит динозавров и футбол." },
+        { "en": "She knitted a jumper for her grandson.", "ru": "Она связала свитер для своего внука." }
+      ]
+    }
+  ]
+}

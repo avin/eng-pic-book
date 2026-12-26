@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-08-pepper",
+  "english": "pepper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["болгарский перец", "сладкий перец"],
+      "meaning": "Крупный овощ красного, жёлтого или зелёного цвета с сочной мякотью и сладким вкусом; в отличие от острого перца, почти не жжётся.",
+      "inBook": true,
+      "examples": [
+        { "en": "Slice the red pepper and add it to the stir-fry.", "ru": "Нарежьте красный перец и добавьте в овощное жаркое." },
+        { "en": "Stuffed peppers are a family favourite.", "ru": "Фаршированный перец — любимое блюдо нашей семьи." },
+        { "en": "Green peppers are cheaper than yellow ones.", "ru": "Зелёный перец дешевле жёлтого." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чёрный перец", "перец"],
+      "meaning": "Пряность из высушенных ягод; молотый чёрный перец добавляют в блюда для остроты и аромата.",
+      "examples": [
+        { "en": "Season the soup with salt and pepper.", "ru": "Посолите и поперчите суп." },
+        { "en": "She ground some black pepper over the pasta.", "ru": "Она посыпала пасту молотым чёрным перцем." },
+        { "en": "Chilli and black pepper give the sauce a real kick.", "ru": "Чили и чёрный перец придают соусу настоящую остроту." }
+      ]
+    }
+  ],
+  "note": "Сладкий овощ — pepper; острый перец — chilli."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p099-07-soda-bread",
+  "english": "soda bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хлеб на соде", "содовый хлеб"],
+      "meaning": "Ирландский хлеб, который пекут без дрожжей, с пищевой содой вместо них. Корка плотная, мякиш рассыпчатый.",
+      "inBook": true,
+      "examples": [
+        { "en": "Irish soda bread is quick to make, as it needs no yeast.", "ru": "Ирландский хлеб на соде готовится быстро, потому что в нём нет дрожжей." },
+        { "en": "We ate warm soda bread with butter and jam.", "ru": "Мы ели тёплый хлеб на соде с маслом и джемом." },
+        { "en": "Before baking, cut a deep cross on top of the soda bread.", "ru": "Перед выпечкой на буханке делают глубокий крест." }
+      ]
+    }
+  ]
+}

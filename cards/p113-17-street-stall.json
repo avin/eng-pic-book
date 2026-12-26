@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-17-street-stall",
+  "english": "street stall",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["уличный лоток", "уличный киоск"],
+      "meaning": "Небольшой открытый прилавок на улице, где продают еду или товары.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought a bag of cherries from a street stall.", "ru": "Она купила пакет черешни с уличного лотка." },
+        { "en": "The street stall sells hot dogs and roasted chestnuts.", "ru": "На уличном лотке продают хот-доги и жареные каштаны." },
+        { "en": "There was a busy street stall near the station.", "ru": "Возле станции был оживлённый уличный лоток." }
+      ]
+    }
+  ]
+}

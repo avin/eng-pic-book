@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p246-10-lime",
+  "english": "lime",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["липа"],
+      "meaning": "Высокое дерево с сердцевидными листьями и душистыми желтоватыми цветками, из которых заваривают чай. Часто растёт в парках и вдоль аллей; в Британии так называют липу.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is a huge lime tree in the middle of the village green.", "ru": "Посреди деревенской лужайки растёт огромная липа." },
+        { "en": "Bees buzzed around the lime blossom in the garden.", "ru": "Пчёлы жужжали над цветами липы в саду." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лайм"],
+      "meaning": "Небольшой зелёный цитрус, похожий на лимон, но меньше и кислее. Его добавляют в напитки и блюда.",
+      "examples": [
+        { "en": "Add a squeeze of lime to your gin and tonic.", "ru": "Выжми немного лайма в свой джин с тоником." },
+        { "en": "She bought a bag of limes for the fish.", "ru": "Она купила пакет лаймов для рыбы." }
+      ]
+    }
+  ]
+}

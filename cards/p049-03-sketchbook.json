@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-03-sketchbook",
+  "english": "sketchbook",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["альбом для рисования", "альбом для набросков"],
+      "meaning": "Альбом с плотными листами для набросков и рисунков карандашом, углём или фломастерами.",
+      "inBook": true,
+      "examples": [
+        { "en": "She always carries a sketchbook in her bag.", "ru": "Она всегда носит в сумке альбом для рисования." },
+        { "en": "He sketched the church in his sketchbook.", "ru": "Он набросал церковь в своём альбоме." },
+        { "en": "Fill your sketchbook with ideas first.", "ru": "Сначала заполни альбом идеями." }
+      ]
+    }
+  ]
+}

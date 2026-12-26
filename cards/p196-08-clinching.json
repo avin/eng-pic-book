@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p196-08-clinching",
+  "english": "clinching",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клинч"],
+      "meaning": "Захват соперника руками и корпусом на близкой дистанции. Им останавливают его удары и выигрывают время.",
+      "inBook": true,
+      "examples": [
+        { "en": "The referee broke up the clinch after ten seconds.", "ru": "Судья разнял боксёров через десять секунд клинча." },
+        { "en": "He held on in a clinch until the bell rang.", "ru": "Он держался в клинче до самого гонга." },
+        { "en": "Clinching is allowed, but holding is penalised.", "ru": "Клинч разрешён, а удержание наказывается." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["сойтись в клинче", "захватить в клинч"],
+      "meaning": "Захватить соперника руками на близкой дистанции, чтобы прекратить его атаку.",
+      "examples": [
+        { "en": "The two boxers clinched in the centre of the ring.", "ru": "Два боксёра сошлись в клинче в центре ринга." },
+        { "en": "He tried to clinch his tired opponent.", "ru": "Он пытался захватить уставшего соперника в клинч." },
+        { "en": "The fighter clinched whenever he was hurt.", "ru": "Боец уходил в клинч, как только получал удар." }
+      ]
+    }
+  ]
+}

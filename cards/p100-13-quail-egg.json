@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-13-quail-egg",
+  "english": "quail egg",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перепелиное яйцо"],
+      "meaning": "Маленькое яйцо перепела с коричневыми пятнами; его часто подают как закуску или украшение блюда.",
+      "inBook": true,
+      "examples": [
+        { "en": "Quail eggs make a pretty garnish for salads.", "ru": "Перепелиные яйца красиво украшают салаты." },
+        { "en": "He boiled a few quail eggs for the party.", "ru": "Он сварил несколько перепелиных яиц к празднику." },
+        { "en": "The quail egg is small and speckled with brown.", "ru": "Перепелиное яйцо маленькое и покрыто коричневыми пятнами." }
+      ]
+    }
+  ]
+}

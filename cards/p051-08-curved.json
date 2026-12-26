@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-08-curved",
+  "english": "curved",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["кривой", "изогнутый"],
+      "meaning": "Не прямой, имеющий изгиб; например, кривая линия или поверхность, которая плавно загибается.",
+      "inBook": true,
+      "examples": [
+        { "en": "The river makes a curved path through the valley.", "ru": "Река течёт по изогнутому руслу через долину." },
+        { "en": "Draw a curved line from one corner to the other.", "ru": "Проведите кривую линию от одного угла до другого." },
+        { "en": "The sofa has a gently curved back.", "ru": "У дивана слегка изогнутая спинка." }
+      ]
+    }
+  ]
+}

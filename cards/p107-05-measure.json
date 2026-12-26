@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-05-measure",
+  "english": "measure",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["порция"],
+      "meaning": "Стандартное количество спиртного, которое бармен наливает в одну порцию. В британских барах обычно 25 или 35 миллилитров.",
+      "inBook": true,
+      "examples": [
+        { "en": "The barman added a measure of gin to the glass.", "ru": "Бармен добавил в стакан порцию джина." },
+        { "en": "A double measure costs a little more than a single.", "ru": "Двойная порция стоит немного дороже одинарной." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["измерять", "отмерять"],
+      "meaning": "Определять размер, количество или вес чего-либо с помощью стандартной единицы или инструмента.",
+      "examples": [
+        { "en": "Can you measure the width of the window for me?", "ru": "Можешь измерить ширину окна для меня?" },
+        { "en": "She measured the flour carefully before adding it to the bowl.", "ru": "Она аккуратно отмерила муку, прежде чем добавить её в миску." }
+      ]
+    }
+  ]
+}

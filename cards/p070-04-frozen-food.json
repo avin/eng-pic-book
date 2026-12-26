@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-04-frozen-food",
+  "english": "frozen food",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["замороженные продукты", "замороженная еда"],
+      "meaning": "Продукты, которые хранят в морозильной камере, например пицца, овощи или мороженое.",
+      "inBook": true,
+      "examples": [
+        { "en": "Frozen food keeps for several months in the freezer.", "ru": "Замороженные продукты хранятся в морозилке несколько месяцев." },
+        { "en": "The frozen food aisle is at the end of the shop.", "ru": "Отдел замороженных продуктов находится в конце магазина." }
+      ]
+    }
+  ]
+}

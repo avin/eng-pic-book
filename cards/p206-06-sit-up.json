@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p206-06-sit-up",
+  "english": "sit-up",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "качание корпуса",
+        "подъём корпуса",
+        "подъём туловища"
+      ],
+      "meaning": "Упражнение для мышц пресса: лёжа на спине, поднимаешь верхнюю часть туловища до положения сидя.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He does twenty sit-ups before he goes to bed.",
+          "ru": "Перед сном он делает двадцать подъёмов корпуса."
+        },
+        {
+          "en": "Keep your feet flat on the floor during sit-ups.",
+          "ru": "Во время подъёмов корпуса держи ступни на полу."
+        },
+        {
+          "en": "Sit-ups can strain your neck if you pull on your head.",
+          "ru": "Подъёмы корпуса могут нагрузить шею, если тянуть себя за голову."
+        }
+      ]
+    }
+  ],
+  "note": "Не путать с crunch («скручивание»): в sit-up корпус поднимается полностью."
+}

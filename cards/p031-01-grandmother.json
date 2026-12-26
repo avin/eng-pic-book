@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-01-grandmother",
+  "english": "grandmother",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бабушка"],
+      "meaning": "Мать твоего отца или твоей матери.",
+      "inBook": true,
+      "examples": [
+        { "en": "My grandmother bakes the best scones in the village.", "ru": "Моя бабушка печёт лучшие скоуны в деревне." },
+        { "en": "We visit our grandmother every Sunday for lunch.", "ru": "Мы навещаем бабушку каждое воскресенье на обед." },
+        { "en": "Her grandmother still remembers the war.", "ru": "Её бабушка до сих пор помнит войну." }
+      ]
+    }
+  ],
+  "note": "В разговорной британской речи чаще говорят nan или granny."
+}

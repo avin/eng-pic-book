@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p224-09-buttress",
+  "english": "buttress",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["контрфорс"],
+      "meaning": "Каменная или кирпичная опора, прислонённая к наружной стене, чтобы укрепить её и принять на себя распор.",
+      "inBook": true,
+      "examples": [
+        { "en": "Stone buttresses support the tall walls of the cathedral.", "ru": "Каменные контрфорсы поддерживают высокие стены собора." },
+        { "en": "A thick buttress was added to stop the wall from leaning.", "ru": "Толстый контрфорс добавили, чтобы стена не наклонялась." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["подпирать", "подкреплять"],
+      "meaning": "Укреплять что-либо опорой или подкреплять аргументы фактами и доказательствами.",
+      "examples": [
+        { "en": "They buttressed the old wall with steel beams.", "ru": "Они подперли старую стену стальными балками." },
+        { "en": "The lawyer buttressed his argument with clear facts.", "ru": "Адвокат подкрепил свой довод ясными фактами." }
+      ]
+    }
+  ]
+}

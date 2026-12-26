@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-14-roe",
+  "english": "roe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["косуля"],
+      "meaning": "Небольшой изящный олень с короткими рогами; живёт в лесах Европы и Азии и особенно активен на рассвете и в сумерках.",
+      "inBook": true,
+      "examples": [
+        { "en": "A roe deer slipped silently between the trees.", "ru": "Косуля бесшумно скользнула между деревьями." },
+        { "en": "Roe deer are most active at dawn and dusk.", "ru": "Косули наиболее активны на рассвете и в сумерках." },
+        { "en": "In the wood we spotted a roe doe with her fawn.", "ru": "В лесу мы заметили косулю с детёнышем." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["икра"],
+      "meaning": "Яйца рыбы, которые едят в пищу. Употребляется в кулинарии, например в бутербродах и закусках.",
+      "examples": [
+        { "en": "Smoked haddock roe makes a tasty sandwich filling.", "ru": "Копчёная икра пикши — вкусная начинка для бутерброда." },
+        { "en": "Many people enjoy salmon roe on warm blinis.", "ru": "Многие любят лососёвую икру на тёплых блинах." },
+        { "en": "The fishmonger sold fresh herring roe on Friday.", "ru": "В пятницу торговец рыбой продавал свежую сельдевую икру." }
+      ]
+    }
+  ],
+  "note": "Значение «косуля» обычно передают словом roe deer. Слово roe без deer означает икру."
+}

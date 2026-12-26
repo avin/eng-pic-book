@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p045-09-desktop-organizer",
+  "english": "desktop organizer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["настольный органайзер"],
+      "meaning": "Подставка или лоток на столе с отделениями для ручек, скрепок и других мелких канцелярских предметов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Keep your pens in the desktop organizer.", "ru": "Храните ручки в настольном органайзере." },
+        { "en": "The desktop organizer has compartments for paper clips and stamps.", "ru": "В настольном органайзере есть отделения для скрепок и марок." },
+        { "en": "Her desktop organizer is always neat and tidy.", "ru": "Её настольный органайзер всегда аккуратный." }
+      ]
+    }
+  ]
+}

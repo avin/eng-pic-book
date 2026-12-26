@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p229-02-gorilla",
+  "english": "gorilla",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["горилла"],
+      "meaning": "Крупная человекообразная обезьяна с мощным телом; живёт в лесах Центральной Африки и питается в основном растениями.",
+      "inBook": true,
+      "examples": [
+        { "en": "The gorilla beat its chest and let out a deep roar.", "ru": "Горилла ударила себя в грудь и издала глубокий рёв." },
+        { "en": "Gorillas live in family groups led by a large silverback male.", "ru": "Гориллы живут семьями, которые возглавляет крупный самец с серебристой спиной." },
+        { "en": "A baby gorilla clung to its mother's back at the zoo.", "ru": "Детёныш гориллы цеплялся за спину матери в зоопарке." }
+      ]
+    }
+  ]
+}

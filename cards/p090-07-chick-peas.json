@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p090-07-chick-peas",
+  "english": "chick peas",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нут"],
+      "meaning": "Круглые жёлтоватые бобы, которые варят или обжаривают; из них делают хумус и добавляют в супы, салаты и карри.",
+      "inBook": true,
+      "examples": [
+        { "en": "Chick peas are the main ingredient in hummus.", "ru": "Нут — главный ингредиент хумуса." },
+        { "en": "Add a tin of drained chick peas to the curry.", "ru": "Добавьте в карри банку слитого нута." },
+        { "en": "She roasted the chick peas until they were crunchy.", "ru": "Она обжарила нут, пока он не стал хрустящим." }
+      ]
+    }
+  ],
+  "note": "Чаще пишут слитно: chickpeas."
+}

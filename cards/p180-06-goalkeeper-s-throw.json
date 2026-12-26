@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p180-06-goalkeeper-s-throw",
+  "english": "goalkeeper's throw",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["бросок вратаря"],
+      "meaning": "В гандболе: бросок мяча вратарём в поле после того, как он поймал мяч или отбил бросок в своей зоне; так начинается атака.",
+      "inBook": true,
+      "examples": [
+        { "en": "The goalkeeper's throw went straight to our winger.", "ru": "Бросок вратаря сразу пришёлся нашему крайнему игроку." },
+        { "en": "After the save, he made a fast goalkeeper's throw.", "ru": "После сейва он быстро выполнил бросок вратаря." },
+        { "en": "A long goalkeeper's throw can start a quick counterattack.", "ru": "Длинный бросок вратаря может начать быструю контратаку." }
+      ]
+    }
+  ]
+}

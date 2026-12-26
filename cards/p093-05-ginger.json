@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-05-ginger",
+  "english": "ginger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "имбирь"
+      ],
+      "meaning": "Корень с жёлтой мякотью и острым ароматным вкусом; его добавляют в блюда и напитки свежим, сушёным или молотым.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Add a thumb-sized piece of grated ginger to the stir-fry.",
+          "ru": "Добавьте в жаркое кусочек имбиря размером с большой палец, натёртый на тёрке."
+        },
+        {
+          "en": "Ginger biscuits are my favourite with a cup of tea.",
+          "ru": "Имбирное печенье — моё любимое к чаю."
+        },
+        {
+          "en": "Ginger tea helps when you have a cold.",
+          "ru": "Чай с имбирём помогает при простуде."
+        }
+      ]
+    }
+  ]
+}

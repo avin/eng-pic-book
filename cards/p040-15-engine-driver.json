@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-15-engine-driver",
+  "english": "engine driver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["машинист", "машинист локомотива"],
+      "meaning": "Работник, который управляет локомотивом поезда.",
+      "inBook": true,
+      "examples": [
+        { "en": "The engine driver sounded the whistle as we left the station.", "ru": "Машинист дал гудок, когда мы отъезжали от станции." },
+        { "en": "My grandad worked as an engine driver for forty years.", "ru": "Мой дедушка сорок лет проработал машинистом." }
+      ]
+    }
+  ],
+  "note": "Сейчас в британском английском чаще говорят train driver."
+}

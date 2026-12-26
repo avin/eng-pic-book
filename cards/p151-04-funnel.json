@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-04-funnel",
+  "english": "funnel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["труба", "дымовая труба"],
+      "meaning": "Высокая труба на корабле, через которую выходит дым от котлов или двигателей.",
+      "inBook": true,
+      "examples": [
+        { "en": "Black smoke rose from the ship's funnel.", "ru": "Из трубы корабля поднимался чёрный дым." },
+        { "en": "The old steamship had a tall red funnel.", "ru": "У старого парохода была высокая красная труба." },
+        { "en": "The funnel was painted in the company's colours.", "ru": "Трубу выкрасили в цвета компании." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["воронка"],
+      "meaning": "Предмет в форме конуса с широким верхом и узкой трубкой внизу. Им переливают жидкость или сыпучие вещества в узкое отверстие, чтобы ничего не пролилось.",
+      "examples": [
+        { "en": "Use a funnel to pour the oil into the bottle.", "ru": "Налейте масло в бутылку через воронку." },
+        { "en": "Pour the flour through the funnel so it does not spill.", "ru": "Засыпьте муку через воронку, чтобы она не рассыпалась." }
+      ]
+    }
+  ]
+}

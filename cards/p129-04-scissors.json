@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-04-scissors",
+  "english": "scissors",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ножницы"],
+      "meaning": "Инструмент из двух скрещённых лезвий с ручками, которым режут бумагу, ткань и другие материалы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cut the bandage with the scissors.", "ru": "Разрежьте бинт ножницами." },
+        { "en": "Where are the scissors? I need them for the wrapping paper.", "ru": "Где ножницы? Они нужны мне для упаковочной бумаги." },
+        { "en": "These scissors are very sharp, so be careful.", "ru": "Эти ножницы очень острые, так что будьте осторожны." }
+      ]
+    }
+  ],
+  "note": "Употребляется во множественном числе; говорят a pair of scissors."
+}

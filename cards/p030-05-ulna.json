@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-05-ulna",
+  "english": "ulna",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["локтевая кость"],
+      "meaning": "Длинная кость предплечья на стороне мизинца; она образует локоть.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ulna and the radius are the two bones of the forearm.", "ru": "Локтевая и лучевая кости — две кости предплечья." },
+        { "en": "He fractured his ulna in the accident.", "ru": "В аварии он сломал локтевую кость." }
+      ]
+    }
+  ]
+}

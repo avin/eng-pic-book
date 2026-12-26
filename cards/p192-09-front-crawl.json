@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-09-front-crawl",
+  "english": "front crawl",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кроль"],
+      "meaning": "Самый быстрый стиль плавания: пловец лежит на груди, руки поочерёдно гребут вперёд, а ноги быстро работают вверх и вниз.",
+      "inBook": true,
+      "examples": [
+        { "en": "She swam twenty lengths of front crawl without stopping.", "ru": "Она проплыла двадцать дорожек кролём без остановки." },
+        { "en": "I think front crawl is the easiest stroke to learn.", "ru": "По-моему, кроль проще всего выучить." },
+        { "en": "My teacher showed me how to breathe during front crawl.", "ru": "Учитель показал мне, как дышать во время кроля." }
+      ]
+    }
+  ]
+}

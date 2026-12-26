@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p238-02-toad",
+  "english": "toad",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жаба"],
+      "meaning": "Земноводное, похожее на лягушку, но с сухой бородавчатой кожей; медленно ходит и почти всё время проводит на суше.",
+      "inBook": true,
+      "examples": [
+        { "en": "A toad sat quietly under the garden wall.", "ru": "Жаба тихо сидела под садовой стеной." },
+        { "en": "Toads have dry, warty skin.", "ru": "У жаб сухая бородавчатая кожа." },
+        { "en": "The toad hopped slowly across the path.", "ru": "Жаба медленно перепрыгнула через дорожку." }
+      ]
+    }
+  ]
+}

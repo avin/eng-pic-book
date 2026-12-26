@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-05-drill-bit",
+  "english": "drill bit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сверло"],
+      "meaning": "Режущая насадка для дрели; вставляется в патрон и используется для сверления отверстий нужного диаметра.",
+      "inBook": true,
+      "examples": [
+        { "en": "Choose a drill bit that matches the size of the screw.", "ru": "Выберите сверло, подходящее по размеру к шурупу." },
+        { "en": "The drill bit snapped because I pushed too hard.", "ru": "Сверло сломалось, потому что я слишком сильно нажал." }
+      ]
+    }
+  ]
+}

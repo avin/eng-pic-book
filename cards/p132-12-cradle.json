@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-12-cradle",
+  "english": "cradle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["люлька", "корзина подъёмника"],
+      "meaning": "Открытая площадка на конце подъёмника, в которой стоят пожарные или рабочие, чтобы подняться на высоту.",
+      "inBook": true,
+      "examples": [
+        { "en": "The firefighter stood in the cradle at the top of the ladder.", "ru": "Пожарный стоял в люльке на верху лестницы." },
+        { "en": "The cradle lifted him up to the third-floor window.", "ru": "Люлька подняла его к окну на третьем этаже." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колыбель"],
+      "meaning": "Маленькая детская кроватка для младенца, которую можно качать.",
+      "examples": [
+        { "en": "The baby fell asleep in her cradle.", "ru": "Ребёнок уснул в своей колыбели." },
+        { "en": "Grandma rocked the cradle gently with her foot.", "ru": "Бабушка тихонько качала колыбель ногой." }
+      ]
+    }
+  ]
+}

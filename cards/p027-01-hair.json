@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p027-01-hair",
+  "english": "hair",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["волосы"],
+      "meaning": "Тонкие нити, которые растут на голове человека и на теле животных; все вместе.",
+      "inBook": true,
+      "examples": [
+        { "en": "She brushed her long hair before bed.", "ru": "Перед сном она расчесала длинные волосы." },
+        { "en": "The dog left white hair all over the sofa.", "ru": "Собака оставила белую шерсть по всему дивану." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["волос"],
+      "meaning": "Одна отдельная нить волос.",
+      "examples": [
+        { "en": "I found a single grey hair on my jacket.", "ru": "На куртке я нашла один седой волос." },
+        { "en": "There was a long hair in the bathroom sink.", "ru": "В раковине в ванной лежал длинный волос." }
+      ]
+    }
+  ],
+  "note": "Hair обычно неисчисляемое слово: «волосы» одним словом. Для одного волоса говорят a hair."
+}

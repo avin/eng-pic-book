@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-01-chimpanzee",
+  "english": "chimpanzee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шимпанзе"],
+      "meaning": "Крупная человекообразная обезьяна с тёмной шерстью, живущая в лесах Африки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Chimpanzees live in groups in the forests of Africa.", "ru": "Шимпанзе живут группами в лесах Африки." },
+        { "en": "The keeper gave the chimpanzee a handful of bananas.", "ru": "Смотритель угостил шимпанзе горстью бананов." }
+      ]
+    }
+  ]
+}

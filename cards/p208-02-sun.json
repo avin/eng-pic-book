@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-02-sun",
+  "english": "Sun",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Солнце"],
+      "meaning": "Звезда в центре Солнечной системы; вокруг неё вращаются планеты и другие небесные тела.",
+      "inBook": true,
+      "examples": [
+        { "en": "The Sun rises in the east every morning.", "ru": "Солнце каждое утро встаёт на востоке." },
+        { "en": "The Earth goes round the Sun once a year.", "ru": "Земля раз в год обходит вокруг Солнца." },
+        { "en": "Don't stare at the Sun, it can damage your eyes.", "ru": "Не смотри на Солнце — это может повредить глаза." }
+      ]
+    }
+  ]
+}

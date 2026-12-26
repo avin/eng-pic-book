@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-02-marten",
+  "english": "marten",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куница"],
+      "meaning": "Небольшой лесной хищный зверёк с ценным мехом, похожий на ласку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The marten ran up the tree and vanished into the branches.", "ru": "Куница взбежала по стволу и скрылась в ветвях." },
+        { "en": "Her coat had a collar made of marten fur.", "ru": "У её пальто был воротник из кунего меха." }
+      ]
+    }
+  ]
+}

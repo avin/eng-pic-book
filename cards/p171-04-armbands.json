@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p171-04-armbands",
+  "english": "armbands",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нарукавники", "надувные нарукавники"],
+      "meaning": "Надувные нарукавники, которые надевают на руки детям, когда они учатся плавать.",
+      "inBook": true,
+      "examples": [
+        { "en": "The little girl wore armbands while she learned to swim.", "ru": "Маленькая девочка надела нарукавники, пока училась плавать." },
+        { "en": "Put on your armbands before you jump into the pool.", "ru": "Надень нарукавники, прежде чем прыгнешь в бассейн." }
+      ]
+    }
+  ]
+}

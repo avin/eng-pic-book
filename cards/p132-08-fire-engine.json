@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-08-fire-engine",
+  "english": "fire engine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пожарная машина"],
+      "meaning": "Большая машина, которая едет на вызов о пожаре и везёт пожарных, лестницы и воду.",
+      "inBook": true,
+      "examples": [
+        { "en": "A fire engine raced down the high street with its siren wailing.", "ru": "Пожарная машина промчалась по главной улице с воющей сиреной." },
+        { "en": "The children waved at the red fire engine.", "ru": "Дети помахали красной пожарной машине." }
+      ]
+    }
+  ]
+}

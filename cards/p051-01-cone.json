@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-01-cone",
+  "english": "cone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["конус"],
+      "meaning": "Геометрическое тело с круглым основанием, которое сужается к одной точке — вершине. Так же называют предметы такой формы, например дорожные конусы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The party hat is a cone with a point at the top.", "ru": "Праздничный колпак — конус с острой вершиной наверху." },
+        { "en": "Place a traffic cone on the road to warn drivers.", "ru": "Поставьте дорожный конус на дорогу, чтобы предупредить водителей." },
+        { "en": "The tent has the shape of a cone.", "ru": "Палатка имеет форму конуса." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шишка"],
+      "meaning": "Плод хвойных деревьев, например сосны или ели: деревянистый, покрытый чешуйками.",
+      "examples": [
+        { "en": "We collected a pine cone in the forest.", "ru": "Мы собрали в лесу сосновую шишку." },
+        { "en": "The squirrel sat on a fir cone.", "ru": "Белка сидела на еловой шишке." },
+        { "en": "Dry pine cones are good for lighting a fire.", "ru": "Сухие сосновые шишки хорошо подходят для растопки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-01-sift-v",
+  "english": "sift (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["просеивать"],
+      "meaning": "Пропускать сыпучий продукт, например муку или сахарную пудру, через сито, чтобы убрать комки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sift the flour into a large mixing bowl.", "ru": "Просейте муку в большую миску." },
+        { "en": "She sifted icing sugar over the cake.", "ru": "Она просеяла сахарную пудру на торт." },
+        { "en": "Sifting the flour makes the sponge lighter.", "ru": "Просеивание муки делает бисквит легче." }
+      ]
+    }
+  ]
+}

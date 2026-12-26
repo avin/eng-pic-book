@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p125-08-maid-service",
+  "english": "maid service",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["горничная", "уборка номера"],
+      "meaning": "Услуга гостиницы: горничная убирает номер и меняет постельное бельё.",
+      "inBook": true,
+      "examples": [
+        { "en": "Do you want maid service today?", "ru": "Вам нужна уборка номера сегодня?" },
+        { "en": "Maid service comes every morning at nine.", "ru": "Горничная приходит каждое утро в девять." },
+        { "en": "Hang the sign on the door if you want maid service.", "ru": "Повесьте табличку на дверь, если хотите, чтобы номер убрали." }
+      ]
+    }
+  ]
+}

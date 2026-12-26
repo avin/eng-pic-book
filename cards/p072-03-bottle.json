@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-03-bottle",
+  "english": "bottle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бутылка"],
+      "meaning": "Ёмкость с узким горлышком и крышкой из стекла или пластика для напитков, масла, моющих средств.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is a bottle of water on the table.", "ru": "На столе стоит бутылка воды." },
+        { "en": "She bought a bottle of washing-up liquid.", "ru": "Она купила бутылку средства для мытья посуды." },
+        { "en": "Put the empty bottle in the recycling bin.", "ru": "Положите пустую бутылку в контейнер для вторсырья." }
+      ]
+    }
+  ]
+}

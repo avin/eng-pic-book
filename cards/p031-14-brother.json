@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-14-brother",
+  "english": "brother",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["брат"],
+      "meaning": "Мальчик или мужчина, который родился у тех же родителей, что и ты.",
+      "inBook": true,
+      "examples": [
+        { "en": "My brother lives in Bristol with his wife.", "ru": "Мой брат живёт в Бристоле с женой." },
+        { "en": "He is the older of my two brothers.", "ru": "Он старший из моих двух братьев." },
+        { "en": "My brother and I share a bedroom at home.", "ru": "Мы с братом делим спальню дома." }
+      ]
+    }
+  ]
+}

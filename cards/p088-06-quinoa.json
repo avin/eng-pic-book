@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p088-06-quinoa",
+  "english": "quinoa",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["квиноа", "киноа"],
+      "meaning": "Злаковое растение из Южной Америки; его мелкие зёрна варят, как рис или кашу, и добавляют в салаты.",
+      "inBook": true,
+      "examples": [
+        { "en": "I made a quinoa salad for lunch.", "ru": "На обед я приготовил салат с киноа." },
+        { "en": "Quinoa is high in protein.", "ru": "Киноа содержит много белка." },
+        { "en": "Rinse the quinoa before you cook it.", "ru": "Промойте киноа перед готовкой." }
+      ]
+    }
+  ]
+}

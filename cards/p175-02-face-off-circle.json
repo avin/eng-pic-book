@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p175-02-face-off-circle",
+  "english": "face-off circle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зона вбрасывания", "круг вбрасывания"],
+      "meaning": "Круг на льду, в котором судья бросает шайбу между двумя игроками, чтобы начать игру или возобновить её после остановки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The referee dropped the puck in the face-off circle.", "ru": "Судья бросил шайбу в круг вбрасывания." },
+        { "en": "Both centres lined up inside the face-off circle.", "ru": "Оба центрфорварда встали внутри круга вбрасывания." }
+      ]
+    }
+  ]
+}

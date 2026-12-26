@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-06-pier",
+  "english": "pier",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["столб", "опора"],
+      "meaning": "Массивная каменная опора, на которой держатся арки или своды здания.",
+      "inBook": true,
+      "examples": [
+        { "en": "The arches rest on heavy stone piers.", "ru": "Арки опираются на массивные каменные столбы." },
+        { "en": "Two piers mark the entrance to the old bridge.", "ru": "Два столба отмечают вход на старый мост." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пристань", "причал"],
+      "meaning": "Длинная платформа, уходящая в море или реку, где причаливают лодки; также место для прогулок у моря.",
+      "examples": [
+        { "en": "We walked along the pier and watched the fishing boats.", "ru": "Мы прошлись по пристани и посмотрели на рыбацкие лодки." },
+        { "en": "The seaside pier has an amusement arcade at the end.", "ru": "В конце приморской пристани есть игровой зал." }
+      ]
+    }
+  ]
+}

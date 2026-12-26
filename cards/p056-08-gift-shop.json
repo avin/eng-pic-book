@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p056-08-gift-shop",
+  "english": "gift shop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сувенирный магазин"],
+      "meaning": "Магазин, где продают сувениры, открытки и подарки, часто при музее, гостинице или на вокзале.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought a postcard in the gift shop at the museum.", "ru": "Мы купили открытку в сувенирном магазине музея." },
+        { "en": "The gift shop sells mugs and tea towels with the city's name.", "ru": "В сувенирном магазине продают кружки и полотенца с названием города." },
+        { "en": "Don't forget to visit the gift shop before you leave.", "ru": "Не забудьте зайти в сувенирный магазин перед уходом." }
+      ]
+    }
+  ]
+}

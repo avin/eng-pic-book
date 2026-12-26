@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p143-10-shuttle-bus",
+  "english": "shuttle bus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["маршрутный экспресс", "челночный автобус"],
+      "meaning": "Автобус, который регулярно курсирует туда и обратно между двумя точками, например между аэропортом и парковкой или между отелем и центром.",
+      "inBook": true,
+      "examples": [
+        { "en": "A shuttle bus runs between the airport and the car park every ten minutes.", "ru": "Челночный автобус ходит между аэропортом и парковкой каждые десять минут." },
+        { "en": "We took the hotel shuttle bus to the conference centre.", "ru": "До конференц-центра мы поехали на челночном автобусе от отеля." },
+        { "en": "The university runs a free shuttle bus between its campuses.", "ru": "Университет запускает бесплатный маршрутный автобус между своими кампусами." }
+      ]
+    }
+  ]
+}

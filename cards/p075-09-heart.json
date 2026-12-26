@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-09-heart",
+  "english": "heart",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сердце", "сердце (как мясо)"],
+      "meaning": "Мышечный орган, который качает кровь по телу. В кулинарии так называют сердце животного, которое едят как мясо.",
+      "inBook": true,
+      "examples": [
+        { "en": "Lamb heart is cheap and very good when grilled.", "ru": "Бараньи сердца дешёвые и очень вкусные на гриле." },
+        { "en": "The doctor listened to his heart with a stethoscope.", "ru": "Врач послушал его сердце стетоскопом." },
+        { "en": "Ox heart is lean and needs slow cooking.", "ru": "Бычье сердце нежирное и требует долгого приготовления." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сердцевина", "центр"],
+      "meaning": "Самая важная или центральная часть чего-либо: места, проблемы или ситуации.",
+      "examples": [
+        { "en": "She lives in the heart of the city.", "ru": "Она живёт в самом центре города." },
+        { "en": "The heart of the problem is money.", "ru": "Суть проблемы — в деньгах." },
+        { "en": "We walked through the heart of the forest.", "ru": "Мы шли через самую глубь леса." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "by heart", "ru": "наизусть" },
+    { "en": "heart of gold", "ru": "золотое сердце" }
+  ]
+}

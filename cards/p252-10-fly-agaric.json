@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p252-10-fly-agaric",
+  "english": "fly agaric",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мухомор"],
+      "meaning": "Ядовитый гриб с красной шляпкой в белых пятнышках; есть его нельзя.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fly agaric has a red cap covered with white spots.", "ru": "У мухомора красная шляпка в белых пятнышках." },
+        { "en": "Never eat a fly agaric, because it is poisonous.", "ru": "Никогда не ешьте мухомор, он ядовит." },
+        { "en": "Fly agarics often grow under birch trees.", "ru": "Мухоморы часто растут под берёзами." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-02-socket",
+  "english": "socket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["насадка", "торцевая головка"],
+      "meaning": "Металлический наконечник с гнездом для гайки или болта, который надевают на трещотку или ключ.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fit the right socket onto the ratchet handle.", "ru": "Наденьте подходящую головку на трещотку." },
+        { "en": "This socket is ten millimetres across.", "ru": "Эта головка имеет ширину десять миллиметров." },
+        { "en": "A socket set is useful for working on cars.", "ru": "Набор торцевых головок полезен при работе с автомобилем." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["розетка"],
+      "meaning": "Гнездо в стене, в которое вставляют вилку электроприбора, чтобы подключить его к сети.",
+      "examples": [
+        { "en": "Plug the lamp into the socket by the window.", "ru": "Включите лампу в розетку у окна." },
+        { "en": "There is only one socket in this room.", "ru": "В этой комнате только одна розетка." },
+        { "en": "Never push anything into an electrical socket.", "ru": "Никогда не суйте ничего в электрическую розетку." }
+      ]
+    }
+  ]
+}

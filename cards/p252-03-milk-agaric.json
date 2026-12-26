@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p252-03-milk-agaric",
+  "english": "milk agaric",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["груздь"],
+      "meaning": "Съедобный гриб с воронкообразной шляпкой; при срезе выделяет белый молочный сок. Его обычно солят.",
+      "inBook": true,
+      "examples": [
+        { "en": "A milk agaric oozes white juice when you cut it.", "ru": "Груздь выделяет белый сок, когда его разрезают." },
+        { "en": "We salted milk agarics in jars for the winter.", "ru": "Мы засолили грузди в банках на зиму." },
+        { "en": "Milk agarics grow under birch and pine trees.", "ru": "Грузди растут под берёзами и соснами." }
+      ]
+    }
+  ]
+}

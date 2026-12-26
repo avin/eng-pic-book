@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-23-bind-reins",
+  "english": "bind-reins",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чумбур"],
+      "meaning": "Длинный ремень, прикреплённый к удилам лошади; с его помощью ведут лошадь, когда ей учатся. Так называют и дополнительный повод, который держат в руках на корде.",
+      "inBook": true,
+      "examples": [
+        { "en": "The trainer held the horse on the bind-reins.", "ru": "Тренер вёл лошадь на чумбуре." },
+        { "en": "Attach the bind-reins before the lunge lesson.", "ru": "Прикрепи чумбур перед занятием на корде." }
+      ]
+    }
+  ]
+}

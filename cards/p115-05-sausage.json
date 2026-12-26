@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-05-sausage",
+  "english": "sausage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "сосиска",
+        "колбаска"
+      ],
+      "meaning": "Мясной продукт в тонкой оболочке, который жарят, варят или запекают. Его делают из фарша с специями.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We had sausage and mash for dinner.",
+          "ru": "На ужин у нас были сосиски с картофельным пюре."
+        },
+        {
+          "en": "Grill the sausages until they are golden brown.",
+          "ru": "Жарьте сосиски, пока они не станут золотисто-коричневыми."
+        },
+        {
+          "en": "Pork sausages are my husband's favourite breakfast.",
+          "ru": "Свиные колбаски — любимый завтрак моего мужа."
+        }
+      ]
+    }
+  ]
+}

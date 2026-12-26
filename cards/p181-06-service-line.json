@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-06-service-line",
+  "english": "service line",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["линия подачи"],
+      "meaning": "В теннисе: линия на корте, параллельная сетке; подача должна попасть в зону между ней и сеткой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ball landed just inside the service line.", "ru": "Мяч упал чуть внутри линии подачи." },
+        { "en": "Players must stand behind the baseline, not the service line.", "ru": "Игроки должны стоять за задней линией, а не за линией подачи." },
+        { "en": "His serve bounced short, before the service line.", "ru": "Его подача отскочила слишком близко, не дойдя до линии подачи." }
+      ]
+    }
+  ]
+}

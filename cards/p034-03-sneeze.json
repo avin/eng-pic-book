@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p034-03-sneeze",
+  "english": "sneeze",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чихание"],
+      "meaning": "Резкий непроизвольный выдох через нос и рот, который вызывает раздражение носа, например пыль или аллергия.",
+      "inBook": true,
+      "examples": [
+        { "en": "Her sneeze was so loud that everyone turned round.", "ru": "Её чихание было таким громким, что все обернулись." },
+        { "en": "He let out a huge sneeze in the quiet library.", "ru": "В тихой библиотеке он громко чихнул." },
+        { "en": "A sneeze can spread germs to people nearby.", "ru": "При чихании микробы могут попасть на окружающих." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["чихать"],
+      "meaning": "Непроизвольно резко выдыхать воздух через нос и рот.",
+      "examples": [
+        { "en": "I always sneeze when I'm near cats.", "ru": "Я всегда чихаю рядом с кошками." },
+        { "en": "She sneezed three times in a row.", "ru": "Она чихнула три раза подряд." },
+        { "en": "Please don't sneeze over the food.", "ru": "Пожалуйста, не чихай над едой." }
+      ]
+    }
+  ]
+}

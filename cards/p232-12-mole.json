@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-12-mole",
+  "english": "mole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крот"],
+      "meaning": "Маленький роющий зверёк с бархатистым мехом, который живёт под землёй и почти не видит.",
+      "inBook": true,
+      "examples": [
+        { "en": "A mole dug a long tunnel under our lawn.", "ru": "Крот прорыл длинный тоннель под нашим газоном." },
+        { "en": "Moles spend most of their lives underground.", "ru": "Кроты большую часть жизни проводят под землёй." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["родинка", "родимое пятно"],
+      "meaning": "Небольшое тёмное пятнышко на коже, которое бывает у человека с рождения или появляется позже.",
+      "examples": [
+        { "en": "She has a small mole on her left cheek.", "ru": "У неё на левой щеке маленькая родинка." },
+        { "en": "The doctor looked closely at the mole on his back.", "ru": "Врач внимательно осмотрел родинку у него на спине." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p217-05-red-soil",
+  "english": "red soil",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["краснозёмы", "красноземы"],
+      "meaning": "Почвы влажных субтропиков красновато-бурого цвета; окраска вызвана большим содержанием оксидов железа.",
+      "inBook": true,
+      "examples": [
+        { "en": "Red soil is common in the subtropical hills of southern China.", "ru": "Краснозёмы распространены на субтропических холмах юга Китая." },
+        { "en": "The red soil turned our boots bright orange.", "ru": "Краснозём окрасил наши ботинки в ярко-оранжевый цвет." },
+        { "en": "Tea bushes grow well in red soil.", "ru": "Чайные кусты хорошо растут на краснозёмах." }
+      ]
+    }
+  ]
+}

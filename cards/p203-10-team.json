@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-10-team",
+  "english": "team",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["команда"],
+      "meaning": "Группа игроков, которые вместе играют в одну игру против другой группы. Также так называют группу людей, работающих вместе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our team won the match by three runs.", "ru": "Наша команда выиграла матч на три рана." },
+        { "en": "Every member of the team must wear the same shirt.", "ru": "Каждый член команды должен носить одинаковую футболку." },
+        { "en": "She has been captain of the school hockey team for two years.", "ru": "Она уже два года капитан школьной команды по хоккею." }
+      ]
+    }
+  ]
+}

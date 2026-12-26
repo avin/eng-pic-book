@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-04-flax",
+  "english": "flax",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лён"],
+      "meaning": "Невысокое растение с голубыми цветками; из его волокон делают льняную ткань, а из семян — масло.",
+      "inBook": true,
+      "examples": [
+        { "en": "The farmer grows flax in the south field.", "ru": "Фермер выращивает лён на южном поле." },
+        { "en": "Linen is made from the fibres of the flax plant.", "ru": "Льняную ткань делают из волокон растения льна." },
+        { "en": "Flax seeds are good for a healthy breakfast.", "ru": "Семена льна полезны для здорового завтрака." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-04-meeting",
+  "english": "meeting",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "совещание",
+        "встреча"
+      ],
+      "meaning": "Собрание нескольких людей для обсуждения рабочих вопросов; также любая встреча, назначенная заранее.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The manager called a meeting for nine o'clock.",
+          "ru": "Руководитель назначил совещание на девять часов."
+        },
+        {
+          "en": "We have a meeting with the clients this afternoon.",
+          "ru": "Сегодня днём у нас встреча с клиентами."
+        },
+        {
+          "en": "The meeting lasted two hours and nobody agreed on anything.",
+          "ru": "Совещание длилось два часа, и так ни о чём и не договорились."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "call a meeting",
+      "ru": "созвать совещание"
+    }
+  ]
+}

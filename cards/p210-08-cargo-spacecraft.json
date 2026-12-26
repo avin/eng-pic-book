@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p210-08-cargo-spacecraft",
+  "english": "cargo spacecraft",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["транспортный космический корабль", "грузовой космический корабль"],
+      "meaning": "Беспилотный космический корабль, который доставляет на орбитальную станцию продукты, оборудование и топливо.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cargo spacecraft brought food and fuel to the station.", "ru": "Транспортный корабль доставил на станцию продукты и топливо." },
+        { "en": "The cargo spacecraft will dock with the station on Monday.", "ru": "Грузовой корабль состыкуется со станцией в понедельник." },
+        { "en": "The cargo spacecraft burned up when it re-entered the atmosphere.", "ru": "Грузовой корабль сгорел при входе в атмосферу." }
+      ]
+    }
+  ]
+}

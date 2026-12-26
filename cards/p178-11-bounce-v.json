@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-11-bounce-v",
+  "english": "bounce (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["вести мяч", "вести (мяч) дриблингом"],
+      "meaning": "В баскетболе: двигаться с мячом, отбивая его об пол одной рукой.",
+      "inBook": true,
+      "examples": [
+        { "en": "He bounced the ball twice before passing it.", "ru": "Он дважды отбил мяч об пол, прежде чем передать его." },
+        { "en": "She can bounce the ball with either hand.", "ru": "Она умеет вести мяч любой рукой." },
+        { "en": "Keep your head up when you bounce the ball.", "ru": "Держите голову поднятой, когда ведёте мяч." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["отскакивать", "подпрыгивать"],
+      "meaning": "Отскакивать от поверхности после удара или падения.",
+      "examples": [
+        { "en": "The ball bounced off the wall and rolled away.", "ru": "Мяч отскочил от стены и укатился." },
+        { "en": "The rubber ball bounced high on the pavement.", "ru": "Резиновый мяч высоко подпрыгнул на асфальте." },
+        { "en": "The stone bounced twice across the pond.", "ru": "Камень дважды отскочил от воды на пруду." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-18-needles",
+  "english": "needles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колючки", "иглы"],
+      "meaning": "Острые жёсткие колючки на теле ёжика или дикобраза, которыми животное защищается от врагов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hedgehog's needles stood up when it felt threatened.", "ru": "Колючки ежа встали дыбом, когда он почувствовал опасность." },
+        { "en": "Be careful, a porcupine's needles can be painful.", "ru": "Осторожнее, колючки дикобраза могут быть очень болезненными." },
+        { "en": "The hedgehog curled up, hiding its soft belly under its needles.", "ru": "Ёж свернулся, спрятав мягкое брюшко под колючками." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хвоинки", "хвоя"],
+      "meaning": "Тонкие длинные листья хвойных деревьев, например сосны или ели.",
+      "examples": [
+        { "en": "The forest floor was covered in pine needles.", "ru": "Лесная подстилка была покрыта сосновой хвоей." },
+        { "en": "Fir needles stay green all through the winter.", "ru": "Хвоинки ели остаются зелёными всю зиму." },
+        { "en": "She picked a pine needle out of her hair.", "ru": "Она вытащила хвоинку из волос." }
+      ]
+    }
+  ]
+}

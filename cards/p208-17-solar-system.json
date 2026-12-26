@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-17-solar-system",
+  "english": "solar system",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Солнечная система"],
+      "meaning": "Солнце и все тела, которые вращаются вокруг него: планеты, их спутники, астероиды и кометы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our solar system has eight planets.", "ru": "В нашей Солнечной системе восемь планет." },
+        { "en": "Mercury is the closest planet to the Sun in the solar system.", "ru": "Меркурий — ближайшая к Солнцу планета Солнечной системы." },
+        { "en": "Scientists still find new objects in the solar system.", "ru": "Учёные до сих пор находят новые объекты в Солнечной системе." }
+      ]
+    }
+  ]
+}

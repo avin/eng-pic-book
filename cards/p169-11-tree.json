@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-11-tree",
+  "english": "tree",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дерево"],
+      "meaning": "Высокое растение с твёрдым стволом и ветвями, которое растёт из земли.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is a huge oak tree in the middle of the park.", "ru": "Посреди парка растёт огромный дуб." },
+        { "en": "The children climbed the tree to pick the apples.", "ru": "Дети залезли на дерево, чтобы собрать яблоки." }
+      ]
+    }
+  ]
+}

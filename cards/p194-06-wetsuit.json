@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p194-06-wetsuit",
+  "english": "wetsuit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гидрокостюм"],
+      "meaning": "Облегающий костюм из тонкой резины, который удерживает тепло тела в холодной воде; его носят пловцы и дайверы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The divers wore thick wetsuits in the cold sea.", "ru": "Дайверы носили толстые гидрокостюмы в холодном море." },
+        { "en": "A wetsuit keeps you warm when you swim in a lake.", "ru": "Гидрокостюм согревает, когда плаваешь в озере." },
+        { "en": "He zipped up his wetsuit before getting into the water.", "ru": "Он застегнул гидрокостюм, прежде чем войти в воду." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-13-baguette",
+  "english": "baguette",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["багет", "французский батон"],
+      "meaning": "Длинный тонкий французский батон с хрустящей корочкой и мягким мякишем.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought a fresh baguette to go with the cheese.", "ru": "Она купила свежий багет к сыру." },
+        { "en": "The baguette was still warm from the oven.", "ru": "Багет был ещё тёплым из духовки." },
+        { "en": "We ate ham baguettes in the park.", "ru": "Мы ели багеты с ветчиной в парке." }
+      ]
+    }
+  ]
+}

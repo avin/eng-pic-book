@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-14-tube",
+  "english": "tube",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тюбик", "туба"],
+      "meaning": "Мягкая трубка из металла или пластика с крышкой, из которой выдавливают крем, зубную пасту или краску.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need a new tube of toothpaste.", "ru": "Мне нужен новый тюбик зубной пасты." },
+        { "en": "She squeezed the last of the cream out of the tube.", "ru": "Она выдавила из тюбика остатки крема." },
+        { "en": "The paint comes in small tubes.", "ru": "Краска продаётся в маленьких тюбиках." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["метро"],
+      "meaning": "Так в Британии, прежде всего в Лондоне, называют метро — подземную железную дорогу.",
+      "examples": [
+        { "en": "We took the Tube to Oxford Circus.", "ru": "Мы доехали на метро до Оксфорд-серкус." },
+        { "en": "The Tube is always busy during the rush hour.", "ru": "В час пик в метро всегда многолюдно." },
+        { "en": "Mind the gap when you get off the Tube.", "ru": "Осторожно, зазор: будьте внимательны, выходя из метро." }
+      ]
+    }
+  ]
+}

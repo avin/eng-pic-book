@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-03-lizard",
+  "english": "lizard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ящерица"],
+      "meaning": "Небольшая пресмыкающаяся с четырьмя лапами и длинным хвостом; часто греется на солнце на камнях и стенах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A lizard darted up the garden wall.", "ru": "Ящерица юркнула вверх по садовой стене." },
+        { "en": "We saw a small green lizard basking on a rock.", "ru": "Мы увидели маленькую зелёную ящерицу, греющуюся на камне." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p217-07-chestnut-soil",
+  "english": "chestnut soil",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["каштановые почвы", "каштановые"],
+      "meaning": "Почвы сухих степей с тёмно-каштановым гумусовым слоем; плодородны при достаточном увлажнении.",
+      "inBook": true,
+      "examples": [
+        { "en": "Chestnut soil covers much of the dry steppe.", "ru": "Каштановые почвы покрывают большую часть сухой степи." },
+        { "en": "Wheat grows well in chestnut soil when there is enough water.", "ru": "Пшеница хорошо растёт на каштановых почвах при достаточном количестве воды." },
+        { "en": "The brown-red colour of the chestnut soil is striking.", "ru": "Коричнево-красный цвет каштановых почв бросается в глаза." }
+      ]
+    }
+  ],
+  "note": "Не путать с chestnut как «каштан»: здесь речь о цвете почвы."
+}

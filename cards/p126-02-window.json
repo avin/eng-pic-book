@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p126-02-window",
+  "english": "window",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "окошко",
+        "окно кассы"
+      ],
+      "meaning": "Небольшое застеклённое окно в стене банка или кассы, через которое клиенту выдают деньги или документы.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Please go to window three to pay your bill.",
+          "ru": "Пройдите к окошку номер три, чтобы оплатить счёт."
+        },
+        {
+          "en": "I queued at the window for ten minutes.",
+          "ru": "Я простоял в очереди у окошка десять минут."
+        },
+        {
+          "en": "The cashier slid the money through the window.",
+          "ru": "Кассир просунул деньги в окошко."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "окно"
+      ],
+      "meaning": "Проём в стене здания или машины, закрытый стеклом, для света и воздуха.",
+      "examples": [
+        {
+          "en": "Open the window, it's very hot in here.",
+          "ru": "Открой окно, здесь очень жарко."
+        },
+        {
+          "en": "She looked out of the window at the rain.",
+          "ru": "Она смотрела в окно на дождь."
+        },
+        {
+          "en": "There is a bird sitting on the window ledge.",
+          "ru": "На подоконнике сидит птица."
+        }
+      ]
+    }
+  ]
+}

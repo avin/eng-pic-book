@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-15-sister",
+  "english": "sister",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сестра"],
+      "meaning": "Девочка или женщина, которая родилась у тех же родителей, что и ты.",
+      "inBook": true,
+      "examples": [
+        { "en": "My sister is a teacher in Leeds.", "ru": "Моя сестра работает учителем в Лидсе." },
+        { "en": "Her sister lives in Australia with her family.", "ru": "Её сестра живёт в Австралии с семьёй." },
+        { "en": "We went shopping together with our sister.", "ru": "Мы ходили по магазинам вместе с сестрой." }
+      ]
+    }
+  ]
+}

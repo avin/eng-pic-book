@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-15-drinks",
+  "english": "drinks",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["напитки"],
+      "meaning": "Всё, что пьют: вода, соки, газировка, чай, кофе, алкогольные напитки. В магазине это отдельный отдел.",
+      "inBook": true,
+      "examples": [
+        { "en": "The shop sells soft drinks, juice and water.", "ru": "В магазине продают безалкогольные напитки, сок и воду." },
+        { "en": "We ordered two cold drinks at the café.", "ru": "В кафе мы заказали два холодных напитка." },
+        { "en": "Fizzy drinks are on the bottom shelf by the fruit juice.", "ru": "Газированные напитки стоят на нижней полке, рядом с фруктовым соком." }
+      ]
+    }
+  ]
+}

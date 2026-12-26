@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-19-make-up",
+  "english": "make-up",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грим"],
+      "meaning": "Специальная краска и косметика, которыми актёры меняют внешность на сцене, например делают старше или создают образ персонажа.",
+      "inBook": true,
+      "examples": [
+        { "en": "The actors spent an hour in make-up before the show.", "ru": "Перед спектаклем актёры провели час в гриме." },
+        { "en": "The make-up artist gave him a long grey beard.", "ru": "Гример сделал ему длинную седую бороду." },
+        { "en": "Good make-up can make a young actor look much older.", "ru": "Хороший грим может сделать молодого актёра намного старше." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["косметика", "макияж"],
+      "meaning": "Косметические средства, которыми красят лицо: тушь, помаду, тональный крем и другие.",
+      "examples": [
+        { "en": "She rarely leaves the house without make-up.", "ru": "Она редко выходит из дома без макияжа." },
+        { "en": "He bought new make-up at the chemist's.", "ru": "Он купил новую косметику в аптеке." },
+        { "en": "This make-up lasts all day, even in the heat.", "ru": "Эта косметика держится весь день, даже в жару." }
+      ]
+    }
+  ]
+}

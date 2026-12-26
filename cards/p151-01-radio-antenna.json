@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-01-radio-antenna",
+  "english": "radio antenna",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["радиоантенна", "антенна"],
+      "meaning": "Металлический стержень или сетка, которые принимают и передают радиоволны. На кораблях антенны нужны для связи с берегом и другими судами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ship's radio antenna picks up signals from the coast.", "ru": "Радиоантенна корабля принимает сигналы с берега." },
+        { "en": "A tall radio antenna stood on top of the bridge.", "ru": "На крыше капитанского мостика стояла высокая радиоантенна." },
+        { "en": "Strong winds bent the radio antenna during the storm.", "ru": "Во время шторма сильный ветер согнул радиоантенну." }
+      ]
+    }
+  ],
+  "note": "В британском английском для телевизионной или радиоантенны чаще говорят aerial."
+}

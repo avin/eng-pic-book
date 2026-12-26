@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-11-dressed",
+  "english": "dressed",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["заправленный", "с заправкой"],
+      "meaning": "Политый заправкой или соусом перед подачей, например салат с маслом и уксусом или морские продукты с майонезом.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a dressed crab, please, with brown bread.", "ru": "Мне, пожалуйста, краба с заправкой и чёрным хлебом." },
+        { "en": "The salad was dressed with olive oil and lemon juice.", "ru": "Салат заправили оливковым маслом и лимонным соком." },
+        { "en": "A salad dressed just before serving stays crisp.", "ru": "Салат, заправленный непосредственно перед подачей, остаётся хрустящим." }
+      ]
+    }
+  ]
+}

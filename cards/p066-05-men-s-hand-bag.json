@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-05-men-s-hand-bag",
+  "english": "men’s hand bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мужская сумка", "барсетка"],
+      "meaning": "Небольшая мужская сумка с ручкой, которую носят в руке. В ней обычно хранят документы, телефон и мелкие вещи.",
+      "inBook": true,
+      "examples": [
+        { "en": "He took his men’s hand bag with him to the meeting.", "ru": "На встречу он взял свою мужскую сумку." },
+        { "en": "My husband keeps his documents in a leather men’s hand bag.", "ru": "Муж хранит документы в кожаной мужской сумке." }
+      ]
+    }
+  ]
+}

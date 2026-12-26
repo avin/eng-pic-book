@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p076-01-lemon-sole",
+  "english": "lemon sole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["камбала европейская"],
+      "meaning": "Плоская морская рыба с нежным белым мясом, популярная в британской кухне. Её обычно жарят на сковороде или на гриле целиком.",
+      "inBook": true,
+      "examples": [
+        { "en": "Lemon sole is delicate, so grill it gently.", "ru": "Европейская камбала нежная, поэтому жарьте её аккуратно на гриле." },
+        { "en": "We ordered the lemon sole with new potatoes.", "ru": "Мы заказали европейскую камбалу с молодым картофелем." },
+        { "en": "The fishmonger sells lemon sole fillets on Fridays.", "ru": "По пятницам продавец рыбы продаёт филе европейской камбалы." }
+      ]
+    }
+  ]
+}

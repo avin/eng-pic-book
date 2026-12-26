@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-15-racketball",
+  "english": "racketball",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ракетбол"],
+      "meaning": "Игра, похожая на сквош: двое или четверо игроков отбивают мяч ракетками о стены закрытого корта.",
+      "inBook": true,
+      "examples": [
+        { "en": "We played racketball at the sports centre yesterday.", "ru": "Вчера мы играли в ракетбол в спорткомплексе." },
+        { "en": "Racketball is fast, and the ball is small and hard.", "ru": "Ракетбол — быстрая игра, мяч маленький и твёрдый." },
+        { "en": "He bought new goggles before his first racketball match.", "ru": "Перед первым матчем по ракетболу он купил новые защитные очки." }
+      ]
+    }
+  ],
+  "note": "В правильном английском написании — racquetball (с двумя «q»)."
+}

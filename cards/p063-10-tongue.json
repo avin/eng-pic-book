@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p063-10-tongue",
+  "english": "tongue",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["язычок"],
+      "meaning": "Полоска материала под шнуровкой обуви, которая закрывает подъём стопы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tongue of my trainers keeps slipping down.", "ru": "Язычок моих кроссовок всё время съезжает." },
+        { "en": "Pull the tongue up before you lace the shoe.", "ru": "Поднимите язычок, прежде чем зашнуровать туфлю." },
+        { "en": "Check that the tongue is centred under the laces.", "ru": "Проверь, что язычок ровно лежит под шнурками." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["язык"],
+      "meaning": "Мышечный орган во рту, с помощью которого человек ощущает вкус, жуёт и говорит.",
+      "examples": [
+        { "en": "The doctor asked me to stick out my tongue.", "ru": "Врач попросил меня высунуть язык." },
+        { "en": "The cat licked the milk with its tongue.", "ru": "Кошка лизала молоко языком." }
+      ]
+    }
+  ]
+}

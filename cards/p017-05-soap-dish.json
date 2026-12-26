@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-05-soap-dish",
+  "english": "soap dish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мыльница"],
+      "meaning": "Небольшая подставка в ванной или у раковины, на которой лежит кусок мыла, чтобы оно не размокало в луже воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the bar of soap back in the soap dish.", "ru": "Положи кусок мыла обратно в мыльницу." },
+        { "en": "The soap dish gets slippery when it is wet.", "ru": "Мыльница становится скользкой, когда она мокрая." }
+      ]
+    }
+  ]
+}

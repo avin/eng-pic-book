@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-02-felt-tip-pens",
+  "english": "felt-tip pens",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фломастеры"],
+      "meaning": "Ручки с мягким кончиком из войлока или пластика и яркими чернилами, которыми рисуют и пишут.",
+      "inBook": true,
+      "examples": [
+        { "en": "She drew a rainbow with her felt-tip pens.", "ru": "Она нарисовала радугу фломастерами." },
+        { "en": "Please put the lids back on the felt-tip pens.", "ru": "Пожалуйста, закройте фломастеры колпачками." },
+        { "en": "Our felt-tip pens have run out of ink.", "ru": "Наши фломастеры закончились." }
+      ]
+    }
+  ]
+}

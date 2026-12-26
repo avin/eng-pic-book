@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-14-chicken",
+  "english": "chicken",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["курица", "курятина"],
+      "meaning": "Домашняя птица, которую разводят на мясо и яйца; также мясо этой птицы.",
+      "inBook": true,
+      "examples": [
+        { "en": "We're having roast chicken for Sunday lunch.", "ru": "На воскресный обед у нас будет жареная курица." },
+        { "en": "Chicken is a cheap source of protein.", "ru": "Курятина — недорогой источник белка." },
+        { "en": "Cook the chicken until the juices run clear.", "ru": "Готовьте курицу, пока сок не станет прозрачным." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цыплёнок"],
+      "meaning": "Молодая птица, ещё не выросшая во взрослую курицу.",
+      "examples": [
+        { "en": "The farmer has ten chickens in the garden.", "ru": "У фермера в саду живут десять цыплят." },
+        { "en": "The baby chick grew into a big chicken within months.", "ru": "Птенец за несколько месяцев вырос в большую курицу." },
+        { "en": "The chicks hatched from their eggs in the spring.", "ru": "Цыплята вылупились из яиц весной." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "chicken out", "ru": "струсить, в последний момент отказаться" }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-15-terminal",
+  "english": "terminal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["терминал", "аэровокзал"],
+      "meaning": "Здание в аэропорту, где пассажиры регистрируются, проходят контроль и выходят к самолётам.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our flight leaves from terminal three.", "ru": "Наш рейс вылетает из третьего терминала." },
+        { "en": "The terminal was busy with families going on holiday.", "ru": "В терминале было многолюдно: семьи ехали в отпуск." },
+        { "en": "Walk to the terminal building from the car park.", "ru": "От парковки до здания аэровокзала дойдите пешком." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["неизлечимый", "смертельный"],
+      "meaning": "О очень тяжёлой болезни, которую нельзя вылечить и от которой человек может умереть.",
+      "examples": [
+        { "en": "He was diagnosed with a terminal illness.", "ru": "Ему поставили диагноз: неизлечимая болезнь." },
+        { "en": "The doctors said the disease was terminal.", "ru": "Врачи сказали, что болезнь неизлечима." }
+      ]
+    }
+  ]
+}

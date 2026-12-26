@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-01-presentation",
+  "english": "presentation",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["презентация", "доклад"],
+      "meaning": "Выступление, на котором показывают и объясняют какую-либо информацию, идею или товар перед группой людей.",
+      "inBook": true,
+      "examples": [
+        { "en": "She gave a presentation about the company's new products.", "ru": "Она провела презентацию о новых продуктах компании." },
+        { "en": "The presentation was clear, and everyone understood the plan.", "ru": "Презентация была понятной, и все поняли план." },
+        { "en": "Can you prepare a presentation for Monday's meeting?", "ru": "Можешь подготовить презентацию к понедельничному совещанию?" }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вручение"],
+      "meaning": "Торжественная передача награды или документа, обычно на публичной церемонии.",
+      "examples": [
+        { "en": "The mayor made the presentation of the awards at the ceremony.", "ru": "Мэр провёл вручение наград на церемонии." },
+        { "en": "The children waited nervously for the presentation of their certificates.", "ru": "Дети нервно ждали вручения своих сертификатов." }
+      ]
+    }
+  ]
+}

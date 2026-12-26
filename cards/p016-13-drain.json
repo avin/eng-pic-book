@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-13-drain",
+  "english": "drain",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["водосток", "слив", "сливное отверстие"],
+      "meaning": "Отверстие или труба, по которой вода уходит из ванны, раковины или умывальника.",
+      "inBook": true,
+      "examples": [
+        { "en": "A hair blocked the drain in the bath.", "ru": "Волос забил слив в ванне." },
+        { "en": "Pour some bleach down the drain to clear it.", "ru": "Вылейте немного отбеливателя в слив, чтобы его прочистить." },
+        { "en": "The water is not going down the drain.", "ru": "Вода не уходит в слив." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["сливать", "стекать"],
+      "meaning": "Выпускать жидкость из ёмкости или дать ей вытечь.",
+      "examples": [
+        { "en": "Drain the pasta in a colander.", "ru": "Слейте воду с макарон через дуршлаг." },
+        { "en": "Let the water drain out of the bath slowly.", "ru": "Дайте воде медленно стечь из ванны." }
+      ]
+    }
+  ]
+}

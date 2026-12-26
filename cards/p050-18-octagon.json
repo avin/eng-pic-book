@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-18-octagon",
+  "english": "octagon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["восьмиугольник"],
+      "meaning": "Многоугольник с восемью сторонами и восемью углами. Знак «Стоп» на дороге имеет такую форму.",
+      "inBook": true,
+      "examples": [
+        { "en": "A stop sign is a red octagon.", "ru": "Знак «Стоп» — красный восьмиугольник." },
+        { "en": "The gazebo in the park is shaped like an octagon.", "ru": "Беседка в парке имеет форму восьмиугольника." },
+        { "en": "Count the sides of the octagon: there are eight.", "ru": "Посчитайте стороны восьмиугольника: их восемь." }
+      ]
+    }
+  ]
+}

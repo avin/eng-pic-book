@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-01-picnic",
+  "english": "picnic",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пикник"],
+      "meaning": "Еда на природе: еду берут с собой и едят, например, на траве или в парке.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had a picnic by the river on a sunny afternoon.", "ru": "Солнечным днём мы устроили пикник у реки." },
+        { "en": "Let's take sandwiches and go on a picnic in the park.", "ru": "Давай возьмём бутерброды и пойдём на пикник в парк." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["устраивать пикник", "есть на природе"],
+      "meaning": "Есть на природе, взяв с собой еду и расстелив плед или покрывало.",
+      "examples": [
+        { "en": "They picnicked on the hill and watched the sunset.", "ru": "Они устроили пикник на холме и смотрели на закат." },
+        { "en": "We often picnic in the garden when the weather is warm.", "ru": "Когда тепло, мы часто устраиваем пикник в саду." }
+      ]
+    }
+  ]
+}

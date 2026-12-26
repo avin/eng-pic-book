@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-08-chicory",
+  "english": "chicory",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "цикорий"
+      ],
+      "meaning": "Растение с горьковатыми листьями, которые едят в салатах. Его корень сушат и обжаривают, а затем используют как заменитель кофе.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Bitter chicory leaves go well with orange and walnuts.",
+          "ru": "Горьковатые листья цикория хорошо сочетаются с апельсином и грецкими орехами."
+        },
+        {
+          "en": "Add some chicory to the salad for a bitter note.",
+          "ru": "Добавьте в салат цикорий для лёгкой горчинки."
+        },
+        {
+          "en": "Roasted chicory root was once used as a coffee substitute.",
+          "ru": "Жареный корень цикория когда-то использовали как заменитель кофе."
+        }
+      ]
+    }
+  ]
+}

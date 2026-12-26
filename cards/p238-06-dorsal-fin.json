@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p238-06-dorsal-fin",
+  "english": "dorsal fin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спинной плавник"],
+      "meaning": "Плавник на спине рыбы или акулы; помогает ей держать равновесие и плыть ровно.",
+      "inBook": true,
+      "examples": [
+        { "en": "The shark's dorsal fin cut through the surface of the sea.", "ru": "Спинной плавник акулы рассекал поверхность моря." },
+        { "en": "A fish uses its dorsal fin to stay upright.", "ru": "Рыба использует спинной плавник, чтобы держаться прямо." },
+        { "en": "The swordfish has a tall, sharp dorsal fin.", "ru": "У рыбы-меча высокий и острый спинной плавник." }
+      ]
+    }
+  ]
+}

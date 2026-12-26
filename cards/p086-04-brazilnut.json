@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p086-04-brazilnut",
+  "english": "brazilnut",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бразильский орех"],
+      "meaning": "Крупный трёхгранный орех с нежной маслянистой мякотью и твёрдой коричневой скорлупой; растёт в Южной Америке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Brazil nuts are large and have a creamy texture.", "ru": "Бразильские орехи крупные и имеют нежную, маслянистую текстуру." },
+        { "en": "He ate a handful of Brazil nuts as a snack.", "ru": "Он съел горсть бразильских орехов в качестве перекуса." },
+        { "en": "Brazil nuts grow inside hard, round pods.", "ru": "Бразильские орехи растут внутри твёрдых круглых плодов." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-07-sideline",
+  "english": "sideline",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "боковая линия",
+        "край площадки"
+      ],
+      "meaning": "Длинная линия по боковой стороне площадки, которая ограничивает игровое поле; тренеры и запасные обычно находятся у неё.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The coach stood on the sideline shouting instructions.",
+          "ru": "Тренер стоял у боковой линии и кричал указания."
+        },
+        {
+          "en": "The ball rolled out over the sideline.",
+          "ru": "Мяч выкатился за боковую линию."
+        }
+      ]
+    }
+  ]
+}

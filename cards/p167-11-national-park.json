@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p167-11-national-park",
+  "english": "national park",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["национальный парк"],
+      "meaning": "Большая охраняемая территория с природными ландшафтами, лесами или горами, открытая для посетителей.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went hiking in the national park at the weekend.", "ru": "В выходные мы ходили в поход в национальном парке." },
+        { "en": "Wild deer roam freely across the national park.", "ru": "Дикие олени свободно бродят по национальному парку." }
+      ]
+    }
+  ]
+}

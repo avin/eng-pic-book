@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-10-pilot",
+  "english": "pilot",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пилот"],
+      "meaning": "Человек, который управляет самолётом или вертолётом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pilot announced that we would land in twenty minutes.", "ru": "Пилот объявил, что мы приземлимся через двадцать минут." },
+        { "en": "My brother wants to become a pilot.", "ru": "Мой брат хочет стать пилотом." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["пилотировать", "управлять"],
+      "meaning": "Управлять самолётом, вертолётом или лодкой.",
+      "examples": [
+        { "en": "She piloted the small plane across the Channel.", "ru": "Она пилотировала маленький самолёт через Ла-Манш." },
+        { "en": "He piloted the boat carefully through the narrow river.", "ru": "Он осторожно управлял лодкой по узкой реке." }
+      ]
+    }
+  ]
+}

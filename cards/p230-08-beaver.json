@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-08-beaver",
+  "english": "beaver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бобр"],
+      "meaning": "Грызун с плоским широким хвостом, который строит плотины и хатки из веток и грязи у рек.",
+      "inBook": true,
+      "examples": [
+        { "en": "Beavers build dams across rivers using branches and mud.", "ru": "Бобры строят плотины через реки из веток и грязи." },
+        { "en": "A beaver slapped its tail on the water to warn the others.", "ru": "Бобр ударил хвостом по воде, предупреждая остальных." },
+        { "en": "The beaver's lodge was hidden among the willow trees.", "ru": "Хатка бобра пряталась среди ив." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["усердно трудиться", "корпеть"],
+      "meaning": "Долго и старательно работать над чем-то. Употребляется в разговорной речи, обычно в выражении beaver away.",
+      "examples": [
+        { "en": "She beavered away at her essay all weekend.", "ru": "Она весь выходные усердно работала над эссе." },
+        { "en": "He beavers away in the garage on his old car.", "ru": "Он корпит в гараже над своей старой машиной." },
+        { "en": "They beavered away until the kitchen was finished.", "ru": "Они трудились, не покладая рук, пока кухня не была готова." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p185-11-somersault",
+  "english": "somersault",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сальто"],
+      "meaning": "Перекат через голову, при котором тело делает полный оборот в воздухе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The gymnast finished her routine with a double somersault.", "ru": "Гимнастка закончила программу двойным сальто." },
+        { "en": "He did a backward somersault off the diving board.", "ru": "Он сделал сальто назад с трамплина." },
+        { "en": "The children tried a somersault on the lawn.", "ru": "Дети попробовали сделать сальто на лужайке." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["кувыркаться", "делать сальто"],
+      "meaning": "Перекатываться через голову в воздухе или на земле.",
+      "examples": [
+        { "en": "The little boy somersaulted down the grassy slope.", "ru": "Малыш кувыркался с травянистого склона." },
+        { "en": "The stuntman somersaulted over the car.", "ru": "Каскадёр перекувырнулся через машину." },
+        { "en": "She somersaulted onto the mat and smiled.", "ru": "Она сделала сальто и приземлилась на мат с улыбкой." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p184-03-athlete",
+  "english": "athlete",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["атлет", "спортсмен"],
+      "meaning": "Спортсмен, который занимается лёгкой атлетикой или другим видом спорта, требующим силы и выносливости.",
+      "inBook": true,
+      "examples": [
+        { "en": "The athlete trained for six hours a day.", "ru": "Спортсмен тренировался по шесть часов в день." },
+        { "en": "Many athletes eat carefully before a big competition.", "ru": "Многие спортсмены тщательно питаются перед крупными соревнованиями." },
+        { "en": "She is a talented athlete who swims and runs.", "ru": "Она талантливая спортсменка: плавает и бегает." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p229-09-cougar",
+  "english": "cougar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пума"],
+      "meaning": "Крупная дикая кошка с гладкой светло-коричневой шерстью, которая живёт в горах и лесах Америки.",
+      "inBook": true,
+      "examples": [
+        { "en": "A cougar lives in the mountains and forests of North America.", "ru": "Пума живёт в горах и лесах Северной Америки." },
+        { "en": "The cougar hunted deer at dusk.", "ru": "Пума охотилась на оленей на закате." },
+        { "en": "We saw a young cougar in the wildlife park.", "ru": "В парке диких животных мы видели молодую пуму." }
+      ]
+    }
+  ],
+  "note": "В британском английском это животное чаще называют puma; слово cougar в таком значении характерно для американского английского."
+}

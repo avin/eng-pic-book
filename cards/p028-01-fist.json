@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-01-fist",
+  "english": "fist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кулак"],
+      "meaning": "Рука, сжатая в кулак, с пальцами, согнутыми к ладони.",
+      "inBook": true,
+      "examples": [
+        { "en": "He banged his fist on the table.", "ru": "Он стукнул кулаком по столу." },
+        { "en": "She held the coin tightly in her fist.", "ru": "Она крепко сжимала монету в кулаке." }
+      ]
+    }
+  ]
+}

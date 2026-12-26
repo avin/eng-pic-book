@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-09-accordion",
+  "english": "accordion",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аккордеон"],
+      "meaning": "Музыкальный инструмент с мехами и клавишами; мехи растягивают и сжимают, а звук извлекают клавишами.",
+      "inBook": true,
+      "examples": [
+        { "en": "She played the accordion at the village dance.", "ru": "Она играла на аккордеоне на деревенских танцах." },
+        { "en": "The accordion wheezed as he pulled the bellows apart.", "ru": "Аккордеон захрипел, когда он растянул мехи." },
+        { "en": "Accordion music is popular in many countries.", "ru": "Музыка на аккордеоне популярна во многих странах." }
+      ]
+    }
+  ]
+}

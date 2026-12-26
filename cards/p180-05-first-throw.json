@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p180-05-first-throw",
+  "english": "first throw",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["начальный бросок", "бросок из центра"],
+      "meaning": "В гандболе: бросок мяча, которым начинается матч или второй тайм, с центра площадки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The referee blew the whistle for the first throw.", "ru": "Судья свистнул, и игра началась с начального броска." },
+        { "en": "Our team won the toss and took the first throw.", "ru": "Наша команда выиграла жеребьёвку и начала матч с броска из центра." },
+        { "en": "The first throw went straight to the opposing winger.", "ru": "Начальный бросок сразу попал к крайнему игроку соперников." }
+      ]
+    }
+  ]
+}

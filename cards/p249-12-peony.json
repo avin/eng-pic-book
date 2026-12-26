@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-12-peony",
+  "english": "peony",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пион"],
+      "meaning": "Крупный садовый цветок с пышными махровыми головками розового, красного или белого цвета.",
+      "inBook": true,
+      "examples": [
+        { "en": "The huge pink peonies drooped after the rain.", "ru": "Огромные розовые пионы поникли после дождя." },
+        { "en": "Peonies are a popular choice for wedding bouquets.", "ru": "Пионы часто выбирают для свадебных букетов." }
+      ]
+    }
+  ]
+}

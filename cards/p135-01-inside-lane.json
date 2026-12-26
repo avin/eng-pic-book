@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-01-inside-lane",
+  "english": "inside lane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["правый ряд"],
+      "meaning": "Крайний ряд проезжей части, ближайший к обочине; здесь обычно едут медленнее всего.",
+      "inBook": true,
+      "examples": [
+        { "en": "Stay in the inside lane if you are going slower than the traffic.", "ru": "Держитесь правого ряда, если едете медленнее остального потока." },
+        { "en": "Lorries usually keep to the inside lane on the motorway.", "ru": "Грузовики обычно держатся правого ряда на автостраде." },
+        { "en": "The car in the inside lane pulled out without indicating.", "ru": "Машина в правом ряду перестроилась без сигнала поворота." }
+      ]
+    }
+  ]
+}

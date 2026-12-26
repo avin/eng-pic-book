@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-03-screwdriver",
+  "english": "screwdriver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аккумуляторная отвёртка", "шуруповёрт"],
+      "meaning": "Электрический инструмент с аккумулятором для быстрого закручивания и выкручивания шурупов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Charge the screwdriver overnight before you use it.", "ru": "Зарядите шуруповёрт на ночь, прежде чем пользоваться им." },
+        { "en": "This cordless screwdriver is light enough for one hand.", "ru": "Этот аккумуляторный шуруповёрт достаточно лёгкий для одной руки." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отвёртка"],
+      "meaning": "Ручной инструмент с рукояткой и металлическим стержнем с насадкой для закручивания шурупов.",
+      "examples": [
+        { "en": "I need a flat-head screwdriver to open the battery cover.", "ru": "Мне нужна плоская отвёртка, чтобы открыть крышку батарейного отсека." },
+        { "en": "Use a screwdriver, not a knife, to lever off the lid.", "ru": "Не поддевай крышку ножом, возьми отвёртку." }
+      ]
+    }
+  ]
+}

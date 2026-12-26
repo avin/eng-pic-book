@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-10-socket-wrench",
+  "english": "socket wrench",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["торцевой ключ"],
+      "meaning": "Ключ с трещоткой и сменными головками, которым откручивают гайки и болты в труднодоступных местах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Attach the right size socket to the socket wrench.", "ru": "Наденьте головку нужного размера на торцевой ключ." },
+        { "en": "A socket wrench is quicker than an open spanner.", "ru": "Торцевым ключом работать быстрее, чем гаечным ключом с открытым зевом." },
+        { "en": "He tightened all the bolts with a socket wrench.", "ru": "Он затянул все болты торцевым ключом." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-12-whiplash",
+  "english": "whiplash",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["травма шеи"],
+      "meaning": "Травма шеи, возникающая при резком движении головы вперёд и назад, например при аварии или сильном толчке.",
+      "inBook": true,
+      "examples": [
+        { "en": "She got whiplash in the car crash.", "ru": "При автокатастрофе она получила травму шеи." },
+        { "en": "Whiplash can leave your neck stiff for weeks.", "ru": "Травма шеи может неделями оставлять шею скованной." },
+        { "en": "He wore a collar to support his whiplash.", "ru": "Он носил воротник, чтобы поддерживать травмированную шею." }
+      ]
+    }
+  ],
+  "note": "В медицинской литературе также встречается название «хлыстовая травма»."
+}

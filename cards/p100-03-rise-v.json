@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-03-rise-v",
+  "english": "rise (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["подниматься", "подходить (о тесте)"],
+      "meaning": "Двигаться вверх или увеличиваться в объёме; о тесте — подходить под действием дрожжей.",
+      "inBook": true,
+      "examples": [
+        { "en": "Leave the dough to rise for an hour.", "ru": "Оставьте тесто подходить на час." },
+        { "en": "The bread rose beautifully in the warm kitchen.", "ru": "Хлеб красиво поднялся на тёплой кухне." },
+        { "en": "Smoke rose slowly from the chimney.", "ru": "Дым медленно поднимался из трубы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["повышение (зарплаты)"],
+      "meaning": "Увеличение зарплаты, цен или другой величины; в Великобритании для зарплаты чаще говорят pay rise.",
+      "examples": [
+        { "en": "She got a pay rise last month.", "ru": "В прошлом месяце ей подняли зарплату." },
+        { "en": "The rise in prices worried everyone.", "ru": "Рост цен всех встревожил." },
+        { "en": "He asked his boss for a rise.", "ru": "Он попросил у начальника повышение зарплаты." }
+      ]
+    }
+  ],
+  "note": "Для повышения зарплаты в британском английском говорят pay rise, в американском — raise."
+}

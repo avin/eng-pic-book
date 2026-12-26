@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-08-bottom-tier",
+  "english": "bottom tier",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["нижний слой", "нижний ярус"],
+      "meaning": "Нижний, самый большой ярус многоярусного торта. На нём держатся верхние ярусы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bottom tier is the biggest and holds most of the sponge.", "ru": "Нижний ярус самый большой и содержит больше всего бисквита." },
+        { "en": "Start cutting the bottom tier, as it is the largest.", "ru": "Начните резать нижний ярус, он самый большой." },
+        { "en": "The bottom tier was covered in white fondant.", "ru": "Нижний ярус был покрыт белой мастикой." }
+      ]
+    }
+  ]
+}

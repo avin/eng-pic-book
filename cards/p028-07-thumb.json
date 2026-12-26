@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-07-thumb",
+  "english": "thumb",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["большой палец"],
+      "meaning": "Самый короткий и толстый палец руки, расположенный сбоку от остальных.",
+      "inBook": true,
+      "examples": [
+        { "en": "She cut her thumb on the kitchen knife.", "ru": "Она порезала большой палец кухонным ножом." },
+        { "en": "He pressed the switch with his thumb.", "ru": "Он нажал на выключатель большим пальцем." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["перелистывать", "пролистывать"],
+      "meaning": "Быстро перелистывать страницы книги или журнала, просматривая их.",
+      "examples": [
+        { "en": "She thumbed through the catalogue looking for a lamp.", "ru": "Она пролистала каталог в поисках лампы." },
+        { "en": "He thumbed the pages of the old atlas.", "ru": "Он перелистывал страницы старого атласа." }
+      ]
+    }
+  ]
+}

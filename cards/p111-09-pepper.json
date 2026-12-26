@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p111-09-pepper",
+  "english": "pepper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перец"],
+      "meaning": "Острая приправа из сушёных и молотых ягод. Чаще всего это чёрный перец, который стоит на столе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could you pass the salt and pepper, please?", "ru": "Передайте, пожалуйста, соль и перец." },
+        { "en": "Add a pinch of black pepper to the sauce.", "ru": "Добавьте щепотку чёрного перца в соус." },
+        { "en": "The steak was seasoned with plenty of freshly ground pepper.", "ru": "Стейк был приправлен большим количеством свежемолотого перца." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сладкий перец", "болгарский перец"],
+      "meaning": "Овощ с толстой мясистой стенкой, бывает красным, зелёным или жёлтым. Его едят в салатах, а также запекают.",
+      "examples": [
+        { "en": "I'm chopping a red pepper for the salad.", "ru": "Я нарезаю красный перец для салата." },
+        { "en": "Stuffed peppers are my son's favourite dinner.", "ru": "Фаршированный перец — любимое блюдо моего сына." },
+        { "en": "Roast the yellow pepper until the skin turns black.", "ru": "Запеките жёлтый перец, пока кожица не почернеет." }
+      ]
+    }
+  ]
+}

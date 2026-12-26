@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p193-04-diving-tower",
+  "english": "diving tower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вышка"],
+      "meaning": "Высокая площадка над водой, с которой прыгают в воду; её высота 5–10 метров.",
+      "inBook": true,
+      "examples": [
+        { "en": "He climbed the diving tower and stood on the top platform.", "ru": "Он поднялся на вышку и встал на верхнюю площадку." },
+        { "en": "The 10-metre diving tower is only for experienced divers.", "ru": "Десятиметровая вышка предназначена только для опытных прыгунов." },
+        { "en": "I was too scared to jump from the diving tower.", "ru": "Я слишком боялся прыгнуть с вышки." }
+      ]
+    }
+  ]
+}

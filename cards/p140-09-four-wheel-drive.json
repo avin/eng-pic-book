@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p140-09-four-wheel-drive",
+  "english": "four-wheel drive",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["внедорожник", "полноприводный автомобиль"],
+      "meaning": "Автомобиль, у которого двигатель передаёт силу на все четыре колеса; хорошо едет по грязи, снегу и бездорожью.",
+      "inBook": true,
+      "examples": [
+        { "en": "We need a four-wheel drive to reach the cabin in winter.", "ru": "Зимой до домика можно добраться только на внедорожнике." },
+        { "en": "A four-wheel drive handles wet and icy roads much better.", "ru": "Полноприводный автомобиль гораздо увереннее едет по мокрой и обледеневшей дороге." },
+        { "en": "The farmer drove his muddy four-wheel drive across the field.", "ru": "Фермер проехал на своём заляпанном грязью внедорожнике через поле." }
+      ]
+    }
+  ],
+  "note": "В разговорной речи говорят «four by four» или «4x4»."
+}

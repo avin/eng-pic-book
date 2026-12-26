@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-01-canary",
+  "english": "canary",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["канарейка"],
+      "meaning": "Маленькая певчая птичка с жёлтым оперением, которую часто держат дома в клетке.",
+      "inBook": true,
+      "examples": [
+        { "en": "The canary sang sweetly in its cage by the window.", "ru": "Канарейка сладко пела в клетке у окна." },
+        { "en": "My grandmother has kept a canary for ten years.", "ru": "Моя бабушка держит канарейку уже десять лет." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p099-12-wholemeal-flour",
+  "english": "wholemeal flour",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мука грубого помола", "цельнозерновая мука"],
+      "meaning": "Мука, которую мелют из целого зерна вместе с отрубями; она темнее белой и содержит больше клетчатки.",
+      "inBook": true,
+      "examples": [
+        { "en": "She made a loaf with wholemeal flour instead of white.", "ru": "Она испекла хлеб из муки грубого помола вместо белой." },
+        { "en": "Wholemeal flour gives bread a nutty taste.", "ru": "Мука грубого помола придаёт хлебу ореховый вкус." },
+        { "en": "Add two cups of wholemeal flour and mix well.", "ru": "Добавьте две чашки муки грубого помола и хорошо перемешайте." }
+      ]
+    }
+  ],
+  "note": "В британском английском wholemeal, в американском — whole wheat."
+}

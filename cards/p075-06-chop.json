@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-06-chop",
+  "english": "chop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отбивная", "котлета на кости"],
+      "meaning": "Толстый кусок мяса с костью, обычно свиной, бараньей или телячьей. Его жарят или запекают целиком.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have the pork chop with apple sauce, please.", "ru": "Мне, пожалуйста, свиную отбивную с яблочным соусом." },
+        { "en": "Lamb chops are quick to grill on a hot day.", "ru": "Бараньи отбивные быстро готовятся на гриле в жаркий день." },
+        { "en": "She fried the chop in butter until golden.", "ru": "Она обжарила отбивную на масле до золотистого цвета." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["рубить", "нарезать"],
+      "meaning": "Резать что-то на куски ударами ножа или топора. В кулинарии — нарезать продукты кубиками или мелкими кусочками.",
+      "examples": [
+        { "en": "Chop the onion into small pieces.", "ru": "Нарежьте лук мелкими кусочками." },
+        { "en": "He chopped some wood for the fire.", "ru": "Он нарубил дров для камина." },
+        { "en": "Chop the parsley just before serving.", "ru": "Порубите петрушку непосредственно перед подачей." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "chop and change", "ru": "постоянно менять решения" }
+  ]
+}

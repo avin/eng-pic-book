@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p205-07-treadmill",
+  "english": "treadmill",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["беговая дорожка"],
+      "meaning": "Тренажёр с движущейся лентой, по которой ходят или бегают, не выходя из помещения.",
+      "inBook": true,
+      "examples": [
+        { "en": "He runs on the treadmill when it rains outside.", "ru": "Когда на улице дождь, он бегает на беговой дорожке." },
+        { "en": "The treadmill screen shows your speed and distance.", "ru": "На экране беговой дорожки видны скорость и пройденное расстояние." },
+        { "en": "Set the treadmill to a slow walk for the warm-up.", "ru": "Для разминки включи беговую дорожку на медленную ходьбу." }
+      ]
+    }
+  ]
+}

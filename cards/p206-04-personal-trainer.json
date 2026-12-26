@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p206-04-personal-trainer",
+  "english": "personal trainer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["персональный тренер"],
+      "meaning": "Тренер, который занимается с одним клиентом индивидуально: составляет программу тренировок и следит за техникой.",
+      "inBook": true,
+      "examples": [
+        { "en": "She hired a personal trainer to help her get fit.", "ru": "Она наняла персонального тренера, чтобы привести себя в форму." },
+        { "en": "My personal trainer checks my posture in every exercise.", "ru": "Мой персональный тренер проверяет осанку в каждом упражнении." },
+        { "en": "A personal trainer can design a plan around your goals.", "ru": "Персональный тренер может составить план под твои цели." }
+      ]
+    }
+  ]
+}

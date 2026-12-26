@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p088-10-semolina",
+  "english": "semolina",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["манная крупа", "манка"],
+      "meaning": "Крупа из твёрдых сортов пшеницы; её варят на молоке в манную кашу или используют для выпечки и пасты.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grandma made semolina pudding with jam.", "ru": "Бабушка готовила манный пудинг с джемом." },
+        { "en": "Semolina is also used to make pasta.", "ru": "Манную крупу также используют для производства пасты." },
+        { "en": "Stir the semolina slowly into the boiling milk.", "ru": "Медленно всыпьте манную крупу в кипящее молоко." }
+      ]
+    }
+  ]
+}

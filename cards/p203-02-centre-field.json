@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-02-centre-field",
+  "english": "centre field",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["центральное поле"],
+      "meaning": "Средняя часть внешнего поля в бейсболе, между левым и правым полем.",
+      "inBook": true,
+      "examples": [
+        { "en": "The centre fielder caught the ball above his head.", "ru": "Игрок центрального поля поймал мяч над головой." },
+        { "en": "He plays in centre field because he is very fast.", "ru": "Он играет на центральном поле, потому что очень быстрый." },
+        { "en": "The ball flew deep into centre field.", "ru": "Мяч улетел далеко на центральное поле." }
+      ]
+    }
+  ]
+}

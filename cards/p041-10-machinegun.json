@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-10-machinegun",
+  "english": "machinegun",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["автомат", "пулемёт"],
+      "meaning": "Скорострельное оружие, которое быстро выпускает серию пуль, пока нажат спусковой крючок; его обычно ставят на подставку или на технику.",
+      "inBook": true,
+      "examples": [
+        { "en": "The soldier fired the machinegun from behind the wall.", "ru": "Солдат выпустил очередь из пулемёта из-за стены." },
+        { "en": "The old film showed a machinegun mounted on a jeep.", "ru": "В старом фильме на джипе был установлен пулемёт." }
+      ]
+    }
+  ],
+  "note": "В книге «автомат», но по-английски это пулемёт; автомат по-английски — rifle или assault rifle."
+}

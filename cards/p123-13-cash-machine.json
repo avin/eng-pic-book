@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-13-cash-machine",
+  "english": "cash machine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["банкомат"],
+      "meaning": "Автомат, в котором можно снять наличные деньги с банковской карты.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need to find a cash machine before lunch.", "ru": "Мне нужно найти банкомат до обеда." },
+        { "en": "The cash machine swallowed my card.", "ru": "Банкомат проглотил мою карту." },
+        { "en": "Take your cash from the machine before you leave.", "ru": "Заберите наличные из банкомата, прежде чем уйти." }
+      ]
+    }
+  ]
+}

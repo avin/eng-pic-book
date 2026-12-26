@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p111-08-vinegar",
+  "english": "vinegar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["уксус"],
+      "meaning": "Кислая жидкость, которую получают из вина, сидра или пива. Её добавляют в салаты и маринады.",
+      "inBook": true,
+      "examples": [
+        { "en": "She added a splash of vinegar to the salad dressing.", "ru": "Она добавила немного уксуса в заправку для салата." },
+        { "en": "Fish and chips are best with a little malt vinegar.", "ru": "Рыба с картошкой фри лучше всего с небольшим количеством солодового уксуса." },
+        { "en": "Pickles are made by soaking cucumbers in vinegar.", "ru": "Соленья делают, замачивая огурцы в уксусе." }
+      ]
+    }
+  ]
+}

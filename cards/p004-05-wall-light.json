@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-05-wall-light",
+  "english": "wall light",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["светильник", "настенный светильник", "бра"],
+      "meaning": "Светильник, который крепится к стене, а не к потолку или столу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Switch on the wall light by the door.", "ru": "Включите настенный светильник у двери." },
+        { "en": "The wall lights gave the room a warm glow.", "ru": "Настенные светильники создавали в комнате тёплый свет." },
+        { "en": "There is a wall light above the mirror.", "ru": "Над зеркалом висит настенный светильник." }
+      ]
+    }
+  ]
+}

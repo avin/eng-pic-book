@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p053-04-loans-desk",
+  "english": "loans desk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стол библиотекаря", "стойка выдачи книг"],
+      "meaning": "Стойка в библиотеке, где берут книги на дом и сдают их обратно. Здесь оформляют выдачу и возврат.",
+      "inBook": true,
+      "examples": [
+        { "en": "Take your books to the loans desk to check them out.", "ru": "Отнесите книги на стойку выдачи, чтобы их оформили." },
+        { "en": "The librarian at the loans desk is very helpful.", "ru": "Библиотекарь у стойки выдачи очень отзывчивый." },
+        { "en": "Return the books to the loans desk by Friday.", "ru": "Верните книги на стойку выдачи до пятницы." }
+      ]
+    }
+  ]
+}

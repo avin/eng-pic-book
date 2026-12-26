@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-12-steamed",
+  "english": "steamed",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["сваренный на пару", "приготовленный на пару"],
+      "meaning": "Приготовленный на водяном паре, без воды и масла; продукт сохраняет форму, цвет и больше витаминов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Steamed broccoli is healthy and quick to cook.", "ru": "Брокколи на пару полезна и готовится быстро." },
+        { "en": "We had steamed fish with ginger and spring onions.", "ru": "Мы ели рыбу на пару с имбирём и зелёным луком." },
+        { "en": "Steamed puddings are a traditional British dessert.", "ru": "Пудинги на пару — традиционный британский десерт." }
+      ]
+    }
+  ]
+}

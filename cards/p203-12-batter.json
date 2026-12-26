@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-12-batter",
+  "english": "batter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бэттер", "отбивающий"],
+      "meaning": "Игрок, который стоит у домашней базы и отбивает битой мяч, поданный питчером.",
+      "inBook": true,
+      "examples": [
+        { "en": "The batter swung hard and hit the ball over the fence.", "ru": "Отбивающий сильно замахнулся и отбил мяч за ограждение." },
+        { "en": "The batter stepped up to the plate and waited for the pitch.", "ru": "Отбивающий встал к базе и ждал подачи." },
+        { "en": "The best batter in the team has a very quick swing.", "ru": "Лучший отбивающий в команде делает очень быстрый замах." }
+      ]
+    }
+  ]
+}

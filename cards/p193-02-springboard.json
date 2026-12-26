@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p193-02-springboard",
+  "english": "springboard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трамплин"],
+      "meaning": "Упругая доска над бассейном, с которой прыгают в воду; её высота 1–3 метра.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bounced on the springboard before her dive.", "ru": "Перед прыжком она подпрыгнула на трамплине." },
+        { "en": "The three-metre springboard is higher than the one-metre.", "ru": "Трёхметровый трамплин выше однометрового." },
+        { "en": "Children are not allowed on the springboard without a teacher.", "ru": "Детей не пускают на трамплин без учителя." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-12-money",
+  "english": "money",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "деньги"
+      ],
+      "meaning": "Банкноты и монеты, которыми платят за товары и услуги; также средства, которые есть у человека.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I haven't got much money left this month.",
+          "ru": "В этом месяце у меня осталось немного денег."
+        },
+        {
+          "en": "She saved her money to buy a bicycle.",
+          "ru": "Она копила деньги, чтобы купить велосипед."
+        },
+        {
+          "en": "Where did all my money go?",
+          "ru": "Куда ушли все мои деньги?"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "pocket money",
+      "ru": "карманные деньги"
+    },
+    {
+      "en": "to make money",
+      "ru": "зарабатывать деньги"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p138-09-forecourt",
+  "english": "forecourt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["внешняя стоянка", "площадка перед заправкой"],
+      "meaning": "Открытая площадка перед зданием, например у заправки, где стоят колонки и машины.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cars were queuing across the petrol station forecourt.", "ru": "Машины стояли в очереди на всей площадке у заправки." },
+        { "en": "The shop is at the far end of the forecourt.", "ru": "Магазин находится в дальнем конце площадки." },
+        { "en": "We parked on the forecourt and went inside to pay.", "ru": "Мы поставили машину на площадке и зашли внутрь, чтобы заплатить." }
+      ]
+    }
+  ]
+}

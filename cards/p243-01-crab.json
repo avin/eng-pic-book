@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p243-01-crab",
+  "english": "crab",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "краб"
+      ],
+      "meaning": "Морское ракообразное с панцирем и крупными клешнями. Его мясо ценится в кулинарии, особенно из клешней.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We ate crab sandwiches on the beach.",
+          "ru": "Мы ели бутерброды с крабом на пляже."
+        },
+        {
+          "en": "The crab scuttled sideways across the sand.",
+          "ru": "Краб быстро побежал боком по песку."
+        },
+        {
+          "en": "Crab meat is sweet and needs very little seasoning.",
+          "ru": "Крабовое мясо сладковатое и почти не требует приправ."
+        }
+      ]
+    }
+  ]
+}

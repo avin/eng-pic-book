@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p141-08-steering-wheel",
+  "english": "steering wheel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["руль"],
+      "meaning": "Круглый руль перед водителем, которым он поворачивает машину.",
+      "inBook": true,
+      "examples": [
+        { "en": "She held the steering wheel with both hands.", "ru": "Она держала руль обеими руками." },
+        { "en": "The steering wheel was cold in the morning.", "ru": "Утром руль был холодным." },
+        { "en": "He turned the steering wheel sharply to avoid the cyclist.", "ru": "Он резко повернул руль, чтобы уйти от велосипедиста." }
+      ]
+    }
+  ]
+}

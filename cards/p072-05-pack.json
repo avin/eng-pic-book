@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-05-pack",
+  "english": "pack",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пачка", "упаковка"],
+      "meaning": "Упаковка, в которой продают несколько одинаковых предметов: пачка сигарет, упаковка яиц, набор карт.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought a pack of six eggs.", "ru": "Она купила упаковку из шести яиц." },
+        { "en": "There is a pack of cards in the drawer.", "ru": "В ящике лежит колода карт." },
+        { "en": "He always carries a pack of chewing gum.", "ru": "У него всегда с собой пачка жвачки." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["собирать вещи", "упаковывать"],
+      "meaning": "Складывать вещи в чемодан, сумку или коробку, чтобы взять их с собой или отправить.",
+      "examples": [
+        { "en": "I need to pack my suitcase before the trip.", "ru": "Мне нужно собрать чемодан перед поездкой." },
+        { "en": "She packed sandwiches for the picnic.", "ru": "Она приготовила сэндвичи и упаковала их для пикника." },
+        { "en": "We packed the car and set off early.", "ru": "Мы загрузили вещи в машину и выехали рано." }
+      ]
+    }
+  ]
+}

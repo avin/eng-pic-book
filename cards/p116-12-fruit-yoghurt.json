@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p116-12-fruit-yoghurt",
+  "english": "fruit yoghurt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "фруктовый йогурт"
+      ],
+      "meaning": "Йогурт с кусочками или пюре из фруктов; его едят на завтрак или как лёгкий перекус.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I eat fruit yoghurt for breakfast most days.",
+          "ru": "Я ем фруктовый йогурт на завтрак почти каждый день."
+        },
+        {
+          "en": "Fruit yoghurt is a healthy snack after football.",
+          "ru": "Фруктовый йогурт — полезный перекус после футбола."
+        },
+        {
+          "en": "Spoon some fruit yoghurt over the muesli, please.",
+          "ru": "Положите, пожалуйста, фруктового йогурта на мюсли."
+        }
+      ]
+    }
+  ]
+}

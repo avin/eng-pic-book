@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-12-chorus",
+  "english": "chorus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хор"],
+      "meaning": "Большая группа певцов, которые поют вместе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The school chorus sang carols at Christmas.", "ru": "Школьный хор пел рождественские гимны." },
+        { "en": "She joined the church chorus on Sundays.", "ru": "По воскресеньям она пела в церковном хоре." },
+        { "en": "The chorus performed in the concert hall last night.", "ru": "Вчера вечером хор выступал в концертном зале." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["припев"],
+      "meaning": "Часть песни, которая повторяется после каждого куплета и обычно запоминается лучше всего.",
+      "examples": [
+        { "en": "Everyone sang along to the catchy chorus.", "ru": "Все подпевали запоминающемуся припеву." },
+        { "en": "The chorus is repeated three times in the song.", "ru": "Припев в песне повторяется трижды." },
+        { "en": "I can never remember the verses, only the chorus.", "ru": "Куплеты я никогда не помню, только припев." }
+      ]
+    }
+  ]
+}

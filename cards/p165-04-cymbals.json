@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-04-cymbals",
+  "english": "cymbals",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тарелки"],
+      "meaning": "Пара металлических тарелок, которые ударяют друг о друга или о палочку; дают яркий звенящий звук в оркестре и ударной установке.",
+      "inBook": true,
+      "examples": [
+        { "en": "The drummer crashed the cymbals at the end of the song.", "ru": "В конце песни барабанщик громко ударил тарелками." },
+        { "en": "Cymbals add a shimmering sound to the orchestra.", "ru": "Тарелки добавляют оркестру мерцающий звук." },
+        { "en": "Two cymbals hang on a stand beside the drum kit.", "ru": "Две тарелки висят на стойке рядом с ударной установкой." }
+      ]
+    }
+  ]
+}

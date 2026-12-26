@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-03-bay-leaf",
+  "english": "bay leaf",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лавровый лист"],
+      "meaning": "Сушёный лист лаврового дерева с терпким ароматом; его кладут в суп, бульон или тушёное блюдо и перед подачей вынимают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a bay leaf to the stew.", "ru": "Добавьте в тушёное мясо лавровый лист." },
+        { "en": "Remove the bay leaves before you serve the soup.", "ru": "Вытащите лавровые листья перед подачей супа." },
+        { "en": "Two bay leaves give the sauce a lovely aroma.", "ru": "Два лавровых листа придают соусу приятный аромат." }
+      ]
+    }
+  ]
+}

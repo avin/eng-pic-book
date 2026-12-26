@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p148-09-sick-bag",
+  "english": "sick bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гигиенический пакет"],
+      "meaning": "Бумажный пакет, который лежит в кармашке сиденья в самолёте на случай тошноты.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sick bag is in the pocket in front of you.", "ru": "Гигиенический пакет лежит в кармане перед вами." },
+        { "en": "I felt sick during the turbulence, so I grabbed a sick bag.", "ru": "Во время болтанки меня затошнило, и я взяла гигиенический пакет." },
+        { "en": "Please ask the crew for a sick bag if you need one.", "ru": "Если вам понадобится гигиенический пакет, попросите у экипажа." }
+      ]
+    }
+  ]
+}

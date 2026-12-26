@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-13-cafetiere",
+  "english": "cafetière",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кофейник", "френч-пресс"],
+      "meaning": "Стеклянный кофейник с металлическим поршнем-фильтром: молотый кофе заваривают в горячей воде, затем поршень прижимает гущу к низу.",
+      "inBook": true,
+      "examples": [
+        { "en": "I make coffee in a cafetière every morning.", "ru": "Каждое утро я завариваю кофе во френч-прессе." },
+        { "en": "Press the cafetière plunger slowly to keep the grounds at the bottom.", "ru": "Нажимайте поршень френч-пресса медленно, чтобы гуща осталась внизу." },
+        { "en": "The coffee tastes stronger from a cafetière.", "ru": "Кофе из френч-пресса получается крепче." }
+      ]
+    }
+  ],
+  "note": "В Британии cafetière — это именно френч-пресс, а не обычная кофеварка."
+}

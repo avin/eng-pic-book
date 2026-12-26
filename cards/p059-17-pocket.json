@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-17-pocket",
+  "english": "pocket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карман"],
+      "meaning": "Небольшой мешочек, пришитый к одежде, в который кладут мелкие вещи.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put her keys in her coat pocket.", "ru": "Она положила ключи в карман пальто." },
+        { "en": "His trousers have two side pockets.", "ru": "В его брюках два боковых кармана." },
+        { "en": "Check your pockets before you wash the jeans.", "ru": "Проверь карманы, прежде чем стирать джинсы." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["класть в карман", "присваивать"],
+      "meaning": "Положить что-то в карман; в переносном смысле — взять чужое себе.",
+      "examples": [
+        { "en": "He pocketed the change and left the shop.", "ru": "Он положил сдачу в карман и вышел из магазина." },
+        { "en": "She pocketed her phone before the film started.", "ru": "Перед началом фильма она убрала телефон в карман." },
+        { "en": "He pocketed the tickets and walked in.", "ru": "Он сунул билеты в карман и прошёл внутрь." }
+      ]
+    }
+  ]
+}

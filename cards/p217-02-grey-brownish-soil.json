@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p217-02-grey-brownish-soil",
+  "english": "grey-brownish soil",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["серозёмы", "серо-бурые почвы"],
+      "meaning": "Почвы сухих степей и полупустынь серо-бурого цвета с небольшим содержанием перегноя.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grey-brownish soil is typical of dry steppe regions.", "ru": "Серозёмы типичны для засушливых степных районов." },
+        { "en": "Little rain falls on the grey-brownish soils of the plains.", "ru": "На серозёмах равнин выпадает очень мало дождей." },
+        { "en": "Grey-brownish soil dries out quickly in summer.", "ru": "Серозёмы быстро высыхают летом." }
+      ]
+    }
+  ]
+}

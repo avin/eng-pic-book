@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p179-05-court",
+  "english": "court",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["волейбольная площадка", "площадка"],
+      "meaning": "Ровная огороженная площадка с разметкой, на которой играют в волейбол, баскетбол или теннис.",
+      "inBook": true,
+      "examples": [
+        { "en": "The players ran across the court to save the ball.", "ru": "Игроки побежали через площадку, чтобы спасти мяч." },
+        { "en": "We played volleyball on the beach court all afternoon.", "ru": "Весь день мы играли в волейбол на пляжной площадке." },
+        { "en": "The new court has bright lines and a fresh surface.", "ru": "На новой площадке яркая разметка и свежее покрытие." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["суд"],
+      "meaning": "Место, где судья рассматривает дела и выносит решения по закону.",
+      "examples": [
+        { "en": "The case will go to court next month.", "ru": "Дело передадут в суд в следующем месяце." },
+        { "en": "He appeared in court on Monday, charged with theft.", "ru": "В понедельник он предстал перед судом по обвинению в краже." },
+        { "en": "The judge sat in court for three hours.", "ru": "Судья провёл в зале суда три часа." }
+      ]
+    }
+  ]
+}

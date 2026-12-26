@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-06-timothy",
+  "english": "timothy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тимофеевка"],
+      "meaning": "Луговая трава с плотным колоском; её выращивают на сено и корм для скота.",
+      "inBook": true,
+      "examples": [
+        { "en": "Timothy grass is often grown to make hay for horses.", "ru": "Тимофеевку часто выращивают на сено для лошадей." },
+        { "en": "The meadow was covered with tall timothy.", "ru": "Луг был покрыт высокой тимофеевкой." },
+        { "en": "Farmers cut the timothy in early summer.", "ru": "Фермеры косят тимофеевку в начале лета." }
+      ]
+    }
+  ]
+}

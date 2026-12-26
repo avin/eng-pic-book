@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p166-04-tourist-attraction",
+  "english": "tourist attraction",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["достопримечательность"],
+      "meaning": "Место, которое привлекает туристов своей историей, красотой или известностью.",
+      "inBook": true,
+      "examples": [
+        { "en": "The Tower of London is a major tourist attraction.", "ru": "Тауэр в Лондоне — главная достопримечательность." },
+        { "en": "Many tourist attractions in the city are closed on Mondays.", "ru": "Многие достопримечательности города закрыты по понедельникам." }
+      ]
+    }
+  ]
+}

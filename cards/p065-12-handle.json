@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-12-handle",
+  "english": "handle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рукоятка", "ручка"],
+      "meaning": "Часть предмета, за которую его держат рукой, например у чемодана, двери, ножа или чашки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hold the knife by its wooden handle.", "ru": "Держи нож за деревянную рукоятку." },
+        { "en": "The door handle is loose again.", "ru": "Ручка двери снова расшаталась." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["справляться", "управляться"],
+      "meaning": "Успешно справляться с задачей, ситуацией или человеком. Также означает брать что-то в руки и аккуратно с этим обращаться.",
+      "examples": [
+        { "en": "She can handle a lot of pressure at work.", "ru": "Она хорошо справляется с большим напряжением на работе." },
+        { "en": "Can you handle the phones while I'm at lunch?", "ru": "Справишься с телефонами, пока я обедаю?" }
+      ]
+    }
+  ]
+}

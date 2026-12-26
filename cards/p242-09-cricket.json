@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-09-cricket",
+  "english": "cricket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сверчок"],
+      "meaning": "Насекомое, которое стрекочет по ночам, потирая друг о друга крылья.",
+      "inBook": true,
+      "examples": [
+        { "en": "A cricket chirped in the long grass.", "ru": "В высокой траве стрекотал сверчок." },
+        { "en": "Crickets make their noise by rubbing their wings together.", "ru": "Сверчки издают звук, потирая крылья друг о друга." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крикет"],
+      "meaning": "Командная спортивная игра с битой и мячом, популярная в Великобритании и других странах Содружества.",
+      "examples": [
+        { "en": "We played cricket on the village green on Sunday.", "ru": "В воскресенье мы играли в крикет на деревенской лужайке." },
+        { "en": "My son loves watching cricket on television.", "ru": "Мой сын любит смотреть крикет по телевизору." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "that's not cricket", "ru": "это нечестно" }
+  ]
+}

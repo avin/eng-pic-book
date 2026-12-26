@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-02-truncheon",
+  "english": "truncheon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["резиновая дубинка", "полицейская дубинка"],
+      "meaning": "Короткая палка, которую полицейские носят у пояса и применяют для самообороны.",
+      "inBook": true,
+      "examples": [
+        { "en": "The officer carried a truncheon on his belt.", "ru": "Полицейский носил дубинку на поясе." },
+        { "en": "Police officers may use a truncheon only when it is necessary.", "ru": "Полицейские могут применять дубинку только при необходимости." },
+        { "en": "Several people were hit with a truncheon during the protest.", "ru": "Во время протеста несколько человек получили удары дубинкой." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-11-racket",
+  "english": "racket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "ракетка"
+      ],
+      "meaning": "Спортивный инвентарь для игры в теннис или бадминтон: овальная головка с натянутыми струнами на длинной ручке.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She bought a new racket with a lighter frame.",
+          "ru": "Она купила новую ракетку с более лёгкой рамой."
+        },
+        {
+          "en": "He broke a string on his racket during the match.",
+          "ru": "Во время матча у него порвалась струна на ракетке."
+        },
+        {
+          "en": "Hold the racket firmly, but keep your grip relaxed.",
+          "ru": "Держите ракетку крепко, но хват должен быть расслабленным."
+        }
+      ]
+    }
+  ]
+}

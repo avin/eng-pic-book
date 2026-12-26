@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p064-12-sunhat",
+  "english": "sunhat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["панама", "шляпа от солнца"],
+      "meaning": "Лёгкий головной убор с широкими полями, который защищает лицо и шею от солнца. Его носят летом на пляже и на прогулках.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a sunhat on the beach to protect her face.", "ru": "На пляже она носила панаму, чтобы защитить лицо." },
+        { "en": "Don't forget your sunhat, it's very hot today.", "ru": "Не забудь панаму, сегодня очень жарко." }
+      ]
+    }
+  ]
+}

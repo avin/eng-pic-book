@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p233-06-foal",
+  "english": "foal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жеребёнок"],
+      "meaning": "Детёныш лошади в первый год жизни.",
+      "inBook": true,
+      "examples": [
+        { "en": "The foal stood on wobbly legs beside its mother.", "ru": "Жеребёнок стоял на дрожащих ножках рядом с мамой." },
+        { "en": "Every spring, a new foal is born on the farm.", "ru": "Каждую весну на ферме рождается новый жеребёнок." }
+      ]
+    }
+  ]
+}

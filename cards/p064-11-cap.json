@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p064-11-cap",
+  "english": "cap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шапка", "шапочка"],
+      "meaning": "Тёплый головной убор без полей, который надевают зимой или в холод. Он закрывает голову и уши.",
+      "inBook": true,
+      "examples": [
+        { "en": "She pulled a woolly cap over her ears.", "ru": "Она натянула вязаную шапку на уши." },
+        { "en": "Wear a cap, it's freezing outside.", "ru": "Надень шапку, на улице мороз." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крышка", "колпачок"],
+      "meaning": "Съёмная часть, которой закрывают бутылку, тюбик или ручку, чтобы содержимое не вытекло и не высохло.",
+      "examples": [
+        { "en": "Unscrew the cap of the bottle carefully.", "ru": "Осторожно открутите крышку бутылки." },
+        { "en": "I can't find the cap of my pen.", "ru": "Я не могу найти колпачок от ручки." }
+      ]
+    }
+  ]
+}

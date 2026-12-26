@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p022-02-formal-garden",
+  "english": "formal garden",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["регулярный парк", "регулярный сад"],
+      "meaning": "Сад с симметричной планировкой: прямые дорожки, живые изгороди и аккуратно подстриженные клумбы, часто возле большого дома.",
+      "inBook": true,
+      "examples": [
+        { "en": "The palace has a formal garden with neat hedges.", "ru": "У дворца есть регулярный сад с аккуратными живыми изгородями." },
+        { "en": "We walked along the gravel paths of the formal garden.", "ru": "Мы шли по гравийным дорожкам регулярного сада." },
+        { "en": "A formal garden needs careful trimming every month.", "ru": "Регулярный сад требует тщательной стрижки каждый месяц." }
+      ]
+    }
+  ]
+}

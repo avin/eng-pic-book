@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p092-04-bouquet-garni",
+  "english": "bouquet garni",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["смесь пряностей", "букет гарни"],
+      "meaning": "Связка свежих трав, обычно петрушки, тимьяна и лаврового листа, которую кладут в суп или соус во время варки и вынимают перед подачей.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a bouquet garni to the stock and simmer for an hour.", "ru": "Добавьте в бульон букет гарни и варите на медленном огне час." },
+        { "en": "Tie the herbs together with string to make a bouquet garni.", "ru": "Свяжите травы ниткой, чтобы получился букет гарни." },
+        { "en": "Remove the bouquet garni before serving the stew.", "ru": "Выньте букет гарни перед подачей тушёного мяса." }
+      ]
+    }
+  ]
+}

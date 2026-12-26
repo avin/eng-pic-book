@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-09-archer",
+  "english": "Archer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Стрелец"],
+      "meaning": "Девятый знак зодиака, примерно с 22 ноября по 21 декабря; люди, родившиеся в это время, тоже называются стрельцами.",
+      "inBook": true,
+      "examples": [
+        { "en": "My brother is an Archer and loves adventure.", "ru": "Мой брат Стрелец и любит приключения." },
+        { "en": "Archers are said to be honest and cheerful.", "ru": "Говорят, Стрельцы честные и весёлые." },
+        { "en": "What's your sign? I'm an Archer.", "ru": "Какой у тебя знак? Я Стрелец." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лучник"],
+      "meaning": "Человек, который стреляет из лука, особенно как спортсмен или воин.",
+      "examples": [
+        { "en": "The archer hit the centre of the target.", "ru": "Лучник попал в центр мишени." },
+        { "en": "The archer drew back the string and fired.", "ru": "Лучник натянул тетиву и выстрелил." },
+        { "en": "She is a talented archer and won the competition.", "ru": "Она талантливая лучница и выиграла соревнование." }
+      ]
+    }
+  ]
+}

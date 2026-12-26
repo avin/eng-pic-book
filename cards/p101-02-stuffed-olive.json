@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p101-02-stuffed-olive",
+  "english": "stuffed olive",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фаршированная оливка"],
+      "meaning": "Оливка, из которой вынута косточка и вложена начинка, например миндаль, перец или сыр.",
+      "inBook": true,
+      "examples": [
+        { "en": "She picked out a stuffed olive with red pepper.", "ru": "Она выбрала фаршированную оливку с красным перцем." },
+        { "en": "Stuffed olives make a good snack with drinks.", "ru": "Фаршированные оливки — хорошая закуска к напиткам." },
+        { "en": "These stuffed olives are filled with anchovies.", "ru": "Эти оливки фаршированы анчоусами." }
+      ]
+    }
+  ]
+}

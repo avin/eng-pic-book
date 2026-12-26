@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p087-12-flesh",
+  "english": "flesh",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "мякоть"
+      ],
+      "meaning": "Мягкая съедобная часть плода, которая находится между кожурой и косточкой или семенами.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Scoop the soft flesh out of the avocado.",
+          "ru": "Выберите ложкой мягкую мякоть из авокадо."
+        },
+        {
+          "en": "The peach has sweet, juicy flesh.",
+          "ru": "У персика сладкая и сочная мякоть."
+        },
+        {
+          "en": "The flesh of the melon is pale orange.",
+          "ru": "Мякоть дыни бледно-оранжевая."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "in the flesh",
+      "ru": "вживую, лично"
+    }
+  ]
+}

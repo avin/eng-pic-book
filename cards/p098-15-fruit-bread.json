@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-15-fruit-bread",
+  "english": "fruit bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хлеб с изюмом", "фруктовый хлеб"],
+      "meaning": "Сладковатый хлеб с изюмом, сушёными фруктами и специями. Его обычно едят с маслом.",
+      "inBook": true,
+      "examples": [
+        { "en": "I toast a slice of fruit bread with butter for breakfast.", "ru": "На завтрак я поджариваю ломтик хлеба с изюмом и маслом." },
+        { "en": "Fruit bread is sweet and goes well with a cup of tea.", "ru": "Хлеб с изюмом сладкий и хорошо идёт с чашкой чая." },
+        { "en": "The bakery makes a fruit loaf with raisins and mixed peel.", "ru": "В булочной пекут буханку с изюмом и цукатами." }
+      ]
+    }
+  ]
+}

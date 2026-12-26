@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p053-02-lecturer",
+  "english": "lecturer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лектор", "преподаватель вуза"],
+      "meaning": "Преподаватель университета или колледжа, который читает лекции и ведёт семинары и практические занятия.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our lecturer is an expert in medieval history.", "ru": "Наш преподаватель — специалист по средневековой истории." },
+        { "en": "The lecturer asked us to read two chapters by Monday.", "ru": "Преподаватель попросил нас прочитать две главы к понедельнику." },
+        { "en": "She became a lecturer at the university after her PhD.", "ru": "После защиты докторской она стала преподавателем университета." }
+      ]
+    }
+  ],
+  "note": "В британском английском lecturer — штатный преподаватель вуза, а не разовый докладчик; для гостевого выступления используют speaker."
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p174-08-pass-v",
+  "english": "pass (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["пасовать"],
+      "meaning": "Отдавать мяч партнёру по команде.",
+      "inBook": true,
+      "examples": [
+        { "en": "He passed the ball to the winger.", "ru": "Он отдал мяч фланговому игроку." },
+        { "en": "Pass the ball to me, I am free!", "ru": "Отдай мяч мне, я свободен!" }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пас", "передача"],
+      "meaning": "Передача мяча партнёру по команде.",
+      "examples": [
+        { "en": "That was a brilliant pass through the defence.", "ru": "Это был блестящий пас через оборону." },
+        { "en": "His short pass set up the goal.", "ru": "Его короткая передача подготовила гол." }
+      ]
+    }
+  ]
+}

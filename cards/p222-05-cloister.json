@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p222-05-cloister",
+  "english": "cloister",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["монастырь", "крытая галерея"],
+      "meaning": "Монастырская обитель, а также крытая галерея с колоннами вдоль внутреннего двора монастыря или собора.",
+      "inBook": true,
+      "examples": [
+        { "en": "Monks walk slowly around the cloister every morning.", "ru": "Монахи каждое утро медленно ходят по крытой галерее." },
+        { "en": "The cloister garden is quiet and full of roses.", "ru": "Сад во внутреннем дворе монастыря тихий и полон роз." }
+      ]
+    }
+  ]
+}

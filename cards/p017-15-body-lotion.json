@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-15-body-lotion",
+  "english": "body lotion",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лосьон для тела"],
+      "meaning": "Жидкий увлажняющий крем для всего тела, который наносят на кожу после душа или ванны.",
+      "inBook": true,
+      "examples": [
+        { "en": "Apply body lotion while your skin is still damp.", "ru": "Наносите лосьон для тела, пока кожа ещё влажная." },
+        { "en": "I bought a fragrance-free body lotion for sensitive skin.", "ru": "Я купила лосьон для тела без запаха для чувствительной кожи." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p193-06-turn",
+  "english": "turn",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["закрытый поворот", "поворот"],
+      "meaning": "В плавании — разворот у края бассейна: пловец касается стенки, переворачивается и сразу отталкивается ногами.",
+      "inBook": true,
+      "examples": [
+        { "en": "She made a fast turn at the end of the lane.", "ru": "Она быстро развернулась у края дорожки." },
+        { "en": "Practise your turn; it can save you a second.", "ru": "Отрабатывай поворот, он может сэкономить секунду." },
+        { "en": "He lost time on the turn and fell behind.", "ru": "Он потерял время на повороте и отстал." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["очередь"],
+      "meaning": "Момент в порядке, по которому каждый по очереди делает что-то после других.",
+      "examples": [
+        { "en": "It’s my turn to read the next page.", "ru": "Теперь моя очередь читать следующую страницу." },
+        { "en": "Whose turn is it to go first?", "ru": "Чья очередь идти первым?" },
+        { "en": "We took turns swimming up and down the lane.", "ru": "Мы по очереди плавали туда и обратно по дорожке." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["поворачивать", "повернуть"],
+      "meaning": "Менять направление движения или заставлять что-то поворачиваться.",
+      "examples": [
+        { "en": "Turn left at the traffic lights.", "ru": "Поверните налево на светофоре." },
+        { "en": "She turned the page and kept reading.", "ru": "Она перевернула страницу и продолжила читать." },
+        { "en": "He turned round when he heard his name.", "ru": "Он обернулся, когда услышал своё имя." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "We took turns to dive off the board.", "ru": "Мы по очереди прыгали с трамплина." }
+  ]
+}

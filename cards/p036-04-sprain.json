@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-04-sprain",
+  "english": "sprain",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["растяжение"],
+      "meaning": "Повреждение связок в суставе, например в лодыжке, когда сустав резко подвернули или вывернули.",
+      "inBook": true,
+      "examples": [
+        { "en": "He has a bad sprain in his ankle.", "ru": "У него сильное растяжение лодыжки." },
+        { "en": "A sprain can take several weeks to heal.", "ru": "Растяжение может заживать несколько недель." },
+        { "en": "Put some ice on the sprain to reduce the swelling.", "ru": "Приложите лёд к растяжению, чтобы уменьшить отёк." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["растянуть", "подвернуть"],
+      "meaning": "Сильно повредить связки сустава, резко его подвернув или вывернув.",
+      "examples": [
+        { "en": "She sprained her wrist when she fell off her bike.", "ru": "Она растянула запястье, упав с велосипеда." },
+        { "en": "I sprained my ankle playing netball.", "ru": "Я подвернул лодыжку, играя в нетбол." },
+        { "en": "Be careful not to sprain your back when lifting boxes.", "ru": "Осторожно, не растяните спину, поднимая коробки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p168-12-hiking",
+  "english": "hiking",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пешая прогулка", "пеший туризм"],
+      "meaning": "Длительная прогулка пешком по холмам, горам или сельской местности, часто по размеченным тропам.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went hiking in the Lake District and saw amazing views.", "ru": "Мы ходили в пеший поход по Озёрному краю и видели потрясающие виды." },
+        { "en": "Good boots are essential for hiking on wet and muddy paths.", "ru": "Для походов по мокрым и грязным тропам обязательны хорошие ботинки." }
+      ]
+    }
+  ]
+}

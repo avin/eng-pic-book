@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-16-side-saddle",
+  "english": "side-saddle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дамское седло"],
+      "meaning": "Седло, на котором всадница сидит боком, а обе ноги находятся с одной стороны лошади; раньше так ездили в длинных юбках.",
+      "inBook": true,
+      "examples": [
+        { "en": "In the past, many women rode on a side-saddle.", "ru": "В прошлом многие женщины ездили в дамском седле." },
+        { "en": "The old photograph showed a lady on a side-saddle.", "ru": "На старой фотографии была дама в дамском седле." }
+      ]
+    }
+  ]
+}

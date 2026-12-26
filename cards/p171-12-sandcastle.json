@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p171-12-sandcastle",
+  "english": "sandcastle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["замок из песка"],
+      "meaning": "Фигура из мокрого песка, похожая на замок с башнями, которую дети строят на пляже.",
+      "inBook": true,
+      "examples": [
+        { "en": "We spent the afternoon building a huge sandcastle.", "ru": "Мы провели весь день, строя огромный замок из песка." },
+        { "en": "The waves washed our sandcastle away by evening.", "ru": "К вечеру волны смыли наш замок из песка." }
+      ]
+    }
+  ]
+}

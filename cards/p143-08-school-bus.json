@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p143-08-school-bus",
+  "english": "school bus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["школьный автобус"],
+      "meaning": "Автобус, который возит школьников в школу и обратно или на школьные экскурсии.",
+      "inBook": true,
+      "examples": [
+        { "en": "My son catches the school bus at quarter past eight.", "ru": "Мой сын садится на школьный автобус в восемь пятнадцать." },
+        { "en": "The school bus took the children on a trip to the zoo.", "ru": "Школьный автобус повёз детей на экскурсию в зоопарк." },
+        { "en": "Mum waved goodbye as the school bus pulled away.", "ru": "Мама помахала на прощание, когда школьный автобус тронулся." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-19-toenail",
+  "english": "toenail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ноготь на ноге", "ноготь"],
+      "meaning": "Ноготь на пальце стопы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She painted her toenails bright red for the summer.", "ru": "На лето она покрасила ногти на ногах в ярко-красный цвет." },
+        { "en": "The toenail on his big toe has turned black.", "ru": "Ноготь на большом пальце его ноги почернел." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-15-hot-chocolate",
+  "english": "hot chocolate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["горячий шоколад"],
+      "meaning": "Сладкий напиток из молока с какао или шоколадом; его пьют горячим, часто зимой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The kids had hot chocolate with marshmallows.", "ru": "Дети пили горячий шоколад с маршмеллоу." },
+        { "en": "Would you like cream on your hot chocolate?", "ru": "Хотите сливки в горячий шоколад?" },
+        { "en": "A mug of hot chocolate warmed us up after the snow.", "ru": "Кружка горячего шоколада согрела нас после снегопада." }
+      ]
+    }
+  ]
+}

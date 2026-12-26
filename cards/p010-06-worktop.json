@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-06-worktop",
+  "english": "worktop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рабочая поверхность", "кухонная столешница"],
+      "meaning": "Горизонтальная поверхность на кухне, на которой готовят еду и ставят технику.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the bread on the worktop.", "ru": "Положите хлеб на рабочую поверхность." },
+        { "en": "The granite worktop is easy to clean.", "ru": "Гранитную столешницу легко мыть." },
+        { "en": "Don't leave knives on the worktop.", "ru": "Не оставляйте ножи на столешнице." }
+      ]
+    }
+  ],
+  "note": "В британском английском — worktop, в американском — countertop."
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p002-02-eaves",
+  "english": "eaves",
+  "note": "Обычно употребляется во множественном числе: eaves.",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карниз", "свес крыши"],
+      "meaning": "Нижняя часть ската крыши, которая выступает за стену дома и защищает её от дождя.",
+      "inBook": true,
+      "examples": [
+        { "en": "Birds had built a nest under the eaves.", "ru": "Птицы свили гнездо под карнизом." },
+        { "en": "Rain dripped steadily from the eaves.", "ru": "Дождь капал с карниза." },
+        { "en": "The eaves of the old cottage were painted white.", "ru": "Карнизы старого коттеджа были выкрашены в белый цвет." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-19-noseband",
+  "english": "noseband",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нахрапник"],
+      "meaning": "Ремень уздечки, который охватывает морду лошади над губами и не даёт ей открывать рот.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fasten the noseband so that it sits flat on the nose.", "ru": "Застегни нахрапник так, чтобы он лежал ровно на морде." },
+        { "en": "The noseband was too tight and rubbed the horse.", "ru": "Нахрапник был слишком тугим и натирал лошадь." }
+      ]
+    }
+  ]
+}

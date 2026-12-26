@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-01-paper-tray",
+  "english": "paper tray",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лоток для бумаги"],
+      "meaning": "Выдвижной отсек в принтере или копировальном аппарате, куда кладут бумагу для печати.",
+      "inBook": true,
+      "examples": [
+        { "en": "The paper tray is empty, so please refill it.", "ru": "Лоток для бумаги пуст, пожалуйста, заправьте его." },
+        { "en": "Put the A4 paper in the paper tray.", "ru": "Положите бумагу формата А4 в лоток." },
+        { "en": "Check the paper tray before you press print.", "ru": "Проверьте лоток для бумаги, прежде чем нажимать «печать»." }
+      ]
+    }
+  ]
+}

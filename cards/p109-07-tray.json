@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p109-07-tray",
+  "english": "tray",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поднос"],
+      "meaning": "Плоская поверхность с невысокими бортиками, на которой переносят посуду, напитки или еду.",
+      "inBook": true,
+      "examples": [
+        { "en": "The waiter carried the drinks on a large silver tray.", "ru": "Официант нёс напитки на большом серебряном подносе." },
+        { "en": "Put the cups on the tray and take them to the kitchen.", "ru": "Поставьте чашки на поднос и отнесите их на кухню." }
+      ]
+    }
+  ]
+}

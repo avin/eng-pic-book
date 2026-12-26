@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-03-museum",
+  "english": "museum",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["музей"],
+      "meaning": "Здание, где собраны и выставлены картины, исторические предметы или научные экспонаты.",
+      "inBook": true,
+      "examples": [
+        { "en": "We spent the afternoon in the museum.", "ru": "Мы провели день в музее." },
+        { "en": "The museum has a fine collection of paintings.", "ru": "В музее прекрасная коллекция картин." }
+      ]
+    }
+  ]
+}

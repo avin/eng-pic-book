@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p220-08-pavement",
+  "english": "pavement",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тротуар"],
+      "meaning": "Приподнятая полоса вдоль дороги, по которой ходят пешеходы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Don't leave your bike on the pavement.", "ru": "Не оставляй велосипед на тротуаре." },
+        { "en": "The pavement was wet after the rain.", "ru": "После дождя тротуар был мокрым." }
+      ]
+    }
+  ],
+  "note": "В британском английском pavement — это тротуар; в американском это слово значит проезжую часть, а тротуар называют sidewalk."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-06-genitals",
+  "english": "genitals",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["половые органы"],
+      "meaning": "Внешние органы размножения человека и животных; медицинский термин, который используют в анатомии и медицине.",
+      "inBook": true,
+      "examples": [
+        { "en": "Doctors use the word genitals for the sex organs.", "ru": "Врачи используют слово «genitals» для обозначения половых органов." },
+        { "en": "The anatomy lesson described the male and female genitals.", "ru": "На уроке анатомии описывались мужские и женские половые органы." },
+        { "en": "Swimmers wear costumes that cover the genitals.", "ru": "Пловцы носят купальники, которые закрывают половые органы." }
+      ]
+    }
+  ]
+}

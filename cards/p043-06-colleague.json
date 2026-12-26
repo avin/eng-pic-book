@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-06-colleague",
+  "english": "colleague",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коллега"],
+      "meaning": "Человек, который работает вместе с вами в одной организации или в одной профессии.",
+      "inBook": true,
+      "examples": [
+        { "en": "My colleague helped me with the report yesterday.", "ru": "Мой коллега вчера помог мне с отчётом." },
+        { "en": "I am having lunch with a colleague from accounts.", "ru": "Я обедаю с коллегой из бухгалтерии." },
+        { "en": "Our colleagues in Manchester will join the call.", "ru": "Наши коллеги из Манчестера присоединятся к звонку." }
+      ]
+    }
+  ]
+}

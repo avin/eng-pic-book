@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-06-middle-lane",
+  "english": "middle lane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["средний ряд"],
+      "meaning": "Ряд проезжей части между правым и левым рядами; на дороге из трёх рядов это средний ряд.",
+      "inBook": true,
+      "examples": [
+        { "en": "Keep to the middle lane until you see the exit.", "ru": "Держитесь среднего ряда, пока не увидите съезд." },
+        { "en": "The middle lane is always busy in the rush hour.", "ru": "Средний ряд в час пик всегда загружен." },
+        { "en": "I usually drive in the middle lane on the motorway.", "ru": "На автостраде я обычно еду по среднему ряду." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-04-yacht",
+  "english": "yacht",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["яхта"],
+      "meaning": "Красивое небольшое судно для отдыха и спортивных гонок, с парусами или мотором.",
+      "inBook": true,
+      "examples": [
+        { "en": "They spent the summer sailing on a yacht.", "ru": "Они провели лето, плавая на яхте." },
+        { "en": "The yacht was moored in the harbour.", "ru": "Яхта стояла на причале в гавани." }
+      ]
+    }
+  ]
+}

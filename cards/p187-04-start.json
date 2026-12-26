@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p187-04-start",
+  "english": "start",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["старт", "начало"],
+      "meaning": "Момент, когда соревнование или гонка начинается; также место, где участники стоят перед началом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The skaters waited nervously for the start of the race.", "ru": "Конькобежцы нервно ждали старта гонки." },
+        { "en": "She got off to a good start and led from the beginning.", "ru": "Она хорошо стартовала и с самого начала лидировала." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["начинать", "заводиться"],
+      "meaning": "Приступать к действию или процессу; о машине — заводиться.",
+      "examples": [
+        { "en": "Let's start the lesson with a short quiz.", "ru": "Давайте начнём урок с короткого теста." },
+        { "en": "The car would not start this morning.", "ru": "Сегодня утром машина не заводилась." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Get off to a good start.", "ru": "Хорошо начать." }
+  ]
+}

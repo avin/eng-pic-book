@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p214-07-plain",
+  "english": "plain",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["равнина"],
+      "meaning": "Большое ровное пространство земли, почти без холмов и гор.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wheat fields stretch across the plain for miles.", "ru": "Пшеничные поля тянутся по равнине на много миль." },
+        { "en": "Herds of buffalo once roamed the great plain.", "ru": "Стада бизонов когда-то паслись на огромной равнине." },
+        { "en": "The village sits on a flat plain near the river.", "ru": "Деревня расположена на ровной равнине возле реки." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["простой", "ясный", "понятный"],
+      "meaning": "Без украшений и сложностей; легко видимый или понятный.",
+      "examples": [
+        { "en": "The instructions were plain and easy to follow.", "ru": "Инструкция была простой и понятной." },
+        { "en": "She wore a plain grey dress to the interview.", "ru": "На собеседование она надела простое серое платье." },
+        { "en": "It was plain that he was tired.", "ru": "Было ясно, что он устал." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "plain sailing", "ru": "всё гладко, легко" }
+  ]
+}

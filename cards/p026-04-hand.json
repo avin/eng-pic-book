@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-04-hand",
+  "english": "hand",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кисть", "рука"],
+      "meaning": "Часть руки от запястья до пальцев, которой мы что-то держим и делаем.",
+      "inBook": true,
+      "examples": [
+        { "en": "She held a cup of tea in both hands.", "ru": "Она держала чашку чая обеими руками." },
+        { "en": "Wash your hands before dinner.", "ru": "Помой руки перед ужином." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стрелка"],
+      "meaning": "Подвижная указка на циферблате часов, показывающая время.",
+      "examples": [
+        { "en": "The hour hand points to three.", "ru": "Часовая стрелка показывает на три." },
+        { "en": "The minute hand has almost reached the twelve.", "ru": "Минутная стрелка почти дошла до двенадцати." }
+      ]
+    }
+  ]
+}

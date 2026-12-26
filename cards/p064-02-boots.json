@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p064-02-boots",
+  "english": "boots",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мужские ботинки", "ботинки", "сапоги"],
+      "meaning": "Прочная обувь, которая закрывает ногу выше щиколотки. Её носят на улице, в походах и зимой.",
+      "inBook": true,
+      "examples": [
+        { "en": "He bought a new pair of brown boots for the winter.", "ru": "Он купил новые коричневые ботинки на зиму." },
+        { "en": "Put your boots on before you go out in the mud.", "ru": "Надень ботинки, прежде чем выходить в грязь." }
+      ]
+    }
+  ]
+}

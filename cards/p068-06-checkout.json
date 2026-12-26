@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p068-06-checkout",
+  "english": "checkout",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["касса"],
+      "meaning": "Место в магазине, где покупатель платит за товары; там сканируют покупки и принимают оплату.",
+      "inBook": true,
+      "examples": [
+        { "en": "There was a long queue at the checkout.", "ru": "У кассы была длинная очередь." },
+        { "en": "Pay at the checkout when you have finished shopping.", "ru": "Заплатите на кассе, когда закончите покупки." }
+      ]
+    }
+  ]
+}

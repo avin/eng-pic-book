@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-16-grass-bag",
+  "english": "grass bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мешок для травы", "травосборник"],
+      "meaning": "Мешок, который крепят к газонокосилке, чтобы собирать скошенную траву.",
+      "inBook": true,
+      "examples": [
+        { "en": "Empty the grass bag after every mow.", "ru": "Опорожняйте мешок для травы после каждой стрижки газона." },
+        { "en": "The grass bag was full of clippings.", "ru": "Мешок для травы был полон скошенной травы." },
+        { "en": "Dad forgot to fit the grass bag, so the lawn looks untidy.", "ru": "Папа забыл прикрепить мешок для травы, поэтому газон выглядит неопрятно." }
+      ]
+    }
+  ]
+}

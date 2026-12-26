@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-13-cocoon",
+  "english": "cocoon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кокон"],
+      "meaning": "Плотная оболочка из паутины или шёлка, в которой гусеница превращается во взрослое насекомое.",
+      "inBook": true,
+      "examples": [
+        { "en": "The caterpillar spun a cocoon around itself.", "ru": "Гусеница соткала вокруг себя кокон." },
+        { "en": "Inside the cocoon, the caterpillar slowly changed into a moth.", "ru": "Внутри кокона гусеница медленно превращалась в моль." }
+      ]
+    }
+  ]
+}

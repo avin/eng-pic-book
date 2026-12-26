@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p081-09-french-bean",
+  "english": "French bean",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фасоль зелёная", "стручковая фасоль"],
+      "meaning": "Тонкий зелёный стручок фасоли, который варят на пару или обжаривают и подают как овощной гарнир.",
+      "inBook": true,
+      "examples": [
+        { "en": "Steam the French beans for four or five minutes.", "ru": "Варите стручковую фасоль на пару четыре-пять минут." },
+        { "en": "French beans make a good side dish with fish.", "ru": "Стручковая фасоль — хороший гарнир к рыбе." },
+        { "en": "Top and tail the beans before you cook them.", "ru": "Перед готовкой обрежьте у фасоли оба конца." }
+      ]
+    }
+  ],
+  "note": "Тоньше и короче, чем runner bean."
+}

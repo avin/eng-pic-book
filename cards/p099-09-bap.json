@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p099-09-bap",
+  "english": "bap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "мягкая булочка",
+        "булочка-бэп"
+      ],
+      "meaning": "Мягкая круглая булочка, распространённая в некоторых районах Англии и Шотландии. Часто её едят с беконом, сыром или сосиской.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I had a bacon bap for breakfast before work.",
+          "ru": "Перед работой я съел булочку с беконом."
+        },
+        {
+          "en": "The café makes a fresh bap with sausage and brown sauce.",
+          "ru": "В кафе готовят свежую булочку с сосиской и коричневым соусом."
+        },
+        {
+          "en": "Two cheese baps, please, with lots of butter.",
+          "ru": "Две булочки с сыром, пожалуйста, побольше масла."
+        }
+      ]
+    }
+  ],
+  "note": "Региональное слово: в большинстве районов Англии такую булочку называют roll."
+}

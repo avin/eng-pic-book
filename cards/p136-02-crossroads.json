@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p136-02-crossroads",
+  "english": "crossroads",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перекрёсток"],
+      "meaning": "Место, где пересекаются две или больше дорог.",
+      "inBook": true,
+      "examples": [
+        { "en": "Turn right at the crossroads by the church.", "ru": "На перекрёстке у церкви поверните направо." },
+        { "en": "The accident happened at a busy crossroads in the town centre.", "ru": "Авария случилась на оживлённом перекрёстке в центре города." },
+        { "en": "We waited at the crossroads until the lights turned green.", "ru": "Мы ждали на перекрёстке, пока не загорится зелёный." }
+      ]
+    }
+  ]
+}

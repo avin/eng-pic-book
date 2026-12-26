@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-13-tomato",
+  "english": "tomato",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["помидор", "томат"],
+      "meaning": "Сочный красный плод, который используют как овощ: его едят сырым в салатах, варят в соусах и супах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Slice the tomato and put it on the sandwich.", "ru": "Нарежьте помидор и положите на сэндвич." },
+        { "en": "Tomato soup and bread make a simple lunch.", "ru": "Томатный суп с хлебом — простой обед." },
+        { "en": "The tomatoes ripen quickly in the summer sun.", "ru": "Помидоры быстро созревают на летнем солнце." }
+      ]
+    }
+  ]
+}

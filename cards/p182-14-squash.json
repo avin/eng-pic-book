@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-14-squash",
+  "english": "squash",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сквош"],
+      "meaning": "Игра для двух или четырёх человек в закрытом корте со стенами: мяч отбивают ракеткой о стену.",
+      "inBook": true,
+      "examples": [
+        { "en": "We played squash at the leisure centre on Tuesday.", "ru": "Во вторник мы играли в сквош в спорткомплексе." },
+        { "en": "Squash is fast, and it makes you very tired.", "ru": "Сквош — быстрая игра, и от неё очень устаёшь." },
+        { "en": "He has played squash since he was a teenager.", "ru": "Он играет в сквош с подросткового возраста." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тыква"],
+      "meaning": "Овощ с плотной кожурой и мякотью, близкой по вкусу к тыкве. Из него готовят суп или запекают в духовке.",
+      "examples": [
+        { "en": "We roasted some squash with garlic and herbs.", "ru": "Мы запекли тыкву с чесноком и травами." },
+        { "en": "She bought a large squash at the market.", "ru": "Она купила большую тыкву на рынке." },
+        { "en": "Butternut squash makes a lovely creamy soup.", "ru": "Из тыквы «баттернат» получается нежный кремовый суп." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сок-концентрат", "фруктовый сироп"],
+      "meaning": "Густой фруктовый напиток, который разбавляют водой. В Британии его часто пьют летом.",
+      "examples": [
+        { "en": "Would you like a glass of orange squash?", "ru": "Хочешь стакан апельсинового сока-концентрата?" },
+        { "en": "We always keep blackcurrant squash in the fridge.", "ru": "Мы всегда держим в холодильнике чёрносмородиновый сок-концентрат." },
+        { "en": "The children drank lemon squash after football.", "ru": "После футбола дети пили лимонад из лимонного сиропа." }
+      ]
+    }
+  ]
+}

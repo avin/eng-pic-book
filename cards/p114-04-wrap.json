@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-04-wrap",
+  "english": "wrap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лепёшка с начинкой", "ролл"],
+      "meaning": "Тонкая мягкая лепёшка, свёрнутая вокруг начинки из мяса, овощей и соуса.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a chicken wrap with salad.", "ru": "Мне, пожалуйста, ролл с курицей и салатом." },
+        { "en": "The wrap was filled with grilled vegetables.", "ru": "Лепёшка была наполнена запечёнными овощами." },
+        { "en": "She ate a veggie wrap at her desk.", "ru": "Она съела овощной ролл за своим столом." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["завернуть", "обернуть"],
+      "meaning": "Обернуть что-то бумагой, тканью или плёнкой, чтобы закрыть или защитить.",
+      "examples": [
+        { "en": "Could you wrap the present in blue paper?", "ru": "Не могли бы вы завернуть подарок в синюю бумагу?" },
+        { "en": "She wrapped the sandwiches in foil for the picnic.", "ru": "Она завернула бутерброды в фольгу для пикника." },
+        { "en": "Wrap the leftovers in cling film before putting them in the fridge.", "ru": "Заверните остатки в пищевую плёнку, прежде чем убрать их в холодильник." }
+      ]
+    }
+  ]
+}

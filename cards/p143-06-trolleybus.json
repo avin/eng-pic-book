@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p143-06-trolleybus",
+  "english": "trolleybus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["троллейбус"],
+      "meaning": "Городской электрический автобус, который получает ток от проводов над дорогой через две штанги на крыше.",
+      "inBook": true,
+      "examples": [
+        { "en": "The trolleybus runs on electricity from overhead wires.", "ru": "Троллейбус работает на электричестве от проводов над дорогой." },
+        { "en": "We waited for the trolleybus in the rain.", "ru": "Мы ждали троллейбус под дождём." },
+        { "en": "Our town still has a trolleybus route along the river.", "ru": "В нашем городе до сих пор есть троллейбусный маршрут вдоль реки." }
+      ]
+    }
+  ],
+  "note": "В Британии троллейбусов почти нет; такой транспорт чаще встречается в континентальной Европе."
+}

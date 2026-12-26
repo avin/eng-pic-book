@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p101-09-cooked-meat",
+  "english": "cooked meat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["запечённое мясо", "мясная нарезка"],
+      "meaning": "Готовое холодное мясо, например ветчина, индейка или ростбиф, которое продают нарезанным в магазине деликатесов.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought some cooked meat from the deli counter.", "ru": "Она купила мясной нарезки у прилавка с деликатесами." },
+        { "en": "Cooked meats like ham and turkey keep for a few days.", "ru": "Готовые мясные продукты, например ветчина и индейка, хранятся несколько дней." },
+        { "en": "A plate of cooked meat and pickles makes a classic lunch.", "ru": "Тарелка мясной нарезки с солеными огурцами — классический обед." }
+      ]
+    }
+  ],
+  "note": "В британском английском cooked meat — это холодные мясные нарезки, а не любое приготовленное мясо."
+}

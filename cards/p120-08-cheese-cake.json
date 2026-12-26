@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p120-08-cheese-cake",
+  "english": "cheese cake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "чизкейк",
+        "творожный торт"
+      ],
+      "meaning": "Торт с начинкой из творога или сливочного сыра на основе из печенья или теста; может быть запечённым или охлаждённым.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We had cheesecake with raspberry sauce for pudding.",
+          "ru": "На десерт мы ели чизкейк с малиновым соусом."
+        },
+        {
+          "en": "Lemon cheesecake is my favourite after a big meal.",
+          "ru": "Лимонный чизкейк — мой любимый десерт после сытного обеда."
+        },
+        {
+          "en": "The cheesecake chills in the fridge for two hours.",
+          "ru": "Чизкейк охлаждают в холодильнике два часа."
+        }
+      ]
+    }
+  ],
+  "note": "В английском написании это одно слово: cheesecake."
+}

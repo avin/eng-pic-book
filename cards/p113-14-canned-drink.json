@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-14-canned-drink",
+  "english": "canned drink",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баночный напиток", "напиток в банке"],
+      "meaning": "Напиток, который продают в металлической банке, например газировку или пиво.",
+      "inBook": true,
+      "examples": [
+        { "en": "A canned drink costs less than a bottle.", "ru": "Напиток в банке стоит дешевле, чем в бутылке." },
+        { "en": "He opened a canned drink and settled down to watch the match.", "ru": "Он открыл банку с напитком и сел смотреть матч." },
+        { "en": "Please put empty canned drinks in the recycling bin.", "ru": "Пожалуйста, выбрасывайте пустые банки из-под напитков в контейнер для переработки." }
+      ]
+    }
+  ]
+}

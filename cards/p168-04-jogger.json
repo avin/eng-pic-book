@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p168-04-jogger",
+  "english": "jogger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бегун", "любитель бега трусцой"],
+      "meaning": "Человек, который регулярно бегает трусцой для здоровья или удовольствия.",
+      "inBook": true,
+      "examples": [
+        { "en": "A jogger ran past us along the canal.", "ru": "Мимо нас по берегу канала пробежал бегун." },
+        { "en": "Joggers often use the path by the river in the morning.", "ru": "По утрам бегуны часто используют дорожку у реки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-06-statue",
+  "english": "statue",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["статуя"],
+      "meaning": "Скульптура человека или животного из камня, бронзы или другого материала, часто установленная в парке или на площади.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is a statue of a famous queen in the park.", "ru": "В парке стоит статуя известной королевы." },
+        { "en": "Tourists often take photos next to the statue.", "ru": "Туристы часто фотографируются рядом со статуей." }
+      ]
+    }
+  ]
+}

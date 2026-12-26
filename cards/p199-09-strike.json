@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p199-09-strike",
+  "english": "strike",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["удар ребром ладони", "удар"],
+      "meaning": "Удар, нанесённый рукой или ногой в боевом искусстве; в данном случае — удар ребром ладони.",
+      "inBook": true,
+      "examples": [
+        { "en": "A sharp strike to the shoulder made him drop his guard.", "ru": "Резкий удар по плечу заставил его опустить защиту." },
+        { "en": "The referee saw a clear strike to the head.", "ru": "Судья увидел явный удар в голову." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["ударить", "нанести удар"],
+      "meaning": "Нанести удар рукой, ногой или предметом по кому-либо или чему-либо.",
+      "examples": [
+        { "en": "The lightning struck the old oak tree.", "ru": "Молния ударила в старый дуб." },
+        { "en": "He struck the table with his fist in anger.", "ru": "От злости он ударил кулаком по столу." },
+        { "en": "The fighter struck first and won the round.", "ru": "Боец нанёс первый удар и выиграл раунд." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["забастовка"],
+      "meaning": "Отказ работников выходить на работу в знак протеста против условий труда или требований работодателя.",
+      "examples": [
+        { "en": "The bus drivers went on strike for a week.", "ru": "Водители автобусов объявили забастовку на неделю." },
+        { "en": "A strike closed several schools in the city.", "ru": "Забастовка закрыла несколько школ в городе." }
+      ]
+    }
+  ]
+}

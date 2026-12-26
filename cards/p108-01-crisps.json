@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-01-crisps",
+  "english": "crisps",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "чипсы"
+      ],
+      "meaning": "Тонко нарезанные и обжаренные ломтики картофеля в пакетике, их едят как закуску, часто с напитками.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We bought a packet of crisps for the picnic.",
+          "ru": "Мы купили пакетик чипсов для пикника."
+        },
+        {
+          "en": "Salt and vinegar crisps are my favourite.",
+          "ru": "Чипсы с солью и уксусом — мои любимые."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском crisps — это картофельные чипсы, а chips — картофель фри. В американском английском chips означают чипсы."
+}

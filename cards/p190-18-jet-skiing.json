@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-18-jet-skiing",
+  "english": "jet skiing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аквабайк", "катание на гидроцикле"],
+      "meaning": "Катание на водном мотоцикле (гидроцикле), который движется за счёт струи воды из водомёта.",
+      "inBook": true,
+      "examples": [
+        { "en": "Jet skiing is great fun, but you must follow the safety rules.", "ru": "Катание на гидроцикле очень весёлое, но нужно соблюдать правила безопасности." },
+        { "en": "The lifeguards warned us not to go jet skiing near the swimmers.", "ru": "Спасатели предупредили нас, чтобы мы не катались на гидроцикле рядом с купающимися." },
+        { "en": "Jet skiing is banned on this part of the lake.", "ru": "На этом участке озера катание на аквабайках запрещено." }
+      ]
+    }
+  ]
+}

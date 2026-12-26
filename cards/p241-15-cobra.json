@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-15-cobra",
+  "english": "cobra",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кобра"],
+      "meaning": "Ядовитая змея, которая при опасности поднимает переднюю часть тела и раздувает шею.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cobra raised its hood and hissed at us.", "ru": "Кобра раздула капюшон и зашипела на нас." },
+        { "en": "Cobras live in many parts of Asia and Africa.", "ru": "Кобры живут во многих районах Азии и Африки." }
+      ]
+    }
+  ]
+}

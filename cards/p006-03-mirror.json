@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p006-03-mirror",
+  "english": "mirror",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зеркало"],
+      "meaning": "Гладкая стеклянная поверхность с металлическим слоем сзади, которая отражает то, что перед ней.",
+      "inBook": true,
+      "examples": [
+        { "en": "She checked her hair in the mirror.", "ru": "Она проверила причёску в зеркале." },
+        { "en": "There is a large mirror above the chest of drawers.", "ru": "Над комодом висит большое зеркало." }
+      ]
+    }
+  ]
+}

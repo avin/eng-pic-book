@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p146-07-door",
+  "english": "door",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "дверь"
+      ],
+      "meaning": "Подвижная створка, которой закрывают вход в комнату, здание или проём в машине.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Please close the door behind you.",
+          "ru": "Пожалуйста, закройте за собой дверь."
+        },
+        {
+          "en": "There was a knock at the front door.",
+          "ru": "В входную дверь постучали."
+        },
+        {
+          "en": "She opened the car door and got in.",
+          "ru": "Она открыла дверь машины и села."
+        }
+      ]
+    }
+  ]
+}

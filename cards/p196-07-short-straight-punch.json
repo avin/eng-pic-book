@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p196-07-short-straight-punch",
+  "english": "short straight punch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["короткий прямой удар"],
+      "meaning": "Прямой удар с небольшой амплитудой, наносимый от плеча без замаха. Используется на близкой дистанции.",
+      "inBook": true,
+      "examples": [
+        { "en": "A short straight punch works well at close range.", "ru": "Короткий прямой удар хорошо работает на близкой дистанции." },
+        { "en": "He threw a short straight punch to the body.", "ru": "Он нанёс короткий прямой удар в корпус." },
+        { "en": "Practise the short straight punch on the pads.", "ru": "Отрабатывай короткий прямой удар на лапах." }
+      ]
+    }
+  ]
+}

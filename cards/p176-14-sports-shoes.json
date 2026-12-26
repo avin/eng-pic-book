@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-14-sports-shoes",
+  "english": "sports shoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спортивная обувь", "кроссовки"],
+      "meaning": "Обувь с мягкой и гибкой подошвой для занятий спортом и физическими упражнениями.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need new sports shoes for the gym.", "ru": "Мне нужна новая спортивная обувь для спортзала." },
+        { "en": "Wear sports shoes when you go running.", "ru": "Надевай спортивную обувь, когда идёшь бегать." }
+      ]
+    }
+  ],
+  "note": "В британском английском обычные кроссовки чаще называют trainers; sports shoes звучит более формально."
+}

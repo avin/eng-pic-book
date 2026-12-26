@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p184-07-long-jump",
+  "english": "long jump",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прыжок в длину"],
+      "meaning": "Вид лёгкой атлетики: спортсмен разбегается и прыгает вперёд на максимально возможное расстояние.",
+      "inBook": true,
+      "examples": [
+        { "en": "The long jump took place after the sprint final.", "ru": "Прыжки в длину прошли после финала спринта." },
+        { "en": "He landed in the sand after a great long jump.", "ru": "После отличного прыжка в длину он приземлился в песок." },
+        { "en": "She jumped six metres in the long jump.", "ru": "Она прыгнула в длину на шесть метров." }
+      ]
+    }
+  ]
+}

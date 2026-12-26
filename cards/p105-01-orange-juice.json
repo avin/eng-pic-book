@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-01-orange-juice",
+  "english": "orange juice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["апельсиновый сок"],
+      "meaning": "Сок, выжатый из апельсинов. Его часто пьют на завтрак.",
+      "inBook": true,
+      "examples": [
+        { "en": "I always have a glass of orange juice at breakfast.", "ru": "Я всегда пью стакан апельсинового сока на завтрак." },
+        { "en": "Could I have a large orange juice, please?", "ru": "Можно большой стакан апельсинового сока, пожалуйста?" },
+        { "en": "Freshly squeezed orange juice tastes much better.", "ru": "Свежевыжатый апельсиновый сок гораздо вкуснее." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-01-whipped-cream",
+  "english": "whipped cream",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["взбитые сливки"],
+      "meaning": "Сливки, взбитые до густой пышной массы; их подают к десертам, горячему шоколаду и ягодам.",
+      "inBook": true,
+      "examples": [
+        { "en": "Top the hot chocolate with a swirl of whipped cream.", "ru": "Украсьте горячий шоколад взбитыми сливками." },
+        { "en": "She whipped the cream until it formed soft peaks.", "ru": "Она взбивала сливки, пока они не стали мягкими пиками." },
+        { "en": "Strawberries with whipped cream are a classic summer pudding.", "ru": "Клубника со взбитыми сливками — классический летний десерт." }
+      ]
+    }
+  ]
+}

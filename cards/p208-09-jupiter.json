@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-09-jupiter",
+  "english": "Jupiter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Юпитер"],
+      "meaning": "Крупнейшая планета Солнечной системы, газовый гигант с полосатыми облаками.",
+      "inBook": true,
+      "examples": [
+        { "en": "Jupiter is the biggest planet in the solar system.", "ru": "Юпитер — самая большая планета Солнечной системы." },
+        { "en": "You can see Jupiter's stripes through a good telescope.", "ru": "Полосы Юпитера видны в хороший телескоп." },
+        { "en": "Jupiter has a huge storm called the Great Red Spot.", "ru": "На Юпитере бушует огромный шторм — Большое красное пятно." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-11-water-jet",
+  "english": "water jet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["водомёт", "водяная струя"],
+      "meaning": "Мощная струя воды, которую пожарная машина выбрасывает на огонь на большое расстояние.",
+      "inBook": true,
+      "examples": [
+        { "en": "The water jet from the fire engine reached the top of the roof.", "ru": "Водяная струя из пожарной машины достала до верха крыши." },
+        { "en": "A strong water jet knocked out the burning window.", "ru": "Мощная водяная струя выбила горящее окно." }
+      ]
+    }
+  ]
+}

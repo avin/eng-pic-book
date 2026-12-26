@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-01-combat",
+  "english": "combat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "схватка"
+      ],
+      "meaning": "Поединок или столкновение двух противников в спорте или в драке; рукопашный бой.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The two wrestlers entered into combat on the mat.",
+          "ru": "Два борца вступили в схватку на ковре."
+        },
+        {
+          "en": "The referee stopped the combat after a foul.",
+          "ru": "Судья остановил схватку после нарушения."
+        },
+        {
+          "en": "Both fighters were exhausted after the long combat.",
+          "ru": "Оба бойца были измотаны после долгой схватки."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "бой",
+        "боевые действия"
+      ],
+      "meaning": "Военное сражение или боевые действия; также то, что происходит на поле боя.",
+      "examples": [
+        {
+          "en": "He was wounded in combat during the war.",
+          "ru": "Он был ранен в бою во время войны."
+        },
+        {
+          "en": "Combat in the trenches was brutal and exhausting.",
+          "ru": "Бои в окопах были жестокими и изматывающими."
+        },
+        {
+          "en": "Many soldiers suffered from stress after combat.",
+          "ru": "Многие солдаты страдали от стресса после боёв."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": [
+        "бороться с",
+        "противодействовать"
+      ],
+      "meaning": "Вести борьбу против чего-либо нежелательного, например болезни, преступности или бедности.",
+      "examples": [
+        {
+          "en": "Doctors are working to combat the disease.",
+          "ru": "Врачи работают над тем, чтобы бороться с болезнью."
+        },
+        {
+          "en": "Governments must combat climate change.",
+          "ru": "Правительства должны бороться с изменением климата."
+        },
+        {
+          "en": "The campaign aims to combat loneliness among older people.",
+          "ru": "Кампания направлена на борьбу с одиночеством среди пожилых людей."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "close combat",
+      "ru": "ближний бой"
+    },
+    {
+      "en": "hand-to-hand combat",
+      "ru": "рукопашная схватка"
+    }
+  ]
+}

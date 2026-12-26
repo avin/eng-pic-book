@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p159-08-ballet-shoes",
+  "english": "ballet shoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пуанты", "балетки"],
+      "meaning": "Мягкая обувь для занятий балетом; пуанты — балетные туфли на жёстком носке для танца на полупальцах.",
+      "inBook": true,
+      "examples": [
+        { "en": "She laced up her pink ballet shoes before class.", "ru": "Перед занятием она завязала свои розовые пуанты." },
+        { "en": "Ballet shoes must fit snugly on the feet.", "ru": "Пуанты должны плотно облегать ногу." },
+        { "en": "Her old ballet shoes were still in the cupboard.", "ru": "Её старые балетки всё ещё лежали в шкафу." }
+      ]
+    }
+  ]
+}

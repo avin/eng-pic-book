@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-05-fly",
+  "english": "fly",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["муха"],
+      "meaning": "Мелкое летающее насекомое с одной парой крыльев; садится на еду и мусор и часто мешает летом.",
+      "inBook": true,
+      "examples": [
+        { "en": "A fly kept buzzing around the kitchen window.", "ru": "Муха всё время жужжала у окна на кухне." },
+        { "en": "Close the lid, or a fly will get into the jam.", "ru": "Закрой крышку, а то муха заберётся в варенье." },
+        { "en": "There was a dead fly on the windowsill.", "ru": "На подоконнике лежала мёртвая муха." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["летать", "лететь"],
+      "meaning": "Двигаться по воздуху с помощью крыльев, а также на самолёте; говорят и о полётах людей на самолёте.",
+      "examples": [
+        { "en": "Birds fly south in the autumn.", "ru": "Осенью птицы улетают на юг." },
+        { "en": "The plane will fly to Rome tomorrow morning.", "ru": "Завтра утром самолёт полетит в Рим." },
+        { "en": "I would love to fly over the mountains.", "ru": "Я бы очень хотела пролететь над горами." }
+      ]
+    }
+  ]
+}

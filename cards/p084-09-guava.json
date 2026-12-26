@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p084-09-guava",
+  "english": "guava",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гуайява", "гуава"],
+      "meaning": "Тропический плод размером с яблоко или грушу, с ароматной мякотью и множеством мелких семян.",
+      "inBook": true,
+      "examples": [
+        { "en": "Guava has pink flesh and lots of small seeds.", "ru": "Мякоть гуайявы розовая, внутри много мелких семян." },
+        { "en": "I made a smoothie with guava and banana.", "ru": "Я приготовил смузи из гуайявы и банана." },
+        { "en": "Guavas smell very strong when they are ripe.", "ru": "Гуайявы сильно пахнут, когда созревают." }
+      ]
+    }
+  ]
+}

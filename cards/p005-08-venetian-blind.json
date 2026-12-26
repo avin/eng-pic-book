@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p005-08-venetian-blind",
+  "english": "venetian blind",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жалюзи"],
+      "meaning": "Оконная штора из горизонтальных пластин, которые можно поворачивать, регулируя количество света.",
+      "inBook": true,
+      "examples": [
+        { "en": "She turned the venetian blind to let in some light.", "ru": "Она повернула жалюзи, чтобы впустить немного света." },
+        { "en": "The venetian blinds keep the afternoon sun out.", "ru": "Жалюзи не пускают послеполуденное солнце." }
+      ]
+    }
+  ]
+}

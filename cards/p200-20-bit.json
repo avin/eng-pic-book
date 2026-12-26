@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-20-bit",
+  "english": "bit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["удила"],
+      "meaning": "Металлический стержень, который вставляют лошади в рот и который передаёт всаднику команды через поводья.",
+      "inBook": true,
+      "examples": [
+        { "en": "The horse took the bit calmly and stood still.", "ru": "Лошадь спокойно взяла удила и стояла неподвижно." },
+        { "en": "Choose a bit that is comfortable for your horse.", "ru": "Выбери удила, которые будут удобны твоей лошади." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["немного", "кусочек"],
+      "meaning": "Небольшое количество чего-либо или маленькая часть. Часто используется с a bit of: «немного чего-то».",
+      "examples": [
+        { "en": "Could you wait a bit longer, please?", "ru": "Не могли бы вы подождать ещё немного?" },
+        { "en": "I'd like a bit of cake, please.", "ru": "Мне, пожалуйста, кусочек торта." }
+      ]
+    }
+  ]
+}

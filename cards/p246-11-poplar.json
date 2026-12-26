@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p246-11-poplar",
+  "english": "poplar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тополь"],
+      "meaning": "Высокое стройное дерево с треугольными листьями, которое часто сажают вдоль дорог и у воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Tall poplars lined the road to the farm.", "ru": "Высокие тополя тянулись вдоль дороги к ферме." },
+        { "en": "The leaves of the poplar shook in the wind.", "ru": "Листья тополя дрожали на ветру." }
+      ]
+    }
+  ]
+}

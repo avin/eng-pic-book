@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-01-estate-agent",
+  "english": "estate agent",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["риелтор", "агент по недвижимости"],
+      "meaning": "Посредник, который продаёт, сдаёт или покупает дома и квартиры по поручению клиентов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The estate agent showed us three flats in the centre.", "ru": "Риелтор показал нам три квартиры в центре." },
+        { "en": "We need an estate agent to sell our house.", "ru": "Нам нужен риелтор, чтобы продать наш дом." }
+      ]
+    }
+  ]
+}

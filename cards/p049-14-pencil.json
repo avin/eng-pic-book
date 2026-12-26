@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-14-pencil",
+  "english": "pencil",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карандаш"],
+      "meaning": "Тонкая палочка из графита в деревянной оболочке, которой пишут и рисуют.",
+      "inBook": true,
+      "examples": [
+        { "en": "Write your name in pencil first.", "ru": "Сначала напиши своё имя карандашом." },
+        { "en": "The pencil needs sharpening again.", "ru": "Карандаш снова нужно заточить." },
+        { "en": "She drew the outline in light pencil.", "ru": "Она нарисовала контур светлым карандашом." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "I'll pencil you in for Tuesday.", "ru": "Я предварительно записал тебя на вторник." }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-10-mars",
+  "english": "Mars",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Марс"],
+      "meaning": "Четвёртая планета от Солнца, небольшая и красноватая из-за железа в пыли на поверхности.",
+      "inBook": true,
+      "examples": [
+        { "en": "Mars is often called the red planet.", "ru": "Марс часто называют красной планетой." },
+        { "en": "Scientists hope to send people to Mars one day.", "ru": "Учёные надеются когда-нибудь отправить людей на Марс." },
+        { "en": "Mars has two small moons, Phobos and Deimos.", "ru": "У Марса есть два маленьких спутника — Фобос и Деймос." }
+      ]
+    }
+  ]
+}

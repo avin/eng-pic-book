@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p008-04-cutlery",
+  "english": "cutlery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["столовые приборы"],
+      "meaning": "Ножи, вилки и ложки, которыми едят.",
+      "inBook": true,
+      "examples": [
+        { "en": "Set the cutlery on the table, please.", "ru": "Разложи, пожалуйста, столовые приборы на столе." },
+        { "en": "This cutlery is made of stainless steel.", "ru": "Эти приборы сделаны из нержавеющей стали." }
+      ]
+    }
+  ]
+}

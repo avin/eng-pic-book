@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p052-04-sports-field",
+  "english": "sports field",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стадион", "спортивная площадка"],
+      "meaning": "Открытая площадка с травой, где играют в футбол, регби, крикет и другие спортивные игры.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children play football on the sports field after school.", "ru": "После уроков дети играют в футбол на спортивной площадке." },
+        { "en": "The school sports field is covered in fresh grass.", "ru": "Спортивная площадка школы покрыта свежей травой." },
+        { "en": "Our team trains on the sports field every Tuesday.", "ru": "Наша команда тренируется на стадионе по вторникам." }
+      ]
+    }
+  ]
+}

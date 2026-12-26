@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-08-marmalade",
+  "english": "marmalade",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "конфитюр",
+        "апельсиновый джем"
+      ],
+      "meaning": "Густое сладкое варенье из цитрусовых, чаще апельсинов, с кусочками кожуры; его намазывают на хлеб или тост.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He spread marmalade on his toast every morning.",
+          "ru": "Каждое утро он намазывал тост конфитюром."
+        },
+        {
+          "en": "Would you like marmalade or jam with your scone?",
+          "ru": "Вам конфитюр или джем к скону?"
+        },
+        {
+          "en": "The orange marmalade had a bitter, tangy taste.",
+          "ru": "У апельсинового конфитюра был горьковатый кисло-сладкий вкус."
+        }
+      ]
+    }
+  ],
+  "note": "В Великобритании marmalade — варенье только из цитрусовых; варенье из других фруктов и ягод называют jam."
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p138-02-price",
+  "english": "price",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прейскурант", "цена"],
+      "meaning": "Сумма денег, которую нужно заплатить за товар или услугу; в значении «прейскурант» — список таких цен.",
+      "inBook": true,
+      "examples": [
+        { "en": "What is the price of a litre of diesel?", "ru": "Сколько стоит литр дизеля?" },
+        { "en": "The price of petrol has gone up this year.", "ru": "В этом году цена на бензин выросла." },
+        { "en": "Compare prices before you buy a new car.", "ru": "Сравните цены, прежде чем покупать новую машину." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["назначать цену", "оценивать"],
+      "meaning": "Определять, сколько будет стоить товар или услуга.",
+      "examples": [
+        { "en": "The shop priced the jacket at forty pounds.", "ru": "Магазин назначил за куртку сорок фунтов." },
+        { "en": "They priced the house too high, so nobody bought it.", "ru": "Дом оценили слишком дорого, поэтому его никто не купил." },
+        { "en": "The garage priced the repair at two hundred pounds.", "ru": "Гараж оценил ремонт в двести фунтов." }
+      ]
+    }
+  ]
+}

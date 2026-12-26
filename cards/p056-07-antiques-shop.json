@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p056-07-antiques-shop",
+  "english": "antiques shop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["антикварный магазин"],
+      "meaning": "Магазин, где продают старые вещи, мебель, картины и украшения, которым много лет.",
+      "inBook": true,
+      "examples": [
+        { "en": "We found an old clock in a small antiques shop.", "ru": "Мы нашли старые часы в маленьком антикварном магазине." },
+        { "en": "The antiques shop sells furniture from the nineteenth century.", "ru": "Антикварный магазин продаёт мебель девятнадцатого века." },
+        { "en": "She loves browsing in antiques shops on Sunday afternoons.", "ru": "По воскресеньям днём она любит бродить по антикварным магазинам." }
+      ]
+    }
+  ]
+}

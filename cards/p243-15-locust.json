@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p243-15-locust",
+  "english": "locust",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["саранча"],
+      "meaning": "Крупный прыгающий кузнечик, который в больших стаях перелетает на огромные расстояния и уничтожает посевы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Locusts destroyed the farmers' crops in a single week.", "ru": "Саранча уничтожила посевы фермеров за одну неделю." },
+        { "en": "A swarm of locusts can cover many square miles.", "ru": "Рой саранчи может покрыть много квадратных миль." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-13-stellate-sturgeon",
+  "english": "stellate sturgeon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["севрюга"],
+      "meaning": "Небольшой осётр с покрытой костными пластинками спиной; ценится за икру и мясо.",
+      "inBook": true,
+      "examples": [
+        { "en": "The stellate sturgeon is smaller than the beluga.", "ru": "Севрюга меньше белуги." },
+        { "en": "Stellate sturgeon lives in the Caspian Sea.", "ru": "Севрюга живёт в Каспийском море." },
+        { "en": "We bought smoked stellate sturgeon at the market.", "ru": "Мы купили копчёную севрюгу на рынке." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-18-bat",
+  "english": "bat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ракетка", "ракетка для настольного тенниса"],
+      "meaning": "Ракетка для настольного тенниса: короткая, с резиновым покрытием на деревянной основе.",
+      "inBook": true,
+      "examples": [
+        { "en": "He bought a new bat for table tennis.", "ru": "Он купил новую ракетку для настольного тенниса." },
+        { "en": "The rubber on her bat was worn out.", "ru": "Резиновое покрытие на её ракетке износилось." },
+        { "en": "Hold the bat like a handshake.", "ru": "Держите ракетку так, как будто пожимаете руку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бита"],
+      "meaning": "Длинная палка, которой отбивают мяч в крикете и бейсболе.",
+      "examples": [
+        { "en": "The batsman swung his bat and hit the ball for six.", "ru": "Отбивающий размахнулся битой и отправил мяч за пределы поля." },
+        { "en": "A cricket bat is made from willow wood.", "ru": "Крикетную биту делают из древесины ивы." },
+        { "en": "The boys played with a bat and a tennis ball in the park.", "ru": "Мальчики играли в парке битой и теннисным мячом." }
+      ]
+    }
+  ]
+}

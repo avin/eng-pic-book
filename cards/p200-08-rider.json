@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-08-rider",
+  "english": "rider",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["всадник", "наездник"],
+      "meaning": "Человек, который едет верхом на лошади, пони или другом животном.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rider trotted slowly around the arena.", "ru": "Всадник медленно рысью объезжал манеж." },
+        { "en": "Every rider must wear a helmet at the stables.", "ru": "Каждый наездник должен носить шлем на конюшне." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["велосипедист", "мотоциклист"],
+      "meaning": "Человек, который едет на велосипеде или мотоцикле.",
+      "examples": [
+        { "en": "A cyclist is a rider who uses a bicycle.", "ru": "Велосипедист — это тот, кто ездит на велосипеде." },
+        { "en": "The motorcycle rider wore a leather jacket.", "ru": "Мотоциклист был в кожаной куртке." }
+      ]
+    }
+  ]
+}

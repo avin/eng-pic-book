@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-11-circle",
+  "english": "circle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["первый ярус"],
+      "meaning": "Первый ярус мест в театре, расположенный над партером, ближе к сцене, чем второй ярус.",
+      "inBook": true,
+      "examples": [
+        { "en": "We sat in the circle, just above the stalls.", "ru": "Мы сидели в первом ярусе, прямо над партером." },
+        { "en": "The circle offers a good view of the stage.", "ru": "Из первого яруса хорошо видна сцена." },
+        { "en": "Circle seats are cheaper than seats in the stalls.", "ru": "Места в первом ярусе дешевле, чем места в партере." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["круг", "кружок"],
+      "meaning": "Замкнутая фигура, все точки которой одинаково далеки от центра; также группа людей, которые стоят или сидят кругом.",
+      "examples": [
+        { "en": "The children sat in a circle around the storyteller.", "ru": "Дети сели кругом вокруг рассказчика." },
+        { "en": "Draw a circle on the paper with a compass.", "ru": "Нарисуйте круг на бумаге с помощью циркуля." },
+        { "en": "The sun looked like a bright circle in the sky.", "ru": "Солнце было похоже на яркий круг в небе." }
+      ]
+    }
+  ]
+}

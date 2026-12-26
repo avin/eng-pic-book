@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p149-10-tray-table",
+  "english": "tray-table",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["откидной столик"],
+      "meaning": "Небольшой столик, который крепится к спинке кресла впереди или к подлокотнику в самолёте. На него ставят еду, напитки или ноутбук, а когда он не нужен, складывают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please return your seat back and tray table to their upright positions.", "ru": "Пожалуйста, верните спинки кресел и откидные столики в вертикальное положение." },
+        { "en": "My tea is spilling all over my tray table.", "ru": "Мой чай разливается по откидному столику." },
+        { "en": "Put your laptop away before you fold the tray table down.", "ru": "Уберите ноутбук, прежде чем опускать откидной столик." }
+      ]
+    }
+  ]
+}

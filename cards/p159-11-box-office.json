@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p159-11-box-office",
+  "english": "box office",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["касса"],
+      "meaning": "Окошко в театре или кинотеатре, где продают билеты.",
+      "inBook": true,
+      "examples": [
+        { "en": "I bought the tickets at the box office.", "ru": "Я купил билеты в кассе." },
+        { "en": "The box office opens at ten o'clock.", "ru": "Касса открывается в десять часов." },
+        { "en": "Ask at the box office about the next performance.", "ru": "Узнайте в кассе о следующем спектакле." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кассовые сборы"],
+      "meaning": "Сумма денег, которую фильм или спектакль зарабатывает на продаже билетов; используется и как «кассовый» о популярном фильме.",
+      "examples": [
+        { "en": "The new film made huge box office takings.", "ru": "Новый фильм принёс огромные кассовые сборы." },
+        { "en": "The musical was a box office hit.", "ru": "Мюзикл стал кассовым хитом." },
+        { "en": "The comedy broke box office records last summer.", "ru": "Эта комедия побила кассовые рекорды прошлым летом." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-04-almonds",
+  "english": "almonds",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["миндаль", "миндальные орехи"],
+      "meaning": "Продолговатые орехи миндального дерева с нежным вкусом. Их едят сырыми или жареными и используют в выпечке.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sprinkled chopped almonds over the cake.", "ru": "Она посыпала торт нарубленным миндалём." },
+        { "en": "Roasted almonds make a healthy snack.", "ru": "Жареный миндаль — полезная закуска." }
+      ]
+    }
+  ]
+}

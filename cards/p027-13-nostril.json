@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p027-13-nostril",
+  "english": "nostril",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ноздря"],
+      "meaning": "Одно из двух отверстий в носу, через которые проходит воздух.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cold air tickled my nostrils.", "ru": "Холодный воздух щекотал мне ноздри." },
+        { "en": "He breathed in deeply through his nostrils.", "ru": "Он глубоко вдохнул через нос." }
+      ]
+    }
+  ]
+}

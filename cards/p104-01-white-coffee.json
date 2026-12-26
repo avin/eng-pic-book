@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-01-white-coffee",
+  "english": "white coffee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кофе с молоком"],
+      "meaning": "Кофе с большим количеством молока; в Великобритании так обычно заказывают кофе с молоком.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have a white coffee with one sugar, please.", "ru": "Мне, пожалуйста, кофе с молоком и одной ложкой сахара." },
+        { "en": "She prefers white coffee to black.", "ru": "Она предпочитает кофе с молоком чёрному." },
+        { "en": "Do you want white coffee or black?", "ru": "Вам кофе с молоком или чёрный?" }
+      ]
+    }
+  ],
+  "note": "В американском английском так обычно не говорят — там чаще coffee with milk или latte."
+}

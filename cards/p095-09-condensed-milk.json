@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-09-condensed-milk",
+  "english": "condensed milk",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["сгущённое молоко"],
+      "meaning": "Молоко, из которого выпарили часть воды и добавили много сахара; густое и очень сладкое, используется для десертов и кофе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a spoonful of condensed milk to your coffee.", "ru": "Добавьте в кофе ложку сгущённого молока." },
+        { "en": "Condensed milk makes the caramel sauce thick and sweet.", "ru": "Сгущённое молоко делает карамельный соус густым и сладким." },
+        { "en": "Mix the condensed milk with cream for the filling.", "ru": "Смешайте сгущённое молоко со сливками для начинки." }
+      ]
+    }
+  ]
+}

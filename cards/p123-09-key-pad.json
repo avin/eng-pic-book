@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-09-key-pad",
+  "english": "key pad",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клавиатура", "цифровая панель"],
+      "meaning": "Небольшая панель с цифровыми кнопками, например на банкомате, в домофоне или на замке двери.",
+      "inBook": true,
+      "examples": [
+        { "en": "Enter your PIN on the key pad.", "ru": "Введите PIN-код на клавиатуре." },
+        { "en": "The key pad on the door needs a code.", "ru": "Для открытия двери с цифровой панелью нужен код." },
+        { "en": "Press the keys on the key pad carefully.", "ru": "Аккуратно нажимайте кнопки на панели." }
+      ]
+    }
+  ],
+  "note": "Чаще пишут слитно: «keypad»."
+}

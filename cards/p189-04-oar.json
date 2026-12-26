@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-04-oar",
+  "english": "oar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["весло"],
+      "meaning": "Длинный шест с широкой лопастью на конце, которым гребут: лопасть погружают в воду и отталкиваются от неё. Вёсла крепятся к лодке в уключинах.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pulled hard on the oars and the boat shot forward.", "ru": "Он сильно налёг на вёсла, и лодка рванулась вперёд." },
+        { "en": "Each rower holds one oar in both hands.", "ru": "Каждый гребец держит одно весло обеими руками." },
+        { "en": "The oar snapped, so we had to row back with the other one.", "ru": "Весло сломалось, и нам пришлось грести назад другим." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "to put your oar in", "ru": "вмешаться в разговор" }
+  ]
+}

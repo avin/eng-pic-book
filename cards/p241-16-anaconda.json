@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-16-anaconda",
+  "english": "anaconda",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["анаконда"],
+      "meaning": "Очень большой неядовитый удав, который живёт в реках и болотах Южной Америки.",
+      "inBook": true,
+      "examples": [
+        { "en": "An anaconda lay hidden in the swamp, waiting for prey.", "ru": "Анаконда пряталась в болоте и ждала добычу." },
+        { "en": "Anacondas spend much of their time in the water.", "ru": "Анаконды большую часть времени проводят в воде." }
+      ]
+    }
+  ]
+}

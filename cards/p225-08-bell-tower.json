@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-08-bell-tower",
+  "english": "bell tower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колокольня"],
+      "meaning": "Башня при церкви или соборе, в которой висят колокола.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bell tower of the church can be seen from the square.", "ru": "Колокольню церкви видно с площади." },
+        { "en": "We climbed to the top of the old bell tower.", "ru": "Мы поднялись на самый верх старой колокольни." }
+      ]
+    }
+  ]
+}

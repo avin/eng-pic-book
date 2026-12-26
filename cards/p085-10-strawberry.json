@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p085-10-strawberry",
+  "english": "strawberry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клубника"],
+      "meaning": "Сладкая красная ягода с мелкими семенами на поверхности и зелёным хвостиком; растёт на невысоких грядках.",
+      "inBook": true,
+      "examples": [
+        { "en": "Strawberries and cream is a classic summer pudding.", "ru": "Клубника со сливками — классический летний десерт." },
+        { "en": "The strawberries in the garden are ripe now.", "ru": "Клубника в саду уже созрела." },
+        { "en": "She bought a punnet of strawberries at the market.", "ru": "Она купила коробочку клубники на рынке." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p053-10-prose",
+  "english": "prose",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["проза"],
+      "meaning": "Обычная письменная речь без стихотворного ритма и рифмы; так пишут романы, рассказы и статьи.",
+      "inBook": true,
+      "examples": [
+        { "en": "She prefers novels written in clear, simple prose.", "ru": "Она предпочитает романы, написанные ясной и простой прозой." },
+        { "en": "The teacher asked us to rewrite the poem as prose.", "ru": "Учитель попросил нас переписать стихотворение прозой." },
+        { "en": "His prose is full of short, sharp sentences.", "ru": "Его проза полна коротких, резких предложений." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p090-02-haricot-beans",
+  "english": "haricot beans",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["белая фасоль"],
+      "meaning": "Мелкие белые бобы, которые часто тушат с томатным соусом или добавляют в супы и рагу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Baked haricot beans on toast make a quick breakfast.", "ru": "Запечённая белая фасоль на тосте — быстрый завтрак." },
+        { "en": "Add the haricot beans to the stew.", "ru": "Добавьте белую фасоль в тушёное блюдо." },
+        { "en": "Haricot beans are often cooked in tomato sauce.", "ru": "Белую фасоль часто готовят в томатном соусе." }
+      ]
+    }
+  ]
+}

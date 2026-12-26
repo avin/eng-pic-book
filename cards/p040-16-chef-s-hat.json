@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-16-chef-s-hat",
+  "english": "chef’s hat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поварской колпак"],
+      "meaning": "Высокий белый головной убор, который носят повара на кухне.",
+      "inBook": true,
+      "examples": [
+        { "en": "The chef wore a tall white chef’s hat while he cooked.", "ru": "Шеф-повар во время готовки носил высокий белый поварской колпак." },
+        { "en": "Every cook in the kitchen wore a chef’s hat.", "ru": "Каждый повар на кухне носил поварской колпак." }
+      ]
+    }
+  ]
+}

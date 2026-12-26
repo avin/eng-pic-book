@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p133-05-fire-helicopter",
+  "english": "fire helicopter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пожарный вертолёт"],
+      "meaning": "Вертолёт, который сбрасывает воду или огнетушащий состав на лесной пожар или на место, куда трудно добраться по земле.",
+      "inBook": true,
+      "examples": [
+        { "en": "A fire helicopter dropped water on the burning forest.", "ru": "Пожарный вертолёт сбросил воду на горящий лес." },
+        { "en": "The fire helicopter reached the hill where the road was closed.", "ru": "Пожарный вертолёт долетел до холма, куда не было дороги." },
+        { "en": "We watched a fire helicopter fly over the lake.", "ru": "Мы смотрели, как пожарный вертолёт летит над озером." }
+      ]
+    }
+  ]
+}

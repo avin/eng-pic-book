@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p166-09-souvenirs",
+  "english": "souvenirs",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сувениры"],
+      "meaning": "Небольшие вещи, которые покупают в поездке на память о месте.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought some souvenirs for her friends back home.", "ru": "Она купила сувениры для друзей дома." },
+        { "en": "The shop sells souvenirs such as mugs and postcards.", "ru": "В магазине продают сувениры: кружки и открытки." }
+      ]
+    }
+  ]
+}

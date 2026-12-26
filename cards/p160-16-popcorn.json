@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-16-popcorn",
+  "english": "popcorn",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["попкорн"],
+      "meaning": "Зерна кукурузы, поджаренные до взрыва; их едят как лёгкую закуску, особенно в кинотеатре.",
+      "inBook": true,
+      "examples": [
+        { "en": "We shared a large bag of popcorn at the cinema.", "ru": "В кинотеатре мы разделили большой пакет попкорна." },
+        { "en": "Popcorn is a cheap snack to eat during a film.", "ru": "Попкорн — недорогая закуска, которую едят во время фильма." },
+        { "en": "She spilled popcorn all over the floor.", "ru": "Она рассыпала попкорн по всему полу." }
+      ]
+    }
+  ]
+}

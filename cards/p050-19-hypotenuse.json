@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-19-hypotenuse",
+  "english": "hypotenuse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гипотенуза"],
+      "meaning": "Самая длинная сторона прямоугольного треугольника. Она лежит напротив прямого угла.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hypotenuse is always the longest side of a right triangle.", "ru": "Гипотенуза всегда самая длинная сторона прямоугольного треугольника." },
+        { "en": "Use Pythagoras’s theorem to find the hypotenuse.", "ru": "Используйте теорему Пифагора, чтобы найти гипотенузу." },
+        { "en": "The hypotenuse lies opposite the right angle.", "ru": "Гипотенуза лежит напротив прямого угла." }
+      ]
+    }
+  ]
+}

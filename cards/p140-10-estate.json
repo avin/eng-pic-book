@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p140-10-estate",
+  "english": "estate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["универсал"],
+      "meaning": "Легковой автомобиль с длинным кузовом и большим багажным отсеком, в котором можно перевозить много вещей.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought an estate because we needed space for the dog.", "ru": "Мы купили универсал, потому что нужно было место для собаки." },
+        { "en": "The estate has a huge boot for luggage.", "ru": "В универсале огромный багажник для вещей." },
+        { "en": "The removal van was smaller than their estate.", "ru": "Грузовичок для переезда был меньше их универсала." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поместье", "имение"],
+      "meaning": "Большой участок земли с домом и угодьями, принадлежащий одному владельцу, часто за городом.",
+      "examples": [
+        { "en": "The family owns a large estate in the countryside.", "ru": "Семье принадлежит большое поместье за городом." },
+        { "en": "Their estate covers hundreds of acres of woodland.", "ru": "Их имение занимает сотни акров леса." },
+        { "en": "We walked around the estate and saw the old gardens.", "ru": "Мы прошлись по территории имения и увидели старые сады." }
+      ]
+    }
+  ]
+}

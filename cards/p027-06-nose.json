@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p027-06-nose",
+  "english": "nose",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нос"],
+      "meaning": "Орган обоняния и дыхания на лице, между глазами и ртом.",
+      "inBook": true,
+      "examples": [
+        { "en": "He blew his nose into a tissue.", "ru": "Он высморкался в салфетку." },
+        { "en": "The dog pushed its wet nose into my hand.", "ru": "Собака сунула мокрый нос мне в ладонь." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чутьё", "нюх"],
+      "meaning": "Умение угадывать или чувствовать что-то, интуиция; также разговорное «нюх».",
+      "examples": [
+        { "en": "She has a good nose for a bargain.", "ru": "У неё отличный нюх на выгодные покупки." },
+        { "en": "The detective had a nose for trouble.", "ru": "У детектива было чутьё на неприятности." }
+      ]
+    }
+  ]
+}

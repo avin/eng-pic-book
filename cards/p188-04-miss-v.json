@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-04-miss-v",
+  "english": "miss (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["промахнуться", "не попасть"],
+      "meaning": "Не попасть в цель, в которую целился, при стрельбе, броске или ударе.",
+      "inBook": true,
+      "examples": [
+        { "en": "He fired at the target but missed completely.", "ru": "Он выстрелил в мишень, но совершенно промахнулся." },
+        { "en": "The archer missed the target by a few centimetres.", "ru": "Лучник промахнулся мимо мишени на несколько сантиметров." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["опоздать на", "пропустить", "не успеть на"],
+      "meaning": "Не успеть на транспорт, поезд или событие и не застать его.",
+      "examples": [
+        { "en": "We missed the last train home and had to walk.", "ru": "Мы опоздали на последний поезд домой и пошли пешком." },
+        { "en": "I'm sorry I missed your birthday party.", "ru": "Мне жаль, что я пропустил твой день рождения." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["скучать по"],
+      "meaning": "Грустить из-за отсутствия человека или места, которые нам дороги.",
+      "examples": [
+        { "en": "I miss my friends since we moved to London.", "ru": "Я скучаю по друзьям с тех пор, как мы переехали в Лондон." },
+        { "en": "She misses her grandmother's cooking.", "ru": "Она скучает по стряпне своей бабушки." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "You'll miss the boat if you don't hurry.", "ru": "Упустишь момент, если не поторопишься." }
+  ]
+}

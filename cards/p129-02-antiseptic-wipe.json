@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-02-antiseptic-wipe",
+  "english": "antiseptic wipe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["антисептическая салфетка", "влажная салфетка с антисептиком"],
+      "meaning": "Влажная салфетка, пропитанная антисептиком, которой протирают кожу и небольшие раны.",
+      "inBook": true,
+      "examples": [
+        { "en": "Clean the cut with an antiseptic wipe before you put the plaster on.", "ru": "Протрите порез антисептической салфеткой, прежде чем наклеить пластырь." },
+        { "en": "She keeps a packet of antiseptic wipes in her handbag.", "ru": "Она носит упаковку антисептических салфеток в сумочке." },
+        { "en": "The antiseptic wipe stung a little, but the cut was clean.", "ru": "Салфетка немного защипала, зато порез стал чистым." }
+      ]
+    }
+  ]
+}

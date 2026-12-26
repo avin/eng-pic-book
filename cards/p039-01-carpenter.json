@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-01-carpenter",
+  "english": "carpenter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["столяр"],
+      "meaning": "Мастер, который делает и ремонтирует деревянные изделия: мебель, двери, оконные рамы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The carpenter built a new kitchen cupboard from oak.", "ru": "Столяр сделал новый кухонный шкаф из дуба." },
+        { "en": "My uncle is a carpenter and works in a small workshop.", "ru": "Мой дядя столяр и работает в небольшой мастерской." }
+      ]
+    }
+  ]
+}

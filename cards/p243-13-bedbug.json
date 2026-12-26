@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p243-13-bedbug",
+  "english": "bedbug",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клоп"],
+      "meaning": "Плоское коричневое насекомое, которое прячется в матрасах и кроватях и кусает спящих людей ночью.",
+      "inBook": true,
+      "examples": [
+        { "en": "Bedbugs bit him three times during the night.", "ru": "Клопы укусили его три раза за ночь." },
+        { "en": "Bedbugs hide in mattresses and in the cracks of bed frames.", "ru": "Клопы прячутся в матрасах и в щелях кроватей." }
+      ]
+    }
+  ]
+}

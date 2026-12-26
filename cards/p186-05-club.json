@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-05-club",
+  "english": "club",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["булава"],
+      "meaning": "Гимнастический снаряд: длинная палка с утолщением на одном конце, которой гимнастка жонглирует и вращает под музыку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The gymnast tossed the club high into the air.", "ru": "Гимнастка подбросила булаву высоко в воздух." },
+        { "en": "Her routine includes swinging two clubs at the same time.", "ru": "В её программе есть вращение сразу двумя булавами." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клуб", "спортивная секция"],
+      "meaning": "Объединение людей с общим интересом, например спортивная команда или секция, которая регулярно собирается для занятий.",
+      "examples": [
+        { "en": "He joined a local football club last year.", "ru": "В прошлом году он вступил в местный футбольный клуб." },
+        { "en": "Our family goes to the same tennis club every weekend.", "ru": "Наша семья каждые выходные ходит в один и тот же теннисный клуб." }
+      ]
+    }
+  ]
+}

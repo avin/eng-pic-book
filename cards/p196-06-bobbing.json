@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p196-06-bobbing",
+  "english": "bobbing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "нырок",
+        "ныряние"
+      ],
+      "meaning": "Защитное движение: боксёр быстро приседает и опускает голову и корпус, уходя от удара по верхней части тела.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Bobbing under the hook kept him out of trouble.",
+          "ru": "Нырок под хук спас его от беды."
+        },
+        {
+          "en": "Practise bobbing and weaving with a partner.",
+          "ru": "Отрабатывай нырки и уклоны вместе с партнёром."
+        },
+        {
+          "en": "His bobbing was smooth, so it was hard to predict.",
+          "ru": "Его нырки были плавными, поэтому их было трудно предугадать."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "bobbing and weaving",
+      "ru": "нырки и уклоны"
+    }
+  ]
+}

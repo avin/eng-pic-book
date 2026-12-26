@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-04-speaker",
+  "english": "speaker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["докладчик", "выступающий"],
+      "meaning": "Человек, который выступает с докладом или речью перед аудиторией на конференции, собрании или встрече.",
+      "inBook": true,
+      "examples": [
+        { "en": "The speaker talked about marketing for almost an hour.", "ru": "Докладчик говорил о маркетинге почти час." },
+        { "en": "Each speaker has ten minutes to present their ideas.", "ru": "У каждого докладчика есть десять минут, чтобы изложить свои идеи." },
+        { "en": "Our guest speaker is an expert in business law.", "ru": "Наш приглашённый докладчик — эксперт в области делового права." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["динамик", "колонка"],
+      "meaning": "Устройство, которое превращает электрические сигналы в звук. Есть в колонках, телевизорах, компьютерах и телефонах.",
+      "examples": [
+        { "en": "Turn up the speaker, I can't hear the music.", "ru": "Сделай громче динамик, я не слышу музыку." },
+        { "en": "He connected the laptop to the speaker with a cable.", "ru": "Он подключил ноутбук к динамику кабелем." }
+      ]
+    }
+  ]
+}

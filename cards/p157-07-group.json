@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p157-07-group",
+  "english": "group",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["группа"],
+      "meaning": "Несколько людей или предметов, которые собрались или объединены вместе, например для экскурсии или занятия.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our group arrived at the museum at ten o'clock.", "ru": "Наша группа пришла в музей в десять часов." },
+        { "en": "A group of students waited outside the gallery.", "ru": "Группа студентов ждала у входа в галерею." },
+        { "en": "Each group had its own guide for the tour.", "ru": "У каждой группы на экскурсии был свой гид." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["группировать", "объединять"],
+      "meaning": "Собирать людей или предметы вместе по общему признаку, например по теме, дате или интересам.",
+      "examples": [
+        { "en": "Please group the photos by date.", "ru": "Пожалуйста, сгруппируйте фотографии по дате." },
+        { "en": "The books are grouped by subject on these shelves.", "ru": "Книги на этих полках сгруппированы по темам." },
+        { "en": "We grouped together to share a taxi to the airport.", "ru": "Мы объединились, чтобы поехать в аэропорт на одном такси." }
+      ]
+    }
+  ]
+}

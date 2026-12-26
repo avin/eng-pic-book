@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p194-02-water-polo-ball",
+  "english": "water polo ball",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мяч"],
+      "meaning": "Мяч для игры в водное поло: команды передают его руками и стараются забросить в ворота соперника.",
+      "inBook": true,
+      "examples": [
+        { "en": "The player passed the water polo ball to his teammate across the pool.", "ru": "Игрок передал мяч для водного поло партнёру через весь бассейн." },
+        { "en": "Keep your eyes on the ball at all times.", "ru": "Всё время следи глазами за мячом." },
+        { "en": "The ball slipped out of his hand.", "ru": "Мяч выскользнул у него из рук." }
+      ]
+    }
+  ]
+}

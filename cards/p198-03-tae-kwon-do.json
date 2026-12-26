@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p198-03-tae-kwon-do",
+  "english": "tae-kwon-do",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "тэквондо"
+      ],
+      "meaning": "Корейское боевое искусство, известное быстрыми и высокими ударами ногами.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "My daughter started tae-kwon-do last September.",
+          "ru": "Моя дочь начала заниматься тэквондо в сентябре."
+        },
+        {
+          "en": "Tae-kwon-do has been an Olympic sport since 2000.",
+          "ru": "Тэквондо является олимпийским видом спорта с 2000 года."
+        },
+        {
+          "en": "He practises high kicks, a key part of tae-kwon-do.",
+          "ru": "Он отрабатывает высокие удары ногами, главный элемент тэквондо."
+        }
+      ]
+    }
+  ]
+}

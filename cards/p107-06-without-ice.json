@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-06-without-ice",
+  "english": "without ice",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["безо льда", "без льда"],
+      "meaning": "Напиток подают без кубиков льда, при комнатной или слегка охлаждённой температуре. Так заказывают, когда не хотят, чтобы напиток разбавился.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like my whisky without ice, please.", "ru": "Мне виски безо льда, пожалуйста." },
+        { "en": "Could I have the orange juice without ice?", "ru": "Можно апельсиновый сок без льда?" }
+      ]
+    }
+  ]
+}

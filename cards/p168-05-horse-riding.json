@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p168-05-horse-riding",
+  "english": "horse riding",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["верховая езда", "катание на лошади"],
+      "meaning": "Езда верхом на лошади как хобби, спорт или отдых.",
+      "inBook": true,
+      "examples": [
+        { "en": "Horse riding is a popular activity in the countryside.", "ru": "Верховая езда — популярное занятие в сельской местности." },
+        { "en": "We went horse riding along the beach on holiday.", "ru": "На отдыхе мы катались верхом вдоль пляжа." }
+      ]
+    }
+  ]
+}

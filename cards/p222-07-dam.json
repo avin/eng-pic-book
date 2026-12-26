@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p222-07-dam",
+  "english": "dam",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плотина"],
+      "meaning": "Высокое сооружение, перегораживающее реку, чтобы удерживать воду и вырабатывать электричество.",
+      "inBook": true,
+      "examples": [
+        { "en": "The dam holds back millions of litres of water.", "ru": "Плотина сдерживает миллионы литров воды." },
+        { "en": "Engineers repaired the dam after the storm.", "ru": "После шторма инженеры починили плотину." }
+      ]
+    }
+  ]
+}

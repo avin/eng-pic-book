@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-14-rush",
+  "english": "rush",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["камыш"],
+      "meaning": "Высокое болотное растение с гладкими круглыми стеблями, которое растёт у воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Tall rushes grew at the edge of the lake.", "ru": "У края озера росли высокие камыши." },
+        { "en": "The stems of the rush were used to weave baskets.", "ru": "Стебли камыша использовали для плетения корзин." },
+        { "en": "A moorhen was hiding among the rushes.", "ru": "Лысуха пряталась среди камышей." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["спешить", "торопиться"],
+      "meaning": "Двигаться или делать что-то очень быстро, потому что времени мало.",
+      "examples": [
+        { "en": "We had to rush to catch the last bus.", "ru": "Нам пришлось спешить, чтобы успеть на последний автобус." },
+        { "en": "Don’t rush your breakfast, we have plenty of time.", "ru": "Не торопись с завтраком, у нас много времени." },
+        { "en": "She rushed out of the house without her coat.", "ru": "Она выбежала из дома без пальто." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спешка", "суета"],
+      "meaning": "Состояние, когда всё нужно сделать быстро и времени не хватает.",
+      "examples": [
+        { "en": "There was a rush at the station before the train left.", "ru": "На вокзале перед отправлением поезда была страшная суета." },
+        { "en": "I made a mistake in the rush to finish the form.", "ru": "Я ошибся в спешке, заполняя форму." },
+        { "en": "The rush hour traffic was terrible this morning.", "ru": "Утром в час пик на дорогах было ужасно." }
+      ]
+    }
+  ]
+}

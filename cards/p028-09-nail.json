@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-09-nail",
+  "english": "nail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ноготь"],
+      "meaning": "Твёрдая роговая пластинка на конце пальца руки или ноги, которая защищает кончик пальца.",
+      "inBook": true,
+      "examples": [
+        { "en": "She painted her nails bright red.", "ru": "Она покрасила ногти в ярко-красный цвет." },
+        { "en": "He bites his nails when he is nervous.", "ru": "Когда он нервничает, он грызёт ногти." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гвоздь"],
+      "meaning": "Тонкий металлический стержень с острым концом и шляпкой; его забивают молотком, чтобы соединить детали или что-то повесить.",
+      "examples": [
+        { "en": "Be careful, there is a nail sticking out of the board.", "ru": "Осторожно, из доски торчит гвоздь." },
+        { "en": "The carpenter pulled out a rusty nail.", "ru": "Плотник вытащил ржавый гвоздь." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["прибивать", "прибить гвоздём"],
+      "meaning": "Прикрепить что-либо гвоздями, забивая их молотком.",
+      "examples": [
+        { "en": "We nailed the shelf to the wall.", "ru": "Мы прибили полку к стене." },
+        { "en": "Can you nail this board to the fence?", "ru": "Можешь прибить эту доску к забору?" }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "hit the nail on the head", "ru": "попасть в точку" },
+    { "en": "bite your nails", "ru": "грызть ногти" }
+  ]
+}

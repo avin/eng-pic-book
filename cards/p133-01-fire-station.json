@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p133-01-fire-station",
+  "english": "fire station",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пожарная часть", "пожарное депо"],
+      "meaning": "Здание, где стоят пожарные машины и дежурят пожарные, готовые выехать на вызов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fire station is just two streets from our school.", "ru": "Пожарная часть находится в двух улицах от нашей школы." },
+        { "en": "The firefighters rushed out of the fire station when the bell rang.", "ru": "Пожарные выбежали из части, когда зазвенел звонок." }
+      ]
+    }
+  ]
+}

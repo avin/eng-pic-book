@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-04-aunt",
+  "english": "aunt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тётя"],
+      "meaning": "Сестра твоего отца или твоей матери, а также жена твоего дяди.",
+      "inBook": true,
+      "examples": [
+        { "en": "My aunt sent me a card for my birthday.", "ru": "Тётя прислала мне открытку на день рождения." },
+        { "en": "Aunt Mary is my mum's younger sister.", "ru": "Тётя Мэри — младшая сестра моей мамы." },
+        { "en": "Her aunt runs a bakery near the station.", "ru": "Её тётя держит пекарню возле станции." }
+      ]
+    }
+  ]
+}

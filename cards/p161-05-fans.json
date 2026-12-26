@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p161-05-fans",
+  "english": "fans",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поклонники", "фанаты"],
+      "meaning": "Люди, которые очень любят какого-либо певца, группу или спортивную команду и следят за их успехами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fans screamed when the band walked onto the stage.", "ru": "Когда группа вышла на сцену, поклонники закричали." },
+        { "en": "Thousands of fans waited outside the stadium for hours.", "ru": "Тысячи фанатов часами ждали у стадиона." },
+        { "en": "She is one of the singer's biggest fans.", "ru": "Она одна из самых преданных поклонниц этой певицы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вентилятор"],
+      "meaning": "Устройство с лопастями, которое гонит воздух и охлаждает помещение; во множественном числе — несколько таких устройств.",
+      "examples": [
+        { "en": "The fans in the classroom keep us cool.", "ru": "Вентиляторы в классе нас охлаждают." },
+        { "en": "Please turn on the fans, it is very hot.", "ru": "Включите, пожалуйста, вентиляторы, очень жарко." },
+        { "en": "The old fans make a loud humming noise.", "ru": "Старые вентиляторы громко гудят." }
+      ]
+    }
+  ]
+}

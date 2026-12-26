@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-15-fairground",
+  "english": "fairground",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["луна-парк"],
+      "meaning": "Открытая площадка, где на время ярмарки или праздника ставят карусели, колесо обозрения и другие аттракционы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fairground arrives in town every summer.", "ru": "Каждое лето в город приезжает луна-парк." },
+        { "en": "We rode the big wheel at the fairground.", "ru": "Мы катались на колесе обозрения в луна-парке." },
+        { "en": "The fairground was full of music and bright lights.", "ru": "Луна-парк был полон музыки и ярких огней." }
+      ]
+    }
+  ]
+}

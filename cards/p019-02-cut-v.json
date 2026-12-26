@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-02-cut-v",
+  "english": "cut (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["резать", "разрезать"],
+      "meaning": "Разделять что-либо на части острым предметом: ножом, ножницами или пилой.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cut the bread into thin slices, please.", "ru": "Нарежьте, пожалуйста, хлеб тонкими ломтиками." },
+        { "en": "She cut her finger while she was chopping onions.", "ru": "Она порезала палец, когда резала лук." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["порез", "рана"],
+      "meaning": "Надрез или рана на коже, оставленные острым предметом.",
+      "examples": [
+        { "en": "The cut on my hand needs a plaster.", "ru": "Порез на руке нужно заклеить пластырем." },
+        { "en": "The cut on his chin stopped bleeding after a minute.", "ru": "Порез на подбородке перестал кровоточить через минуту." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-01-grand-piano",
+  "english": "grand piano",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рояль"],
+      "meaning": "Большое фортепиано с горизонтальной декой и струнами; обычно стоит в концертных залах и больших помещениях.",
+      "inBook": true,
+      "examples": [
+        { "en": "The concert hall has a beautiful black grand piano.", "ru": "В концертном зале стоит красивый чёрный рояль." },
+        { "en": "She practises on a grand piano at the music school.", "ru": "Она занимается на рояле в музыкальной школе." },
+        { "en": "A grand piano takes up a lot of space in a flat.", "ru": "Рояль занимает много места в квартире." }
+      ]
+    }
+  ]
+}

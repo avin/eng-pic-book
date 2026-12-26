@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-12-travel-agent",
+  "english": "travel agent",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["турагент"],
+      "meaning": "Сотрудник туристической фирмы, который подбирает и продаёт путёвки, билеты и отели.",
+      "inBook": true,
+      "examples": [
+        { "en": "The travel agent found us a cheap flight to Spain.", "ru": "Турагент нашёл нам дешёвый рейс в Испанию." },
+        { "en": "We booked our honeymoon through a travel agent.", "ru": "Медовый месяц мы забронировали через турагента." }
+      ]
+    }
+  ]
+}

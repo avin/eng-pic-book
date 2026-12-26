@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-12-lights-switch",
+  "english": "lights switch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["выключатель фар", "переключатель света"],
+      "meaning": "Переключатель на панели управления, которым включают и выключают фары и габаритные огни.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lights switch is on the left of the steering column.", "ru": "Выключатель фар находится слева от рулевой колонки." },
+        { "en": "Pull the lights switch out to turn on the sidelights.", "ru": "Вытяните выключатель фар, чтобы включить габаритные огни." },
+        { "en": "The lights switch in this car is hard to find in the dark.", "ru": "Выключатель фар в этой машине трудно найти в темноте." }
+      ]
+    }
+  ]
+}

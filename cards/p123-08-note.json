@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-08-note",
+  "english": "note",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["банкнота", "купюра"],
+      "meaning": "Бумажные деньги, которыми расплачиваются. Банкноты бывают разного номинала.",
+      "inBook": true,
+      "examples": [
+        { "en": "Can you change this ten-pound note?", "ru": "Вы можете разменять эту купюру в десять фунтов?" },
+        { "en": "The shop does not accept large notes.", "ru": "Магазин не принимает крупные купюры." },
+        { "en": "He pulled a crisp note out of his wallet.", "ru": "Он достал из кошелька новенькую купюру." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["записка", "заметка"],
+      "meaning": "Короткое письмо или запись, сделанные для памяти или для другого человека.",
+      "examples": [
+        { "en": "She left a note on the kitchen table.", "ru": "Она оставила записку на кухонном столе." },
+        { "en": "Make a note of the phone number before you forget it.", "ru": "Запишите номер телефона, пока не забыли." },
+        { "en": "I wrote him a short note to say thank you.", "ru": "Я написал ему короткую записку с благодарностью." }
+      ]
+    }
+  ]
+}

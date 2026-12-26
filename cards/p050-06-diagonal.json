@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-06-diagonal",
+  "english": "diagonal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["диагональ"],
+      "meaning": "Прямая линия, соединяющая два несоседних угла многоугольника.",
+      "inBook": true,
+      "examples": [
+        { "en": "Draw a diagonal from one corner to the other.", "ru": "Проведите диагональ от одного угла до другого." },
+        { "en": "The diagonal of the square is longer than its side.", "ru": "Диагональ квадрата длиннее его стороны." },
+        { "en": "Cut the sandwich along the diagonal.", "ru": "Разрежьте бутерброд по диагонали." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["диагональный", "наклонный"],
+      "meaning": "Проходящий под углом, не параллельно сторонам или не вертикально и не горизонтально.",
+      "examples": [
+        { "en": "There is a diagonal stripe across the flag.", "ru": "Через флаг идёт диагональная полоса." },
+        { "en": "They walked along a diagonal path across the field.", "ru": "Они шли по диагональной тропинке через поле." },
+        { "en": "The roof has a steep diagonal beam.", "ru": "В крыше есть крутая наклонная балка." }
+      ]
+    }
+  ]
+}

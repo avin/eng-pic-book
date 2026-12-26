@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p175-11-elbow-pads",
+  "english": "elbow pads",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["налокотники"],
+      "meaning": "Мягкие защитные накладки на локти, которые надевают при активных видах спорта, чтобы не ушибить локти при падении.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore elbow pads when she went skating.", "ru": "Она надела налокотники, когда пошла кататься на коньках." },
+        { "en": "The players' elbow pads were covered in scratches.", "ru": "На налокотниках игроков были царапины." }
+      ]
+    }
+  ]
+}

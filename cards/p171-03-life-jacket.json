@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p171-03-life-jacket",
+  "english": "life jacket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спасательный жилет"],
+      "meaning": "Жилет, который удерживает человека на плаву в воде; его надевают в лодке или при катании на воде.",
+      "inBook": true,
+      "examples": [
+        { "en": "Everyone on the boat must wear a life jacket.", "ru": "Все, кто на лодке, должны надеть спасательный жилет." },
+        { "en": "The child wore a bright orange life jacket on the lake.", "ru": "Ребёнок надел яркий оранжевый спасательный жилет на озере." }
+      ]
+    }
+  ]
+}

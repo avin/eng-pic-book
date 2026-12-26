@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-07-trapezius",
+  "english": "trapezius",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трапециевидная мышца", "трапециевидная"],
+      "meaning": "Большая плоская мышца на спине и шее, которая поднимает и отводит назад лопатки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hunching over a laptop can strain your trapezius.", "ru": "Сутулость за ноутбуком может перенапрячь трапециевидную мышцу." },
+        { "en": "A massage eased the tension in her trapezius.", "ru": "Массаж снял напряжение в её трапециевидной мышце." }
+      ]
+    }
+  ]
+}

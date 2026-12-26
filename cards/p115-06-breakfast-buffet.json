@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-06-breakfast-buffet",
+  "english": "breakfast buffet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["завтрак «шведский стол»", "шведский стол"],
+      "meaning": "Завтрак в отеле или ресторане, где гости сами берут еду с общих столов, сколько хотят.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hotel breakfast buffet includes eggs, fruit and cereal.", "ru": "В завтрак «шведский стол» отеля входят яйца, фрукты и хлопья." },
+        { "en": "We ate far too much at the breakfast buffet.", "ru": "Мы слишком много съели за завтраком «шведский стол»." },
+        { "en": "Help yourself at the breakfast buffet; it's included in the price.", "ru": "Берите что хотите на завтраке «шведский стол» — он входит в стоимость." }
+      ]
+    }
+  ]
+}

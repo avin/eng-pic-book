@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p125-06-twin-room",
+  "english": "twin room",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["номер с двумя кроватями", "двухместный номер с двумя кроватями"],
+      "meaning": "Номер в гостинице для двух человек, в котором стоят две отдельные кровати.",
+      "inBook": true,
+      "examples": [
+        { "en": "The twin room has two single beds and a wardrobe.", "ru": "В номере с двумя кроватями стоят две односпальные кровати и шкаф." },
+        { "en": "Our daughters shared a twin room at the hotel.", "ru": "Наши дочери жили в одном номере с двумя кроватями." },
+        { "en": "Please book a twin room for my friend and me.", "ru": "Пожалуйста, забронируйте номер с двумя кроватями для меня и моего друга." }
+      ]
+    }
+  ]
+}

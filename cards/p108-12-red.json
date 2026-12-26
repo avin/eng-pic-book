@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-12-red",
+  "english": "red",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["красное", "красное вино"],
+      "meaning": "Так в баре или ресторане коротко называют красное вино. Обычно говорят a glass of red или a bottle of red.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a glass of red, please.", "ru": "Бокал красного, пожалуйста." },
+        { "en": "Do you have a red that goes well with fish?", "ru": "У вас есть красное, которое хорошо сочетается с рыбой?" }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["красный"],
+      "meaning": "Цвета крови, спелых помидоров или вишни.",
+      "examples": [
+        { "en": "She wore a red dress to the party.", "ru": "На вечеринку она надела красное платье." },
+        { "en": "The traffic light turned red as we approached.", "ru": "Когда мы подъехали, светофор загорелся красным." }
+      ]
+    }
+  ]
+}

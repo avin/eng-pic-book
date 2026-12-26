@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-01-infield",
+  "english": "infield",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["внутреннее поле", "инфилд"],
+      "meaning": "Внутренняя часть бейсбольного поля, ближайшая к домашней базе, где расположены все базы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The players rushed onto the infield after the final catch.", "ru": "После последнего перехвата игроки выбежали на внутреннее поле." },
+        { "en": "The infield was covered with fresh soil before the match.", "ru": "Перед матчем внутреннее поле засыпали свежей землёй." },
+        { "en": "The ball bounced across the infield and into the outfield.", "ru": "Мяч прокатился по внутреннему полю и улетел во внешнее." }
+      ]
+    }
+  ]
+}

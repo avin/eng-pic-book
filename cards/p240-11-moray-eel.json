@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p240-11-moray-eel",
+  "english": "moray eel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мурена"],
+      "meaning": "Крупная морская рыба, похожая на угря, с мощными челюстями; прячется в расщелинах среди рифов.",
+      "inBook": true,
+      "examples": [
+        { "en": "A moray eel peered out from a gap in the coral.", "ru": "Мурена выглядывала из расщелины в коралле." },
+        { "en": "Moray eels have sharp teeth and a fierce bite.", "ru": "У мурен острые зубы и сильный укус." },
+        { "en": "The diver spotted a moray eel near the reef.", "ru": "Водолаз заметил мурену возле рифа." }
+      ]
+    }
+  ]
+}

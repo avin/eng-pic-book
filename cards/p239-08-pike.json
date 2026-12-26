@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-08-pike",
+  "english": "pike",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["щука"],
+      "meaning": "Крупная хищная пресноводная рыба с вытянутым телом и широкой пастью, полной острых зубов.",
+      "inBook": true,
+      "examples": [
+        { "en": "A pike lurked among the weeds, waiting for prey.", "ru": "Щука притаилась среди водорослей, поджидая добычу." },
+        { "en": "The pike grabbed the lure and got caught.", "ru": "Щука схватила приманку и попалась." },
+        { "en": "Pike can grow very large in old lakes.", "ru": "Щуки могут очень сильно вырасти в старых озёрах." }
+      ]
+    }
+  ]
+}

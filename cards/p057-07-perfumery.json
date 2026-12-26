@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-07-perfumery",
+  "english": "perfumery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парфюмерия"],
+      "meaning": "Духи, туалетная вода и другая парфюмерная продукция; также магазин или отдел, где её продают.",
+      "inBook": true,
+      "examples": [
+        { "en": "The perfumery on the ground floor sells expensive scents.", "ru": "Парфюмерия на первом этаже продаёт дорогие ароматы." },
+        { "en": "She works in perfumery, helping customers choose a scent.", "ru": "Она работает в парфюмерии и помогает покупателям выбрать аромат." },
+        { "en": "We bought a bottle of perfume from the perfumery.", "ru": "Мы купили флакон духов в парфюмерии." }
+      ]
+    }
+  ]
+}

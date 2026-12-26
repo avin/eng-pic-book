@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p081-06-okra",
+  "english": "okra",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бамия", "окра"],
+      "meaning": "Длинный зелёный стручок с ребристой кожицей и слизистой мякотью внутри. Его варят, тушат или обжаривают, часто в овощных рагу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fry the sliced okra until it turns golden brown.", "ru": "Обжарьте нарезанную бамию до золотисто-коричневого цвета." },
+        { "en": "Okra is often used to thicken gumbo.", "ru": "Бамию часто используют, чтобы загустить гамбо." },
+        { "en": "Some people find the texture of okra slimy.", "ru": "Некоторым не нравится слизистая текстура бамии." }
+      ]
+    }
+  ]
+}

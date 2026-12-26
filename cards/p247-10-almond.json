@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-10-almond",
+  "english": "almond",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "миндаль",
+        "миндальный орех"
+      ],
+      "meaning": "Овальный орех с гладкой светло-коричневой скорлупой; ядро используют в выпечке, сладостях и напитках.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Almonds are rich in vitamin E.",
+          "ru": "Миндаль богат витамином Е."
+        },
+        {
+          "en": "She sprinkled flaked almonds on top of the cake.",
+          "ru": "Она посыпала торт миндальными лепестками."
+        },
+        {
+          "en": "Almond milk is popular with people who avoid dairy.",
+          "ru": "Миндальное молоко популярно у тех, кто не ест молочные продукты."
+        }
+      ]
+    }
+  ]
+}

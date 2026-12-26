@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p137-09-hazard",
+  "english": "hazard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["опасный участок дороги", "опасность"],
+      "meaning": "Что-то на дороге, что может привести к аварии: яма, скользкий участок или препятствие. Знак предупреждает водителя об опасности.",
+      "inBook": true,
+      "examples": [
+        { "en": "Watch out for hazards on the country roads.", "ru": "Остерегайтесь опасных участков на загородных дорогах." },
+        { "en": "The sign warns drivers of a hazard ahead.", "ru": "Знак предупреждает водителей об опасности впереди." },
+        { "en": "Fallen rocks are a hazard on this mountain road.", "ru": "Упавшие камни — опасность на этой горной дороге." }
+      ]
+    }
+  ]
+}

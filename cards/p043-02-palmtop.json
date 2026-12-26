@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-02-palmtop",
+  "english": "palmtop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "электронная записная книжка",
+        "карманный компьютер"
+      ],
+      "meaning": "Небольшой карманный компьютер, в который записывают контакты, встречи и заметки; сейчас его почти вытеснил смартфон.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He keeps all his contacts on a palmtop.",
+          "ru": "Все свои контакты он хранит в карманном компьютере."
+        },
+        {
+          "en": "The manager checked his palmtop before the meeting.",
+          "ru": "Руководитель проверил свой карманный компьютер перед совещанием."
+        },
+        {
+          "en": "She left her palmtop on the train by mistake.",
+          "ru": "Она по ошибке оставила свой карманный компьютер в поезде."
+        }
+      ]
+    }
+  ],
+  "note": "Устаревшее слово; сейчас чаще говорят smartphone."
+}

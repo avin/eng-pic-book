@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-06-engine-room",
+  "english": "engine room",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["машинное отделение", "машинный отсек"],
+      "meaning": "Помещение на корабле, где стоят двигатели и механизмы, которые обеспечивают его ход и электроэнергию.",
+      "inBook": true,
+      "examples": [
+        { "en": "The engineers worked all night in the engine room.", "ru": "Инженеры всю ночь работали в машинном отделении." },
+        { "en": "Hot oil fumes filled the engine room during the voyage.", "ru": "Во время рейса машинное отделение наполнилось запахом горячего масла." },
+        { "en": "A crew member checked the gauges in the engine room every hour.", "ru": "Член экипажа каждый час проверял приборы в машинном отделении." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-11-toilet-paper",
+  "english": "toilet paper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["туалетная бумага"],
+      "meaning": "Мягкая бумага в рулонах для гигиенических нужд; её держат в туалете на специальном держателе.",
+      "inBook": true,
+      "examples": [
+        { "en": "We have run out of toilet paper again.", "ru": "У нас снова закончилась туалетная бумага." },
+        { "en": "Put a new roll of toilet paper on the holder.", "ru": "Поставьте новый рулон туалетной бумаги на держатель." },
+        { "en": "Buy the thick toilet paper, not the cheap one.", "ru": "Купите плотную туалетную бумагу, а не дешёвую." }
+      ]
+    }
+  ]
+}

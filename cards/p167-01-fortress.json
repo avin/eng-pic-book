@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p167-01-fortress",
+  "english": "fortress",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крепость"],
+      "meaning": "Большое укреплённое сооружение с мощными стенами, построенное для защиты от врагов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fortress stood on a hill above the town.", "ru": "Крепость стояла на холме над городом." },
+        { "en": "Soldiers guarded the fortress walls for centuries.", "ru": "Солдаты веками охраняли стены крепости." }
+      ]
+    }
+  ]
+}

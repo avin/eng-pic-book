@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-02-baseline",
+  "english": "baseline",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["задняя линия", "лицевая линия"],
+      "meaning": "В теннисе: линия в конце корта, параллельная сетке; игроки стоят за ней, когда подают или отбивают мяч.",
+      "inBook": true,
+      "examples": [
+        { "en": "She stood behind the baseline to receive the serve.", "ru": "Она стояла за задней линией, чтобы принять подачу." },
+        { "en": "The ball landed just over the baseline.", "ru": "Мяч упал чуть за задней линией." },
+        { "en": "He likes to play from the baseline, hitting deep shots.", "ru": "Он любит играть от задней линии, посылая мяч глубоко." }
+      ]
+    }
+  ]
+}

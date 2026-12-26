@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-06-radius",
+  "english": "radius",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лучевая кость"],
+      "meaning": "Кость предплечья на стороне большого пальца; она вращается вокруг локтевой кости.",
+      "inBook": true,
+      "examples": [
+        { "en": "The radius lies alongside the ulna in the forearm.", "ru": "Лучевая кость расположена рядом с локтевой в предплечье." },
+        { "en": "She broke her radius when she fell on her outstretched hand.", "ru": "Она сломала лучевую кость, упав на вытянутую руку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["радиус"],
+      "meaning": "В геометрии: отрезок от центра круга или сферы до их края.",
+      "examples": [
+        { "en": "The radius of the circle is five centimetres.", "ru": "Радиус круга равен пяти сантиметрам." },
+        { "en": "Draw a circle with a radius of ten metres.", "ru": "Нарисуйте круг с радиусом десять метров." }
+      ]
+    }
+  ]
+}

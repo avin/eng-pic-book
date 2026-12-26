@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p087-10-coconut",
+  "english": "coconut",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кокос"],
+      "meaning": "Крупный тропический орех с твёрдой коричневой скорлупой; внутри белая мякоть и сладкая жидкость, которые используют в кухне.",
+      "inBook": true,
+      "examples": [
+        { "en": "We drank milk straight from a fresh coconut on the beach.", "ru": "На пляже мы пили кокосовое молоко прямо из свежего кокоса." },
+        { "en": "She grated coconut over the cake.", "ru": "Она натёрла кокос на кекс." },
+        { "en": "Coconut has a sweet, nutty taste.", "ru": "Кокос имеет сладкий ореховый вкус." }
+      ]
+    }
+  ]
+}

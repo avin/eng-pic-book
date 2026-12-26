@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p246-01-thuja",
+  "english": "thuja",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["туя"],
+      "meaning": "Вечнозелёное хвойное растение с плоскими чешуйчатыми ветвями; часто сажают в садах вдоль заборов как живую изгородь.",
+      "inBook": true,
+      "examples": [
+        { "en": "We planted a thuja along the fence.", "ru": "Вдоль забора мы посадили туи." },
+        { "en": "The thuja hedge kept the wind out.", "ru": "Живая изгородь из туи защищала от ветра." },
+        { "en": "Thuja stays green all year round.", "ru": "Туя остаётся зелёной круглый год." }
+      ]
+    }
+  ]
+}

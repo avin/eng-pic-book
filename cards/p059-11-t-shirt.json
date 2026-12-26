@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-11-t-shirt",
+  "english": "t-shirt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["футболка"],
+      "meaning": "Лёгкая трикотажная рубашка с короткими рукавами и круглым вырезом, которую носят каждый день.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wore a plain white t-shirt and jeans.", "ru": "Он был в простой белой футболке и джинсах." },
+        { "en": "This t-shirt is too small for me now.", "ru": "Эта футболка теперь мне слишком мала." },
+        { "en": "Let’s buy matching t-shirts for the team.", "ru": "Давайте купим одинаковые футболки для команды." }
+      ]
+    }
+  ]
+}

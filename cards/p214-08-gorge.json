@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p214-08-gorge",
+  "english": "gorge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ущелье"],
+      "meaning": "Глубокая и узкая долина с крутыми каменистыми склонами, обычно с рекой на дне.",
+      "inBook": true,
+      "examples": [
+        { "en": "The river has carved a deep gorge through the rock.", "ru": "Река прорезала в скале глубокое ущелье." },
+        { "en": "We walked along the edge of the gorge.", "ru": "Мы шли по краю ущелья." },
+        { "en": "The gorge is so narrow that sunlight barely reaches the bottom.", "ru": "Ущелье такое узкое, что солнечный свет почти не доходит до дна." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["объедаться", "набивать живот"],
+      "meaning": "Жадно есть очень много, так что становится тяжело; часто используется с oneself.",
+      "examples": [
+        { "en": "We gorged ourselves on cakes at the party.", "ru": "Мы объелись пирожными на вечеринке." },
+        { "en": "He gorged on chocolate all afternoon.", "ru": "Он весь день объедался шоколадом." }
+      ]
+    }
+  ]
+}

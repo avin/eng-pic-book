@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-06-elbow",
+  "english": "elbow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["локоть"],
+      "meaning": "Сустав, где сгибается рука между плечом и предплечьем.",
+      "inBook": true,
+      "examples": [
+        { "en": "He leaned on his elbows and stared out of the window.", "ru": "Он опёрся локтями и смотрел в окно." },
+        { "en": "She bumped her elbow on the door frame.", "ru": "Она ударилась локтем о косяк двери." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["толкнуть локтем", "проталкиваться локтями"],
+      "meaning": "Толкнуть кого-то локтем или пробиваться, расталкивая людей.",
+      "examples": [
+        { "en": "He elbowed his way to the front of the queue.", "ru": "Он протолкался локтями в начало очереди." },
+        { "en": "Someone elbowed me in the ribs during the match.", "ru": "Во время матча кто-то толкнул меня локтем в бок." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p229-11-snow-leopard",
+  "english": "snow leopard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ирбис", "снежный барс"],
+      "meaning": "Редкая дикая кошка с густым серым мехом, которая живёт высоко в горах Центральной и Южной Азии.",
+      "inBook": true,
+      "examples": [
+        { "en": "Snow leopards live high in the mountains of Central Asia.", "ru": "Ирбисы живут высоко в горах Центральной Азии." },
+        { "en": "The snow leopard's thick tail helps it keep warm.", "ru": "Толстый хвост помогает ирбису согреваться." },
+        { "en": "Very few snow leopards remain in the wild.", "ru": "В дикой природе осталось очень мало ирбисов." }
+      ]
+    }
+  ]
+}

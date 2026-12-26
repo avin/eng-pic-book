@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p229-01-monkey",
+  "english": "monkey",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обезьяна"],
+      "meaning": "Ловкое животное с длинными руками и хвостом (у многих видов), которое живёт на деревьях и много лазает.",
+      "inBook": true,
+      "examples": [
+        { "en": "The monkey swung from branch to branch in the zoo.", "ru": "В зоопарке обезьяна перепрыгивала с ветки на ветку." },
+        { "en": "A monkey grabbed the tourist's sunglasses and ran off.", "ru": "Обезьяна схватила солнцезащитные очки у туриста и убежала." },
+        { "en": "Monkeys often groom each other to keep clean.", "ru": "Обезьяны часто чистят друг друга, чтобы быть чистыми." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Stop monkeying around and get ready for school.", "ru": "Хватит дурачиться и собирайся в школу." }
+  ]
+}

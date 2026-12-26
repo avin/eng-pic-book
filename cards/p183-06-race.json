@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p183-06-race",
+  "english": "race",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бег"],
+      "meaning": "Соревнование в скорости: участники бегут, плывут или едут на одну и ту же дистанцию, чтобы финишировать первыми.",
+      "inBook": true,
+      "examples": [
+        { "en": "She won the hundred-metre race easily.", "ru": "Она легко выиграла стометровку." },
+        { "en": "The race starts in ten minutes, so get ready.", "ru": "Гонка начнётся через десять минут, так что готовьтесь." },
+        { "en": "They ran a fast race and finished in the top three.", "ru": "Они бежали быстро и заняли первые три места." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["мчаться", "участвовать в гонке"],
+      "meaning": "Бежать или ехать очень быстро, часто соревнуясь с кем-то.",
+      "examples": [
+        { "en": "The children raced to the gate after school.", "ru": "После школы дети помчались к воротам." },
+        { "en": "Two cars raced down the motorway at high speed.", "ru": "Две машины мчались по автостраде на большой скорости." },
+        { "en": "He raced his brother to the top of the hill.", "ru": "Он наперегонки с братом взбежал на вершину холма." }
+      ]
+    }
+  ]
+}

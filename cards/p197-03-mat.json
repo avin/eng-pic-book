@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-03-mat",
+  "english": "mat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ковёр"],
+      "meaning": "Плотное мягкое покрытие на полу спортзала или арены, на котором проходят борцовские поединки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The wrestlers stepped onto the mat.", "ru": "Борцы вышли на ковёр." },
+        { "en": "The coach taped down the edges of the mat.", "ru": "Тренер приклеил края ковра скотчем." },
+        { "en": "Both wrestlers landed heavily on the mat.", "ru": "Оба борца тяжело упали на ковёр." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коврик", "половик"],
+      "meaning": "Небольшой коврик у входа, о который вытирают обувь.",
+      "examples": [
+        { "en": "Wipe your feet on the mat before you come in.", "ru": "Вытри ноги о коврик, прежде чем войти." },
+        { "en": "Leave the spare key under the mat.", "ru": "Оставь запасной ключ под ковриком." },
+        { "en": "There is a new mat outside the front door.", "ru": "У входной двери лежит новый коврик." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p144-12-luggage-hold",
+  "english": "luggage hold",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["багажное отделение"],
+      "meaning": "Закрытый отсек в нижней части автобуса или самолёта, куда кладут большие сумки и чемоданы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put your large suitcases in the luggage hold underneath.", "ru": "Положите большие чемоданы в багажное отделение внизу." },
+        { "en": "The driver locked the luggage hold before we set off.", "ru": "Водитель запер багажное отделение, прежде чем мы тронулись." },
+        { "en": "Our bags were stored in the luggage hold for the whole journey.", "ru": "Наши сумки всю поездку хранились в багажном отделении." }
+      ]
+    }
+  ]
+}

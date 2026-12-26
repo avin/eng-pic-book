@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-01-willow",
+  "english": "willow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ива"],
+      "meaning": "Дерево или кустарник с длинными гибкими ветвями и узкими листьями; обычно растёт у воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Weeping willows grow along the edge of the pond.", "ru": "Плакучие ивы растут по краю пруда." },
+        { "en": "She sat under the willow and read her book.", "ru": "Она сидела под ивой и читала книгу." }
+      ]
+    }
+  ]
+}

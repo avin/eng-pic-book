@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-17-microwave-oven",
+  "english": "microwave oven",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["микроволновая печь", "микроволновка"],
+      "meaning": "Кухонная печь, которая быстро разогревает и готовит еду с помощью микроволн.",
+      "inBook": true,
+      "examples": [
+        { "en": "Heat the soup in the microwave oven for two minutes.", "ru": "Разогрейте суп в микроволновой печи две минуты." },
+        { "en": "Don't put metal dishes in the microwave oven.", "ru": "Не ставьте металлическую посуду в микроволновую печь." },
+        { "en": "The microwave oven stopped working last night.", "ru": "Микроволновая печь перестала работать прошлой ночью." }
+      ]
+    }
+  ],
+  "note": "В разговорной речи обычно говорят просто microwave."
+}

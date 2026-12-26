@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p022-05-water-garden",
+  "english": "water garden",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["декоративный пруд", "садовый водоём"],
+      "meaning": "Декоративный пруд в саду, часто с водяными растениями и рыбками; его делают для красоты, а не для купания.",
+      "inBook": true,
+      "examples": [
+        { "en": "They built a water garden with lilies and goldfish.", "ru": "Они устроили в саду декоративный пруд с кувшинками и золотыми рыбками." },
+        { "en": "The water garden is very peaceful early in the morning.", "ru": "Декоративный пруд очень тихий рано утром." },
+        { "en": "Frogs often visit our water garden in spring.", "ru": "Весной в наш декоративный пруд часто заглядывают лягушки." }
+      ]
+    }
+  ]
+}

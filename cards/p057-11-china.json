@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-11-china",
+  "english": "china",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фарфор"],
+      "meaning": "Тонкая белая керамическая посуда для сервировки стола; также сами тарелки и чашки из неё.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grandma keeps her best china in the glass cabinet.", "ru": "Бабушка хранит свой лучший фарфор в застеклённом шкафу." },
+        { "en": "We only use the china for special occasions.", "ru": "Фарфор мы используем только по особым случаям." },
+        { "en": "She dropped a plate of fine china and it smashed.", "ru": "Она уронила тонкую фарфоровую тарелку, и та разбилась." }
+      ]
+    }
+  ],
+  "note": "Не путайте с China (Китай), которое пишется с заглавной буквы."
+}

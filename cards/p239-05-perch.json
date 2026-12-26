@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-05-perch",
+  "english": "perch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["окунь"],
+      "meaning": "Пресноводная хищная рыба с полосатыми боками и колючими спинными плавниками.",
+      "inBook": true,
+      "examples": [
+        { "en": "A perch has bright stripes and spiky fins.", "ru": "У окуня яркие полосы и колючие плавники." },
+        { "en": "We fried the perch we caught this morning.", "ru": "Мы пожарили окуней, которых поймали утром." },
+        { "en": "The perch hid among the reeds.", "ru": "Окунь прятался среди камыша." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["сесть, присесть", "сидеть на"],
+      "meaning": "Садиться или сидеть на узком или высоком месте, например на ветке, на краю стула или забора.",
+      "examples": [
+        { "en": "The bird perched on the edge of the fence.", "ru": "Птица села на край забора." },
+        { "en": "She perched on the edge of the bed.", "ru": "Она присела на краешек кровати." },
+        { "en": "Two owls perched on the branch.", "ru": "Две совы сидели на ветке." }
+      ]
+    }
+  ]
+}

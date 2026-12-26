@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-07-linesman",
+  "english": "linesman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["судья на линии"],
+      "meaning": "Помощник главного судьи, который стоит у боковой линии поля и отмечает, когда мяч выходит за пределы поля и офсайды.",
+      "inBook": true,
+      "examples": [
+        { "en": "The linesman raised his flag for offside.", "ru": "Судья на линии поднял флаг за офсайд." },
+        { "en": "The linesman signalled that the ball had gone out of play.", "ru": "Судья на линии показал, что мяч вышел из игры." }
+      ]
+    }
+  ]
+}

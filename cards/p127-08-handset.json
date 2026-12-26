@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-08-handset",
+  "english": "handset",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трубка", "телефонная трубка"],
+      "meaning": "Часть телефона, которую подносят к уху и к губам во время разговора.",
+      "inBook": true,
+      "examples": [
+        { "en": "She picked up the handset and dialled the number.", "ru": "Она сняла трубку и набрала номер." },
+        { "en": "Please put the handset back on its cradle.", "ru": "Пожалуйста, положите трубку обратно на аппарат." },
+        { "en": "The handset needs a new battery.", "ru": "Трубке нужна новая батарея." }
+      ]
+    }
+  ]
+}

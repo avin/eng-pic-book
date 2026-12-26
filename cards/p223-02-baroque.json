@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-02-baroque",
+  "english": "baroque",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["барокко"],
+      "meaning": "Европейский стиль в архитектуре, живописи и музыке XVII–XVIII веков: пышные формы, богатый декор, движение и контраст света и тени.",
+      "inBook": true,
+      "examples": [
+        { "en": "The church front is covered in curling baroque sculptures.", "ru": "Фасад церкви покрыт завитыми скульптурами в стиле барокко." },
+        { "en": "She loves the baroque music of Bach and Handel.", "ru": "Она любит барочную музыку Баха и Генделя." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["барочный"],
+      "meaning": "Относящийся к барокко или похожий на него: очень пышный, перегруженный украшениями.",
+      "examples": [
+        { "en": "The hall has baroque gold mirrors and heavy red curtains.", "ru": "В зале барочные золочёные зеркала и тяжёлые красные шторы." },
+        { "en": "The cake was decorated in an almost baroque style.", "ru": "Торт был украшен почти в барочном стиле." }
+      ]
+    }
+  ]
+}

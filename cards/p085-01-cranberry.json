@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p085-01-cranberry",
+  "english": "cranberry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клюква"],
+      "meaning": "Маленькая кисловатая красная ягода, которая растёт на болотистых почвах; её используют для соусов, соков и десертов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cranberry sauce goes very well with turkey.", "ru": "Клюквенный соус очень хорошо сочетается с индейкой." },
+        { "en": "The cranberries were tart and bright red.", "ru": "Клюква была кислая и ярко-красная." },
+        { "en": "She made cranberry juice with a little sugar.", "ru": "Она сделала клюквенный сок с небольшим количеством сахара." }
+      ]
+    }
+  ]
+}

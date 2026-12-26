@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-14-rectangle",
+  "english": "rectangle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прямоугольник"],
+      "meaning": "Четырёхугольник, у которого все четыре угла прямые, а противоположные стороны равны. Квадрат — частный случай прямоугольника.",
+      "inBook": true,
+      "examples": [
+        { "en": "The table is a long rectangle with four right angles.", "ru": "Стол — длинный прямоугольник с четырьмя прямыми углами." },
+        { "en": "Draw a rectangle that is twice as long as it is wide.", "ru": "Нарисуйте прямоугольник, длина которого вдвое больше ширины." },
+        { "en": "The screen is a rectangle, wider than it is tall.", "ru": "Экран — прямоугольник, он шире, чем высокий." }
+      ]
+    }
+  ]
+}

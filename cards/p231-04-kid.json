@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-04-kid",
+  "english": "kid",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["козлёнок"],
+      "meaning": "Молодая коза, детёныш козы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The kid stayed close to its mother in the field.", "ru": "Козлёнок не отходил от матери в поле." },
+        { "en": "A newborn kid can stand up within an hour.", "ru": "Новорождённый козлёнок встаёт на ноги в течение часа." },
+        { "en": "The farmer fed the kid with a bottle of milk.", "ru": "Фермер кормил козлёнка молоком из бутылочки." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ребёнок", "малыш"],
+      "meaning": "Разговорное слово «ребёнок» или «подросток». В британском английском употребляется очень часто.",
+      "examples": [
+        { "en": "We took the kids to the seaside for the weekend.", "ru": "На выходные мы повезли детей на море." },
+        { "en": "My kid sister loves painting with bright colours.", "ru": "Моя младшая сестрёнка любит рисовать яркими красками." },
+        { "en": "How old is your kid now?", "ru": "Сколько лет твоему ребёнку сейчас?" }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["разыгрывать", "шутить"],
+      "meaning": "Говорить что-то несерьёзное или неправду ради шутки или чтобы обмануть в шутку.",
+      "examples": [
+        { "en": "Don't kid yourself, the exam will be hard.", "ru": "Не обманывай себя, экзамен будет трудным." },
+        { "en": "You're kidding me, the match was cancelled?", "ru": "Ты шутишь, матч отменили?" },
+        { "en": "He kidded us that he had won the lottery.", "ru": "Он разыгрывал нас, говоря, что выиграл в лотерею." }
+      ]
+    }
+  ]
+}

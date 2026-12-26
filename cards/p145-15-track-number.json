@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-15-track-number",
+  "english": "track number",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["номер пути"],
+      "meaning": "Номер пути на вокзале, с которого отправляется поезд. Его обычно указывают на табло отправлений.",
+      "inBook": true,
+      "examples": [
+        { "en": "Check the departure board for the track number.", "ru": "Посмотрите номер пути на табло отправлений." },
+        { "en": "The track number has changed, so please hurry.", "ru": "Номер пути изменился, поторопитесь." },
+        { "en": "What is the track number for the Leeds train?", "ru": "Какой номер пути у поезда на Лидс?" }
+      ]
+    }
+  ]
+}

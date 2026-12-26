@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p198-02-karate",
+  "english": "karate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карате"],
+      "meaning": "Японское боевое искусство, в котором бьют руками и ногами без оружия.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has a black belt in karate.", "ru": "У неё чёрный пояс по карате." },
+        { "en": "Karate classes are held on Tuesday evenings.", "ru": "Занятия по карате проходят по вторникам вечером." },
+        { "en": "Karate teaches self-control as well as technique.", "ru": "Карате учит самоконтролю так же, как и технике." }
+      ]
+    }
+  ]
+}

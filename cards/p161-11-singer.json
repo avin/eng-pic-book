@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p161-11-singer",
+  "english": "singer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["певица", "певец"],
+      "meaning": "Человек, который поёт, обычно профессионально, на сцене, в записи или в хоре.",
+      "inBook": true,
+      "examples": [
+        { "en": "The singer performed her new song on television.", "ru": "Певица исполнила свою новую песню по телевидению." },
+        { "en": "She is a famous singer with many fans.", "ru": "Она известная певица с множеством поклонников." },
+        { "en": "The singer sang an old love song at the wedding.", "ru": "На свадьбе певец исполнил старую песню о любви." }
+      ]
+    }
+  ]
+}

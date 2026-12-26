@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-11-french-horn",
+  "english": "French horn",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["валторна"],
+      "meaning": "Медный духовой инструмент с длинной изогнутой трубкой, расширяющейся к раструбу; звучит мягко и насыщенно.",
+      "inBook": true,
+      "examples": [
+        { "en": "The French horn has a warm, rich sound.", "ru": "Валторна звучит тепло и насыщенно." },
+        { "en": "Our school orchestra needs a French horn player.", "ru": "В нашем школьном оркестре нужен валторнист." },
+        { "en": "Her brother has played the French horn for ten years.", "ru": "Её брат играет на валторне уже десять лет." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p233-04-killer-whale",
+  "english": "killer whale",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["косатка"],
+      "meaning": "Крупный зубатый кит с чёрно-белой окраской; хищник, который охотится стаями.",
+      "inBook": true,
+      "examples": [
+        { "en": "Killer whales hunt in groups and work together.", "ru": "Косатки охотятся группами и действуют сообща." },
+        { "en": "We watched a killer whale leap out of the sea.", "ru": "Мы видели, как косатка выпрыгнула из моря." }
+      ]
+    }
+  ]
+}

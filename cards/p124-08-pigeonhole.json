@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p124-08-pigeonhole",
+  "english": "pigeonhole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ячейка для корреспонденции", "почтовая ячейка"],
+      "meaning": "Одна из маленьких ячеек на стойке в гостинице или в офисе, куда кладут письма, сообщения и ключи для конкретного человека.",
+      "inBook": true,
+      "examples": [
+        { "en": "Your letters are in your pigeonhole at reception.", "ru": "Ваши письма лежат в вашей ячейке на ресепшене." },
+        { "en": "Check your pigeonhole for messages before you go up.", "ru": "Перед тем как подняться в номер, проверьте свою ячейку на наличие сообщений." },
+        { "en": "Each member of staff has a pigeonhole in the office.", "ru": "У каждого сотрудника в офисе есть своя ячейка для корреспонденции." }
+      ]
+    }
+  ]
+}

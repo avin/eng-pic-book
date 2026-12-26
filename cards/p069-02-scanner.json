@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p069-02-scanner",
+  "english": "scanner",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "сканер"
+      ],
+      "meaning": "Устройство, которое превращает бумажный документ или фото в цифровое изображение, которое можно хранить на компьютере.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I scanned the contract and emailed it to my lawyer.",
+          "ru": "Я отсканировал договор и отправил его адвокату по почте."
+        },
+        {
+          "en": "The scanner makes a copy of each page.",
+          "ru": "Сканер делает копию каждой страницы."
+        },
+        {
+          "en": "Put the photo face down on the scanner glass.",
+          "ru": "Положите фото лицевой стороной вниз на стекло сканера."
+        }
+      ]
+    }
+  ]
+}

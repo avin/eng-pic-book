@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p252-02-cep",
+  "english": "cep",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["белый гриб", "боровик"],
+      "meaning": "Один из самых ценных съедобных грибов: у него толстая светлая ножка и коричневая шляпка; растёт в хвойных лесах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A cep is one of the most prized wild mushrooms.", "ru": "Белый гриб — один из самых ценных диких грибов." },
+        { "en": "We spent the morning looking for ceps in the pine forest.", "ru": "Всё утро мы искали белые грибы в сосновом лесу." },
+        { "en": "Dried ceps make a rich and tasty soup.", "ru": "Сушёные белые грибы дают густой и вкусный суп." }
+      ]
+    }
+  ],
+  "note": "Британское название; в американском английском обычно говорят porcini."
+}

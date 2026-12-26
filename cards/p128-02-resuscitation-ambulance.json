@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p128-02-resuscitation-ambulance",
+  "english": "resuscitation ambulance",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["реанимобиль", "машина реанимации"],
+      "meaning": "Машина скорой помощи, оборудованная для реанимации и интенсивной терапии больного во время перевозки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The resuscitation ambulance carries equipment for intensive care.", "ru": "Реанимобиль везёт оборудование для интенсивной терапии." },
+        { "en": "A resuscitation ambulance was sent to the patient with cardiac arrest.", "ru": "К пациенту с остановкой сердца отправили реанимобиль." },
+        { "en": "A doctor works inside the resuscitation ambulance with the paramedics.", "ru": "Вместе с фельдшерами в реанимобиле работает врач." }
+      ]
+    }
+  ]
+}

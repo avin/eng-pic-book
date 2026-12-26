@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p045-03-fax",
+  "english": "fax",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["факс", "факсимильное сообщение"],
+      "meaning": "Копия документа, переданная по телефонной линии с помощью факсимильного аппарата.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll send you the signed agreement by fax.", "ru": "Я пришлю вам подписанный договор по факсу." },
+        { "en": "The fax arrived in the middle of the meeting.", "ru": "Факс пришёл в середине совещания." },
+        { "en": "Did you get my fax about the order?", "ru": "Вы получили мой факс насчёт заказа?" }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["отправить по факсу", "передать по факсу"],
+      "meaning": "Отправить документ или сообщение по факсу.",
+      "examples": [
+        { "en": "Can you fax me the invoice this afternoon?", "ru": "Можете отправить мне счёт по факсу сегодня днём?" },
+        { "en": "She faxed the form to the head office.", "ru": "Она отправила бланк в главный офис по факсу." }
+      ]
+    }
+  ]
+}

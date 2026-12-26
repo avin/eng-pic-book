@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-06-box",
+  "english": "box",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ложа"],
+      "meaning": "Отдельное небольшое помещение с местами по бокам зрительного зала театра, концертного зала или цирка.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our seats were in a box near the stage.", "ru": "Наши места были в ложе рядом со сценой." },
+        { "en": "The royal family sat in the box on the left.", "ru": "Королевская семья сидела в ложе слева." },
+        { "en": "We had a private box for the whole evening.", "ru": "У нас была отдельная ложа на весь вечер." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коробка", "ящик"],
+      "meaning": "Емкость с крышкой или без нее, обычно из картона, пластика или дерева, для хранения и переноски вещей.",
+      "examples": [
+        { "en": "Put the old books in a cardboard box.", "ru": "Сложите старые книги в картонную коробку." },
+        { "en": "She packed the presents in a small wooden box.", "ru": "Она упаковала подарки в маленькую деревянную коробку." },
+        { "en": "There is a box of chocolates on the kitchen table.", "ru": "На кухонном столе стоит коробка конфет." }
+      ]
+    }
+  ]
+}

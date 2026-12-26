@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p215-12-wood",
+  "english": "wood",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бор", "роща"],
+      "meaning": "Небольшой участок леса, обычно с деревьями одной породы или с густой порослью; меньше и реже, чем forest.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is a small wood behind our house.", "ru": "За нашим домом есть небольшой лесок." },
+        { "en": "The path leads through the wood to the river.", "ru": "Тропинка ведёт через рощу к реке." },
+        { "en": "Deer often come out of the wood at dusk.", "ru": "Олени часто выходят из рощи на закате." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["древесина", "дерево"],
+      "meaning": "Материал, получаемый из срубленных деревьев; используется для строительства, мебели и дров.",
+      "examples": [
+        { "en": "The table is made of solid oak wood.", "ru": "Стол сделан из массивной дубовой древесины." },
+        { "en": "We bought a bag of wood for the fireplace.", "ru": "Мы купили мешок дров для камина." },
+        { "en": "The old floor was made of dark wood.", "ru": "Старый пол был из тёмного дерева." }
+      ]
+    }
+  ]
+}

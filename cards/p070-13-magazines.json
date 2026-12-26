@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-13-magazines",
+  "english": "magazines",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["журналы"],
+      "meaning": "Периодическое издание в мягкой обложке с фотографиями и статьями на разные темы: моду, спорт, кулинарию, технику.",
+      "inBook": true,
+      "examples": [
+        { "en": "I always read a magazine while I wait for the bus.", "ru": "Пока жду автобус, я всегда читаю журнал." },
+        { "en": "There are lots of magazines on the table in the waiting room.", "ru": "В приёмной на столе много журналов." },
+        { "en": "She subscribes to two monthly magazines about gardening.", "ru": "Она выписывает два ежемесячных журнала о садоводстве." }
+      ]
+    }
+  ]
+}

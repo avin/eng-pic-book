@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-05-safety-pin",
+  "english": "safety pin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["английская булавка", "булавка"],
+      "meaning": "Булавка с пружинкой и защитным колпачком на острие, которой скрепляют ткань, не давая уколоть.",
+      "inBook": true,
+      "examples": [
+        { "en": "She fixed the torn hem with a safety pin.", "ru": "Она закрепила порванный подол английской булавкой." },
+        { "en": "He fastened his jacket with a safety pin.", "ru": "Он застегнул куртку на английскую булавку." },
+        { "en": "I always carry a safety pin in my purse.", "ru": "Я всегда ношу с собой булавку в кошельке." }
+      ]
+    }
+  ]
+}

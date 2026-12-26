@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-07-hallway",
+  "english": "hallway",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прихожая", "коридор"],
+      "meaning": "Помещение сразу за входной дверью, от которого ведут двери в другие комнаты и часто лестница.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hang your coat up in the hallway.", "ru": "Повесьте пальто в прихожей." },
+        { "en": "The stairs start at the end of the hallway.", "ru": "Лестница начинается в конце коридора." },
+        { "en": "I left my keys on the table in the hallway.", "ru": "Я оставил ключи на столике в прихожей." }
+      ]
+    }
+  ]
+}

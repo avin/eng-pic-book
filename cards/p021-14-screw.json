@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-14-screw",
+  "english": "screw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шуруп", "винт"],
+      "meaning": "Металлический стержень с резьбой и головкой, который ввинчивают отвёрткой, чтобы скрепить детали; в отличие от гвоздя его можно вывинтить.",
+      "inBook": true,
+      "examples": [
+        { "en": "Drive the screw into the wood with a screwdriver.", "ru": "Ввинтите шуруп в дерево отвёрткой." },
+        { "en": "This screw is too long for the shelf.", "ru": "Этот шуруп слишком длинный для полки." },
+        { "en": "He lost a screw under the sofa.", "ru": "Он потерял шуруп под диваном." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["привинчивать", "прикручивать"],
+      "meaning": "Закреплять что-либо шурупом или винтом, ввинчивая его.",
+      "examples": [
+        { "en": "Screw the bracket to the wall.", "ru": "Прикрутите кронштейн к стене." },
+        { "en": "She screwed the lid back on the jar.", "ru": "Она завинтила крышку банки обратно." },
+        { "en": "Screw the hinges on firmly before you hang the door.", "ru": "Крепко привинтите петли, прежде чем вешать дверь." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "have a screw loose", "ru": "у него винтика не хватает" }
+  ]
+}

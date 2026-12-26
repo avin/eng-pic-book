@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-12-galaxy",
+  "english": "galaxy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["галактика"],
+      "meaning": "Огромная система из звёзд, газа и пыли, связанных силой тяготения; во Вселенной их миллиарды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our galaxy contains billions of stars.", "ru": "В нашей галактике миллиарды звёзд." },
+        { "en": "Astronomers have discovered thousands of new galaxies.", "ru": "Астрономы открыли тысячи новых галактик." },
+        { "en": "In the photo, the galaxy looks like a bright spiral.", "ru": "На снимке галактика похожа на яркую спираль." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-06-wrestler",
+  "english": "wrestler",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["борец"],
+      "meaning": "Спортсмен, который участвует в борьбе и старается положить соперника на лопатки или победить его по очкам.",
+      "inBook": true,
+      "examples": [
+        { "en": "The young wrestler won the regional title.", "ru": "Молодой борец выиграл региональный титул." },
+        { "en": "Every wrestler warms up before the bout.", "ru": "Каждый борец разминается перед схваткой." },
+        { "en": "She started training as a wrestler at ten.", "ru": "Она начала тренироваться как борец в десять лет." }
+      ]
+    }
+  ]
+}

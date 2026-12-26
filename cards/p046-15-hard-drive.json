@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-15-hard-drive",
+  "english": "hard drive",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жёсткий диск", "винчестер"],
+      "meaning": "Внутреннее устройство компьютера, на котором хранятся программы и файлы. Данные сохраняются даже после выключения.",
+      "inBook": true,
+      "examples": [
+        { "en": "My hard drive is full, so I need to delete old photos.", "ru": "Жёсткий диск заполнен, поэтому мне нужно удалить старые фото." },
+        { "en": "Save a backup copy on an external hard drive.", "ru": "Сохраните резервную копию на внешнем жёстком диске." },
+        { "en": "The computer's hard drive failed last night.", "ru": "Жёсткий диск компьютера сломался прошлой ночью." }
+      ]
+    }
+  ]
+}

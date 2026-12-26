@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-12-fish",
+  "english": "Fish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Рыбы"],
+      "meaning": "Двенадцатый, последний знак зодиака, примерно с 19 февраля по 20 марта; люди, родившиеся в это время, тоже называются рыбами.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fish are said to be kind and imaginative.", "ru": "Говорят, Рыбы добрые и мечтательные." },
+        { "en": "My sister is a Fish; her birthday is in March.", "ru": "Моя сестра Рыбы, у неё день рождения в марте." },
+        { "en": "Are you a Fish or a Ram?", "ru": "Ты Рыбы или Овен?" }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рыба"],
+      "meaning": "Животное, которое живёт в воде, дышит жабрами и плавает с помощью плавников.",
+      "examples": [
+        { "en": "The fish swam quickly between the rocks.", "ru": "Рыба быстро проплыла между камнями." },
+        { "en": "We caught three fish at the lake.", "ru": "На озере мы поймали трёх рыб." },
+        { "en": "Fish is good for your heart.", "ru": "Рыба полезна для сердца." }
+      ]
+    }
+  ]
+}

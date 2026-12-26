@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p099-02-roll",
+  "english": "roll",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["булочка", "рулет"],
+      "meaning": "Небольшая круглая или продолговатая булочка, в которую обычно кладут начинку для бутерброда.",
+      "inBook": true,
+      "examples": [
+        { "en": "I had a cheese roll for lunch.", "ru": "На обед я съел булочку с сыром." },
+        { "en": "Could I have a warm roll with the soup?", "ru": "Можно мне тёплую булочку к супу?" },
+        { "en": "The sandwich was served in a crusty roll.", "ru": "Бутерброд подали в хрустящей булочке." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рулон"],
+      "meaning": "Бумага, ткань или плёнка, свёрнутые в трубку.",
+      "examples": [
+        { "en": "Please buy a roll of kitchen paper.", "ru": "Пожалуйста, купи рулон кухонной бумаги." },
+        { "en": "He unrolled a roll of wallpaper on the floor.", "ru": "Он развернул рулон обоев на полу." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["катить", "катиться"],
+      "meaning": "Двигаться, перекатываясь, или катить что-то по поверхности; также раскатывать тесто.",
+      "examples": [
+        { "en": "The ball rolled under the sofa.", "ru": "Мяч закатился под диван." },
+        { "en": "Roll the dough into a long, thin sheet.", "ru": "Раскатайте тесто в длинный тонкий лист." },
+        { "en": "She rolled over and went back to sleep.", "ru": "Она перевернулась на другой бок и снова уснула." }
+      ]
+    }
+  ]
+}

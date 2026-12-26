@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p120-01-fried-potatoes",
+  "english": "fried potatoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "жареный картофель",
+        "жареная картошка"
+      ],
+      "meaning": "Нарезанный картофель, обжаренный в масле на сковороде или во фритюре; подаётся как гарнир или отдельное блюдо.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Fried potatoes with onions make a filling breakfast.",
+          "ru": "Жареный картофель с луком — сытный завтрак."
+        },
+        {
+          "en": "The fried potatoes were crispy outside and soft inside.",
+          "ru": "Жареный картофель был хрустящим снаружи и мягким внутри."
+        },
+        {
+          "en": "We ordered steak with fried potatoes and a salad.",
+          "ru": "Мы заказали стейк с жареным картофелем и салатом."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском картофель фри называется chips, а не french fries, как в американском."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p080-02-mushroom",
+  "english": "mushroom",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гриб", "шампиньон"],
+      "meaning": "Съедобный грибок с шляпкой и ножкой; его жарят, тушат или добавляют в супы и соусы. В магазинах чаще всего продают шампиньоны.",
+      "inBook": true,
+      "examples": [
+        { "en": "Slice the mushrooms and fry them in butter.", "ru": "Нарежьте грибы и обжарьте их на сливочном масле." },
+        { "en": "Mushroom soup is creamy and warming on a cold day.", "ru": "Грибной суп сливочный и согревающий в холодный день." },
+        { "en": "We picked wild mushrooms in the forest last autumn.", "ru": "Прошлой осенью мы собирали дикие грибы в лесу." }
+      ]
+    }
+  ]
+}

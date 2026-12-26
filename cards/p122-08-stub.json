@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p122-08-stub",
+  "english": "stub",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["корешок квитанции", "корешок", "талон"],
+      "meaning": "Отрывная часть чека, квитанции или чековой книжки, которая остаётся у владельца как запись.",
+      "inBook": true,
+      "examples": [
+        { "en": "Keep the stub as proof of your payment.", "ru": "Сохраните корешок как подтверждение оплаты." },
+        { "en": "She tore the cheque out of the book and kept the stub.", "ru": "Она вырвала чек из книжки и оставила корешок." },
+        { "en": "The stub shows the date and amount of each deposit.", "ru": "На корешке указаны дата и сумма каждого вклада." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["окурок"],
+      "meaning": "Короткий остаток сигареты, который курильщик тушит и выбрасывает.",
+      "examples": [
+        { "en": "He threw the cigarette stub into the bin.", "ru": "Он бросил окурок в урну." },
+        { "en": "There were cigarette stubs all over the pavement.", "ru": "По всему тротуару валялись окурки." },
+        { "en": "Please pick up your stub before you leave the park.", "ru": "Пожалуйста, подберите окурок, прежде чем уйти из парка." }
+      ]
+    }
+  ]
+}

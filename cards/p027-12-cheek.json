@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p027-12-cheek",
+  "english": "cheek",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["щека"],
+      "meaning": "Мягкая часть лица ниже глаза, по обе стороны от носа.",
+      "inBook": true,
+      "examples": [
+        { "en": "She kissed him on the cheek.", "ru": "Она поцеловала его в щёку." },
+        { "en": "The baby has round, rosy cheeks.", "ru": "У малыша круглые румяные щёки." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["наглость", "дерзость"],
+      "meaning": "Нахальное, бесцеремонное поведение; неуважение к другим.",
+      "examples": [
+        { "en": "What a cheek! You’ve eaten my lunch.", "ru": "Ну и наглость! Ты съел мой обед." },
+        { "en": "He had the cheek to ask for a pay rise after one week.", "ru": "Он хватил наглости попросить прибавку к зарплате через неделю." }
+      ]
+    }
+  ]
+}

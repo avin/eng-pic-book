@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p246-12-oak",
+  "english": "oak",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дуб"],
+      "meaning": "Крупное дерево с твёрдой древесиной и желудями. Его ценят за прочность и используют для мебели и строительства.",
+      "inBook": true,
+      "examples": [
+        { "en": "The old oak in the park is over two hundred years old.", "ru": "Старому дубу в парке больше двухсот лет." },
+        { "en": "They built the table from solid oak.", "ru": "Они сделали стол из цельного дуба." }
+      ]
+    }
+  ]
+}

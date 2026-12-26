@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p045-08-desk",
+  "english": "desk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["письменный стол"],
+      "meaning": "Стол для работы, письма или учёбы, часто с ящиками.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sat at her desk and started writing.", "ru": "Она села за письменный стол и начала писать." },
+        { "en": "The desk is covered with papers and coffee cups.", "ru": "Письменный стол завален бумагами и кофейными чашками." },
+        { "en": "Keep your desk tidy so you can find things quickly.", "ru": "Держите письменный стол в порядке, чтобы быстро находить вещи." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стойка", "стойка регистрации"],
+      "meaning": "Длинный стол в гостинице, банке или офисе, за которым администратор или служащий принимает посетителей.",
+      "examples": [
+        { "en": "Ask at the reception desk for your room key.", "ru": "Спросите ключ от номера на стойке регистрации." },
+        { "en": "Please wait at the front desk until someone comes.", "ru": "Подождите у стойки администратора, пока кто-нибудь не подойдёт." }
+      ]
+    }
+  ]
+}

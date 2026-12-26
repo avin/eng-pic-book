@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p120-04-rice",
+  "english": "rice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рис"],
+      "meaning": "Зерно злакового растения, которое варят или жарят; основа многих блюд в разных странах мира.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had chicken curry with boiled rice.", "ru": "Мы ели куриное карри с отварным рисом." },
+        { "en": "Rice is a cheap and filling side dish.", "ru": "Рис — дешёвый и сытный гарнир." },
+        { "en": "Stir the rice so that it doesn't stick to the pan.", "ru": "Помешай рис, чтобы он не пристал к кастрюле." }
+      ]
+    }
+  ]
+}

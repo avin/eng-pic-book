@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-12-tomatoes",
+  "english": "tomatoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["помидоры", "томаты"],
+      "meaning": "Красные или жёлтые сочные плоды, которые едят сырыми или готовят; в кулинарии их относят к овощам.",
+      "inBook": true,
+      "examples": [
+        { "en": "Slice the tomatoes and put them on the sandwich.", "ru": "Нарежьте помидоры и положите их на бутерброд." },
+        { "en": "Tomatoes grow well in a sunny greenhouse.", "ru": "Помидоры хорошо растут в солнечной теплице." },
+        { "en": "Baked beans and grilled tomatoes make a classic English breakfast.", "ru": "Бобы в томатном соусе и жареные помидоры — классический английский завтрак." }
+      ]
+    }
+  ]
+}

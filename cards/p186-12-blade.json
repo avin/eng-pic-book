@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-12-blade",
+  "english": "blade",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клинок", "лезвие"],
+      "meaning": "Режущая или колющая часть меча, шпаги или ножа: полоса стали с острым краем.",
+      "inBook": true,
+      "examples": [
+        { "en": "The blade of the sword was bright and sharp.", "ru": "Клинок меча был блестящим и острым." },
+        { "en": "He sharpened the blade of the kitchen knife.", "ru": "Он наточил лезвие кухонного ножа." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лопасть"],
+      "meaning": "Плоская часть вентилятора, винта или весла, которая при движении толкает воздух или воду.",
+      "examples": [
+        { "en": "One blade of the fan was bent and rattled loudly.", "ru": "Одна лопасть вентилятора погнулась и громко дребезжала." },
+        { "en": "The rower dipped the blade into the water.", "ru": "Гребец опустил лопасть весла в воду." }
+      ]
+    }
+  ]
+}

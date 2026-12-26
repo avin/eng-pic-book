@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-03-green",
+  "english": "green",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грин"],
+      "meaning": "В гольфе — ровно подстриженный участок травы вокруг лунки, на котором мяч катят к ней.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ball rolled onto the green and stopped near the hole.", "ru": "Мяч выкатился на грин и остановился рядом с лункой." },
+        { "en": "Be gentle with your putt on the fast green.", "ru": "На быстром грине бей по мячу мягко." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лужайка", "газон"],
+      "meaning": "Участок ровной травы в парке или деревне, где люди гуляют, сидят или играют.",
+      "examples": [
+        { "en": "The children played football on the village green.", "ru": "Дети играли в футбол на деревенской лужайке." },
+        { "en": "We had a picnic on the green in the park.", "ru": "Мы устроили пикник на лужайке в парке." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["зелёный"],
+      "meaning": "Цвета травы или листьев.",
+      "examples": [
+        { "en": "She wore a green jumper to school.", "ru": "Она пришла в школу в зелёном свитере." },
+        { "en": "The hills looked bright green after the rain.", "ru": "После дождя холмы стали ярко-зелёными." }
+      ]
+    }
+  ]
+}

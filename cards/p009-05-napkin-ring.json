@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-05-napkin-ring",
+  "english": "napkin ring",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кольцо для салфетки", "держатель для салфетки"],
+      "meaning": "Небольшое кольцо, в которое вставляют свёрнутую салфетку, чтобы она не разворачивалась на столе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Each guest had a silver napkin ring with their name on it.", "ru": "У каждого гостя было серебряное кольцо для салфетки с именем." },
+        { "en": "She rolled the napkin and slipped it through a napkin ring.", "ru": "Она свернула салфетку и продела её в кольцо." },
+        { "en": "The wooden napkin rings match the table.", "ru": "Деревянные кольца для салфеток подходят к столу." }
+      ]
+    }
+  ]
+}

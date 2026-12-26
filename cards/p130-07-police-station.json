@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-07-police-station",
+  "english": "police station",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["полицейский участок"],
+      "meaning": "Здание полиции, куда можно прийти, чтобы сообщить о преступлении или пропаже вещей.",
+      "inBook": true,
+      "examples": [
+        { "en": "I had to go to the police station to report my stolen bike.", "ru": "Мне пришлось пойти в полицейский участок, чтобы заявить о краже велосипеда." },
+        { "en": "The police station is just round the corner from the library.", "ru": "Полицейский участок находится за углом от библиотеки." }
+      ]
+    }
+  ]
+}

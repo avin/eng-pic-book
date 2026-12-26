@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p118-11-in-sauce",
+  "english": "in sauce",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["под соусом", "в соусе"],
+      "meaning": "О блюде из мяса, рыбы или овощей, которое подано или приготовлено в соусе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The chicken was served in a rich mushroom sauce.", "ru": "Курицу подали в насыщенном грибном соусе." },
+        { "en": "We often have meatballs in sauce with rice.", "ru": "Мы часто едим фрикадельки в соусе с рисом." },
+        { "en": "Fish in sauce tastes better with fresh bread.", "ru": "Рыба под соусом вкуснее со свежим хлебом." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-04-art-deco",
+  "english": "art deco",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ар-деко"],
+      "meaning": "Декоративный стиль 1920–1930-х годов: геометрические формы, зигзаги, солнечные лучи и дорогие материалы, например хром и полированное дерево.",
+      "inBook": true,
+      "examples": [
+        { "en": "The old cinema has an art deco ceiling with sunburst patterns.", "ru": "В старом кинотеатре потолок в стиле ар-деко с узорами-лучами." },
+        { "en": "She bought a silver art deco mirror at the antique market.", "ru": "На блошином рынке она купила серебряное зеркало в стиле ар-деко." }
+      ]
+    }
+  ]
+}

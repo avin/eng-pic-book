@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-16-bath-towel",
+  "english": "bath towel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["банное полотенце"],
+      "meaning": "Большое полотенце для вытирания всего тела после купания или душа.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wrapped herself in a large bath towel.", "ru": "Она завернулась в большое банное полотенце." },
+        { "en": "Hang your bath towel on the rail so it can dry.", "ru": "Повесь банное полотенце на перекладину, чтобы оно высохло." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-18-tusk",
+  "english": "tusk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бивень"],
+      "meaning": "Длинный острый зуб, который у некоторых животных, например слонов, моржей и кабанов, вырастает наружу изо рта.",
+      "inBook": true,
+      "examples": [
+        { "en": "The elephant's tusks were long and curved.", "ru": "Бивни слона были длинными и изогнутыми." },
+        { "en": "Walruses use their tusks to haul themselves onto the ice.", "ru": "Моржи используют бивни, чтобы выбираться на лёд." },
+        { "en": "Ivory comes from the tusks of elephants.", "ru": "Слоновая кость получается из бивней слонов." }
+      ]
+    }
+  ]
+}

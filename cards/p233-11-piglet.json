@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p233-11-piglet",
+  "english": "piglet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поросёнок"],
+      "meaning": "Маленький детёныш свиньи.",
+      "inBook": true,
+      "examples": [
+        { "en": "The piglet squealed when we lifted it off the straw.", "ru": "Поросёнок взвизгнул, когда мы подняли его с соломы." },
+        { "en": "Three piglets were born at the farm last night.", "ru": "Прошлой ночью на ферме родились три поросёнка." }
+      ]
+    }
+  ]
+}

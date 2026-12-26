@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-02-rasher",
+  "english": "rasher",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свиная корейка", "ломтик бекона"],
+      "meaning": "Тонкий ломтик бекона, обычно из свиной корейки. Так говорят в Британии, когда речь идёт о порции бекона на завтрак.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like two rashers of bacon with my eggs.", "ru": "Мне, пожалуйста, два ломтика бекона к яйцам." },
+        { "en": "Fry the rashers until they are crispy.", "ru": "Обжаривайте ломтики бекона, пока они не станут хрустящими." },
+        { "en": "A full English breakfast includes sausages, beans and rashers.", "ru": "Полный английский завтрак включает сосиски, фасоль и бекон." }
+      ]
+    }
+  ],
+  "note": "Британское слово; в американском английском такой ломтик называют strip of bacon."
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p110-02-pay-v",
+  "english": "pay (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": [
+        "платить",
+        "заплатить"
+      ],
+      "meaning": "Передать деньги за товар или услугу, например за еду в ресторане. Чаще говорят pay for: заплатить за что-то.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Can I pay by card, or do you only take cash?",
+          "ru": "Я могу заплатить картой или вы принимаете только наличные?"
+        },
+        {
+          "en": "We asked for the bill because we wanted to pay for the meal.",
+          "ru": "Мы попросили счёт, потому что хотели заплатить за ужин."
+        }
+      ]
+    }
+  ]
+}

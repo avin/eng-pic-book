@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-09-stratosphere",
+  "english": "stratosphere",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стратосфера"],
+      "meaning": "Слой атмосферы над тропосферой, где находится озоновый слой и почти не бывает облаков и вертикальных потоков воздуха.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ozone layer sits in the stratosphere.", "ru": "Озоновый слой находится в стратосфере." },
+        { "en": "Some jets fly in the lower stratosphere.", "ru": "Некоторые самолёты летают в нижней стратосфере." },
+        { "en": "Weather balloons can rise into the stratosphere.", "ru": "Метеорологические зонды могут подниматься в стратосферу." }
+      ]
+    }
+  ]
+}

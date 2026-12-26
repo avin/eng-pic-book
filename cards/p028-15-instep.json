@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-15-instep",
+  "english": "instep",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подъём", "подъём стопы"],
+      "meaning": "Верхняя выпуклая часть стопы между пальцами и лодыжкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has a high instep, so her shoes always feel tight.", "ru": "У неё высокий подъём стопы, поэтому обувь всегда кажется тесной." },
+        { "en": "He bruised his instep when a box fell on his foot.", "ru": "Он ушиб подъём стопы, когда ему на ногу упала коробка." }
+      ]
+    }
+  ]
+}

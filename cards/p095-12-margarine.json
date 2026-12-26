@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-12-margarine",
+  "english": "margarine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["маргарин"],
+      "meaning": "Заменитель сливочного масла из растительных жиров; его намазывают на хлеб и используют для выпечки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use margarine instead of butter if you're vegan.", "ru": "Если вы веган, используйте маргарин вместо сливочного масла." },
+        { "en": "She spread a thin layer of margarine on the bread.", "ru": "Она намазала хлеб тонким слоем маргарина." },
+        { "en": "Rub the margarine into the flour for the pastry.", "ru": "Втрите маргарин в муку для теста." }
+      ]
+    }
+  ]
+}

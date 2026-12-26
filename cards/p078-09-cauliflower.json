@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-09-cauliflower",
+  "english": "cauliflower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цветная капуста"],
+      "meaning": "Капуста с плотной белой головкой из соцветий; её варят, жарят или запекают, часто с сыром.",
+      "inBook": true,
+      "examples": [
+        { "en": "Roast the cauliflower with garlic until golden.", "ru": "Запеките цветную капусту с чесноком до золотистого цвета." },
+        { "en": "Cauliflower cheese is a classic British side dish.", "ru": "Цветная капуста под сыром — классический британский гарнир." },
+        { "en": "He does not like cauliflower at all.", "ru": "Он совсем не любит цветную капусту." }
+      ]
+    }
+  ]
+}

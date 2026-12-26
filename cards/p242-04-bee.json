@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-04-bee",
+  "english": "bee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пчела"],
+      "meaning": "Насекомое с полосатым брюшком, которое собирает нектар с цветов и делает мёд.",
+      "inBook": true,
+      "examples": [
+        { "en": "A bee buzzed around the flowers in the garden.", "ru": "Пчела жужжала над цветами в саду." },
+        { "en": "Bees collect nectar to make honey.", "ru": "Пчёлы собирают нектар, чтобы делать мёд." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "have a bee in your bonnet", "ru": "быть одержимым какой-то идеей" }
+  ]
+}

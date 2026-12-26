@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-17-turkey",
+  "english": "turkey",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["индюк"],
+      "meaning": "Крупная домашняя птица с голой синеватой головой и красным наростом на шее; её разводят на ферме, а в Британии часто едят на Рождество.",
+      "inBook": true,
+      "examples": [
+        { "en": "The farmer keeps a dozen turkeys in the field behind the barn.", "ru": "Фермер держит за сараем дюжину индюков." },
+        { "en": "We always have roast turkey on Christmas Day.", "ru": "На Рождество у нас всегда жареная индейка." },
+        { "en": "The male turkey spread its tail to impress the hens.", "ru": "Самец-индюк растопырил хвост, чтобы произвести впечатление на кур." }
+      ]
+    }
+  ]
+}

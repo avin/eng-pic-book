@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-02-rhinoceros",
+  "english": "rhinoceros",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["носорог"],
+      "meaning": "Крупное толстокожее животное с одним или двумя рогами на носу; живёт в Африке и Азии.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rhinoceros wallowed in the mud by the river.", "ru": "Носорог валялся в грязи у реки." },
+        { "en": "A white rhinoceros has a wide, square mouth.", "ru": "У белого носорога широкая квадратная пасть." },
+        { "en": "Rhinoceroses are endangered because of illegal hunting for their horns.", "ru": "Носороги находятся под угрозой исчезновения из-за браконьерской охоты за рогами." }
+      ]
+    }
+  ]
+}

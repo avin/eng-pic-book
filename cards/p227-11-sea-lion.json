@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-11-sea-lion",
+  "english": "sea lion",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["морской лев"],
+      "meaning": "Крупное ушастое морское млекопитающее с короткой шерстью; в отличие от тюленя умеет поворачивать задние ласты и ходить по суше.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sea lion barked at the tourists on the pier.", "ru": "Морской лев лаял на туристов на пристани." },
+        { "en": "Sea lions can walk on land using their front flippers.", "ru": "Морские львы могут ходить по суше, опираясь на передние ласты." },
+        { "en": "We watched a sea lion balance a ball on its nose.", "ru": "Мы смотрели, как морской лев держит мяч на носу." }
+      ]
+    }
+  ]
+}

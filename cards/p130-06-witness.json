@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-06-witness",
+  "english": "witness",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свидетель"],
+      "meaning": "Человек, который видел преступление или происшествие и может рассказать о нём в суде или полиции.",
+      "inBook": true,
+      "examples": [
+        { "en": "A witness saw the car leave the scene.", "ru": "Свидетель видел, как машина уехала с места происшествия." },
+        { "en": "The witness described the man in a grey coat.", "ru": "Свидетель описал мужчину в сером пальто." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["видеть", "быть свидетелем"],
+      "meaning": "Видеть какое-либо событие собственными глазами, особенно важное или необычное.",
+      "examples": [
+        { "en": "The teacher witnessed the whole argument in the playground.", "ru": "Учитель своими глазами видел весь спор на площадке." },
+        { "en": "Hundreds of tourists witnessed the eruption.", "ru": "Сотни туристов стали свидетелями извержения." }
+      ]
+    }
+  ]
+}

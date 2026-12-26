@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-01-chuck",
+  "english": "chuck",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["патрон"],
+      "meaning": "Зажимное устройство на дрели или станке, в которое вставляют сверло или другую насадку и закрепляют его.",
+      "inBook": true,
+      "examples": [
+        { "en": "Tighten the chuck to hold the drill bit firmly.", "ru": "Затяните патрон, чтобы сверло держалось крепко." },
+        { "en": "The chuck on this drill keeps slipping.", "ru": "Патрон этой дрели постоянно проскальзывает." }
+      ]
+    }
+  ]
+}

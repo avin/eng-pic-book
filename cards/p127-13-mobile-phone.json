@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-13-mobile-phone",
+  "english": "mobile phone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мобильный телефон", "мобильник", "сотовый телефон"],
+      "meaning": "Портативный телефон, который работает без провода в любом месте, где есть сеть.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please switch off your mobile phone during the film.", "ru": "Пожалуйста, выключите мобильный телефон во время фильма." },
+        { "en": "I left my mobile phone on the train.", "ru": "Я оставил мобильный телефон в поезде." },
+        { "en": "She sent me a text from her mobile phone.", "ru": "Она отправила мне сообщение с мобильного телефона." }
+      ]
+    }
+  ],
+  "note": "В американском английском говорят cell phone."
+}

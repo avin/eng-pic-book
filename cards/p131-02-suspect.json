@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p131-02-suspect",
+  "english": "suspect",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подозреваемый"],
+      "meaning": "Человек, которого полиция подозревает в совершении преступления, но ещё не признала виновным.",
+      "inBook": true,
+      "examples": [
+        { "en": "The police arrested the suspect late last night.", "ru": "Полиция арестовала подозреваемого поздно ночью." },
+        { "en": "The suspect was seen leaving the bank in a grey van.", "ru": "Подозреваемого видели, когда он выходил из банка в сером фургоне." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["подозревать"],
+      "meaning": "Думать, что кто-то виноват или что что-то не так, часто без явных доказательств.",
+      "examples": [
+        { "en": "I suspect he has taken the money from the drawer.", "ru": "Я подозреваю, что он взял деньги из ящика." },
+        { "en": "We suspect the milk has gone off.", "ru": "Мы подозреваем, что молоко испортилось." }
+      ]
+    }
+  ]
+}

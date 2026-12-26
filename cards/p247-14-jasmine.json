@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-14-jasmine",
+  "english": "jasmine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жасмин"],
+      "meaning": "Вьющийся кустарник с очень душистыми белыми или жёлтыми цветками. Его часто сажают у дома; из цветков делают чай и духи.",
+      "inBook": true,
+      "examples": [
+        { "en": "The jasmine climbing the wall smells wonderful in the evening.", "ru": "Жасмин, вьющийся по стене, чудесно пахнет по вечерам." },
+        { "en": "She drank a cup of green tea scented with jasmine.", "ru": "Она пила зелёный чай с ароматом жасмина." }
+      ]
+    }
+  ]
+}

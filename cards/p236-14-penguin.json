@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-14-penguin",
+  "english": "penguin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пингвин"],
+      "meaning": "Нелетающая морская птица с чёрно-белым оперением; отлично плавает и ныряет, живёт в холодных южных морях.",
+      "inBook": true,
+      "examples": [
+        { "en": "The penguins waddled across the ice towards the sea.", "ru": "Пингвины переваливались по льду к морю." },
+        { "en": "Emperor penguins huddle together to keep warm.", "ru": "Императорские пингвины сбиваются в кучу, чтобы согреться." },
+        { "en": "A penguin dived into the water and swam quickly away.", "ru": "Пингвин нырнул в воду и быстро уплыл." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-06-microlight",
+  "english": "microlight",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сверхлёгкий самолёт", "сверхлёгкий летательный аппарат"],
+      "meaning": "Очень лёгкий одно- или двухместный самолёт с небольшим мотором. Его обычно используют для любительских полётов.",
+      "inBook": true,
+      "examples": [
+        { "en": "He bought a microlight and flies it at weekends.", "ru": "Он купил сверхлёгкий самолёт и летает на нём по выходным." },
+        { "en": "A microlight has room for only two people.", "ru": "В сверхлёгком самолёте есть место только для двоих." },
+        { "en": "The microlight circled the farm before landing in the field.", "ru": "Сверхлёгкий самолёт кружил над фермой, прежде чем сесть в поле." }
+      ]
+    }
+  ],
+  "note": "В британском английском говорят microlight, в американском чаще ultralight."
+}

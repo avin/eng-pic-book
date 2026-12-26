@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-06-olives",
+  "english": "olives",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["оливки", "маслины"],
+      "meaning": "Плоды оливкового дерева, которые маринуют или солят. Их часто подают к коктейлям, например к мартини.",
+      "inBook": true,
+      "examples": [
+        { "en": "A martini often comes with a green olive.", "ru": "Мартини часто подают с зелёной оливкой." },
+        { "en": "I don't like the taste of black olives.", "ru": "Мне не нравится вкус чёрных оливок." }
+      ]
+    }
+  ]
+}

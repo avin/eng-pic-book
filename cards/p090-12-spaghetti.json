@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p090-12-spaghetti",
+  "english": "spaghetti",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спагетти"],
+      "meaning": "Длинные тонкие макаронные палочки круглого сечения, которые варят и подают с соусами, в том числе томатным и мясным.",
+      "inBook": true,
+      "examples": [
+        { "en": "Spaghetti bolognese is her favourite dinner.", "ru": "Спагетти болоньезе — её любимый ужин." },
+        { "en": "Cook the spaghetti until it is just tender.", "ru": "Варите спагетти до состояния «аль денте», то есть чуть упругими." },
+        { "en": "He twirled the spaghetti round his fork.", "ru": "Он накрутил спагетти на вилку." }
+      ]
+    }
+  ]
+}

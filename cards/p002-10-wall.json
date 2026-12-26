@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p002-10-wall",
+  "english": "wall",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стена", "стенка"],
+      "meaning": "Вертикальная поверхность, которая отделяет одно помещение от другого или ограждает территорию.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hang the picture on the wall above the sofa.", "ru": "Повесьте картину на стену над диваном." },
+        { "en": "The garden is surrounded by a high stone wall.", "ru": "Сад окружён высокой каменной стеной." },
+        { "en": "There was a crack in the wall of the kitchen.", "ru": "В стене кухни была трещина." }
+      ]
+    }
+  ]
+}

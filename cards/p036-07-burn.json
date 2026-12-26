@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-07-burn",
+  "english": "burn",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ожог"],
+      "meaning": "Повреждение кожи от огня, горячего предмета, пара или химического вещества.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has a small burn on her hand from the oven.", "ru": "У неё небольшой ожог на руке от духовки." },
+        { "en": "Hold the burn under cold water for ten minutes.", "ru": "Держите ожог под холодной водой десять минут." },
+        { "en": "Do not pop the blisters from a burn.", "ru": "Не лопайте пузыри от ожога." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["обжечь", "гореть"],
+      "meaning": "Повредить кожу огнём или горячим предметом; также гореть, давать пламя или жар.",
+      "examples": [
+        { "en": "Be careful, the soup will burn your tongue.", "ru": "Осторожно, суп обожжёт тебе язык." },
+        { "en": "The candles burned all night.", "ru": "Свечи горели всю ночь." },
+        { "en": "I burned my fingers on the hot pan.", "ru": "Я обжёг пальцы о горячую сковородку." }
+      ]
+    }
+  ]
+}

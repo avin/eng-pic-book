@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-06-virgin",
+  "english": "Virgin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Дева"],
+      "meaning": "Шестой знак зодиака, примерно с 23 августа по 22 сентября; люди, родившиеся в это время, тоже называются девами.",
+      "inBook": true,
+      "examples": [
+        { "en": "My aunt is a Virgin and very well organised.", "ru": "Моя тётя Дева и очень аккуратная." },
+        { "en": "Virgins are said to be practical and careful.", "ru": "Говорят, Девы практичные и внимательные." },
+        { "en": "Mark's birthday is in September, so he is a Virgin.", "ru": "День рождения Марка в сентябре, поэтому он Дева." }
+      ]
+    }
+  ]
+}

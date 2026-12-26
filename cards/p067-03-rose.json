@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p067-03-rose",
+  "english": "rose",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["роза"],
+      "meaning": "Колючий кустарник с душистыми цветами; сами цветы, которые часто дарят как знак любви или внимания.",
+      "inBook": true,
+      "examples": [
+        { "en": "He gave her a single red rose on her birthday.", "ru": "На день рождения он подарил ей одну красную розу." },
+        { "en": "Roses need plenty of sun and regular watering.", "ru": "Розам нужно много солнца и регулярный полив." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-05-envelope",
+  "english": "envelope",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["конверт"],
+      "meaning": "Бумажный конверт, в котором отправляют письмо или документ.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put the cheque in an envelope and sealed it.", "ru": "Она положила чек в конверт и запечатала его." },
+        { "en": "Write the address clearly on the envelope.", "ru": "Напишите адрес на конверте разборчиво." },
+        { "en": "The envelope arrived with no return address.", "ru": "Конверт пришёл без обратного адреса." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-12-sedge",
+  "english": "sedge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["осока"],
+      "meaning": "Травянистое растение с узкими острыми листьями, которое растёт по берегам водоёмов и на болотах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sedge grows along the wet banks of the river.", "ru": "Осока растёт по влажным берегам реки." },
+        { "en": "Be careful, the edges of sedge leaves can cut your fingers.", "ru": "Осторожно, края листьев осоки могут порезать пальцы." },
+        { "en": "Ducklings hid among the tall sedge.", "ru": "Утята прятались в высокой осоке." }
+      ]
+    }
+  ]
+}

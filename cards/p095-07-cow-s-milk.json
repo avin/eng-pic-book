@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-07-cow-s-milk",
+  "english": "cow’s milk",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["коровье молоко"],
+      "meaning": "Молоко коров — самый распространённый вид молока; в отличие от козьего или растительного.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cow’s milk is the most common kind in Britain.", "ru": "Коровье молоко — самое распространённое в Британии." },
+        { "en": "I drink cow’s milk, but my sister prefers oat milk.", "ru": "Я пью коровье молоко, а сестра предпочитает овсяное." },
+        { "en": "Add a splash of cow’s milk to your tea.", "ru": "Добавьте в чай немного коровьего молока." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-15-calendula",
+  "english": "calendula",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["календула", "ноготки"],
+      "meaning": "Садовое растение с яркими оранжево-жёлтыми цветками; его лепестки используют в кремах и чаях.",
+      "inBook": true,
+      "examples": [
+        { "en": "The calendula flowers were bright orange in the herb bed.", "ru": "Цветки календулы были ярко-оранжевыми на грядке с травами." },
+        { "en": "She made a soothing cream from calendula petals.", "ru": "Она приготовила успокаивающий крем из лепестков календулы." }
+      ]
+    }
+  ]
+}

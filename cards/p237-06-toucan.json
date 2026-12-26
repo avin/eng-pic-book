@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-06-toucan",
+  "english": "toucan",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тукан"],
+      "meaning": "Яркая тропическая птица с огромным разноцветным клювом; живёт в лесах Центральной и Южной Америки и питается фруктами.",
+      "inBook": true,
+      "examples": [
+        { "en": "A toucan perched in the rainforest with its huge orange beak.", "ru": "В тропическом лесу на ветке сидел тукан с огромным оранжевым клювом." },
+        { "en": "The toucan ate fruit high up in the trees.", "ru": "Тукан ел фрукты высоко на деревьях." },
+        { "en": "Toucans have very bright and colourful beaks.", "ru": "У туканов очень яркие и красочные клювы." }
+      ]
+    }
+  ]
+}

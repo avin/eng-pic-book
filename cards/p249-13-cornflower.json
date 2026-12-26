@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-13-cornflower",
+  "english": "cornflower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["василёк"],
+      "meaning": "Полевой цветок с узкими синими цветками; растёт среди хлебных злаков и на лугах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Blue cornflowers grew among the wheat at the edge of the field.", "ru": "Синие васильки росли среди пшеницы на краю поля." },
+        { "en": "She picked a cornflower and tucked it behind her ear.", "ru": "Она сорвала василёк и заправила его за ухо." }
+      ]
+    }
+  ]
+}

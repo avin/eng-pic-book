@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p222-09-bridge",
+  "english": "bridge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "мост"
+      ],
+      "meaning": "Сооружение, по которому дорога, дорожка или железная дорога пересекает реку, овраг или другое препятствие.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We walked across the old stone bridge over the river.",
+          "ru": "Мы перешли по старому каменному мосту через реку."
+        },
+        {
+          "en": "The bridge was closed for repairs last summer.",
+          "ru": "Мост закрыли на ремонт прошлым летом."
+        }
+      ]
+    }
+  ]
+}

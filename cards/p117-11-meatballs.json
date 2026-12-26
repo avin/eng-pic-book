@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p117-11-meatballs",
+  "english": "meatballs",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фрикадельки", "тефтели"],
+      "meaning": "Маленькие шарики из рубленого мяса с хлебом и специями; их жарят или тушат в соусе.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had spaghetti with meatballs for dinner.", "ru": "На ужин мы ели спагетти с фрикадельками." },
+        { "en": "Roll the mince into small meatballs and fry them.", "ru": "Скатайте фарш в маленькие фрикадельки и обжарьте их." },
+        { "en": "The meatballs were served in a rich tomato sauce.", "ru": "Фрикадельки подали в насыщенном томатном соусе." }
+      ]
+    }
+  ]
+}

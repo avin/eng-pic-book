@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-07-fairway",
+  "english": "fairway",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фарватер", "фервей"],
+      "meaning": "В гольфе — полоса коротко подстриженной травы между площадкой для удара и грином, по которой мяч летит к лунке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hit the ball onto the fairway, not into the rough.", "ru": "Бей так, чтобы мяч попал на фервей, а не в высокую траву." },
+        { "en": "The fairway was wet after the morning rain.", "ru": "Фервей был мокрым после утреннего дождя." }
+      ]
+    }
+  ]
+}

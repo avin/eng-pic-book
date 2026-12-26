@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-04-ham",
+  "english": "ham",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "ветчина",
+        "окорок"
+      ],
+      "meaning": "Солёное или копчёное мясо задней ноги свиньи, которое обычно подают нарезанным ломтиками.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I'd like a sandwich with ham and cheese.",
+          "ru": "Мне, пожалуйста, сэндвич с ветчиной и сыром."
+        },
+        {
+          "en": "The ham was sliced thinly on the board.",
+          "ru": "Ветчину нарезали тонкими ломтиками на доске."
+        },
+        {
+          "en": "Christmas dinner always includes a glazed ham.",
+          "ru": "На рождественский ужин всегда подают глазированный окорок."
+        }
+      ]
+    }
+  ]
+}

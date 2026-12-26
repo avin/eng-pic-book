@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-02-wok",
+  "english": "wok",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вок", "сковорода-вок"],
+      "meaning": "Глубокая сковорода с округлым дном, которую используют в азиатской кухне для быстрой жарки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Stir-fry the vegetables quickly in a hot wok.", "ru": "Быстро обжарьте овощи на сильном огне в воке." },
+        { "en": "She cooked the noodles in a big wok.", "ru": "Она приготовила лапшу в большом воке." },
+        { "en": "You need only a little oil when you cook in a wok.", "ru": "Для готовки в воке нужно совсем немного масла." }
+      ]
+    }
+  ]
+}

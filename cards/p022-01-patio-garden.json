@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p022-01-patio-garden",
+  "english": "patio garden",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сад во внутреннем дворике"],
+      "meaning": "Небольшой сад на вымощенной площадке (патио) возле дома, с цветами в горшках и клумбами.",
+      "inBook": true,
+      "examples": [
+        { "en": "We spent the summer relaxing in our patio garden.", "ru": "Лето мы провели, отдыхая в нашем саду во внутреннем дворике." },
+        { "en": "Pots of geraniums brighten up the patio garden.", "ru": "Горшки с геранями оживляют сад во внутреннем дворике." },
+        { "en": "They built a small patio garden behind the flat.", "ru": "Они устроили небольшой сад во внутреннем дворике за квартирой." }
+      ]
+    }
+  ]
+}

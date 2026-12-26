@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-16-adjustable-spanner",
+  "english": "adjustable spanner",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["разводной ключ"],
+      "meaning": "Гаечный ключ, у которого можно менять размер зева, поэтому он подходит для гаек разных размеров.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use an adjustable spanner if you don't have the right size.", "ru": "Если нужного ключа нет, используйте разводной ключ." },
+        { "en": "Turn the screw to widen the jaws of the adjustable spanner.", "ru": "Поверните винт, чтобы раздвинуть губки разводного ключа." },
+        { "en": "He tightened the nut with an adjustable spanner.", "ru": "Он затянул гайку разводным ключом." }
+      ]
+    }
+  ],
+  "note": "В американском английском — adjustable wrench."
+}

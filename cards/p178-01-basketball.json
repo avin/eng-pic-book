@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-01-basketball",
+  "english": "basketball",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баскетбольный мяч", "баскетбольный мяч для игры"],
+      "meaning": "Большой круглый мяч из резины с оранжевой поверхностью, которым играют в баскетбол.",
+      "inBook": true,
+      "examples": [
+        { "en": "The basketball was flat and needed more air.", "ru": "Баскетбольный мяч был спущен и требовал накачки." },
+        { "en": "The kids dribbled the basketball across the yard.", "ru": "Дети вели баскетбольный мяч по двору." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баскетбол"],
+      "meaning": "Командная спортивная игра, в которой две команды стараются забросить мяч в кольцо соперника.",
+      "examples": [
+        { "en": "Basketball is my favourite sport to watch on television.", "ru": "Баскетбол — мой любимый вид спорта для просмотра по телевизору." },
+        { "en": "She plays basketball every Tuesday after school.", "ru": "Она играет в баскетбол каждый вторник после школы." }
+      ]
+    }
+  ]
+}

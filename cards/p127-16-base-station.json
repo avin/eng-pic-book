@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-16-base-station",
+  "english": "base station",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["база", "базовый блок"],
+      "meaning": "Основной блок радиотелефона: к нему подключаются линия и трубка, и на нём её заряжают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the handset back on the base station to charge it.", "ru": "Поставьте трубку обратно на базу, чтобы зарядить её." },
+        { "en": "Plug the base station into the wall socket near the phone line.", "ru": "Включите базу в розетку рядом с телефонной линией." },
+        { "en": "The base station is where the cordless handset sits when it is not in use.", "ru": "База — это место, где стоит беспроводная трубка, когда ею не пользуются." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["базовая станция"],
+      "meaning": "Антенна с оборудованием, которая обеспечивает связь мобильных телефонов в определённом районе.",
+      "examples": [
+        { "en": "A new base station will improve the signal in our village.", "ru": "Новая базовая станция улучшит связь в нашей деревне." },
+        { "en": "The base station is on top of the hill behind the school.", "ru": "Базовая станция стоит на холме за школой." },
+        { "en": "Engineers are installing a base station near the motorway.", "ru": "Инженеры устанавливают базовую станцию у автомагистрали." }
+      ]
+    }
+  ]
+}

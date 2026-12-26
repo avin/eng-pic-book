@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p064-09-insoles",
+  "english": "insoles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стельки"],
+      "meaning": "Съёмные вкладыши, которые кладут внутрь обуви на дно. Они делают обувь удобнее и защищают ногу от натирания.",
+      "inBook": true,
+      "examples": [
+        { "en": "These gel insoles make my old trainers much more comfortable.", "ru": "Эти гелевые стельки делают мои старые кроссовки гораздо удобнее." },
+        { "en": "Buy some new insoles for your walking boots.", "ru": "Купи новые стельки для своих походных ботинок." }
+      ]
+    }
+  ]
+}

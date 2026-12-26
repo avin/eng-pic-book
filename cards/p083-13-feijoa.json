@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-13-feijoa",
+  "english": "feijoa",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фейхоа"],
+      "meaning": "Небольшой зелёный овальный плод с ароматной сладковатой мякотью; его обычно едят ложкой, разрезав пополам.",
+      "inBook": true,
+      "examples": [
+        { "en": "Feijoas taste a bit like pineapple and mint.", "ru": "Фейхоа на вкус немного напоминает ананас и мяту." },
+        { "en": "She scooped the soft flesh out of the feijoa.", "ru": "Она ложкой выбрала мягкую мякоть фейхоа." },
+        { "en": "Feijoas are green and about the size of an egg.", "ru": "Фейхоа зелёные и примерно такого же размера, как яйцо." }
+      ]
+    }
+  ]
+}

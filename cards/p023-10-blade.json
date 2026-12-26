@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-10-blade",
+  "english": "blade",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лезвие", "режущая кромка"],
+      "meaning": "Режущая часть ножа, ножниц, косилки или пилы — тонкая металлическая кромка, которой что-то режут.",
+      "inBook": true,
+      "examples": [
+        { "en": "The blade of this knife is very sharp.", "ru": "Лезвие этого ножа очень острое." },
+        { "en": "Check the mower blade before you start cutting the grass.", "ru": "Перед тем как косить траву, проверьте нож газонокосилки." },
+        { "en": "The blade became dull after years of use.", "ru": "Лезвие затупилось после многих лет использования." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лопасть"],
+      "meaning": "Плоская широкая часть вращающегося устройства, например винта, пропеллера или вентилятора.",
+      "examples": [
+        { "en": "The blades of the fan turn very fast.", "ru": "Лопасти вентилятора вращаются очень быстро." },
+        { "en": "One blade of the propeller was damaged in the storm.", "ru": "Одна лопасть пропеллера была повреждена во время шторма." },
+        { "en": "The helicopter blades make a loud noise overhead.", "ru": "Лопасти вертолёта громко шумят над головой." }
+      ]
+    }
+  ]
+}

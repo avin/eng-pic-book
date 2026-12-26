@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p087-06-dried-peaches",
+  "english": "dried peaches",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шептала"],
+      "meaning": "Сушёные половинки персиков; они мягкие, сладкие и немного терпкие.",
+      "inBook": true,
+      "examples": [
+        { "en": "Dried peaches are a tasty snack for a long walk.", "ru": "Сушёные персики — вкусная закуска для долгой прогулки." },
+        { "en": "She chopped the dried peaches into small pieces.", "ru": "Она нарезала сушёные персики мелкими кусочками." },
+        { "en": "I like dried peaches with my yoghurt.", "ru": "Я люблю сушёные персики с йогуртом." }
+      ]
+    }
+  ]
+}

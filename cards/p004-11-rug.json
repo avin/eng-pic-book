@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-11-rug",
+  "english": "rug",
+  "note": "Rug — небольшой ковёр, который кладут на отдельный участок пола; ковёр на всю комнату — carpet.",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ковёр", "коврик"],
+      "meaning": "Небольшой ковёр, который кладут на пол в определённом месте, например перед диваном или камином.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is a rug in front of the fireplace.", "ru": "Перед камином лежит ковёр." },
+        { "en": "The dog likes to sleep on the rug by the door.", "ru": "Собака любит спать на ковре у двери." },
+        { "en": "Put a thick rug under the dining table.", "ru": "Положите толстый ковёр под обеденный стол." }
+      ]
+    }
+  ]
+}

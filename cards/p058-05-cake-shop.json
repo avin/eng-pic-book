@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p058-05-cake-shop",
+  "english": "cake shop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кондитерская"],
+      "meaning": "Магазин, где продают торты, пирожные и другие сладости; часто там же их пекут.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought a birthday cake from the cake shop on High Street.", "ru": "Праздничный торт мы купили в кондитерской на Хай-стрит." },
+        { "en": "The cake shop sells lovely cream éclairs.", "ru": "В кондитерской продают замечательные эклеры с кремом." },
+        { "en": "Is there a cake shop near the station?", "ru": "Есть ли рядом со станцией кондитерская?" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-16-pouch",
+  "english": "pouch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сумка"],
+      "meaning": "Складка кожи на животе у самок сумчатых животных, например кенгуру и коал; там они вынашивают и выкармливают детёнышей.",
+      "inBook": true,
+      "examples": [
+        { "en": "The baby koala climbed into its mother's pouch.", "ru": "Детёныш коалы залез в сумку к матери." },
+        { "en": "A joey peeked out of the kangaroo's pouch.", "ru": "Детёныш кенгуру выглянул из сумки." },
+        { "en": "Opossums carry their young in a pouch.", "ru": "Опоссумы носят детёнышей в сумке." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кисет", "мешочек"],
+      "meaning": "Небольшой мягкий мешочек, в котором носят табак, мелкие монеты или другие мелочи.",
+      "examples": [
+        { "en": "He kept his tobacco in a leather pouch.", "ru": "Он хранил табак в кожаном кисете." },
+        { "en": "She emptied a small velvet pouch of coins onto the table.", "ru": "Она высыпала монеты из маленького бархатного мешочка на стол." },
+        { "en": "The soldier carried his bandages in a canvas pouch.", "ru": "Солдат носил бинты в брезентовом подсумке." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-01-riding-hat",
+  "english": "riding hat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фуражка для верховой езды", "шлем для верховой езды"],
+      "meaning": "Твёрдый защитный головной убор с ремешком под подбородком, который надевают наездники, чтобы защитить голову при падении с лошади.",
+      "inBook": true,
+      "examples": [
+        { "en": "Always wear a riding hat when you ride a horse.", "ru": "Всегда надевай шлем, когда ездишь верхом." },
+        { "en": "She fastened the chin strap of her riding hat.", "ru": "Она застегнула подбородочный ремешок своего шлема." }
+      ]
+    }
+  ]
+}

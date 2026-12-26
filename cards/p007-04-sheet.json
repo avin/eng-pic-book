@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p007-04-sheet",
+  "english": "sheet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["простыня"],
+      "meaning": "Большой кусок ткани, которым застилают матрас под одеялом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Change the sheets on the bed every Sunday.", "ru": "Меняй простыни на кровати каждое воскресенье." },
+        { "en": "The sheets smell of fresh lavender.", "ru": "Простыни пахнут свежей лавандой." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лист"],
+      "meaning": "Тонкий плоский кусок бумаги, стекла или металла.",
+      "examples": [
+        { "en": "Could you give me a sheet of paper?", "ru": "Не могли бы вы дать мне лист бумаги?" },
+        { "en": "Each sheet of glass was cut to size.", "ru": "Каждый лист стекла был обрезан по размеру." }
+      ]
+    }
+  ]
+}

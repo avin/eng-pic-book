@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p246-04-beech",
+  "english": "beech",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бук"],
+      "meaning": "Лиственное дерево с гладкой серой корой и овальными листьями; его древесину используют для мебели.",
+      "inBook": true,
+      "examples": [
+        { "en": "The beech trees in the park turned copper in autumn.", "ru": "Осенью буки в парке стали медно-коричневыми." },
+        { "en": "Beech wood is hard and often used for chairs.", "ru": "Буковая древесина твёрдая, из неё часто делают стулья." },
+        { "en": "We sat under a big beech tree.", "ru": "Мы сидели под большим буком." }
+      ]
+    }
+  ]
+}

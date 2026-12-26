@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-15-skin",
+  "english": "skin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кожура", "кожица"],
+      "meaning": "Наружный слой фрукта, овоща или некоторых продуктов. Его обычно снимают перед едой или приготовлением.",
+      "inBook": true,
+      "examples": [
+        { "en": "Peel the skin off the potatoes before boiling them.", "ru": "Очистите картофель от кожуры перед варкой." },
+        { "en": "Fry the sausages until the skin is crispy.", "ru": "Жарьте сосиски, пока кожица не станет хрустящей." },
+        { "en": "Leave the skin on the apple, as it has lots of fibre.", "ru": "Не чистите яблоко: в кожуре много клетчатки." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кожа"],
+      "meaning": "Наружный покров тела человека или животного.",
+      "examples": [
+        { "en": "Use sun cream to protect your skin in summer.", "ru": "Летом защищайте кожу солнцезащитным кремом." },
+        { "en": "After the long winter, his skin was very dry.", "ru": "После долгой зимы его кожа стала очень сухой." },
+        { "en": "Her skin turned pink after an hour in the sun.", "ru": "Через час на солнце её кожа покраснела." }
+      ]
+    }
+  ]
+}

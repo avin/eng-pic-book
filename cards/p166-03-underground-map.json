@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p166-03-underground-map",
+  "english": "underground map",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["схема линий метрополитена", "схема метро"],
+      "meaning": "Схематичная карта линий и станций метро; показывает маршруты, но не точные расстояния и улицы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Look at the underground map to see which line goes to Victoria.", "ru": "Посмотрите на схему метро, чтобы узнать, какая линия идёт до Виктории." },
+        { "en": "The underground map makes the city look much simpler than it is.", "ru": "Схема метро делает город гораздо проще, чем он есть на самом деле." }
+      ]
+    }
+  ]
+}

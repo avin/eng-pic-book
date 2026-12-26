@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-16-wrench",
+  "english": "wrench",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["газовый ключ"],
+      "meaning": "Ключ с зубчатыми губками, которым захватывают и поворачивают трубы или круглые детали.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a wrench to grip the pipe.", "ru": "Захватите трубу газовым ключом." },
+        { "en": "The plumber left his wrench on the floor.", "ru": "Сантехник оставил свой ключ на полу." },
+        { "en": "A pipe wrench is essential for plumbing work.", "ru": "Газовый ключ необходим для сантехнических работ." }
+      ]
+    }
+  ],
+  "note": "В британском английском общее слово для гаечного ключа — spanner, а wrench обычно значит газовый ключ; в американском wrench — любой гаечный ключ."
+}

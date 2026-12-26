@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-04-cello",
+  "english": "cello",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["виолончель"],
+      "meaning": "Смычковый музыкальный инструмент среднего размера с глубоким звуком; на нём играют, сидя и держа между коленями.",
+      "inBook": true,
+      "examples": [
+        { "en": "He practises the cello for an hour every day.", "ru": "Он занимается на виолончели по часу каждый день." },
+        { "en": "The deep sound of the cello filled the hall.", "ru": "Глубокий звук виолончели наполнил зал." },
+        { "en": "She plays the cello in the school orchestra.", "ru": "Она играет на виолончели в школьном оркестре." }
+      ]
+    }
+  ]
+}

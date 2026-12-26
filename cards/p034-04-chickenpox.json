@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p034-04-chickenpox",
+  "english": "chickenpox",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ветряная оспа"],
+      "meaning": "Инфекционная болезнь, в основном детская: появляется зудящая сыпь из мелких красных пятнышек с пузырьками; обычно переносится один раз.",
+      "inBook": true,
+      "examples": [
+        { "en": "My son caught chickenpox from a school friend.", "ru": "Мой сын заразился ветряной оспой от школьного друга." },
+        { "en": "Chickenpox causes an itchy rash of small red spots.", "ru": "Ветряная оспа вызывает зудящую сыпь из мелких красных пятнышек." },
+        { "en": "Most children have chickenpox before they turn ten.", "ru": "Большинство детей переболевают ветряной оспой до десяти лет." }
+      ]
+    }
+  ]
+}

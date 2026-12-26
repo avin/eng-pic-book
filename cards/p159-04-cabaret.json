@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p159-04-cabaret",
+  "english": "cabaret",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кабаре"],
+      "meaning": "Развлекательное представление с песнями, танцами и короткими номерами, которое обычно показывают в ресторане или ночном клубе.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went to a cabaret show on Saturday night.", "ru": "В субботу вечером мы ходили на шоу кабаре." },
+        { "en": "The cabaret featured singers, dancers and comedians.", "ru": "В программе кабаре выступали певцы, танцоры и комики." },
+        { "en": "She performed at a small cabaret club in Soho.", "ru": "Она выступала в небольшом клубе кабаре в Сохо." }
+      ]
+    }
+  ]
+}

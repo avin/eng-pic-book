@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p131-07-cell",
+  "english": "cell",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["камера", "тюремная камера"],
+      "meaning": "Маленькая комната в тюрьме или полицейском участке, где содержат заключённых.",
+      "inBook": true,
+      "examples": [
+        { "en": "The prisoner spent the night in a small cell.", "ru": "Заключённый провёл ночь в маленькой камере." },
+        { "en": "The cell had a narrow bed and a tiny window.", "ru": "В камере были узкая кровать и крошечное окно." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клетка"],
+      "meaning": "Самая маленькая часть живого организма, из которых состоят растения, животные и люди.",
+      "examples": [
+        { "en": "Skin cells replace themselves every few weeks.", "ru": "Клетки кожи обновляются каждые несколько недель." },
+        { "en": "Our science teacher showed us a cell under the microscope.", "ru": "Учитель естествознания показал нам клетку под микроскопом." }
+      ]
+    }
+  ]
+}

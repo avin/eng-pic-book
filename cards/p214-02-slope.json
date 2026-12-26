@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p214-02-slope",
+  "english": "slope",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["склон"],
+      "meaning": "Наклонная часть поверхности холма, горы или земли, которая поднимается или опускается под каким-то углом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children sledged down the slope behind the school.", "ru": "Дети катались на санках по склону за школой." },
+        { "en": "The path becomes steep on the western slope.", "ru": "На западном склоне тропа становится крутой." },
+        { "en": "The garden has a gentle slope down to the river.", "ru": "Сад плавно спускается к реке." }
+      ]
+    }
+  ]
+}

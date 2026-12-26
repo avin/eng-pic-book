@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-06-bottle-of-milk",
+  "english": "bottle of milk",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["бутылка молока"],
+      "meaning": "Молоко в стеклянной или пластиковой бутылке; в Британии его раньше часто доставляли на дом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The milkman left a bottle of milk on the doorstep.", "ru": "Молочник оставил бутылку молока у двери." },
+        { "en": "Could you bring a bottle of milk from the shop?", "ru": "Не могли бы вы принести бутылку молока из магазина?" },
+        { "en": "Please put the bottle of milk back in the fridge.", "ru": "Пожалуйста, верни бутылку молока в холодильник." }
+      ]
+    }
+  ]
+}

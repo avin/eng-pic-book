@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-11-bomber",
+  "english": "bomber",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бомбардировщик"],
+      "meaning": "Военный самолёт, который несёт бомбы и сбрасывает их на наземные цели.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bomber flew low over the coast at night.", "ru": "Бомбардировщик ночью летел низко над побережьем." },
+        { "en": "Old bombers are now kept in the aviation museum.", "ru": "Старые бомбардировщики теперь хранятся в авиамузее." },
+        { "en": "Three bombers took off before dawn.", "ru": "Три бомбардировщика взлетели перед рассветом." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куртка-бомбер", "лётная куртка"],
+      "meaning": "Короткая куртка на молнии с мягкими манжетами и поясом; изначально её носили лётчики.",
+      "examples": [
+        { "en": "He zipped up his bomber jacket against the cold wind.", "ru": "Он застегнул куртку-бомбер, спасаясь от холодного ветра." },
+        { "en": "My brother bought a green bomber jacket for the winter.", "ru": "Брат купил зелёную куртку-бомбер на зиму." }
+      ]
+    }
+  ]
+}

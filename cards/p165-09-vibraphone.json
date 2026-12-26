@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-09-vibraphone",
+  "english": "vibraphone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вибрафон"],
+      "meaning": "Ударный инструмент, похожий на ксилофон, но с металлическими пластинками и моторчиками, которые создают дрожащий звук.",
+      "inBook": true,
+      "examples": [
+        { "en": "The jazz trio featured a vibraphone and a double bass.", "ru": "В джазовом трио были вибрафон и контрабас." },
+        { "en": "He added a soft shimmer to the tune with the vibraphone.", "ru": "Он добавил мелодии мягкое мерцание с помощью вибрафона." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-14-conductor",
+  "english": "conductor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["проводник", "кондуктор"],
+      "meaning": "Работник поезда или автобуса, который проверяет билеты и помогает пассажирам.",
+      "inBook": true,
+      "examples": [
+        { "en": "The conductor checked our tickets as the train left London.", "ru": "Проводник проверил наши билеты, когда поезд отъезжал от Лондона." },
+        { "en": "Ask the conductor if this train stops at Leeds.", "ru": "Спросите проводника, останавливается ли этот поезд в Лидсе." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дирижёр"],
+      "meaning": "Музыкант, который руководит оркестром или хором, показывая темп и вступление инструментов палочкой.",
+      "examples": [
+        { "en": "The conductor raised his baton and the orchestra began to play.", "ru": "Дирижёр поднял палочку, и оркестр начал играть." },
+        { "en": "She dreamed of becoming a famous conductor.", "ru": "Она мечтала стать знаменитым дирижёром." }
+      ]
+    }
+  ]
+}

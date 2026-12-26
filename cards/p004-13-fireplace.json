@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-13-fireplace",
+  "english": "fireplace",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["камин", "очаг"],
+      "meaning": "Углубление в стене комнаты, где жгут дрова или уголь для тепла; обычно над ним есть полка.",
+      "inBook": true,
+      "examples": [
+        { "en": "We sat by the fireplace and warmed our hands.", "ru": "Мы сидели у камина и грели руки." },
+        { "en": "The fireplace was full of ash from last night.", "ru": "В камине была зола от вчерашнего огня." },
+        { "en": "Logs were stacked neatly beside the fireplace.", "ru": "Дрова были аккуратно сложены рядом с камином." }
+      ]
+    }
+  ]
+}

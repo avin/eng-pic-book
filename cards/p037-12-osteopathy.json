@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-12-osteopathy",
+  "english": "osteopathy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["остеопатия"],
+      "meaning": "Метод лечения, при котором специалист мануально воздействует на мышцы и суставы, чтобы восстановить подвижность тела.",
+      "inBook": true,
+      "examples": [
+        { "en": "My neck improved after a few sessions of osteopathy.", "ru": "Шея стала лучше после нескольких сеансов остеопатии." },
+        { "en": "She visited an osteopath for her bad back.", "ru": "Она обратилась к остеопату из-за больной спины." }
+      ]
+    }
+  ]
+}

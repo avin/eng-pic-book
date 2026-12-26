@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p246-05-eucalyptus",
+  "english": "eucalyptus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["эвкалипт"],
+      "meaning": "Вечнозелёное дерево, родом из Австралии, с ароматными листьями; из них получают эфирное масло с сильным запахом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Koalas live in eucalyptus trees.", "ru": "Коалы живут на эвкалиптах." },
+        { "en": "The room smelt of eucalyptus oil.", "ru": "В комнате пахло эвкалиптовым маслом." },
+        { "en": "Eucalyptus leaves give off a strong, fresh scent.", "ru": "Листья эвкалипта источают сильный свежий аромат." }
+      ]
+    }
+  ]
+}

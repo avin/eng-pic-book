@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-02-block-of-flats",
+  "english": "block of flats",
+  "note": "В британском английском flat — это квартира (в американском — apartment).",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["многоквартирный дом", "многоэтажный жилой дом"],
+      "meaning": "Большое здание, в котором на нескольких этажах расположено много отдельных квартир.",
+      "inBook": true,
+      "examples": [
+        { "en": "They live on the fifth floor of a block of flats.", "ru": "Они живут на пятом этаже многоквартирного дома." },
+        { "en": "The old block of flats was built in the sixties.", "ru": "Старый многоквартирный дом построили в шестидесятых." },
+        { "en": "There is a playground behind our block of flats.", "ru": "За нашим домом есть детская площадка." }
+      ]
+    }
+  ]
+}

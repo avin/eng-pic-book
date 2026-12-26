@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-08-tie-pin",
+  "english": "tie-pin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["булавка для галстука", "заколка для галстука"],
+      "meaning": "Небольшая булавка с украшением, которой закрепляют галстук на рубашке, чтобы он не болтался.",
+      "inBook": true,
+      "examples": [
+        { "en": "He fixed the tie-pin to his silk tie.", "ru": "Он прикрепил булавку к своему шёлковому галстуку." },
+        { "en": "Grandad's tie-pin has a small gold anchor on it.", "ru": "На булавке для галстука у дедушки есть маленький золотой якорь." }
+      ]
+    }
+  ]
+}

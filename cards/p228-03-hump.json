@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p228-03-hump",
+  "english": "hump",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["горб"],
+      "meaning": "Выпуклость на спине верблюда, где животное накапливает жир.",
+      "inBook": true,
+      "examples": [
+        { "en": "The camel stored fat in the hump on its back.", "ru": "Верблюд запасал жир в горбе на спине." },
+        { "en": "Some camels have one hump, others have two.", "ru": "У одних верблюдов один горб, у других два." },
+        { "en": "The animal's hump was clearly visible across the desert.", "ru": "Горб животного было хорошо видно издалека в пустыне." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бугор", "лежачий полицейский"],
+      "meaning": "Небольшое возвышение на дороге, которое заставляет водителей снижать скорость; в британском английском также speed hump.",
+      "examples": [
+        { "en": "The car slowed down over the speed hump in the road.", "ru": "Машина сбавила ход, проезжая лежачий полицейский." },
+        { "en": "Watch out for the hump just before the school gates.", "ru": "Будьте осторожны: перед школьными воротами есть бугор." },
+        { "en": "The council added humps to the street to stop people speeding.", "ru": "Совет добавил на улицу лежачие полицейские, чтобы водители не превышали скорость." }
+      ]
+    }
+  ]
+}

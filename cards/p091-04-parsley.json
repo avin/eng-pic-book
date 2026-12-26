@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-04-parsley",
+  "english": "parsley",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["петрушка"],
+      "meaning": "Зелень с плоскими или завитыми листьями и свежим вкусом; её используют как приправу и для украшения блюд.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sprinkle some chopped parsley over the potatoes.", "ru": "Посыпьте картофель нарубленной петрушкой." },
+        { "en": "Parsley goes well with fish and boiled eggs.", "ru": "Петрушка хорошо сочетается с рыбой и варёными яйцами." },
+        { "en": "She garnished the soup with a sprig of parsley.", "ru": "Она украсила суп веточкой петрушки." }
+      ]
+    }
+  ]
+}

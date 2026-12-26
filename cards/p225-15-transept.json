@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-15-transept",
+  "english": "transept",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поперечный неф", "трансепт"],
+      "meaning": "Поперечная часть собора, пересекающая главный неф и образующая в плане крест.",
+      "inBook": true,
+      "examples": [
+        { "en": "The transept forms the arms of the cross-shaped church.", "ru": "Трансепт образует поперечные ветви креста в плане церкви." },
+        { "en": "There are small chapels at the end of each transept.", "ru": "В конце каждого трансепта есть небольшие капеллы." }
+      ]
+    }
+  ]
+}

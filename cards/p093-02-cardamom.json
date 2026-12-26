@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-02-cardamom",
+  "english": "cardamom",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кардамон"],
+      "meaning": "Пряность из семян маленьких зелёных коробочек; у неё сладковатый цитрусово-цветочный вкус, её добавляют в чай, выпечку и карри.",
+      "inBook": true,
+      "examples": [
+        { "en": "Crush a few cardamom pods to flavour the rice.", "ru": "Раздавите несколько коробочек кардамона, чтобы ароматизировать рис." },
+        { "en": "Cardamom gives coffee a sweet, floral taste.", "ru": "Кардамон придаёт кофе сладкий цветочный вкус." },
+        { "en": "She added ground cardamom to the cake batter.", "ru": "Она добавила молотый кардамон в тесто для кекса." }
+      ]
+    }
+  ]
+}

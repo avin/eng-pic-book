@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-16-deliveryman",
+  "english": "deliveryman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["курьер", "доставщик"],
+      "meaning": "Человек, который доставляет заказы клиентам на дом или в офис.",
+      "inBook": true,
+      "examples": [
+        { "en": "The deliveryman left the parcel with our neighbour.", "ru": "Курьер оставил посылку у нашего соседа." },
+        { "en": "The deliveryman rang the doorbell twice.", "ru": "Курьер дважды позвонил в дверь." },
+        { "en": "My takeaway is late because the deliveryman is stuck in traffic.", "ru": "Заказ запаздывает, потому что курьер застрял в пробке." }
+      ]
+    }
+  ]
+}

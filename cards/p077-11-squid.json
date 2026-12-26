@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p077-11-squid",
+  "english": "squid",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кальмар"],
+      "meaning": "Морской головоногий моллюск с удлинённым телом, десятью щупальцами и плавниками; его часто едят жареным в панировке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fried squid with lemon is a popular starter.", "ru": "Жареные кальмары с лимоном — популярная закуска." },
+        { "en": "A squid shot a cloud of ink into the water.", "ru": "Кальмар выпустил в воду облако чернил." },
+        { "en": "The squid rings were crispy and golden.", "ru": "Кольца кальмара были хрустящими и золотистыми." }
+      ]
+    }
+  ]
+}

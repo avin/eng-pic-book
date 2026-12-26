@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-10-licence-plate",
+  "english": "licence plate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["номерной знак", "регистрационный знак"],
+      "meaning": "Табличка с буквами и цифрами, которая крепится спереди и сзади машины и показывает её регистрационный номер.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wrote down the licence plate number of the car.", "ru": "Она записала номер машины." },
+        { "en": "The police officer checked the licence plate.", "ru": "Полицейский проверил номерной знак." },
+        { "en": "The front licence plate was covered in mud.", "ru": "Передний номерной знак был весь в грязи." }
+      ]
+    }
+  ],
+  "note": "В американском английском говорят license plate."
+}

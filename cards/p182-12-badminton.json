@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-12-badminton",
+  "english": "badminton",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бадминтон"],
+      "meaning": "Игра, в которой игроки ракетками перебрасывают волан через высокую сетку. Обычно её играют в спортивном зале.",
+      "inBook": true,
+      "examples": [
+        { "en": "We play badminton every Saturday in the sports hall.", "ru": "Мы играем в бадминтон каждую субботу в спортивном зале." },
+        { "en": "My sister is a very good badminton player.", "ru": "Моя сестра очень хорошо играет в бадминтон." },
+        { "en": "Badminton is popular in many parts of Asia.", "ru": "Бадминтон популярен во многих странах Азии." }
+      ]
+    }
+  ]
+}

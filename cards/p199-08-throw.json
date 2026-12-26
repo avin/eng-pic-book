@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p199-08-throw",
+  "english": "throw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бросок"],
+      "meaning": "Приём в борьбе или дзюдо, при котором соперника поднимают и бросают на татами или на землю.",
+      "inBook": true,
+      "examples": [
+        { "en": "He won the match with a clean throw.", "ru": "Он выиграл схватку чистым броском." },
+        { "en": "The judge awarded points for that throw.", "ru": "Судья засчитал очки за этот бросок." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["бросать", "кидать"],
+      "meaning": "Подбросить что-либо или резко толкнуть в воздух, чтобы оно упало на расстоянии.",
+      "examples": [
+        { "en": "Throw the ball to me, please.", "ru": "Брось мне мяч, пожалуйста." },
+        { "en": "The players threw their helmets onto the bench.", "ru": "Игроки бросили шлемы на скамейку." },
+        { "en": "He threw a stone into the river.", "ru": "Он кинул камень в реку." }
+      ]
+    }
+  ]
+}

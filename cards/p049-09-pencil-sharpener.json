@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-09-pencil-sharpener",
+  "english": "pencil sharpener",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["точилка для карандашей", "точилка"],
+      "meaning": "Приспособление с лезвием, которым затачивают карандаши.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pencil sharpener is stuck again.", "ru": "Точилка снова застряла." },
+        { "en": "Can I borrow your pencil sharpener?", "ru": "Можно одолжить твою точилку?" },
+        { "en": "Turn the handle of the pencil sharpener slowly.", "ru": "Медленно поворачивай ручку точилки." }
+      ]
+    }
+  ]
+}

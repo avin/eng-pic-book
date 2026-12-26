@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p131-08-prison",
+  "english": "prison",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тюрьма"],
+      "meaning": "Здание, где содержат людей, осуждённых за преступления, на срок, назначенный судом.",
+      "inBook": true,
+      "examples": [
+        { "en": "He was sent to prison for three years.", "ru": "Его приговорили к трём годам тюрьмы." },
+        { "en": "Many families visit their relatives in prison every month.", "ru": "Многие семьи навещают родственников в тюрьме каждый месяц." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "to go to prison", "ru": "попасть в тюрьму, сесть в тюрьму" }
+  ]
+}

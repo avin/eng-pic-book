@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-05-victim",
+  "english": "victim",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["потерпевший", "пострадавший"],
+      "meaning": "Человек, которому причинён вред в результате преступления или несчастного случая.",
+      "inBook": true,
+      "examples": [
+        { "en": "The police spoke to the victim of the robbery.", "ru": "Полиция поговорила с потерпевшим при ограблении." },
+        { "en": "Doctors rushed the victim to hospital.", "ru": "Врачи срочно доставили пострадавшего в больницу." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жертва"],
+      "meaning": "Человек, который пострадал от обмана, насилия, болезни или стихийного бедствия.",
+      "examples": [
+        { "en": "He fell victim to a clever phone scam.", "ru": "Он стал жертвой хитрого телефонного мошенничества." },
+        { "en": "Many victims of the flood lost their homes.", "ru": "Многие жертвы наводнения лишились домов." }
+      ]
+    }
+  ]
+}

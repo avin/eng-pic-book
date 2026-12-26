@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p187-09-racing-suit",
+  "english": "racing suit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["костюм", "гоночный костюм"],
+      "meaning": "Плотно облегающий гладкий костюм из специальной ткани, который спортсмены носят на соревнованиях, чтобы уменьшить сопротивление воздуха.",
+      "inBook": true,
+      "examples": [
+        { "en": "The skaters wore tight racing suits to reduce air resistance.", "ru": "Конькобежцы надевали облегающие гоночные костюмы, чтобы уменьшить сопротивление воздуха." },
+        { "en": "Her racing suit was covered in sponsors' logos.", "ru": "На её гоночном костюме были логотипы спонсоров." }
+      ]
+    }
+  ]
+}

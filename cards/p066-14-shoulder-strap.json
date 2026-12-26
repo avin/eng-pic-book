@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-14-shoulder-strap",
+  "english": "shoulder strap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лямка", "ремень через плечо"],
+      "meaning": "Длинная полоска ткани или кожи, которую перекидывают через плечо, чтобы носить сумку или рюкзак.",
+      "inBook": true,
+      "examples": [
+        { "en": "The shoulder strap on her bag had snapped.", "ru": "Лямка её сумки порвалась." },
+        { "en": "Adjust the shoulder strap so the bag sits higher.", "ru": "Подтяните лямку, чтобы сумка сидела выше." }
+      ]
+    }
+  ]
+}

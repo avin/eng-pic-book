@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p071-01-snack",
+  "english": "snack",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["батончик", "закуска", "перекус"],
+      "meaning": "Небольшая порция еды между основными приёмами пищи: батончик, печенье, орехи, чипсы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Can I have a snack before dinner?", "ru": "Можно мне перекусить перед ужином?" },
+        { "en": "We ate crisps and a chocolate snack bar on the train.", "ru": "В поезде мы ели чипсы и шоколадный батончик." },
+        { "en": "Keep a healthy snack in your bag for the afternoon.", "ru": "Держите в сумке что-нибудь полезное на перекус после обеда." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["перекусывать"],
+      "meaning": "Есть понемногу между основными приёмами пищи, часто без определённого времени.",
+      "examples": [
+        { "en": "I snack on nuts when I'm working late.", "ru": "Когда я допоздна работаю, я перекусываю орехами." },
+        { "en": "Try not to snack in front of the television.", "ru": "Старайтесь не перекусывать перед телевизором." },
+        { "en": "The kids snacked on apples all afternoon.", "ru": "Дети весь день перекусывали яблоками." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-01-seating",
+  "english": "seating",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зрительный зал", "места для зрителей"],
+      "meaning": "Места для зрителей в театре, концертном зале или на стадионе, то есть ряды кресел или сидений.",
+      "inBook": true,
+      "examples": [
+        { "en": "The seating in this theatre is very comfortable.", "ru": "Места в этом театре очень удобные." },
+        { "en": "The seating area holds about five hundred people.", "ru": "Зрительный зал вмещает около пятисот человек." },
+        { "en": "Check the seating plan before you book your tickets.", "ru": "Посмотрите схему мест, прежде чем покупать билеты." }
+      ]
+    }
+  ]
+}

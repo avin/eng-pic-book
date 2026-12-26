@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-11-uniform",
+  "english": "uniform",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["униформа", "форма"],
+      "meaning": "Одежда одинакового покроя и цвета, которую носят люди одной профессии или члены одной организации: военные, полицейские, школьники, сотрудники.",
+      "inBook": true,
+      "examples": [
+        { "en": "The nurses wear white uniforms at this hospital.", "ru": "Медсёстры в этой больнице носят белую униформу." },
+        { "en": "Children at my school have to wear a blue uniform.", "ru": "Дети в моей школе должны носить синюю форму." }
+      ]
+    }
+  ]
+}

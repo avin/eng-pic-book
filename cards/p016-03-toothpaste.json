@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-03-toothpaste",
+  "english": "toothpaste",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зубная паста"],
+      "meaning": "Паста для чистки зубов, которую выдавливают на щётку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Squeeze a pea-sized amount of toothpaste onto the brush.", "ru": "Выдавите на щётку зубную пасту размером с горошину." },
+        { "en": "She has run out of toothpaste again.", "ru": "У неё опять закончилась зубная паста." },
+        { "en": "Don't swallow the toothpaste after you brush.", "ru": "После чистки не глотайте зубную пасту." }
+      ]
+    }
+  ]
+}

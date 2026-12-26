@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p131-01-fingerprint",
+  "english": "fingerprint",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отпечаток пальца", "отпечатки пальцев"],
+      "meaning": "Узор на подушечке пальца, по которому можно узнать человека; полиция ищет такие отпечатки на месте преступления.",
+      "inBook": true,
+      "examples": [
+        { "en": "The police found fingerprints on the broken window.", "ru": "Полиция нашла отпечатки пальцев на разбитом окне." },
+        { "en": "Please don't touch the glass, or it will leave fingerprints.", "ru": "Пожалуйста, не трогайте стекло, иначе на нём останутся отпечатки." }
+      ]
+    }
+  ]
+}

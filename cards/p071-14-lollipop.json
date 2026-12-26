@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p071-14-lollipop",
+  "english": "lollipop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["леденец на палочке", "леденец"],
+      "meaning": "Твёрдый леденец, насаженный на палочку, за которую его держат во рту.",
+      "inBook": true,
+      "examples": [
+        { "en": "The little boy licked a red lollipop.", "ru": "Маленький мальчик облизывал красный леденец на палочке." },
+        { "en": "The dentist gave her a lollipop after the check-up.", "ru": "После осмотра стоматолог дал ей леденец на палочке." },
+        { "en": "He bought a lollipop at the fair for his sister.", "ru": "На ярмарке он купил сестре леденец на палочке." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p129-10-antiseptic",
+  "english": "antiseptic",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["антисептик"],
+      "meaning": "Жидкость или мазь, которые убивают микробы на коже и в ранах и предотвращают заражение.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put a drop of antiseptic on the cut.", "ru": "Капните на порез немного антисептика." },
+        { "en": "The antiseptic stung when I put it on my knee.", "ru": "Антисептик защипал, когда я нанёс его на колено." },
+        { "en": "Always keep some antiseptic in the first aid box.", "ru": "Всегда держите немного антисептика в аптечке первой помощи." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["антисептический", "дезинфицирующий"],
+      "meaning": "Такой, который убивает микробы и предотвращает инфекцию; также о запахе больничных средств.",
+      "examples": [
+        { "en": "The nurse wiped the wound with an antiseptic solution.", "ru": "Медсестра протёрла рану антисептическим раствором." },
+        { "en": "Wash your hands with antiseptic soap before you cook.", "ru": "Перед готовкой вымойте руки антисептическим мылом." },
+        { "en": "The hospital corridor had a strong antiseptic smell.", "ru": "В больничном коридоре стоял сильный антисептический запах." }
+      ]
+    }
+  ]
+}

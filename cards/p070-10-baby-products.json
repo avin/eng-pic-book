@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-10-baby-products",
+  "english": "baby products",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["товары для младенцев", "товары для детей"],
+      "meaning": "Товары для ухода за маленькими детьми: подгузники, детское питание, влажные салфетки, детский крем.",
+      "inBook": true,
+      "examples": [
+        { "en": "The baby products are on the top shelf, near the nappies.", "ru": "Товары для младенцев стоят на верхней полке, рядом с подгузниками." },
+        { "en": "We bought some baby products for our new daughter.", "ru": "Мы купили товары для младенцев для нашей новорождённой дочери." },
+        { "en": "This shop has a good range of baby products.", "ru": "В этом магазине хороший выбор товаров для младенцев." }
+      ]
+    }
+  ]
+}

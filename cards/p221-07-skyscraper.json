@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p221-07-skyscraper",
+  "english": "skyscraper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["небоскрёб"],
+      "meaning": "Очень высокое здание с множеством этажей, обычно в центре большого города.",
+      "inBook": true,
+      "examples": [
+        { "en": "The new skyscraper has more than fifty floors.", "ru": "В новом небоскрёбе больше пятидесяти этажей." },
+        { "en": "We took the lift to the top of the skyscraper.", "ru": "Мы поднялись на лифте на верхний этаж небоскрёба." }
+      ]
+    }
+  ]
+}

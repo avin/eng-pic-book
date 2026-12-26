@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-15-comet",
+  "english": "comet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["комета"],
+      "meaning": "Небесное тело из льда и пыли; при приближении к Солнцу оно образует светящийся хвост.",
+      "inBook": true,
+      "examples": [
+        { "en": "Halley's Comet appears about every seventy-six years.", "ru": "Комета Галлея появляется примерно раз в семьдесят шесть лет." },
+        { "en": "We watched a bright comet cross the night sky.", "ru": "Мы наблюдали, как яркая комета пересекала ночное небо." },
+        { "en": "A comet's tail always points away from the Sun.", "ru": "Хвост кометы всегда направлен от Солнца." }
+      ]
+    }
+  ]
+}

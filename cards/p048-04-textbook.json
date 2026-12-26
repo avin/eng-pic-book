@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-04-textbook",
+  "english": "textbook",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["учебник"],
+      "meaning": "Книга, по которой ученики изучают школьный предмет.",
+      "inBook": true,
+      "examples": [
+        { "en": "We opened our maths textbook on page twelve.", "ru": "Мы открыли учебник математики на двенадцатой странице." },
+        { "en": "Please bring your history textbook to the lesson.", "ru": "Пожалуйста, принесите учебник истории на урок." },
+        { "en": "The textbook explains fractions very clearly.", "ru": "В учебнике очень понятно объясняются дроби." }
+      ]
+    }
+  ]
+}

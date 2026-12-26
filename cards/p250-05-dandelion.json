@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-05-dandelion",
+  "english": "dandelion",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["одуванчик"],
+      "meaning": "Растение с ярко-жёлтыми цветками; после цветения образует пушистые шарики из семян.",
+      "inBook": true,
+      "examples": [
+        { "en": "There were yellow dandelions all over the field.", "ru": "По всему полю росли жёлтые одуванчики." },
+        { "en": "The children blew the fluffy dandelion seeds into the air.", "ru": "Дети сдували пушистые семена одуванчика в воздух." },
+        { "en": "Dandelion leaves can be added to a fresh salad.", "ru": "Листья одуванчика можно добавить в свежий салат." }
+      ]
+    }
+  ]
+}

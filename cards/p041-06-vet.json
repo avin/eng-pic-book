@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-06-vet",
+  "english": "vet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ветеринар"],
+      "meaning": "Врач, который лечит домашних и других животных.",
+      "inBook": true,
+      "examples": [
+        { "en": "We took our cat to the vet because she was limping.", "ru": "Мы отвели кошку к ветеринару, потому что она хромала." },
+        { "en": "The vet gave the puppy its first injections.", "ru": "Ветеринар сделал щенку первые прививки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-05-hip",
+  "english": "hip",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бок", "бедро"],
+      "meaning": "Боковая часть туловища ниже талии, где бедро соединяется с туловищем.",
+      "inBook": true,
+      "examples": [
+        { "en": "She carried the baby on her hip.", "ru": "Она несла ребёнка на бедре." },
+        { "en": "She put her hands on her hips and laughed.", "ru": "Она уперла руки в бока и засмеялась." },
+        { "en": "He fell on the ice and bruised his hip.", "ru": "Он упал на льду и ушиб бедро." }
+      ]
+    }
+  ]
+}

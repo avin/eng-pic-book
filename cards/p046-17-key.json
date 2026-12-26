@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-17-key",
+  "english": "key",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клавиша"],
+      "meaning": "Одна из кнопок клавиатуры компьютера, пианино или пишущей машинки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Press the Enter key to send the message.", "ru": "Нажмите клавишу «Enter», чтобы отправить сообщение." },
+        { "en": "The letter e key is worn out.", "ru": "Клавиша с буквой «e» стёрлась." },
+        { "en": "Press the space key to add a gap.", "ru": "Нажмите клавишу пробела, чтобы сделать промежуток." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ключ"],
+      "meaning": "Металлический предмет, которым открывают замок двери, машины или ящика.",
+      "examples": [
+        { "en": "I can't find my house key anywhere.", "ru": "Я нигде не могу найти ключ от дома." },
+        { "en": "Put the car key on the hook by the door.", "ru": "Повесьте ключ от машины на крючок у двери." },
+        { "en": "She gave the spare key to her neighbour.", "ru": "Она отдала запасной ключ соседу." }
+      ]
+    }
+  ]
+}

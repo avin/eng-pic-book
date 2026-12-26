@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p088-04-millet",
+  "english": "millet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["просо"],
+      "meaning": "Мелкозернистый злак с метёлками; его зёрна используют в каше и как корм для птиц.",
+      "inBook": true,
+      "examples": [
+        { "en": "Millet grows well in hot, dry areas.", "ru": "Просо хорошо растёт в жарких и сухих местах." },
+        { "en": "Birds love millet seeds.", "ru": "Птицы любят семена проса." },
+        { "en": "Millet is one of the oldest cultivated grains.", "ru": "Просо — одна из самых древних культивируемых культур." }
+      ]
+    }
+  ]
+}

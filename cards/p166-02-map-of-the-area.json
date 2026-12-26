@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p166-02-map-of-the-area",
+  "english": "map of the area",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["карта окрестностей", "карта местности"],
+      "meaning": "Карта ближайшего района, на которой видны парки, дороги, тропы и ориентиры вокруг.",
+      "inBook": true,
+      "examples": [
+        { "en": "The map of the area shows several walking routes.", "ru": "На карте окрестностей показано несколько пеших маршрутов." },
+        { "en": "Study the map of the area before you set off.", "ru": "Изучите карту окрестностей, прежде чем отправиться в путь." }
+      ]
+    }
+  ]
+}

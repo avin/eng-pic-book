@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-12-schoolboy",
+  "english": "schoolboy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["школьник"],
+      "meaning": "Мальчик, который учится в школе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The schoolboy kicked a football across the playground.", "ru": "Школьник пнул футбольный мяч через школьный двор." },
+        { "en": "Every schoolboy in the class wore the same blue jumper.", "ru": "Все школьники в классе носили одинаковые синие джемперы." },
+        { "en": "He was a quiet schoolboy who loved football.", "ru": "Он был тихим школьником, который любил футбол." }
+      ]
+    }
+  ]
+}

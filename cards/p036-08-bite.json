@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-08-bite",
+  "english": "bite",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["укус"],
+      "meaning": "Рана или след от зубов животного или насекомого на коже.",
+      "inBook": true,
+      "examples": [
+        { "en": "The dog's bite needed four stitches.", "ru": "Укус собаки потребовал четырёх швов." },
+        { "en": "Mosquito bites itch a lot in summer.", "ru": "Укусы комаров летом очень чешутся." },
+        { "en": "Wash the bite and put a plaster on it.", "ru": "Промойте укус и заклейте его пластырем." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["кусать", "укусить"],
+      "meaning": "Сжимать что-то зубами, чтобы повредить, откусить или прокусить.",
+      "examples": [
+        { "en": "Don't let the dog bite the children.", "ru": "Не позволяй собаке кусать детей." },
+        { "en": "A mosquito bit me on the arm.", "ru": "Комар укусил меня за руку." },
+        { "en": "Careful, the baby might bite.", "ru": "Осторожно, малыш может укусить." }
+      ]
+    }
+  ]
+}

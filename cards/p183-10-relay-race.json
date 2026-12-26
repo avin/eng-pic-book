@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p183-10-relay-race",
+  "english": "relay race",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["эстафета"],
+      "meaning": "Командное соревнование, в котором участники по очереди пробегают свой этап и передают эстафетную палочку следующему.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our team won the relay race by two seconds.", "ru": "Наша команда выиграла эстафету на две секунды." },
+        { "en": "Each runner covers one lap in the relay race.", "ru": "Каждый бегун пробегает один круг в эстафете." },
+        { "en": "The school held a relay race on sports day.", "ru": "В школе провели эстафету в день спорта." }
+      ]
+    }
+  ]
+}

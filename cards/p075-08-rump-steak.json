@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-08-rump-steak",
+  "english": "rump steak",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["задняя часть", "стейк из огузка"],
+      "meaning": "Стейк из задней части говядины, из огузка. Он менее нежный, чем филейный край, но с ярким вкусом; лучше жарить его быстро.",
+      "inBook": true,
+      "examples": [
+        { "en": "Rump steak is tasty but a bit chewier than sirloin.", "ru": "Стейк из огузка вкусный, но немного жестче филейного." },
+        { "en": "We grilled two rump steaks for supper.", "ru": "На ужин мы пожарили на гриле два стейка из огузка." },
+        { "en": "Rest the rump steak for five minutes before you slice it.", "ru": "Дайте стейку из огузка отдохнуть пять минут, прежде чем резать." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-08-arrow",
+  "english": "arrow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стрела"],
+      "meaning": "Тонкое древко с острым наконечником и оперением на одном конце, которое выпускают из лука.",
+      "inBook": true,
+      "examples": [
+        { "en": "The arrow flew across the field and landed in the grass.", "ru": "Стрела пролетела через поле и упала в траву." },
+        { "en": "He pulled a new arrow from his quiver.", "ru": "Он вытащил новую стрелу из колчана." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стрелка", "указатель"],
+      "meaning": "Знак в виде стрелы, который показывает направление движения.",
+      "examples": [
+        { "en": "Follow the red arrows to find the exit.", "ru": "Следуйте по красным стрелкам, чтобы найти выход." },
+        { "en": "An arrow on the sign pointed towards the station.", "ru": "Стрелка на указателе показывала в сторону вокзала." }
+      ]
+    }
+  ]
+}

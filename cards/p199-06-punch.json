@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p199-06-punch",
+  "english": "punch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["удар кулаком"],
+      "meaning": "Удар, нанесённый сжатым кулаком, например в боксе или в драке.",
+      "inBook": true,
+      "examples": [
+        { "en": "He threw a quick punch at his opponent's chin.", "ru": "Он быстро нанёс удар кулаком в подбородок сопернику." },
+        { "en": "The boxer landed a powerful punch in the third round.", "ru": "В третьем раунде боксёр провёл мощный удар." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["бить кулаком", "ударить кулаком"],
+      "meaning": "Ударить кого-либо сжатым кулаком.",
+      "examples": [
+        { "en": "Never punch someone just because you are angry.", "ru": "Никогда не бей человека кулаком только потому, что злишься." },
+        { "en": "The fighter punched the bag again and again.", "ru": "Боец снова и снова бил по груше кулаком." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пунш"],
+      "meaning": "Сладкий напиток из фруктового сока, иногда с добавлением вина или других спиртных напитков.",
+      "examples": [
+        { "en": "We served fruit punch at the children's party.", "ru": "На детском празднике мы подавали фруктовый пунш." },
+        { "en": "The bowl of punch was empty by midnight.", "ru": "К полуночи чаша с пуншем опустела." }
+      ]
+    }
+  ]
+}

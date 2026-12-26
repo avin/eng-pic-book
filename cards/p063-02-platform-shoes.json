@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p063-02-platform-shoes",
+  "english": "platform shoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["босоножки на платформе", "туфли на платформе"],
+      "meaning": "Обувь с очень толстой подошвой-платформой, которая делает обладателя заметно выше.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore platform shoes to look taller.", "ru": "Она надела туфли на платформе, чтобы казаться выше." },
+        { "en": "Platform shoes were very popular in the seventies.", "ru": "В семидесятых годах туфли на платформе были очень модными." },
+        { "en": "Walking in platform shoes takes a bit of practice.", "ru": "Чтобы ходить в обуви на платформе, нужна небольшая практика." }
+      ]
+    }
+  ]
+}

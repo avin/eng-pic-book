@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-03-stained-glass",
+  "english": "stained glass",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["витраж", "витражи"],
+      "meaning": "Цветное стекло, собранное в узор и вставленное в окна, в основном церквей; также изделия из такого стекла.",
+      "inBook": true,
+      "examples": [
+        { "en": "The church windows are filled with beautiful stained glass.", "ru": "Окна церкви полны красивых витражей." },
+        { "en": "She made a stained glass lamp in her art class.", "ru": "На уроке рисования она сделала лампу с витражом." }
+      ]
+    }
+  ]
+}

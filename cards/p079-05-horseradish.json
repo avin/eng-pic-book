@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p079-05-horseradish",
+  "english": "horseradish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хрен"],
+      "meaning": "Корень растения с очень острым, жгучим вкусом; его натирают и используют как приправу к мясу и рыбе.",
+      "inBook": true,
+      "examples": [
+        { "en": "She served roast beef with horseradish sauce.", "ru": "Она подала ростбиф с хреновым соусом." },
+        { "en": "Grate a little horseradish into the cream.", "ru": "Натрите немного хрена в сливки." },
+        { "en": "Horseradish makes your eyes water in seconds.", "ru": "Хрен заставляет глаза слезиться за считаные секунды." }
+      ]
+    }
+  ]
+}

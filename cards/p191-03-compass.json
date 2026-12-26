@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-03-compass",
+  "english": "compass",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["компас"],
+      "meaning": "Прибор с магнитной стрелкой, которая показывает направление на север; на яхте помогает определять курс.",
+      "inBook": true,
+      "examples": [
+        { "en": "The navigator checked the compass before turning the yacht east.", "ru": "Штурман проверил компас, прежде чем повернуть яхту на восток." },
+        { "en": "Always carry a compass when you sail in unfamiliar waters.", "ru": "Всегда берите компас, когда идёте под парусом в незнакомых водах." },
+        { "en": "The needle of the compass pointed steadily towards the north.", "ru": "Стрелка компаса уверенно указывала на север." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-03-uncle",
+  "english": "uncle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дядя"],
+      "meaning": "Брат твоего отца или твоей матери, а также муж твоей тёти.",
+      "inBook": true,
+      "examples": [
+        { "en": "My uncle lives in Manchester with his family.", "ru": "Мой дядя живёт в Манчестере с семьёй." },
+        { "en": "We went fishing with Uncle Tom last summer.", "ru": "Прошлым летом мы ходили на рыбалку с дядей Томом." },
+        { "en": "Her uncle works as a pilot for a large airline.", "ru": "Её дядя работает пилотом в крупной авиакомпании." }
+      ]
+    }
+  ]
+}

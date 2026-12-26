@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p067-09-flowers",
+  "english": "flowers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цветы"],
+      "meaning": "Цветущие части растений; во множественном числе так называют цветы в целом или букет, который покупают или дарят.",
+      "inBook": true,
+      "examples": [
+        { "en": "I bought some flowers for my mum's birthday.", "ru": "Я купил маме цветы на день рождения." },
+        { "en": "The shop sells fresh flowers every morning.", "ru": "В магазине каждое утро продают свежие цветы." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-10-central-reservation",
+  "english": "central reservation",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["разделительное ограждение", "разделительная полоса"],
+      "meaning": "Полоса или барьер между двумя встречными потоками машин на автостраде или широкой дороге.",
+      "inBook": true,
+      "examples": [
+        { "en": "A row of trees was growing in the central reservation.", "ru": "На разделительной полосе росли деревья." },
+        { "en": "The lorry crashed through the central reservation barrier.", "ru": "Грузовик пробил разделительное ограждение." },
+        { "en": "Pedestrians must not cross the central reservation on a motorway.", "ru": "Пешеходам нельзя переходить разделительную полосу на автостраде." }
+      ]
+    }
+  ]
+}

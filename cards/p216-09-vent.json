@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-09-vent",
+  "english": "vent",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жерло", "кратер вулкана"],
+      "meaning": "Отверстие в земной коре, через которое из вулкана выходят лава, пар и газы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Gas escaped from a vent near the top of the volcano.", "ru": "Газ выходил из жерла возле вершины вулкана." },
+        { "en": "Steam rose from a small vent in the ground.", "ru": "Пар поднимался из небольшого отверстия в земле." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вентиляционное отверстие", "отдушина"],
+      "meaning": "Небольшое отверстие в стене, потолке или двери, через которое поступает или выходит воздух.",
+      "examples": [
+        { "en": "Hot air escapes through the vent in the roof.", "ru": "Горячий воздух выходит через вентиляционное отверстие в крыше." },
+        { "en": "The bathroom has no window, only a small vent.", "ru": "В ванной нет окна, только маленькая вентиляционная решётка." }
+      ]
+    }
+  ]
+}

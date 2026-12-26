@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p215-01-plateau",
+  "english": "plateau",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плоскогорье", "плато"],
+      "meaning": "Большая возвышенная равнина с ровной поверхностью, которая находится высоко над окружающей местностью.",
+      "inBook": true,
+      "examples": [
+        { "en": "The village sits on a high plateau above the valley.", "ru": "Деревня стоит на высоком плоскогорье над долиной." },
+        { "en": "Much of the region is a rocky plateau.", "ru": "Большая часть региона — это каменистое плоскогорье." },
+        { "en": "The river flows across the plateau before dropping into the gorge.", "ru": "Река течёт по плоскогорью, а затем падает в ущелье." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["застой", "стабилизация"],
+      "meaning": "Период, когда что-то перестаёт расти или меняться и держится на одном уровне; часто говорят reach a plateau.",
+      "examples": [
+        { "en": "Sales have reached a plateau this year.", "ru": "В этом году продажи вышли на плато." },
+        { "en": "Her progress reached a plateau after a few months.", "ru": "Через несколько месяцев её прогресс застопорился на одном уровне." }
+      ]
+    }
+  ]
+}

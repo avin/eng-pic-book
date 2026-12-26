@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-11-carriage",
+  "english": "carriage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вагон"],
+      "meaning": "Отдельная секция поезда, где сидят или лежат пассажиры.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our seats are in the third carriage from the front.", "ru": "Наши места в третьем вагоне от головы поезда." },
+        { "en": "The carriage was full, so we stood in the corridor.", "ru": "Вагон был полон, поэтому мы стояли в коридоре." },
+        { "en": "Each carriage has its own toilet and small table.", "ru": "В каждом вагоне есть свой туалет и небольшой столик." }
+      ]
+    }
+  ],
+  "note": "В британском английском вагон поезда — carriage; в американском — car."
+}

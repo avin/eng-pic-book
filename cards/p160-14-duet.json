@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-14-duet",
+  "english": "duet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дуэт"],
+      "meaning": "Музыкальное произведение или исполнение для двух голосов или двух инструментов.",
+      "inBook": true,
+      "examples": [
+        { "en": "They sang a lovely duet at the wedding.", "ru": "На свадьбе они спели красивый дуэт." },
+        { "en": "The two singers performed a duet from the musical.", "ru": "Два певца исполнили дуэт из мюзикла." },
+        { "en": "We practised a piano duet for weeks.", "ru": "Мы неделями репетировали фортепианный дуэт." }
+      ]
+    }
+  ]
+}

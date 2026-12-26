@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-10-in-syrup",
+  "english": "in syrup",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["в сиропе", "в сахарном сиропе"],
+      "meaning": "О фруктах, которые законсервированы или поданы в сладком сиропе из воды и сахара.",
+      "inBook": true,
+      "examples": [
+        { "en": "I like peaches in syrup with a scoop of ice cream.", "ru": "Я люблю персики в сиропе с шариком мороженого." },
+        { "en": "Pears in syrup are sold in tins at the supermarket.", "ru": "Груши в сиропе продают в банках в супермаркете." },
+        { "en": "The children ate the cherries in syrup straight from the tin.", "ru": "Дети ели вишню в сиропе прямо из банки." }
+      ]
+    }
+  ]
+}

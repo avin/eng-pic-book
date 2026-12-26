@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-03-semibreve",
+  "english": "semibreve",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["целая нота", "целая"],
+      "meaning": "Самая длинная обычная нота, которая звучит четыре доли и обозначается пустым овалом без штиля.",
+      "inBook": true,
+      "examples": [
+        { "en": "A semibreve lasts for four beats in common time.", "ru": "В размере 4/4 целая нота звучит четыре доли." },
+        { "en": "The singer held the last semibreve for a long time.", "ru": "Певица долго держала последнюю целую ноту." },
+        { "en": "Each bar in this exercise contains just one semibreve.", "ru": "В каждом такте этого упражнения есть только одна целая нота." }
+      ]
+    }
+  ],
+  "note": "Британское название целой ноты; в американской нотации её называют whole note."
+}

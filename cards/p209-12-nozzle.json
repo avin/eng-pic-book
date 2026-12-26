@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-12-nozzle",
+  "english": "nozzle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сопло"],
+      "meaning": "Отверстие или трубка на конце двигателя, через которые вытекают раскалённые газы; сопло задаёт струе нужное направление и скорость.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hot gases rush out of the nozzle at great speed.", "ru": "Горячие газы с огромной скоростью вырываются из сопла." },
+        { "en": "The engineers replaced a cracked nozzle.", "ru": "Инженеры заменили треснувшее сопло." },
+        { "en": "The nozzle directs the rocket's thrust downwards.", "ru": "Сопло направляет тягу ракеты вниз." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["насадка", "наконечник"],
+      "meaning": "Насадка на конце шланга, трубы или бутылки, которая сужает поток и направляет воду или воздух.",
+      "examples": [
+        { "en": "Attach the nozzle to the garden hose.", "ru": "Прикрепи насадку к садовому шлангу." },
+        { "en": "Turn the nozzle to make the spray stronger.", "ru": "Поверни насадку, чтобы струя стала сильнее." },
+        { "en": "The nozzle of the spray bottle is blocked.", "ru": "Насадка пульверизатора засорилась." }
+      ]
+    }
+  ]
+}

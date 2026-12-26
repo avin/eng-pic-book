@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p133-04-emergency-exit",
+  "english": "emergency exit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пожарный выход", "аварийный выход"],
+      "meaning": "Дополнительная дверь или проход, через который можно быстро выбраться из здания при пожаре или другой опасности.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please do not block the emergency exit.", "ru": "Пожалуйста, не загораживайте пожарный выход." },
+        { "en": "The emergency exit is at the end of the corridor.", "ru": "Пожарный выход находится в конце коридора." },
+        { "en": "We found the emergency exit in the dark.", "ru": "Мы нашли аварийный выход в темноте." }
+      ]
+    }
+  ]
+}

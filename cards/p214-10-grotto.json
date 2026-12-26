@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p214-10-grotto",
+  "english": "grotto",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грот"],
+      "meaning": "Небольшая пещера, часто у моря или в саду, иногда украшенная камнями и ракушками.",
+      "inBook": true,
+      "examples": [
+        { "en": "We explored a small grotto behind the waterfall.", "ru": "Мы осмотрели небольшой грот за водопадом." },
+        { "en": "The sea had worn a grotto into the cliff.", "ru": "Море вымыло в скале грот." },
+        { "en": "In the garden there is a grotto decorated with shells.", "ru": "В саду есть грот, украшенный ракушками." }
+      ]
+    }
+  ]
+}

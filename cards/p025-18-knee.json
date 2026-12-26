@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-18-knee",
+  "english": "knee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колено"],
+      "meaning": "Сустав между бедром и голенью; место, где нога сгибается.",
+      "inBook": true,
+      "examples": [
+        { "en": "He fell over and scraped his knee on the pavement.", "ru": "Он упал и разбил колено о тротуар." },
+        { "en": "She knelt down on one knee to tie her laces.", "ru": "Она опустилась на одно колено, чтобы завязать шнурки." }
+      ]
+    }
+  ]
+}

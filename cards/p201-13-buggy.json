@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-13-buggy",
+  "english": "buggy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["багги", "электрокар для гольфа"],
+      "meaning": "Небольшой открытый электрический автомобиль для двух игроков, на котором ездят по полю для гольфа вместо ходьбы.",
+      "inBook": true,
+      "examples": [
+        { "en": "We rode around the course in a golf buggy.", "ru": "Мы объехали поле на электрокаре для гольфа." },
+        { "en": "The buggy is parked near the clubhouse.", "ru": "Багги стоит у клубного здания." },
+        { "en": "Some players prefer a buggy because the course is very hilly.", "ru": "Некоторые игроки предпочитают багги, потому что поле очень холмистое." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["детская коляска"],
+      "meaning": "В британском английском: лёгкая складная коляска для ребёнка, которую толкают перед собой. В американском её называют stroller.",
+      "examples": [
+        { "en": "She pushed the baby along the park path in his buggy.", "ru": "Она везла малыша по дорожке парка в его коляске." },
+        { "en": "The buggy folds up easily and fits in the boot of the car.", "ru": "Коляска легко складывается и помещается в багажник машины." },
+        { "en": "Can you help me carry the buggy up the stairs?", "ru": "Не поможешь мне поднять коляску по лестнице?" }
+      ]
+    }
+  ],
+  "note": "В британском английском buggy также означает детскую коляску; для электрокара для гольфа говорят golf buggy."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p117-03-consomme",
+  "english": "consommé",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прозрачный суп", "консоме"],
+      "meaning": "Очень прозрачный, осветлённый бульон из говядины или курицы; его подают как первое блюдо.",
+      "inBook": true,
+      "examples": [
+        { "en": "The chef served a clear beef consommé to start.", "ru": "Шеф подал на первое прозрачный говяжий консоме." },
+        { "en": "A good consommé should look clear, not cloudy.", "ru": "Хороший консоме должен быть прозрачным, а не мутным." },
+        { "en": "We ordered a bowl of consommé with a little sherry.", "ru": "Мы заказали тарелку консоме с небольшим количеством хереса." }
+      ]
+    }
+  ]
+}

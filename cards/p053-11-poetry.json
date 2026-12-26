@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p053-11-poetry",
+  "english": "poetry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поэзия"],
+      "meaning": "Стихи как вид литературы; произведения, написанные в стихотворной форме с ритмом и часто с рифмой.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has loved poetry since she was a little girl.", "ru": "Она любит поэзию с самого детства." },
+        { "en": "The class read Shakespeare's poetry aloud.", "ru": "Класс вслух читал стихи Шекспира." },
+        { "en": "Some people find modern poetry hard to follow.", "ru": "Некоторым людям современная поэзия трудно понять." }
+      ]
+    }
+  ]
+}

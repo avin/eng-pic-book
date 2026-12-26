@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p193-07-swimsuit",
+  "english": "swimsuit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["купальник"],
+      "meaning": "Облегающая одежда для плавания, которую надевают в воду.",
+      "inBook": true,
+      "examples": [
+        { "en": "She packed a spare swimsuit in her bag.", "ru": "Она положила запасной купальник в сумку." },
+        { "en": "Wear a swimsuit that fits well so it doesn’t slip.", "ru": "Надевай купальник, который хорошо сидит, чтобы он не сползал." },
+        { "en": "The swimsuit dried quickly in the sun.", "ru": "Купальник быстро высох на солнце." }
+      ]
+    }
+  ]
+}

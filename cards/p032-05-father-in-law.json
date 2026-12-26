@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p032-05-father-in-law",
+  "english": "father-in-law",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тесть", "свёкор"],
+      "meaning": "Отец твоего супруга или супруги.",
+      "inBook": true,
+      "examples": [
+        { "en": "My father-in-law taught me how to fix a bike.", "ru": "Мой свёкор научил меня чинить велосипед." },
+        { "en": "Her father-in-law is a retired farmer.", "ru": "Её тесть — пенсионер, бывший фермер." },
+        { "en": "We are visiting my father-in-law in Scotland this weekend.", "ru": "В эти выходные мы едем к моему тестю в Шотландию." }
+      ]
+    }
+  ],
+  "note": "Тесть — отец жены, свёкор — отец мужа. В английском для обоих одно слово."
+}

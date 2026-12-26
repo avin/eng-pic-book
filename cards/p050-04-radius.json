@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-04-radius",
+  "english": "radius",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["радиус"],
+      "meaning": "Отрезок от центра круга или шара до любой точки на его краю.",
+      "inBook": true,
+      "examples": [
+        { "en": "The radius of the circle is five centimetres.", "ru": "Радиус круга равен пяти сантиметрам." },
+        { "en": "Draw a line from the centre to show the radius.", "ru": "Проведите линию от центра, чтобы показать радиус." },
+        { "en": "The radius is always half the diameter.", "ru": "Радиус всегда равен половине диаметра." }
+      ]
+    }
+  ]
+}

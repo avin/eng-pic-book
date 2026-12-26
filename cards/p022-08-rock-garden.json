@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p022-08-rock-garden",
+  "english": "rock garden",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["альпийская горка", "каменистый сад"],
+      "meaning": "Участок сада с камнями, между которыми растут низкие цветы и растения, любящие сухую почву.",
+      "inBook": true,
+      "examples": [
+        { "en": "She planted alpine flowers in the rock garden.", "ru": "Она посадила альпийские цветы на альпийской горке." },
+        { "en": "The rock garden needs very little watering.", "ru": "Альпийской горке нужно очень мало полива." },
+        { "en": "Our rock garden looks best in early summer.", "ru": "Наша альпийская горка выглядит лучше всего в начале лета." }
+      ]
+    }
+  ]
+}

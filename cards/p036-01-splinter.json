@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-01-splinter",
+  "english": "splinter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["заноза"],
+      "meaning": "Тонкий острый кусочек дерева или металла, который попадает под кожу и вызывает боль.",
+      "inBook": true,
+      "examples": [
+        { "en": "I got a splinter in my finger from the wooden fence.", "ru": "Я занозил палец о деревянный забор." },
+        { "en": "Can you help me get this splinter out?", "ru": "Помоги мне вытащить эту занозу." },
+        { "en": "The splinter was tiny but very painful.", "ru": "Заноза была крошечной, но очень болезненной." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["осколок"],
+      "meaning": "Острый кусок, отломившийся от стекла, дерева или другого твёрдого предмета.",
+      "examples": [
+        { "en": "A splinter of glass cut his finger.", "ru": "Осколок стекла порезал ему палец." },
+        { "en": "The window shattered into splinters.", "ru": "Окно разлетелось на осколки." },
+        { "en": "Be careful of splinters when you sweep the floor.", "ru": "Будьте осторожны с осколками, когда подметаете пол." }
+      ]
+    }
+  ]
+}

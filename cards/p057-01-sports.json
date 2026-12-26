@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-01-sports",
+  "english": "sports",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спорттовары"],
+      "meaning": "Отдел магазина, где продают спортивную одежду, обувь и инвентарь для занятий спортом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sports department is on the top floor.", "ru": "Спорттовары находятся на верхнем этаже." },
+        { "en": "I need a new racket, so I'm going to sports.", "ru": "Мне нужна новая ракетка, поэтому я иду в спорттовары." },
+        { "en": "They bought football boots in sports last weekend.", "ru": "На прошлых выходных они купили футбольные бутсы в спорттоварах." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спорт", "виды спорта"],
+      "meaning": "Физические игры и соревнования; во множественном числе — отдельные виды спорта.",
+      "examples": [
+        { "en": "She enjoys many sports, including swimming and climbing.", "ru": "Она любит многие виды спорта, в том числе плавание и скалолазание." },
+        { "en": "Which sports do you watch on television?", "ru": "Какие виды спорта ты смотришь по телевизору?" }
+      ]
+    }
+  ]
+}

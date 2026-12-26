@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-16-forearm",
+  "english": "forearm",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["предплечье"],
+      "meaning": "Часть руки между локтем и запястьем.",
+      "inBook": true,
+      "examples": [
+        { "en": "She rested her forearms on the kitchen table.", "ru": "Она положила предплечья на кухонный стол." },
+        { "en": "He has a tattoo on his left forearm.", "ru": "У него татуировка на левом предплечье." }
+      ]
+    }
+  ]
+}

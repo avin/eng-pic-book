@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p106-02-optic",
+  "english": "optic",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мерная посуда", "дозатор"],
+      "meaning": "Приспособление на горлышке бутылки со спиртным, которое отмеряет одну точную порцию при наливании. Встречается в барах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The barman poured the gin through the optic.", "ru": "Бармен налил джин через дозатор." },
+        { "en": "Every bottle on the shelf has an optic fitted.", "ru": "На каждой бутылке на полке установлен дозатор." },
+        { "en": "The optic measures exactly 25 millilitres.", "ru": "Дозатор отмеряет ровно 25 миллилитров." }
+      ]
+    }
+  ]
+}

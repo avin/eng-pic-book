@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-05-pyjamas",
+  "english": "pyjamas",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пижама"],
+      "meaning": "Удобная одежда для сна из двух частей: верх с длинными или короткими рукавами и брюки или шорты. Слово употребляется во множественном числе.",
+      "inBook": true,
+      "examples": [
+        { "en": "He put on his pyjamas and went to bed.", "ru": "Он надел пижаму и лёг спать." },
+        { "en": "My pyjamas have little stars on them.", "ru": "На моей пижаме маленькие звёздочки." },
+        { "en": "Mum bought new pyjamas for the children.", "ru": "Мама купила детям новые пижамы." }
+      ]
+    }
+  ],
+  "note": "Pyjamas — британское написание, в американском pajamas. Говорят a pair of pyjamas, «пара пижамы»."
+}

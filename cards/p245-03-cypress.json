@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-03-cypress",
+  "english": "cypress",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кипарис"],
+      "meaning": "Вечнозелёное хвойное дерево с узкой остроконечной кроной; часто растёт в Средиземноморье и на юге.",
+      "inBook": true,
+      "examples": [
+        { "en": "Tall cypress trees lined the road to the villa.", "ru": "К вилле вела дорога, вдоль которой росли высокие кипарисы." },
+        { "en": "A cypress stood beside the old church.", "ru": "Рядом со старой церковью рос кипарис." },
+        { "en": "The garden was full of cypress and olive trees.", "ru": "В саду было много кипарисов и оливковых деревьев." }
+      ]
+    }
+  ]
+}

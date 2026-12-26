@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-05-smoke",
+  "english": "smoke",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дым"],
+      "meaning": "Серый или чёрный газ, который поднимается от огня, сигареты или трубы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Thick black smoke came out of the chimney.", "ru": "Из трубы валил густой чёрный дым." },
+        { "en": "We could smell smoke coming from the kitchen.", "ru": "Мы почувствовали запах дыма из кухни." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["курить"],
+      "meaning": "Вдыхать и выпускать дым от сигареты, сигары или трубки.",
+      "examples": [
+        { "en": "My dad used to smoke a pipe in the garden.", "ru": "Раньше мой папа курил трубку в саду." },
+        { "en": "She never smokes in front of the children.", "ru": "Она никогда не курит при детях." }
+      ]
+    }
+  ]
+}

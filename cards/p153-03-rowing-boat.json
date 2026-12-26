@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-03-rowing-boat",
+  "english": "rowing boat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шлюпка", "лодка на вёслах"],
+      "meaning": "Небольшая лодка, которую движут вёслами. В британском английском говорят rowing boat, в американском — rowboat.",
+      "inBook": true,
+      "examples": [
+        { "en": "We rented a rowing boat on the lake.", "ru": "Мы взяли напрокат лодку на вёслах на озере." },
+        { "en": "The children splashed about in the rowing boat.", "ru": "Дети плескались в шлюпке." }
+      ]
+    }
+  ]
+}

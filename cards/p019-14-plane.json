@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-14-plane",
+  "english": "plane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рубанок"],
+      "meaning": "Столярный инструмент с лезвием в корпусе, которым снимают тонкую стружку с доски, чтобы выровнять её.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a plane to smooth the edge of the door.", "ru": "Используйте рубанок, чтобы выровнять край двери." },
+        { "en": "He ran the plane along the rough pine board.", "ru": "Он провёл рубанком по грубой сосновой доске." },
+        { "en": "The blade of this plane needs sharpening.", "ru": "Лезвие этого рубанка нужно поточить." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["самолёт"],
+      "meaning": "Летательный аппарат с крыльями и двигателями, на котором перевозят пассажиров и грузы.",
+      "examples": [
+        { "en": "The plane took off ten minutes late.", "ru": "Самолёт взлетел с опозданием на десять минут." },
+        { "en": "We watched the plane land at the airport.", "ru": "Мы смотрели, как самолёт садится в аэропорту." },
+        { "en": "Our plane lands in Edinburgh at noon.", "ru": "Наш самолёт приземляется в Эдинбурге в полдень." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["строгать"],
+      "meaning": "Обрабатывать поверхность дерева рубанком, выравнивая её и снимая тонкий слой.",
+      "examples": [
+        { "en": "Plane the top of the door until it closes properly.", "ru": "Остругайте верх двери, чтобы она закрывалась нормально." },
+        { "en": "He planed the edges of the shelf smooth.", "ru": "Он выстрогал края полки до гладкости." },
+        { "en": "I need to plane this board before I paint it.", "ru": "Мне нужно выстрогать эту доску, прежде чем красить её." }
+      ]
+    }
+  ]
+}

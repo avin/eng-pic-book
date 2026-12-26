@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p131-03-photofit",
+  "english": "photofit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фоторобот"],
+      "meaning": "Составное изображение лица разыскиваемого человека, собранное по описанию свидетелей из фотографий отдельных черт.",
+      "inBook": true,
+      "examples": [
+        { "en": "The police made a photofit from the witness's description.", "ru": "Полиция составила фоторобот по описанию свидетеля." },
+        { "en": "The photofit was shown on the local news last night.", "ru": "Фоторобот показали в местных новостях вчера вечером." }
+      ]
+    }
+  ]
+}

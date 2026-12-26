@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-14-caterpillar",
+  "english": "caterpillar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гусеница"],
+      "meaning": "Личинка бабочки или моли: мягкое червеобразное существо с множеством ножек, которое много ест и потом превращается в бабочку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The caterpillar ate every leaf on the cabbage.", "ru": "Гусеница съела все листья на капусте." },
+        { "en": "A caterpillar will eventually turn into a butterfly.", "ru": "Со временем гусеница превращается в бабочку." },
+        { "en": "We watched a hungry caterpillar munch on a green leaf.", "ru": "Мы смотрели, как голодная гусеница грызёт зелёный лист." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гусеница (трака)"],
+      "meaning": "Бесконечная лента из металлических звеньев, по которой ездят тракторы, танки и другая тяжёлая техника вместо колёс.",
+      "examples": [
+        { "en": "The tractor moved across the mud on its caterpillar tracks.", "ru": "Трактор полз по грязи на своих гусеницах." },
+        { "en": "Tanks run on caterpillar tracks.", "ru": "Танки движутся на гусеничном ходу." }
+      ]
+    }
+  ]
+}

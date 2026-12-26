@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p195-08-boxing-gloves",
+  "english": "boxing gloves",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боксёрские перчатки"],
+      "meaning": "Большие мягкие перчатки с толстой набивкой, которые боксёры надевают, чтобы защитить кисти и костяшки.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pulled on his boxing gloves before the fight.", "ru": "Перед боем он надел боксёрские перчатки." },
+        { "en": "Always wear boxing gloves when you hit the punch bag.", "ru": "Всегда надевай боксёрские перчатки, когда бьёшь по груше." },
+        { "en": "The gloves were too big for her small hands.", "ru": "Перчатки были слишком большими для её маленьких рук." }
+      ]
+    }
+  ]
+}

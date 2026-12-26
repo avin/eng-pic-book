@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p168-06-rollerblading",
+  "english": "rollerblading",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["катание на роликовых коньках"],
+      "meaning": "Катание на роликовых коньках — ботинках с колёсами, расположенными в один ряд. Это спорт и способ провести досуг.",
+      "inBook": true,
+      "examples": [
+        { "en": "I go rollerblading in the park on Sunday mornings.", "ru": "По воскресеньям утром я катаюсь на роликовых коньках в парке." },
+        { "en": "She fell over while rollerblading and grazed her knee.", "ru": "Она упала, катаясь на роликах, и поцарапала колено." }
+      ]
+    }
+  ]
+}

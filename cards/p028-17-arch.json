@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-17-arch",
+  "english": "arch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свод стопы"],
+      "meaning": "Выгнутая внутренняя часть стопы, которая поддерживает вес тела.",
+      "inBook": true,
+      "examples": [
+        { "en": "People with flat feet have a very low arch.", "ru": "У людей с плоскостопием очень низкий свод стопы." },
+        { "en": "Special insoles can support a weak arch.", "ru": "Специальные стельки могут поддерживать слабый свод стопы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["арка", "свод"],
+      "meaning": "Изогнутая верхняя часть проёма в здании или мосте, которая держит вес над ним.",
+      "examples": [
+        { "en": "We walked through the stone arch into the old courtyard.", "ru": "Мы прошли через каменную арку во двор старого здания." },
+        { "en": "The bridge has a graceful arch over the river.", "ru": "Над рекой изящно изгибается арка моста." }
+      ]
+    }
+  ]
+}

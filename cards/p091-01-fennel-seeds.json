@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-01-fennel-seeds",
+  "english": "fennel seeds",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["семена фенхеля"],
+      "meaning": "Сушёные семена фенхеля с сладковатым анисовым вкусом; их добавляют в выпечку, колбасы, соусы и овощные блюда.",
+      "inBook": true,
+      "examples": [
+        { "en": "Crush the fennel seeds in a pestle and mortar.", "ru": "Растолките семена фенхеля в ступке." },
+        { "en": "Sprinkle a few fennel seeds over the sausages.", "ru": "Посыпьте колбаски несколькими семенами фенхеля." },
+        { "en": "Fennel seeds give the bread a sweet aniseed flavour.", "ru": "Семена фенхеля придают хлебу сладковатый анисовый вкус." }
+      ]
+    }
+  ]
+}

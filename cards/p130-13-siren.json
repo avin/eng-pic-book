@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-13-siren",
+  "english": "siren",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сирена"],
+      "meaning": "Громкое воющее устройство на машинах полиции, скорой помощи и пожарных, которое предупреждает о срочном вызове.",
+      "inBook": true,
+      "examples": [
+        { "en": "We heard a siren in the distance and then saw the fire engine.", "ru": "Мы услышали вдалеке сирену, а потом увидели пожарную машину." },
+        { "en": "The siren stopped as the ambulance reached the hospital.", "ru": "Сирена смолкла, когда скорая помощь подъехала к больнице." }
+      ]
+    }
+  ]
+}

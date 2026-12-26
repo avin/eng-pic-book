@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-04-basket-of-fruit",
+  "english": "basket of fruit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["корзина фруктов", "корзина с фруктами"],
+      "meaning": "Корзина, полная свежих фруктов. Её часто ставят на стол или дарят в качестве подарка.",
+      "inBook": true,
+      "examples": [
+        { "en": "They sent us a basket of fruit when we moved house.", "ru": "Когда мы переехали, нам прислали корзину фруктов." },
+        { "en": "A basket of fruit sat on the kitchen table.", "ru": "На кухонном столе стояла корзина с фруктами." },
+        { "en": "The hotel left a basket of fruit in our room.", "ru": "Отель оставил в нашем номере корзину с фруктами." }
+      ]
+    }
+  ]
+}

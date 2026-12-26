@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-13-plane-v",
+  "english": "plane (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["строгать", "выстругивать"],
+      "meaning": "Снимать тонкий слой с поверхности дерева рубанком, чтобы сделать её ровной или подогнать деталь по размеру.",
+      "inBook": true,
+      "examples": [
+        { "en": "He planed the edge of the door so that it would close properly.", "ru": "Он состругал край двери, чтобы она закрывалась нормально." },
+        { "en": "She planed the rough planks until they were smooth.", "ru": "Она выстругала шершавые доски до гладкости." },
+        { "en": "Always plane along the grain to avoid tearing the wood.", "ru": "Всегда строгайте вдоль волокон, чтобы не порвать древесину." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["самолёт"],
+      "meaning": "Летательный аппарат с крыльями и двигателями, который перевозит людей и грузы по воздуху.",
+      "examples": [
+        { "en": "Our plane takes off at ten o'clock tomorrow morning.", "ru": "Наш самолёт взлетает завтра утром в десять часов." },
+        { "en": "We watched the plane land on the runway.", "ru": "Мы смотрели, как самолёт садится на взлётную полосу." },
+        { "en": "The flight takes three hours by plane.", "ru": "На самолёте лететь три часа." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рубанок"],
+      "meaning": "Ручной столярный инструмент с металлическим лезвием в деревянном или металлическом корпусе для строгания древесины.",
+      "examples": [
+        { "en": "He keeps a set of old planes in the workshop.", "ru": "Он хранит в мастерской набор старых рубанков." },
+        { "en": "Use a hand plane to smooth the edge of the board.", "ru": "Выровняйте край доски ручным рубанком." },
+        { "en": "The blade of the plane needs sharpening.", "ru": "Лезвие рубанка нужно поточить." }
+      ]
+    }
+  ]
+}

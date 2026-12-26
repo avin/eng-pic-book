@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-11-outer-core",
+  "english": "outer core",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["внешнее ядро"],
+      "meaning": "Жидкий слой земного ядра, окружающий внутреннее ядро; его движение создаёт магнитное поле Земли.",
+      "inBook": true,
+      "examples": [
+        { "en": "The outer core is liquid, unlike the solid inner core.", "ru": "Внешнее ядро жидкое, в отличие от твёрдого внутреннего." },
+        { "en": "Movement in the outer core creates Earth's magnetic field.", "ru": "Движение во внешнем ядре создаёт магнитное поле Земли." },
+        { "en": "The outer core lies between the mantle and the inner core.", "ru": "Внешнее ядро находится между мантией и внутренним ядром." }
+      ]
+    }
+  ]
+}

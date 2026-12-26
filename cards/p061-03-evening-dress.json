@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-03-evening-dress",
+  "english": "evening dress",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вечернее платье"],
+      "meaning": "Нарядное платье, обычно длинное, которое надевают на торжественные вечерние мероприятия.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a long silver evening dress to the awards ceremony.", "ru": "Она пришла на церемонию награждения в длинном серебристом вечернем платье." },
+        { "en": "You will need an evening dress for the Christmas party.", "ru": "Для рождественской вечеринки понадобится вечернее платье." },
+        { "en": "The actress looked stunning in a dark blue evening dress.", "ru": "Актриса выглядела потрясающе в тёмно-синем вечернем платье." }
+      ]
+    }
+  ]
+}

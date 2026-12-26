@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-08-landing",
+  "english": "landing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лестничная площадка", "площадка"],
+      "meaning": "Ровный участок между лестничными маршами или у двери квартиры на лестнице, где можно остановиться.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our flat is on the second floor, just off the landing.", "ru": "Наша квартира на втором этаже, сразу у лестничной площадки." },
+        { "en": "She waited on the landing for the lift.", "ru": "Она ждала лифт на лестничной площадке." },
+        { "en": "There is a window on the landing that looks over the street.", "ru": "На лестничной площадке есть окно, выходящее на улицу." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["посадка"],
+      "meaning": "Момент, когда самолёт касается земли при возвращении на аэродром или прибытии в аэропорт.",
+      "examples": [
+        { "en": "The pilot made a smooth landing.", "ru": "Пилот совершил мягкую посадку." },
+        { "en": "The landing was delayed by thick fog.", "ru": "Посадку задержал густой туман." },
+        { "en": "The passengers applauded after the landing.", "ru": "После посадки пассажиры зааплодировали." }
+      ]
+    }
+  ]
+}

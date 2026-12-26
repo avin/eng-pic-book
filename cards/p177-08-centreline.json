@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p177-08-centreline",
+  "english": "centreline",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["центральная линия", "средняя линия"],
+      "meaning": "Линия, которая делит баскетбольную площадку на две равные половины.",
+      "inBook": true,
+      "examples": [
+        { "en": "The referee stood on the centreline before the tip-off.", "ru": "Перед началом игры судья стоял на центральной линии." },
+        { "en": "The attacker crossed the centreline quickly.", "ru": "Нападающий быстро пересёк центральную линию." }
+      ]
+    }
+  ],
+  "note": "В британском написании centre; в американском английском пишут center."
+}

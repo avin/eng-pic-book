@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-09-exit-ramp",
+  "english": "exit ramp",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["съезд с автострады", "съезд"],
+      "meaning": "Дорога, по которой автомобиль съезжает с автострады или скоростного шоссе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Take the exit ramp for the city centre.", "ru": "Съезжайте по съезду к центру города." },
+        { "en": "The exit ramp was closed for repairs.", "ru": "Съезд с автострады закрыли на ремонт." },
+        { "en": "We missed the exit ramp and had to drive on.", "ru": "Мы проехали нужный съезд и поехали дальше." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят «slip road» или «exit»; «exit ramp» — скорее американизм."
+}

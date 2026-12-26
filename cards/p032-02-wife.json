@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p032-02-wife",
+  "english": "wife",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жена"],
+      "meaning": "Женщина, которая состоит в браке с мужчиной.",
+      "inBook": true,
+      "examples": [
+        { "en": "His wife is a doctor at the local hospital.", "ru": "Его жена работает врачом в местной больнице." },
+        { "en": "They have been married for twenty years, and he still adores his wife.", "ru": "Они женаты двадцать лет, и он до сих пор обожает свою жену." },
+        { "en": "My wife and I are going to Spain in June.", "ru": "Мы с женой едем в Испанию в июне." }
+      ]
+    }
+  ]
+}

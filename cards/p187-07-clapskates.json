@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p187-07-clapskates",
+  "english": "clapskates",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коньки-клапы"],
+      "meaning": "Особые коньки для классического бега, у которых ботинок крепится к лезвию шарниром, поэтому пятка поднимается при каждом толчке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Clapskates help skaters push off the ice more efficiently.", "ru": "Коньки-клапы помогают конькобежцам эффективнее отталкиваться ото льда." },
+        { "en": "She bought a new pair of clapskates before the season.", "ru": "Перед сезоном она купила новую пару коньков-клапов." },
+        { "en": "Clapskates are common in long-track skating.", "ru": "Коньки-клапы широко используются в классическом беге на коньках." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-13-bulldog-clip",
+  "english": "bulldog clip",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зажим для бумаг"],
+      "meaning": "Металлический зажим с двумя длинными ручками, который сжимает пачку бумаг. Ручки можно отогнуть, чтобы закрепить зажим на столе или доске.",
+      "inBook": true,
+      "examples": [
+        { "en": "She held the pages together with a bulldog clip.", "ru": "Она скрепила страницы зажимом для бумаг." },
+        { "en": "Use a bulldog clip to keep the maps flat on the table.", "ru": "Используйте зажим для бумаг, чтобы карты лежали ровно на столе." },
+        { "en": "The bulldog clip is bigger than an ordinary paper clip.", "ru": "Зажим для бумаг больше обычной скрепки." }
+      ]
+    }
+  ]
+}

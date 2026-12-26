@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p152-09-cabin",
+  "english": "cabin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["каюта"],
+      "meaning": "Небольшое жилое помещение на корабле, где спят пассажиры или члены экипажа.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our cabin on the ship had two bunks and a porthole.", "ru": "Наша каюта на корабле имела две койки и иллюминатор." },
+        { "en": "The captain asked us to return to our cabins.", "ru": "Капитан попросил нас вернуться в каюты." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["домик", "хижина"],
+      "meaning": "Маленький деревянный домик, обычно в лесу или у воды, для отдыха.",
+      "examples": [
+        { "en": "We spent a week in a wooden cabin by the lake.", "ru": "Мы провели неделю в деревянном домике у озера." },
+        { "en": "They rented a little cabin in the mountains.", "ru": "Они сняли маленький домик в горах." }
+      ]
+    }
+  ]
+}

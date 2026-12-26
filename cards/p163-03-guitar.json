@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p163-03-guitar",
+  "english": "guitar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гитара"],
+      "meaning": "Струнный музыкальный инструмент с плоским корпусом и грифом; струны перебирают или дёргают пальцами.",
+      "inBook": true,
+      "examples": [
+        { "en": "She plays the guitar in a local band.", "ru": "Она играет на гитаре в местной группе." },
+        { "en": "He tuned his guitar before the concert started.", "ru": "Перед началом концерта он настроил гитару." },
+        { "en": "I would love to learn how to play guitar.", "ru": "Я бы очень хотел научиться играть на гитаре." }
+      ]
+    }
+  ]
+}

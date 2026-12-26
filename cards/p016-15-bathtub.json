@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-15-bathtub",
+  "english": "bathtub",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ванна"],
+      "meaning": "Большая длинная ёмкость в ванной комнате, в которую наливают воду, чтобы лечь и помыться.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sank into the hot bathtub with a book.", "ru": "Она опустилась в горячую ванну с книгой." },
+        { "en": "The bathtub needs a good scrub.", "ru": "Ванну нужно как следует отмыть." },
+        { "en": "Fill the bathtub only halfway to save water.", "ru": "Наполняйте ванну только наполовину, чтобы экономить воду." }
+      ]
+    }
+  ],
+  "note": "В британском английском обычно говорят bath, слово bathtub чаще используют в американском."
+}

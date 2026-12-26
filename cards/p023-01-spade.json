@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-01-spade",
+  "english": "spade",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лопата", "садовая лопата"],
+      "meaning": "Инструмент с широким плоским металлическим лезвием и длинной ручкой для копания земли и перекапывания грядок.",
+      "inBook": true,
+      "examples": [
+        { "en": "He dug a hole in the garden with a spade.", "ru": "Он выкопал яму в саду лопатой." },
+        { "en": "Use a spade to turn over the soil in spring.", "ru": "Весной перекапывайте землю лопатой." },
+        { "en": "The spade is leaning against the shed wall.", "ru": "Лопата прислонена к стене сарая." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пики"],
+      "meaning": "Масть игральных карт с чёрным изображением листика; в картах «spades» — масть «пики».",
+      "examples": [
+        { "en": "The ace of spades is my lucky card.", "ru": "Туз пик — моя счастливая карта." },
+        { "en": "She played the queen of spades and won the trick.", "ru": "Она сыграла даму пик и взяла взятку." },
+        { "en": "We played cards all evening and I kept getting spades.", "ru": "Мы играли в карты весь вечер, и мне всё время попадались пики." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Call a spade a spade.", "ru": "Называть вещи своими именами." }
+  ]
+}

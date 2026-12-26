@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-03-starting-block",
+  "english": "starting block",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стартовая тумба"],
+      "meaning": "Наклонная опора у края бассейна, с которой пловцы стартуют перед заплывом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Swimmers stand on the starting block before the race.", "ru": "Пловцы встают на стартовую тумбу перед заплывом." },
+        { "en": "She gripped the edge of the starting block and waited for the whistle.", "ru": "Она ухватилась за край стартовой тумбы и ждала свистка." }
+      ]
+    }
+  ]
+}

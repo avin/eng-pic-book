@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-08-crow",
+  "english": "crow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ворона"],
+      "meaning": "Крупная чёрная птица, очень умная; часто встречается в полях, парках и городах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A crow sat on the fence, watching us carefully.", "ru": "Ворона сидела на заборе и внимательно за нами наблюдала." },
+        { "en": "Crows gathered in the field to pick at the leftover grain.", "ru": "Вороны собрались в поле, чтобы клевать оставшееся зерно." }
+      ]
+    }
+  ]
+}

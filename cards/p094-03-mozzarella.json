@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p094-03-mozzarella",
+  "english": "mozzarella",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["моцарелла", "моццарелла"],
+      "meaning": "Мягкий белый итальянский сыр с нежной текстурой и мягким вкусом; хорошо тянется при нагревании, поэтому его любят в пицце.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sprinkled mozzarella over the pizza.", "ru": "Она посыпала пиццу моцареллой." },
+        { "en": "Caprese salad has tomatoes, basil and mozzarella.", "ru": "В салате капрезе есть помидоры, базилик и моцарелла." },
+        { "en": "Mozzarella melts beautifully on hot pasta.", "ru": "Моцарелла красиво плавится на горячей пасте." }
+      ]
+    }
+  ]
+}

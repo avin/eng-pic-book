@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p202-05-golf-bag",
+  "english": "golf bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сумка для клюшек", "сумка для гольфа"],
+      "meaning": "Большая сумка с отделениями, в которой хранят клюшки для гольфа, мячи и другие вещи.",
+      "inBook": true,
+      "examples": [
+        { "en": "She packed her golf bag into the back of the car.", "ru": "Она уложила сумку с клюшками в багажник машины." },
+        { "en": "The golf bag is heavy with fourteen clubs inside.", "ru": "Сумка с четырнадцатью клюшками внутри очень тяжёлая." },
+        { "en": "He keeps spare balls and gloves in the side pockets of his golf bag.", "ru": "Запасные мячи и перчатки он хранит в боковых карманах сумки для клюшек." }
+      ]
+    }
+  ]
+}

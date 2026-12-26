@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-07-fencer",
+  "english": "fencer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фехтовальщик", "фехтовальщица"],
+      "meaning": "Спортсмен, который занимается фехтованием и сражается на рапире, шпаге или сабле.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fencer lunged forward and touched his opponent.", "ru": "Фехтовальщик сделал выпад вперёд и коснулся соперника." },
+        { "en": "She is a talented fencer who has won several medals.", "ru": "Она талантливая фехтовальщица, которая выиграла несколько медалей." }
+      ]
+    }
+  ]
+}

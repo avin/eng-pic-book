@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p117-07-mixed-salad",
+  "english": "mixed salad",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["смешанный салат", "салат из разных овощей"],
+      "meaning": "Салат из нескольких видов овощей и зелени, например латука, помидоров и огурцов; его заправляют соусом.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have the mixed salad with grilled chicken.", "ru": "Мне смешанный салат с жареной курицей." },
+        { "en": "Toss the mixed salad with a little olive oil.", "ru": "Перемешайте смешанный салат с небольшим количеством оливкового масла." },
+        { "en": "The mixed salad came with a lemon dressing.", "ru": "Смешанный салат подали с лимонной заправкой." }
+      ]
+    }
+  ]
+}

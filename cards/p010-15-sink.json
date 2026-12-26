@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-15-sink",
+  "english": "sink",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["раковина", "мойка"],
+      "meaning": "Углубление с водопроводным краном на кухне или в ванной, куда набирают воду и моют посуду или руки.",
+      "inBook": true,
+      "examples": [
+        { "en": "There are dirty dishes in the sink.", "ru": "В раковине грязная посуда." },
+        { "en": "Rinse the cups in the sink before you put them away.", "ru": "Сполосните чашки в раковине, прежде чем убрать их." },
+        { "en": "The kitchen sink is blocked again.", "ru": "Кухонная мойка снова засорилась." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["тонуть", "опускаться"],
+      "meaning": "Погружаться под воду или опускаться вниз, например о лодке или камне.",
+      "examples": [
+        { "en": "The boat began to sink in the storm.", "ru": "Во время шторма лодка начала тонуть." },
+        { "en": "The stone sank to the bottom of the lake.", "ru": "Камень опустился на дно озера." },
+        { "en": "The sun sank slowly behind the hills.", "ru": "Солнце медленно опустилось за холмы." }
+      ]
+    }
+  ]
+}

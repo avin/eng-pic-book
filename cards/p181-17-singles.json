@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-17-singles",
+  "english": "singles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["одиночные игры", "одиночный разряд"],
+      "meaning": "В теннисе: игра, в которой каждый участник играет сам за себя, один на один с соперником.",
+      "inBook": true,
+      "examples": [
+        { "en": "She plays singles in the club championship.", "ru": "Она играет в одиночном разряде на клубном чемпионате." },
+        { "en": "The singles match lasted three hours.", "ru": "Матч в одиночном разряде длился три часа." },
+        { "en": "He prefers singles to doubles because he likes to run everywhere.", "ru": "Он предпочитает одиночный разряд парному, потому что любит всё бегать сам." }
+      ]
+    }
+  ],
+  "note": "Обычно говорят во множественном числе: singles."
+}

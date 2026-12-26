@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p128-01-ambulance",
+  "english": "ambulance",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["машина скорой помощи", "скорая помощь", "скорая"],
+      "meaning": "Машина, которая быстро везёт больных и раненых в больницу и оказывает им помощь по пути.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ambulance arrived within ten minutes.", "ru": "Машина скорой помощи приехала через десять минут." },
+        { "en": "She called an ambulance when her father fell down the stairs.", "ru": "Она вызвала скорую, когда её отец упал с лестницы." },
+        { "en": "The ambulance took him straight to the hospital.", "ru": "Скорая сразу же повезла его в больницу." }
+      ]
+    }
+  ]
+}

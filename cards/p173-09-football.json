@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-09-football",
+  "english": "football",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["футбольный мяч"],
+      "meaning": "Круглый мяч из кожи или синтетики, которым играют в футбол.",
+      "inBook": true,
+      "examples": [
+        { "en": "He kicked the football over the garden fence.", "ru": "Он пнул футбольный мяч через садовый забор." },
+        { "en": "Pump up the football before the match starts.", "ru": "Накачай футбольный мяч до начала матча." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["футбол"],
+      "meaning": "Командная игра, в которой две команды по одиннадцать игроков ногами загоняют мяч в ворота соперника.",
+      "examples": [
+        { "en": "We watch football together every Saturday afternoon.", "ru": "Мы вместе смотрим футбол каждую субботу днём." },
+        { "en": "Football is the most popular sport in the world.", "ru": "Футбол — самый популярный вид спорта в мире." }
+      ]
+    }
+  ]
+}

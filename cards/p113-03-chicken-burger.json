@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-03-chicken-burger",
+  "english": "chicken burger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куриный гамбургер", "гамбургер с курицей"],
+      "meaning": "Булочка с котлетой из курицы, а также с овощами и соусом.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a chicken burger, no mayonnaise, please.", "ru": "Мне, пожалуйста, куриный гамбургер, без майонеза." },
+        { "en": "The chicken burger came with lettuce and tomato.", "ru": "Куриный гамбургер подали с салатом и помидором." },
+        { "en": "Many people prefer a chicken burger to a beef one.", "ru": "Многие предпочитают куриный гамбургер говяжьему." }
+      ]
+    }
+  ]
+}

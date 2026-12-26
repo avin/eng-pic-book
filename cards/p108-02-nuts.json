@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-02-nuts",
+  "english": "nuts",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["орешки", "орехи"],
+      "meaning": "Жареные или солёные орехи, которые подают в баре или пабе к напиткам как закуску.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered a bowl of nuts with our drinks.", "ru": "Мы заказали миску орешков к напиткам." },
+        { "en": "Could you bring some nuts to the table, please?", "ru": "Принесите, пожалуйста, немного орешков к столу." }
+      ]
+    }
+  ]
+}

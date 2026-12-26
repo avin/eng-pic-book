@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p128-06-oxygen-mask",
+  "english": "oxygen mask",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кислородная маска"],
+      "meaning": "Маска, которая подаёт кислород через нос и рот человеку, которому трудно дышать.",
+      "inBook": true,
+      "examples": [
+        { "en": "The nurse placed an oxygen mask over the patient’s face.", "ru": "Медсестра надела пациенту кислородную маску." },
+        { "en": "Keep the oxygen mask on until you can breathe easily.", "ru": "Не снимайте кислородную маску, пока не сможете свободно дышать." },
+        { "en": "On planes, oxygen masks drop down if the cabin loses pressure.", "ru": "В самолётах кислородные маски опускаются, если в салоне падает давление." }
+      ]
+    }
+  ]
+}

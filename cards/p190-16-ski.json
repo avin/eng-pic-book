@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-16-ski",
+  "english": "ski",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лыжа"],
+      "meaning": "Длинная узкая дощечка, которая крепится к ботинку и скользит по снегу или по воде; в книге — водная лыжа.",
+      "inBook": true,
+      "examples": [
+        { "en": "He bought a new pair of skis for the winter season.", "ru": "Он купил новую пару лыж на зимний сезон." },
+        { "en": "Water skis are shorter and wider than snow skis.", "ru": "Водные лыжи короче и шире горных." },
+        { "en": "Put your skis on and head for the slope.", "ru": "Наденьте лыжи и отправляйтесь на склон." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["кататься на лыжах"],
+      "meaning": "Передвигаться на лыжах по снегу, обычно ради удовольствия или спорта.",
+      "examples": [
+        { "en": "We learned to ski on the nursery slope in Austria.", "ru": "Мы научились кататься на лыжах на детской трассе в Австрии." },
+        { "en": "Do you ski or snowboard?", "ru": "Ты катаешься на лыжах или на сноуборде?" },
+        { "en": "She skis every winter in the Alps.", "ru": "Каждую зиму она катается на лыжах в Альпах." }
+      ]
+    }
+  ]
+}

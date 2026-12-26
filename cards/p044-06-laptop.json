@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-06-laptop",
+  "english": "laptop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ноутбук"],
+      "meaning": "Компактный портативный компьютер, у которого экран, клавиатура и всё остальное находятся в одном корпусе с откидной крышкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "She works on her laptop in the café every morning.", "ru": "Она работает на ноутбуке в кафе каждое утро." },
+        { "en": "Please bring your laptop to the meeting tomorrow.", "ru": "Пожалуйста, принесите ноутбук на завтрашнее совещание." },
+        { "en": "The laptop battery only lasts about four hours.", "ru": "Батареи ноутбука хватает только примерно на четыре часа." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p112-07-hot-drinks",
+  "english": "hot drinks",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["горячие напитки"],
+      "meaning": "Напитки, которые подают горячими, например чай, кофе и горячий шоколад.",
+      "inBook": true,
+      "examples": [
+        { "en": "The café serves a good range of hot drinks.", "ru": "В этом кафе хороший выбор горячих напитков." },
+        { "en": "Hot drinks are included in the price of breakfast.", "ru": "Горячие напитки входят в стоимость завтрака." },
+        { "en": "Tea, coffee and hot chocolate are all listed under hot drinks.", "ru": "Чай, кофе и горячий шоколад стоят в меню в разделе горячих напитков." }
+      ]
+    }
+  ]
+}

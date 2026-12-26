@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-17-skin",
+  "english": "skin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "кожа"
+      ],
+      "meaning": "Наружный покров тела человека и животных.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Her skin turns red in the sun.",
+          "ru": "На солнце её кожа краснеет."
+        },
+        {
+          "en": "Use a moisturiser to keep your skin soft in winter.",
+          "ru": "Пользуйся увлажняющим кремом, чтобы кожа была мягкой зимой."
+        }
+      ]
+    }
+  ]
+}

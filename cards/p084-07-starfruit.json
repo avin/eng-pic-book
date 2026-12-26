@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p084-07-starfruit",
+  "english": "starfruit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карамбола"],
+      "meaning": "Тропический жёлтый плод с рёбрами по бокам; если разрезать его поперёк, видна форма звезды. Его едят сырым.",
+      "inBook": true,
+      "examples": [
+        { "en": "Starfruit makes a pretty decoration when sliced.", "ru": "Нарезанная карамбола красиво выглядит как украшение." },
+        { "en": "Slice the starfruit across to see the star shape.", "ru": "Разрежьте карамболу поперёк, и вы увидите форму звезды." },
+        { "en": "I added starfruit to my fruit salad.", "ru": "Я добавил карамболу в фруктовый салат." }
+      ]
+    }
+  ]
+}

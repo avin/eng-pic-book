@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-12-bass-clarinet",
+  "english": "bass clarinet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["басовый кларнет"],
+      "meaning": "Большой кларнет, который звучит ниже обычного; играет в оркестрах и духовых группах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bass clarinet plays the lowest notes in the section.", "ru": "Басовый кларнет играет самые низкие ноты в группе." },
+        { "en": "She switched to the bass clarinet for the final movement.", "ru": "Для финальной части она перешла на басовый кларнет." }
+      ]
+    }
+  ]
+}

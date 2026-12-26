@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-03-propeller",
+  "english": "propeller",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["винт", "пропеллер"],
+      "meaning": "Устройство с вращающимися лопастями, которое толкает судно или самолёт вперёд.",
+      "inBook": true,
+      "examples": [
+        { "en": "The propeller churned the water behind the boat.", "ru": "Винт взбивал воду за лодкой." },
+        { "en": "Two propellers drive the old ferry.", "ru": "Два винта приводят в движение старый паром." }
+      ]
+    }
+  ]
+}

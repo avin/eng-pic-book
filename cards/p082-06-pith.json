@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-06-pith",
+  "english": "pith",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кожура", "альбедо"],
+      "meaning": "Белый губчатый слой между цветной кожурой и мякотью цитрусового плода. Он обычно горький, поэтому его стараются срезать.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cut away the bitter white pith before you eat the orange.", "ru": "Срежьте горький белый слой, прежде чем есть апельсин." },
+        { "en": "The pith of a grapefruit is quite thick.", "ru": "Белый слой грейпфрута довольно толстый." },
+        { "en": "Lemon pith tastes bitter, so use only the zest.", "ru": "Белый слой лимона горчит, поэтому используйте только цедру." }
+      ]
+    }
+  ]
+}

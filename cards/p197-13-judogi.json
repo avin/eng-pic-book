@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-13-judogi",
+  "english": "judogi",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дзюдоги", "кимоно для дзюдо"],
+      "meaning": "Прочная хлопковая форма для дзюдо: куртка, которую стягивает пояс, и широкие брюки.",
+      "inBook": true,
+      "examples": [
+        { "en": "He tied the belt of his judogi tightly.", "ru": "Он туго завязал пояс своего дзюдоги." },
+        { "en": "Every competitor must wear a clean judogi.", "ru": "Каждый участник должен быть в чистом дзюдоги." },
+        { "en": "A good judogi is made from thick cotton.", "ru": "Хорошее дзюдоги шьют из плотного хлопка." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p052-01-admissions",
+  "english": "admissions",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["деканат"],
+      "meaning": "Офис в университете или колледже, где принимают заявления, оформляют зачисление и отвечают на вопросы абитуриентов и студентов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Ring admissions to check your application.", "ru": "Позвоните в деканат, чтобы проверить вашу заявку." },
+        { "en": "Admissions have moved to the new building.", "ru": "Деканат переехал в новое здание." },
+        { "en": "Admissions will reply to your letter within two weeks.", "ru": "Деканат ответит на ваше письмо в течение двух недель." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["приём", "зачисление"],
+      "meaning": "Принятие абитуриента в учебное заведение; также правила и сроки, по которым студентов принимают на учёбу.",
+      "examples": [
+        { "en": "University admissions close at the end of June.", "ru": "Приём в университет заканчивается в конце июня." },
+        { "en": "Her admission to medical school took two years.", "ru": "Её поступление на медицинский факультет заняло два года." },
+        { "en": "The college has a strict admissions policy.", "ru": "В колледже строгие правила приёма." }
+      ]
+    }
+  ]
+}

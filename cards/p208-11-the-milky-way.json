@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-11-the-milky-way",
+  "english": "the Milky Way",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Млечный Путь"],
+      "meaning": "Галактика, в которой находится наша Солнечная система; на тёмном небе видна как светлая полоса.",
+      "inBook": true,
+      "examples": [
+        { "en": "On a clear night you can see the Milky Way.", "ru": "В ясную ночь можно увидеть Млечный Путь." },
+        { "en": "Our Sun is one of billions of stars in the Milky Way.", "ru": "Наше Солнце — одна из миллиардов звёзд Млечного Пути." },
+        { "en": "The Milky Way is a spiral galaxy.", "ru": "Млечный Путь — спиральная галактика." }
+      ]
+    }
+  ]
+}

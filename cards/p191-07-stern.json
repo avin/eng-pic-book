@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-07-stern",
+  "english": "stern",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["корма"],
+      "meaning": "Задняя часть судна или лодки, противоположная носу.",
+      "inBook": true,
+      "examples": [
+        { "en": "The crew gathered at the stern of the yacht.", "ru": "Команда собралась на корме яхты." },
+        { "en": "Please do not lean over the stern of the boat.", "ru": "Пожалуйста, не перегибайтесь через корму лодки." },
+        { "en": "The outboard motor is fixed to the stern.", "ru": "Подвесной мотор крепится к корме." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["строгий", "суровый"],
+      "meaning": "О человеке, его взгляде или голосе: серьёзный и требовательный, без улыбки и мягкости.",
+      "examples": [
+        { "en": "The headmaster gave us a stern look and said nothing.", "ru": "Директор строго посмотрел на нас и промолчал." },
+        { "en": "She spoke in a stern voice that made everyone listen.", "ru": "Она заговорила строгим голосом, и все её услышали." },
+        { "en": "He was stern with his children but very kind underneath.", "ru": "Он был строг с детьми, но в душе очень добр." }
+      ]
+    }
+  ]
+}

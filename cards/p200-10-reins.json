@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-10-reins",
+  "english": "reins",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поводья"],
+      "meaning": "Длинные ремни, прикреплённые к уздечке, которыми всадник управляет лошадью.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hold the reins loosely and sit up straight.", "ru": "Держи поводья свободно и сиди прямо." },
+        { "en": "The rider pulled gently on the reins to slow down.", "ru": "Всадник легонько потянул поводья, чтобы замедлить ход." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "give free rein to someone or something", "ru": "дать полную волю кому-то или чему-то" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-04-hamper",
+  "english": "hamper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["корзина для пикника"],
+      "meaning": "Большая плетёная корзина с крышкой, в которую кладут еду и посуду для пикника.",
+      "inBook": true,
+      "examples": [
+        { "en": "We packed sandwiches, fruit and cake in the hamper.", "ru": "Мы сложили бутерброды, фрукты и торт в корзину для пикника." },
+        { "en": "The hamper was heavy, so Dad carried it to the car.", "ru": "Корзина была тяжёлой, поэтому папа отнёс её к машине." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p177-11-shirt",
+  "english": "shirt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["форма", "спортивная майка"],
+      "meaning": "Футболка или майка, которую команда носит во время игры; у каждой команды своя форма.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our team wears blue shirts on Saturdays.", "ru": "По субботам наша команда играет в синих майках." },
+        { "en": "The basketball player pulled his shirt straight.", "ru": "Баскетболист поправил майку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рубашка"],
+      "meaning": "Верхняя одежда с воротником, пуговицами и длинными или короткими рукавами.",
+      "examples": [
+        { "en": "He ironed his white shirt for the interview.", "ru": "Он погладил белую рубашку для собеседования." },
+        { "en": "She bought three cotton shirts in the sale.", "ru": "Она купила три хлопковые рубашки на распродаже." }
+      ]
+    }
+  ]
+}

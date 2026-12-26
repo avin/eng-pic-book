@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-11-hem",
+  "english": "hem",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подол", "подгиб"],
+      "meaning": "Нижний край юбки, платья или брюк, который загнут и подшит.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hem of her dress was torn.", "ru": "Подол её платья был порван." },
+        { "en": "Check the hem to make sure it is straight.", "ru": "Проверь подол, ровный ли он." },
+        { "en": "The trousers are too long, so the hem needs shortening.", "ru": "Брюки слишком длинные, поэтому подгиб нужно укоротить." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["подшивать", "подрубать"],
+      "meaning": "Загибать и подшивать край ткани, чтобы он не распускался; обычно делают при укорачивании одежды.",
+      "examples": [
+        { "en": "My mum hemmed the trousers for me.", "ru": "Мама подшила мне брюки." },
+        { "en": "She hemmed the curtains by hand.", "ru": "Она подрубила шторы вручную." }
+      ]
+    }
+  ]
+}

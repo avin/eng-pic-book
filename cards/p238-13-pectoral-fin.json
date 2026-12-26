@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p238-13-pectoral-fin",
+  "english": "pectoral fin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грудной плавник"],
+      "meaning": "Парный плавник рыбы, расположенный сбоку за жабрами; помогает рыбе поворачиваться, тормозить и держаться на месте.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fish steered with its pectoral fins.", "ru": "Рыба управляла движением с помощью грудных плавников." },
+        { "en": "Most fish have a pair of pectoral fins.", "ru": "У большинства рыб есть пара грудных плавников." },
+        { "en": "The pectoral fin sits close to the gills.", "ru": "Грудной плавник находится близко к жабрам." }
+      ]
+    }
+  ]
+}

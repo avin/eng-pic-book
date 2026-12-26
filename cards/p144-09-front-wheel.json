@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p144-09-front-wheel",
+  "english": "front wheel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["переднее колесо"],
+      "meaning": "Колесо в передней части автомобиля, велосипеда или другого транспортного средства.",
+      "inBook": true,
+      "examples": [
+        { "en": "The front wheel of my bike has a flat tyre.", "ru": "У переднего колеса моего велосипеда спущена шина." },
+        { "en": "Check that the front wheel is tightly fixed before you ride.", "ru": "Перед поездкой проверьте, что переднее колесо хорошо закреплено." },
+        { "en": "The car's front wheel hit a pothole and bent the rim.", "ru": "Переднее колесо машины наехало на яму и погнуло обод." }
+      ]
+    }
+  ]
+}

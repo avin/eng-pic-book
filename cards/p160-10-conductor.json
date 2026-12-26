@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-10-conductor",
+  "english": "conductor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дирижёр"],
+      "meaning": "Музыкант, который руководит оркестром или хором: задаёт темп и вступления.",
+      "inBook": true,
+      "examples": [
+        { "en": "The conductor waited until the room fell silent.", "ru": "Дирижёр ждал, пока в зале не станет тихо." },
+        { "en": "The orchestra's new conductor is very young.", "ru": "Новый дирижёр оркестра очень молод." },
+        { "en": "The conductor smiled at the musicians after the piece.", "ru": "После пьесы дирижёр улыбнулся музыкантам." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кондуктор"],
+      "meaning": "Работник автобуса или поезда, который проверяет билеты и продаёт их пассажирам.",
+      "examples": [
+        { "en": "The conductor checked our tickets on the train.", "ru": "Кондуктор проверил наши билеты в поезде." },
+        { "en": "A bus conductor took my fare and gave me a ticket.", "ru": "Кондуктор автобуса взял у меня плату и выдал билет." },
+        { "en": "The conductor shouted that the next stop was Oxford Street.", "ru": "Кондуктор объявил, что следующая остановка — Оксфорд-стрит." }
+      ]
+    }
+  ]
+}

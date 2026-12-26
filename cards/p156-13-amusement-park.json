@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-13-amusement-park",
+  "english": "amusement park",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парк развлечений"],
+      "meaning": "Место с American-горками, каруселями и другими аттракционами, куда ходят ради развлечения.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children begged to go to the amusement park.", "ru": "Дети упрашивали пойти в парк развлечений." },
+        { "en": "The roller coaster is the biggest ride at the amusement park.", "ru": "Американские горки — самый большой аттракцион в парке развлечений." },
+        { "en": "We spent the whole day at the amusement park.", "ru": "Мы провели в парке развлечений весь день." }
+      ]
+    }
+  ]
+}

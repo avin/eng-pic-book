@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p008-03-crockery",
+  "english": "crockery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["посуда"],
+      "meaning": "Тарелки, чашки и блюда, из которых едят и пьют; обычно фарфоровые или керамические.",
+      "inBook": true,
+      "examples": [
+        { "en": "The crockery is kept in the cupboard above the sink.", "ru": "Посуда хранится в шкафу над раковиной." },
+        { "en": "We bought new crockery for the guests.", "ru": "Мы купили новую посуду для гостей." }
+      ]
+    }
+  ],
+  "note": "Crockery — это тарелки и чашки; ножи, вилки и ложки называются cutlery."
+}

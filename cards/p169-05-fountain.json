@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-05-fountain",
+  "english": "fountain",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фонтан"],
+      "meaning": "Устройство, из которого вверх бьёт струя воды; обычно его ставят в парке или на площади.",
+      "inBook": true,
+      "examples": [
+        { "en": "Children were splashing about in the fountain on a hot day.", "ru": "В жаркий день дети плескались в фонтане." },
+        { "en": "The fountain in the square is lit up at night.", "ru": "Фонтан на площади подсвечивают ночью." }
+      ]
+    }
+  ]
+}

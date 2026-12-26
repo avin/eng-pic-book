@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p152-06-gangway",
+  "english": "gangway",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сходня", "трап"],
+      "meaning": "Наклонный мостик или лестница, по которым люди поднимаются на корабль или сходят с него, когда он стоит у причала.",
+      "inBook": true,
+      "examples": [
+        { "en": "The crew lowered the gangway to let the passengers board.", "ru": "Команда опустила сходни, чтобы пассажиры могли подняться на борт." },
+        { "en": "Please keep the gangway clear at all times.", "ru": "Пожалуйста, всегда держите сходни свободными." },
+        { "en": "A porter carried our bags up the wooden gangway.", "ru": "Носильщик поднял наши сумки по деревянным сходням." }
+      ]
+    }
+  ]
+}

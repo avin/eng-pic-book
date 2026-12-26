@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-06-secateurs",
+  "english": "secateurs",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["секатор"],
+      "meaning": "Небольшие садовые ножницы с короткими лезвиями, которыми одной рукой срезают тонкие ветки и цветы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cut the dead roses off with secateurs.", "ru": "Срежьте увядшие розы секатором." },
+        { "en": "These secateurs are very sharp, so keep them away from children.", "ru": "Эти секаторы очень острые, держите их подальше от детей." },
+        { "en": "He trimmed the apple tree with a pair of secateurs.", "ru": "Он подрезал яблоню парой секаторов." }
+      ]
+    }
+  ],
+  "note": "Слово обычно используется во множественном числе: «пара секаторов», «a pair of secateurs»."
+}

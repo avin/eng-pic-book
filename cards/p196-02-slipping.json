@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p196-02-slipping",
+  "english": "slipping",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["уклон", "уклонение"],
+      "meaning": "Защитное движение: боксёр быстро смещает голову в сторону, уходя от удара, и не отступает назад.",
+      "inBook": true,
+      "examples": [
+        { "en": "Good slipping saves a boxer from many punches.", "ru": "Хорошее уклонение спасает боксёра от многих ударов." },
+        { "en": "He practises slipping punches with his coach every day.", "ru": "Он каждый день тренирует уклоны от ударов с тренером." },
+        { "en": "Slipping the jab takes practice and good timing.", "ru": "Уклониться от джеба непросто, это требует практики и чувства времени." }
+      ]
+    }
+  ]
+}

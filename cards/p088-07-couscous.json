@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p088-07-couscous",
+  "english": "couscous",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кускус"],
+      "meaning": "Мелкая крупа из пшеничной муки, популярная в Северной Африке; её заливают кипятком и готовят за несколько минут.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pour boiling water over the couscous and leave it to stand.", "ru": "Залейте кускус кипятком и дайте ему постоять." },
+        { "en": "We had lamb with couscous for dinner.", "ru": "На ужин мы ели баранину с кускусом." },
+        { "en": "Couscous cooks very quickly.", "ru": "Кускус готовится очень быстро." }
+      ]
+    }
+  ]
+}

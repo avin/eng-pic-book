@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-07-otter",
+  "english": "otter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["выдра"],
+      "meaning": "Водное млекопитающее с гибким телом и плотным мехом; живёт у рек и озёр и отлично плавает и ныряет.",
+      "inBook": true,
+      "examples": [
+        { "en": "An otter floated on its back, cracking open a shellfish.", "ru": "Выдра плавала на спине и разбивала раковину моллюска." },
+        { "en": "Otters live near rivers and are excellent swimmers.", "ru": "Выдры живут у рек и отлично плавают." },
+        { "en": "The children spotted an otter playing on the river bank.", "ru": "Дети заметили выдру, которая играла на берегу реки." }
+      ]
+    }
+  ]
+}

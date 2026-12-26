@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p198-01-kendo",
+  "english": "kendo",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кэндо"],
+      "meaning": "Японское боевое искусство фехтования бамбуковыми мечами в защитных доспехах.",
+      "inBook": true,
+      "examples": [
+        { "en": "He practises kendo at the local sports club.", "ru": "Он занимается кэндо в местном спортклубе." },
+        { "en": "Kendo uses bamboo swords and protective armour.", "ru": "В кэндо используют бамбуковые мечи и защитные доспехи." },
+        { "en": "Kendo requires as much discipline as skill.", "ru": "Кэндо требует дисциплины не меньше, чем мастерства." }
+      ]
+    }
+  ]
+}

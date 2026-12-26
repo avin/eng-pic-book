@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-16-train",
+  "english": "train",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шлейф"],
+      "meaning": "Длинная задняя часть платья или мантии, которая волочится по полу за человеком.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bride's train was three metres long.", "ru": "Шлейф невесты был три метра в длину." },
+        { "en": "The dress has a long train at the back.", "ru": "У платья сзади длинный шлейф." },
+        { "en": "Be careful not to step on her train.", "ru": "Осторожно, не наступи ей на шлейф." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поезд"],
+      "meaning": "Состав из нескольких вагонов, который едет по железной дороге.",
+      "examples": [
+        { "en": "We caught the early train to London.", "ru": "Мы сели на ранний поезд до Лондона." },
+        { "en": "The train was delayed because of the snow.", "ru": "Поезд опоздал из-за снега." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["тренировать", "обучать"],
+      "meaning": "Учить кого-то навыку или заниматься самому, чтобы улучшить физическую форму или умение.",
+      "examples": [
+        { "en": "She trains her dog every morning in the park.", "ru": "Она тренирует собаку каждое утро в парке." },
+        { "en": "He trains as a nurse at the local hospital.", "ru": "Он проходит обучение на медбрата в местной больнице." }
+      ]
+    }
+  ]
+}

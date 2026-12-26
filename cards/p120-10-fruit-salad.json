@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p120-10-fruit-salad",
+  "english": "fruit salad",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фруктовый салат"],
+      "meaning": "Смесь нарезанных фруктов, иногда с соком или сиропом; подаётся как десерт или лёгкий завтрак.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had fruit salad with yoghurt for breakfast.", "ru": "На завтрак мы ели фруктовый салат с йогуртом." },
+        { "en": "The children loved the fruit salad at the party.", "ru": "Детям на празднике понравился фруктовый салат." },
+        { "en": "Add some lime juice to the fruit salad for freshness.", "ru": "Добавь немного лаймового сока во фруктовый салат, чтобы он был свежее." }
+      ]
+    }
+  ]
+}

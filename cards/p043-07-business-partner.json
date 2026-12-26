@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-07-business-partner",
+  "english": "business partner",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["деловой партнёр", "компаньон"],
+      "meaning": "Человек или компания, с которыми вы вместе ведёте дело и делите прибыль и ответственность.",
+      "inBook": true,
+      "examples": [
+        { "en": "She met her business partner for coffee to discuss the new contract.", "ru": "Она встретилась со своим деловым партнёром за кофе, чтобы обсудить новый контракт." },
+        { "en": "They are business partners and own the shop together.", "ru": "Они деловые партнёры и вместе владеют магазином." },
+        { "en": "We need a reliable business partner in Germany.", "ru": "Нам нужен надёжный деловой партнёр в Германии." }
+      ]
+    }
+  ]
+}

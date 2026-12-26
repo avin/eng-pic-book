@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p219-10-avalanche",
+  "english": "avalanche",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["снежная лавина", "лавина"],
+      "meaning": "Огромная масса снега, льда и камней, которая внезапно сходит с горного склона вниз.",
+      "inBook": true,
+      "examples": [
+        { "en": "The avalanche buried part of the village under the snow.", "ru": "Снежная лавина засыпала часть деревни." },
+        { "en": "Skiers must check the risk of an avalanche before going off-piste.", "ru": "Лыжники должны оценить риск схода лавины, прежде чем уйти с трассы." }
+      ]
+    }
+  ]
+}

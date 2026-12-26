@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-15-sim-card",
+  "english": "SIM-card",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сим-карта", "SIM-карта"],
+      "meaning": "Маленькая пластиковая карточка с чипом, которая хранит номер телефона и данные оператора связи.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the SIM-card into the slot on the side of the phone.", "ru": "Вставьте сим-карту в слот на боковой стороне телефона." },
+        { "en": "I need to top up the credit on my SIM-card.", "ru": "Мне нужно пополнить баланс на своей сим-карте." },
+        { "en": "He lost his SIM-card while he was on holiday.", "ru": "Он потерял сим-карту во время отпуска." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p087-03-prune",
+  "english": "prune",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чернослив"],
+      "meaning": "Сушёная слива тёмного цвета, сладкая и мягкая; её едят как лакомство или добавляют в выпечку и каши.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grandma adds prunes to her porridge.", "ru": "Бабушка добавляет чернослив в кашу." },
+        { "en": "She bought a packet of prunes.", "ru": "Она купила пачку чернослива." },
+        { "en": "Prunes are good for the digestion.", "ru": "Чернослив полезен для пищеварения." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["обрезать", "подрезать"],
+      "meaning": "Срезать лишние ветки растения, чтобы оно лучше росло и давало больше плодов.",
+      "examples": [
+        { "en": "We need to prune the roses in early spring.", "ru": "Нам нужно обрезать розы ранней весной." },
+        { "en": "He pruned the apple tree last week.", "ru": "На прошлой неделе он обрезал яблоню." },
+        { "en": "The gardener pruned the hedge into neat shapes.", "ru": "Садовник подстриг живую изгородь в аккуратные формы." }
+      ]
+    }
+  ]
+}

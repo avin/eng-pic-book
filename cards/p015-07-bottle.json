@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p015-07-bottle",
+  "english": "bottle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бутылочка", "детская бутылочка"],
+      "meaning": "Небольшая бутылочка с соской, из которой кормят младенца молоком или смесью.",
+      "inBook": true,
+      "examples": [
+        { "en": "The baby finished her bottle and fell asleep.", "ru": "Малышка допила бутылочку и заснула." },
+        { "en": "Warm the milk before you fill the bottle.", "ru": "Подогрейте молоко, прежде чем наполнять бутылочку." },
+        { "en": "He refuses to drink from a bottle with a new teat.", "ru": "Он отказывается пить из бутылочки с новой соской." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бутылка"],
+      "meaning": "Ёмкость со узким горлышком из стекла или пластика для воды, напитков, молока или масла.",
+      "examples": [
+        { "en": "Put the empty bottle in the recycling bin.", "ru": "Выбросьте пустую бутылку в контейнер для переработки." },
+        { "en": "She poured the wine from the bottle into a jug.", "ru": "Она перелила вино из бутылки в кувшин." }
+      ]
+    }
+  ]
+}

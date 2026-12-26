@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-12-root",
+  "english": "root",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["корень"],
+      "meaning": "Подземная часть растения, которая удерживает его в почве и впитывает из земли воду и питательные вещества.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tree's roots spread far under the lawn.", "ru": "Корни дерева далеко расходятся под газоном." },
+        { "en": "Carrots grow with long orange roots.", "ru": "Морковь растёт с длинными оранжевыми корнями." },
+        { "en": "Pull the weed out by its root.", "ru": "Вытащи сорняк вместе с корнем." }
+      ]
+    }
+  ]
+}

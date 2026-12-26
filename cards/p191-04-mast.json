@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-04-mast",
+  "english": "mast",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "мачта"
+      ],
+      "meaning": "Высокий вертикальный шест на судне, к которому крепятся паруса или флаги.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The flag flew from the top of the mast.",
+          "ru": "Флаг развевался на верхушке мачты."
+        },
+        {
+          "en": "The sailor climbed to the top of the mast.",
+          "ru": "Матрос залез на верхушку мачты."
+        }
+      ]
+    }
+  ]
+}

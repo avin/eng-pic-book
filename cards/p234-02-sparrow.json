@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-02-sparrow",
+  "english": "sparrow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["воробей"],
+      "meaning": "Маленькая серо-коричневая птица, которая часто живёт рядом с людьми в городах и деревнях.",
+      "inBook": true,
+      "examples": [
+        { "en": "A sparrow landed on the window ledge and pecked at crumbs.", "ru": "Воробей сел на подоконник и клевал крошки." },
+        { "en": "Sparrows chirped loudly in the hedge outside.", "ru": "Воробьи громко чирикали в живой изгороди за окном." }
+      ]
+    }
+  ]
+}

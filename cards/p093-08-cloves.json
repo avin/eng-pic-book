@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-08-cloves",
+  "english": "cloves",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гвоздика"],
+      "meaning": "Сушёные бутоны тропического дерева, похожие на маленькие гвоздики; очень ароматные и острые, их добавляют в выпечку, глинтвейн и маринады.",
+      "inBook": true,
+      "examples": [
+        { "en": "Stud the ham with cloves before you bake it.", "ru": "Перед запеканием нашпигуйте окорок гвоздикой." },
+        { "en": "Add two cloves to the mulled wine.", "ru": "Добавьте в глинтвейн две гвоздики." },
+        { "en": "Cloves have a strong, warm and slightly bitter taste.", "ru": "Гвоздика имеет сильный, тёплый и слегка горьковатый вкус." }
+      ]
+    }
+  ]
+}

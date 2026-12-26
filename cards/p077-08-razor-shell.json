@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p077-08-razor-shell",
+  "english": "razor-shell",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["моллюск-бритва", "морской нож"],
+      "meaning": "Морской двустворчатый моллюск с длинной узкой раковиной, похожей на старинную бритву; живёт, зарываясь в песок.",
+      "inBook": true,
+      "examples": [
+        { "en": "Razor-shells are dug out of the sand at low tide.", "ru": "Моллюсков-бритв выкапывают из песка на отливе." },
+        { "en": "She found an empty razor-shell on the beach.", "ru": "Она нашла на пляже пустую раковину моллюска-бритвы." },
+        { "en": "The long, thin shells look like little old razors.", "ru": "Длинные тонкие раковины похожи на маленькие старые бритвы." }
+      ]
+    }
+  ]
+}

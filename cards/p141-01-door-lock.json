@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p141-01-door-lock",
+  "english": "door lock",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дверной замок", "замок двери"],
+      "meaning": "Механизм, который запирает дверь дома или машины; в автомобиле часто управляется кнопкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The door lock on the passenger side is broken.", "ru": "Замок двери со стороны пассажира сломан." },
+        { "en": "He pressed the button to lock all the door locks.", "ru": "Он нажал кнопку, чтобы заблокировать все замки дверей." },
+        { "en": "I forgot to check the door lock before leaving.", "ru": "Я забыл проверить замок двери перед уходом." }
+      ]
+    }
+  ]
+}

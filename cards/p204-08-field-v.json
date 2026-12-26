@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p204-08-field-v",
+  "english": "field (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["завладеть мячом", "принимать мяч в поле"],
+      "meaning": "В бейсболе и крикете: поймать или подобрать отбитый мяч и быстро отправить его дальше.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fielder fielded the ball cleanly and threw it to second base.", "ru": "Игрок чисто подобрал мяч и бросил его на вторую базу." },
+        { "en": "She fielded the ball and threw it back to the pitcher.", "ru": "Она подобрала мяч и бросила его обратно питчеру." },
+        { "en": "He fields well, but his throwing needs work.", "ru": "Он хорошо подбирает мячи, но бросок нужно подтянуть." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поле", "площадка"],
+      "meaning": "Открытый участок земли, обычно покрытый травой, где играют в спорт или пасут животных.",
+      "examples": [
+        { "en": "The children played football in the field behind the school.", "ru": "Дети играли в футбол на поле за школой." },
+        { "en": "A cow grazed in the field near the road.", "ru": "Корова паслась на поле у дороги." },
+        { "en": "The sports field is closed for repairs this week.", "ru": "На этой неделе спортивную площадку закрыли на ремонт." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p149-07-seat",
+  "english": "seat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кресло", "место", "сиденье"],
+      "meaning": "Место, на которое садятся: в самолёте, поезде, театре, машине. Слово используют для любого сиденья, которое закреплено или отведено конкретному человеку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Your seat is in row twelve, next to the aisle.", "ru": "Ваше место в двенадцатом ряду, рядом с проходом." },
+        { "en": "Please keep your seat in the upright position until we land.", "ru": "Пожалуйста, держите кресло в вертикальном положении до посадки." },
+        { "en": "I always take the back seat in the car.", "ru": "В машине я всегда сижу на заднем сиденье." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["усаживать", "вмещать"],
+      "meaning": "Предлагать кому-то сесть на место. Также о помещении или транспорте: иметь места для определённого числа людей.",
+      "examples": [
+        { "en": "The waiter seated us by the window.", "ru": "Официант усадил нас у окна." },
+        { "en": "This theatre can seat five hundred people.", "ru": "В этом театре могут разместиться пятьсот человек." }
+      ]
+    }
+  ]
+}

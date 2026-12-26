@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-14-head",
+  "english": "head",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["головка", "головка ракетки"],
+      "meaning": "Верхняя овальная часть теннисной ракетки, на которой натянуты струны.",
+      "inBook": true,
+      "examples": [
+        { "en": "The strings are stretched across the head of the racket.", "ru": "Струны натянуты поперёк головки ракетки." },
+        { "en": "Check that the head of the racket is not damaged.", "ru": "Проверьте, не повреждена ли головка ракетки." },
+        { "en": "A bigger head gives you more power on the serve.", "ru": "Большая головка даёт больше силы при подаче." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["голова"],
+      "meaning": "Верхняя часть тела человека или животного, где находятся глаза, нос и мозг.",
+      "examples": [
+        { "en": "He scratched his head, trying to remember the answer.", "ru": "Он почесал голову, пытаясь вспомнить ответ." },
+        { "en": "She hit her head on the low kitchen ceiling.", "ru": "Она ударилась головой о низкий потолок на кухне." },
+        { "en": "The dog put its head on my knee.", "ru": "Собака положила голову мне на колено." }
+      ]
+    }
+  ]
+}

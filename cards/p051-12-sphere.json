@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-12-sphere",
+  "english": "sphere",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шар"],
+      "meaning": "Геометрическое тело, все точки поверхности которого одинаково удалены от центра.",
+      "inBook": true,
+      "examples": [
+        { "en": "The Earth is roughly a sphere.", "ru": "Земля приблизительно имеет форму шара." },
+        { "en": "Calculate the surface area of the sphere.", "ru": "Вычислите площадь поверхности шара." },
+        { "en": "A football is almost a perfect sphere.", "ru": "Футбольный мяч — почти идеальный шар." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сфера", "область"],
+      "meaning": "Область деятельности, интересов или влияния, круг, в котором что-то происходит.",
+      "examples": [
+        { "en": "Politics is outside my sphere of interest.", "ru": "Политика не входит в сферу моих интересов." },
+        { "en": "The company works in the sphere of education.", "ru": "Компания работает в сфере образования." },
+        { "en": "Art belongs to a different sphere of life.", "ru": "Искусство относится к другой сфере жизни." }
+      ]
+    }
+  ]
+}

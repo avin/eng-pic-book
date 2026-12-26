@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-10-skate-v",
+  "english": "skate (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["кататься на коньках", "скользить на коньках"],
+      "meaning": "Двигаться по льду или по поверхности на коньках, скользя по нему.",
+      "inBook": true,
+      "examples": [
+        { "en": "We skated on the frozen lake all afternoon.", "ru": "Мы катались на коньках по замёрзшему озеру весь день." },
+        { "en": "Can you skate backwards without falling over?", "ru": "Ты можешь кататься задом наперёд и не падать?" }
+      ]
+    }
+  ]
+}

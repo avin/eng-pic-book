@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p210-02-helmet",
+  "english": "helmet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гермошлем", "космический шлем"],
+      "meaning": "Герметичный шлем скафандра, который закрывает голову астронавта и защищает её от вакуума и излучения.",
+      "inBook": true,
+      "examples": [
+        { "en": "The astronaut sealed her helmet before going outside.", "ru": "Перед выходом наружу астронавт загерметизировала свой гермошлем." },
+        { "en": "The visor of the helmet protects the eyes from sunlight.", "ru": "Визор гермошлема защищает глаза от солнечного света." },
+        { "en": "A cracked helmet can be deadly in space.", "ru": "Треснувший гермошлем в космосе может стать смертельным." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шлем", "каска"],
+      "meaning": "Защитный головной убор, который надевают при езде на велосипеде или мотоцикле, на стройке и во время спорта.",
+      "examples": [
+        { "en": "Wear a helmet when you ride your bike.", "ru": "Надевай шлем, когда катаешься на велосипеде." },
+        { "en": "Every worker on the site must wear a helmet.", "ru": "Каждый рабочий на стройке обязан носить каску." },
+        { "en": "The hockey player took off his helmet after the match.", "ru": "Хоккеист снял шлем после матча." }
+      ]
+    }
+  ]
+}

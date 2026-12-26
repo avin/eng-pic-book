@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-16-kettle",
+  "english": "kettle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["электрический чайник", "чайник"],
+      "meaning": "Прибор с нагревательным элементом для быстрого кипячения воды, обычно для чая или кофе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Switch on the kettle and make a cup of tea.", "ru": "Включите чайник и заварите чашку чая." },
+        { "en": "The kettle has boiled, so I can make the tea.", "ru": "Чайник закипел, так что можно заваривать чай." },
+        { "en": "Only fill the kettle with as much water as you need.", "ru": "Наливайте в чайник только столько воды, сколько нужно." }
+      ]
+    }
+  ]
+}

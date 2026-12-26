@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-12-soap",
+  "english": "soap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мыло"],
+      "meaning": "Твёрдое средство для мытья рук и тела, обычно в виде куска; им моют руки и принимают душ или ванну.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wash your hands with soap and warm water.", "ru": "Мойте руки мылом и тёплой водой." },
+        { "en": "This soap smells of oranges.", "ru": "Это мыло пахнет апельсинами." }
+      ]
+    }
+  ]
+}

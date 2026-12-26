@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p161-07-lead-singer",
+  "english": "lead singer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вокалист"],
+      "meaning": "Главный певец группы, который исполняет основную вокальную партию.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lead singer jumped off the stage during the final song.", "ru": "Вокалист спрыгнул со сцены во время последней песни." },
+        { "en": "She is the lead singer of a popular band.", "ru": "Она солистка популярной группы." },
+        { "en": "The lead singer wrote most of the band's songs.", "ru": "Большинство песен группы написал вокалист." }
+      ]
+    }
+  ]
+}

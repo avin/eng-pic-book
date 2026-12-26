@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-04-apricot",
+  "english": "apricot",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["абрикос"],
+      "meaning": "Небольшой оранжевый бархатистый плод с гладкой косточкой внутри. Его едят свежим или сушат, а также варят из него варенье.",
+      "inBook": true,
+      "examples": [
+        { "en": "Dried apricots make a good snack for a long walk.", "ru": "Сушёные абрикосы — хорошая закуска для долгой прогулки." },
+        { "en": "Apricot jam is spread on toast at breakfast.", "ru": "На завтрак на тост намазывают абрикосовое варенье." },
+        { "en": "The apricot tree in our garden flowered early this spring.", "ru": "Абрикосовое дерево в нашем саду зацвело рано этой весной." }
+      ]
+    }
+  ]
+}

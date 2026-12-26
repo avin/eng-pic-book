@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p138-07-no-through-road",
+  "english": "no through road",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["тупик", "проезда нет"],
+      "meaning": "Улица, которая не выходит на другую дорогу: по ней можно заехать только до конца. Так пишут на знаке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our street is a no through road, so there is very little traffic.", "ru": "Наша улица — тупик, поэтому машин почти нет." },
+        { "en": "The sign said ‘No through road’, so we turned back.", "ru": "На знаке было написано «Проезда нет», и мы повернули назад." },
+        { "en": "Children play football safely on the no through road.", "ru": "Дети спокойно играют в футбол на тупиковой улице." }
+      ]
+    }
+  ]
+}

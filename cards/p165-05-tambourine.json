@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-05-tambourine",
+  "english": "tambourine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бубен"],
+      "meaning": "Ударный инструмент: деревянный или пластиковый обруч с металлическими тарелочками, который встряхивают или бьют ладонью.",
+      "inBook": true,
+      "examples": [
+        { "en": "She shook the tambourine to keep time with the song.", "ru": "Она встряхивала бубен, отбивая ритм песни." },
+        { "en": "The children played tambourines at the school concert.", "ru": "Дети играли на бубнах на школьном концерте." }
+      ]
+    }
+  ]
+}

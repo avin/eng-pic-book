@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p106-11-lever",
+  "english": "lever",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рычаг"],
+      "meaning": "Жёсткий стержень, который поворачивается вокруг точки опоры. В барах и кранах рычагом открывают и закрывают подачу напитка.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pull the lever gently to pour the draught beer.", "ru": "Потяните рычаг мягко, чтобы налить разливное пиво." },
+        { "en": "The lever on the coffee machine is stiff.", "ru": "Рычаг на кофемашине туго ходит." },
+        { "en": "Push the lever down to start the pump.", "ru": "Опустите рычаг вниз, чтобы запустить насос." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p219-04-rainbow",
+  "english": "rainbow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["радуга"],
+      "meaning": "Разноцветная дуга в небе, которая появляется, когда солнце светит сквозь дождь или капли воды в воздухе.",
+      "inBook": true,
+      "examples": [
+        { "en": "A bright rainbow appeared after the storm.", "ru": "После грозы появилась яркая радуга." },
+        { "en": "The children counted the colours of the rainbow.", "ru": "Дети считали цвета радуги." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-14-bottle-of-beer",
+  "english": "bottle of beer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бутылка пива"],
+      "meaning": "Стеклянная бутылка с пивом, которую обычно пьют прямо из горлышка или наливают в стакан.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have a bottle of beer, please.", "ru": "Мне бутылку пива, пожалуйста." },
+        { "en": "He opened a bottle of beer with a bottle opener.", "ru": "Он открыл бутылку пива открывалкой." }
+      ]
+    }
+  ]
+}

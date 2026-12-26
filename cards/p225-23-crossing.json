@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-23-crossing",
+  "english": "crossing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["средокрестие"],
+      "meaning": "Центральная часть храма, где пересекаются главный и поперечный нефы; обычно она находится под башней или куполом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tower rises above the crossing of the cathedral.", "ru": "Башня возвышается над средокрестием собора." },
+        { "en": "The congregation gathered in the crossing for the service.", "ru": "Прихожане собрались в средокрестии на службу." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["переход", "пешеходный переход"],
+      "meaning": "Место, где можно безопасно перейти дорогу, железнодорожные пути или реку.",
+      "examples": [
+        { "en": "Please use the crossing when you go over the road.", "ru": "Пожалуйста, переходите дорогу по переходу." },
+        { "en": "The old stone bridge is the only crossing for miles.", "ru": "Старый каменный мост — единственная переправа на много миль." }
+      ]
+    }
+  ]
+}

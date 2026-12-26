@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-12-ruff",
+  "english": "ruff",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ёрш"],
+      "meaning": "Небольшая колючая пресноводная рыба с торчащими плавниками; держится на дне рек и озёр среди камней.",
+      "inBook": true,
+      "examples": [
+        { "en": "A ruff hides under stones on the river bed.", "ru": "Ёрш прячется под камнями на речном дне." },
+        { "en": "The ruff has spiny fins and a small body.", "ru": "У ерша колючие плавники и небольшое тело." },
+        { "en": "We used a ruff as bait for the pike.", "ru": "Мы использовали ерша как наживку для щуки." }
+      ]
+    }
+  ]
+}

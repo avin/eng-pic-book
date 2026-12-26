@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p195-05-judge",
+  "english": "judge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["судья"],
+      "meaning": "В боксе — член судейской бригады, который оценивает раунды и выставляет очки боксёрам.",
+      "inBook": true,
+      "examples": [
+        { "en": "The judges gave the fight to the local boxer.", "ru": "Судьи присудили победу местному боксёру." },
+        { "en": "Each judge scored the boxers after every round.", "ru": "Каждый судья оценивал боксёров после каждого раунда." },
+        { "en": "The judge watched every punch very carefully.", "ru": "Судья очень внимательно следил за каждым ударом." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["судить", "оценивать"],
+      "meaning": "Составлять мнение о человеке или вещи на основании фактов; также выносить решение в споре или соревновании.",
+      "examples": [
+        { "en": "It’s hard to judge how good she is from one race.", "ru": "Трудно судить о её уровне по одной гонке." },
+        { "en": "The head teacher will judge the competition.", "ru": "Директор школы будет судить соревнование." },
+        { "en": "Don’t judge people before you get to know them.", "ru": "Не суди о людях, пока их не узнал." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "You can’t judge a book by its cover.", "ru": "Не суди по обложке." }
+  ]
+}

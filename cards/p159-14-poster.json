@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p159-14-poster",
+  "english": "poster",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["афиша"],
+      "meaning": "Большой печатный лист с информацией о концерте, спектакле или фильме, который вывешивают на улице или в зале.",
+      "inBook": true,
+      "examples": [
+        { "en": "The poster advertised the concert next Friday.", "ru": "На афише была реклама концерта в следующую пятницу." },
+        { "en": "We saw a poster for the new film on the bus.", "ru": "В автобусе мы увидели афишу нового фильма." },
+        { "en": "The theatre put up a poster in the window.", "ru": "Театр повесил афишу в витрине." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плакат"],
+      "meaning": "Большая картинка или фотография, которую вешают на стену как украшение.",
+      "examples": [
+        { "en": "She has a poster of her favourite band on her wall.", "ru": "На стене у неё висит плакат с любимой группой." },
+        { "en": "He pinned a football poster above his bed.", "ru": "Он прикрепил над кроватью плакат с футбольной командой." },
+        { "en": "The school hall was decorated with colourful posters.", "ru": "Школьный зал украсили яркими плакатами." }
+      ]
+    }
+  ]
+}

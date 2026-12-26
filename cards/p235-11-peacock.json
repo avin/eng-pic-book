@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p235-11-peacock",
+  "english": "peacock",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["павлин"],
+      "meaning": "Крупная птица с длинным хвостом, покрытым яркими узорами; самец раскрывает хвост веером, чтобы привлечь самку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The peacock spread its tail to impress the peahen.", "ru": "Павлин распустил хвост, чтобы произвести впечатление на павлинью самку." },
+        { "en": "We saw a peacock strutting across the lawn of the old house.", "ru": "На лужайке старого дома мы увидели важно расхаживающего павлина." },
+        { "en": "Peacocks have brilliant blue and green feathers.", "ru": "У павлинов яркое сине-зелёное оперение." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["франт", "тщеславный человек"],
+      "meaning": "Разговорное слово о мужчине, который слишком много внимания уделяет своей внешности и любит, чтобы им любовались.",
+      "examples": [
+        { "en": "He's a real peacock, changing his outfit three times before dinner.", "ru": "Он настоящий франт: перед ужином переодевался три раза." },
+        { "en": "Don't be such a peacock; nobody cares about your new shoes.", "ru": "Не будь таким пижоном, никому нет дела до твоих новых ботинок." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "as proud as a peacock", "ru": "горд, как павлин" }
+  ]
+}

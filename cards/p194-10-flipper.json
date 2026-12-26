@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p194-10-flipper",
+  "english": "flipper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ласт"],
+      "meaning": "Широкая резиновая насадка на ступню, которая помогает быстрее плыть под водой.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put on her flippers and swam down to the reef.", "ru": "Она надела ласты и поплыла вниз к рифу." },
+        { "en": "Flippers make it much easier to kick under water.", "ru": "Ласты намного облегчают работу ногами под водой." },
+        { "en": "My flippers are too big, and they keep falling off.", "ru": "Мои ласты слишком большие, и они всё время слетают." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плавник"],
+      "meaning": "Широкая плоская конечность морских животных, например черепах, тюленей и пингвинов, которой они гребут в воде.",
+      "examples": [
+        { "en": "The sea turtle paddled through the waves with its flippers.", "ru": "Морская черепаха загребала ластами через волны." },
+        { "en": "Dolphins steer with their flippers.", "ru": "Дельфины поворачивают, используя плавники." },
+        { "en": "A penguin’s flippers look like small wings.", "ru": "Ласты пингвина похожи на маленькие крылья." }
+      ]
+    }
+  ]
+}

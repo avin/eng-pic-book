@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-04-granary-bread",
+  "english": "granary bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зерновой хлеб", "хлеб с зёрнами"],
+      "meaning": "Британский сорт хлеба из пшеничной муки с добавлением дроблёных зёрен и солода. У него ореховый вкус и плотный мякиш.",
+      "inBook": true,
+      "examples": [
+        { "en": "Granary bread is my favourite for cheese sandwiches.", "ru": "Зерновой хлеб — мой любимый для бутербродов с сыром." },
+        { "en": "The granary loaf has a nutty flavour and a chewy crust.", "ru": "У зернового хлеба ореховый вкус и плотная корка." },
+        { "en": "She ordered two slices of granary toast for breakfast.", "ru": "На завтрак она заказала два ломтика тоста из зернового хлеба." }
+      ]
+    }
+  ]
+}

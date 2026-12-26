@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-17-lawnmower",
+  "english": "lawnmower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["газонокосилка", "косилка для газона"],
+      "meaning": "Машина с вращающимся ножом для стрижки травы на газоне; бывает ручная, электрическая и бензиновая.",
+      "inBook": true,
+      "examples": [
+        { "en": "Dad mows the lawn with an electric lawnmower on Saturdays.", "ru": "По субботам папа косит газон электрической газонокосилкой." },
+        { "en": "The old lawnmower needs a new blade.", "ru": "Старой газонокосилке нужен новый нож." },
+        { "en": "The lawnmower woke the whole street this morning.", "ru": "Газонокосилка разбудила всю улицу этим утром." }
+      ]
+    }
+  ]
+}

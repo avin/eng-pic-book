@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p007-09-plaid",
+  "english": "plaid",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плед"],
+      "meaning": "Тёплое покрывало или накидка из шерсти в клетку, которой укрываются на диване или кресле.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wrapped herself in a plaid on the sofa.", "ru": "Она укуталась в плед на диване." },
+        { "en": "A red and black plaid lay across the armchair.", "ru": "На кресле лежал красно-чёрный плед." }
+      ]
+    }
+  ]
+}

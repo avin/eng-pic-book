@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-18-football-shoes",
+  "english": "football shoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бутсы"],
+      "meaning": "Спортивная обувь для футбола с шипами на подошве, которые не дают скользить по траве.",
+      "inBook": true,
+      "examples": [
+        { "en": "He bought new football shoes for the new season.", "ru": "Он купил новые бутсы для нового сезона." },
+        { "en": "Don't forget your football shoes for training tomorrow.", "ru": "Не забудь бутсы для завтрашней тренировки." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят football boots."
+}

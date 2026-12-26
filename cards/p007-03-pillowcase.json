@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p007-03-pillowcase",
+  "english": "pillowcase",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["наволочка"],
+      "meaning": "Чехол, который надевают на подушку, чтобы защитить её и чтобы её легко было стирать.",
+      "inBook": true,
+      "examples": [
+        { "en": "I changed the pillowcase this morning.", "ru": "Я сегодня утром сменил наволочку." },
+        { "en": "The pillowcase has a thin blue stripe.", "ru": "На наволочке тонкая синяя полоска." }
+      ]
+    }
+  ]
+}

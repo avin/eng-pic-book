@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p128-05-defibrillator",
+  "english": "defibrillator",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дефибриллятор"],
+      "meaning": "Прибор, который подаёт электрический разряд на сердце, чтобы восстановить его нормальный ритм.",
+      "inBook": true,
+      "examples": [
+        { "en": "The paramedic used a defibrillator to restart his heart.", "ru": "Фельдшер использовал дефибриллятор, чтобы восстановить работу его сердца." },
+        { "en": "Many public buildings now have a defibrillator on the wall.", "ru": "Во многих общественных зданиях теперь на стене висит дефибриллятор." },
+        { "en": "Do you know how to use a defibrillator?", "ru": "Вы знаете, как пользоваться дефибриллятором?" }
+      ]
+    }
+  ]
+}

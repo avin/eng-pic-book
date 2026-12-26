@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-12-jump-v",
+  "english": "jump (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["прыгать", "подпрыгивать"],
+      "meaning": "Резко отталкиваясь ногами, подниматься вверх или вперёд.",
+      "inBook": true,
+      "examples": [
+        { "en": "He jumped up to catch the rebound.", "ru": "Он подпрыгнул, чтобы поймать отскочивший мяч." },
+        { "en": "The children jumped into the puddles after the rain.", "ru": "После дождя дети прыгали в лужи." },
+        { "en": "She jumped over the low wall in one move.", "ru": "Она перепрыгнула через низкую стену одним движением." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["резко вырасти", "подскочить"],
+      "meaning": "О ценах или числах: резко подняться, быстро увеличиться.",
+      "examples": [
+        { "en": "The price of petrol jumped by ten per cent last month.", "ru": "В прошлом месяце цена на бензин подскочила на десять процентов." },
+        { "en": "Her heart jumped when she heard the news.", "ru": "У неё сердце ёкнуло, когда она услышала новость." },
+        { "en": "Sales jumped after the new shop opened.", "ru": "После открытия нового магазина продажи резко выросли." }
+      ]
+    }
+  ]
+}

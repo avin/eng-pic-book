@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p077-07-crayfish",
+  "english": "crayfish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рак", "речной рак"],
+      "meaning": "Небольшое пресноводное ракообразное, похожее на маленького лобстера; живёт в реках, ручьях и озёрах.",
+      "inBook": true,
+      "examples": [
+        { "en": "We caught a few crayfish in the stream.", "ru": "Мы поймали в ручье несколько раков." },
+        { "en": "Crayfish turn bright red when they are boiled.", "ru": "Раки краснеют, когда их варят." },
+        { "en": "The kids watched the crayfish hiding under the stones.", "ru": "Дети смотрели, как раки прячутся под камнями." }
+      ]
+    }
+  ]
+}

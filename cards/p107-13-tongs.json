@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-13-tongs",
+  "english": "tongs",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "щипцы"
+      ],
+      "meaning": "Инструмент из двух соединённых ручек, которым берут лёд, еду или другие предметы, не касаясь их руками.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Use the tongs to pick up the ice cubes.",
+          "ru": "Возьмите лёд щипцами."
+        },
+        {
+          "en": "The chef grabbed the bread with metal tongs.",
+          "ru": "Повар взял хлеб металлическими щипцами."
+        }
+      ]
+    }
+  ],
+  "note": "Слово всегда во множественном числе: a pair of tongs — «пара щипцов»."
+}

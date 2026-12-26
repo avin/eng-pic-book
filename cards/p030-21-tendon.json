@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-21-tendon",
+  "english": "tendon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сухожилие"],
+      "meaning": "Прочный тяж из соединительной ткани, который прикрепляет мышцу к кости.",
+      "inBook": true,
+      "examples": [
+        { "en": "A tendon connects a muscle to a bone.", "ru": "Сухожилие соединяет мышцу с костью." },
+        { "en": "He ruptured his Achilles tendon while running for the bus.", "ru": "Он порвал ахиллово сухожилие, когда бежал за автобусом." },
+        { "en": "The tendon in her wrist became inflamed from too much typing.", "ru": "Сухожилие на её запястье воспалилось от долгой печати на клавиатуре." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Achilles tendon", "ru": "ахиллово сухожилие" }
+  ]
+}

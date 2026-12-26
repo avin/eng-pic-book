@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p092-13-sticks",
+  "english": "sticks",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["палочки"],
+      "meaning": "Тонкие сушёные палочки пряности, например корицы, которые опускают в напиток или соус, чтобы придать аромат.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add two cinnamon sticks to the mulled wine.", "ru": "Добавьте в глинтвейн две палочки корицы." },
+        { "en": "She stirred the hot milk with a cinnamon stick.", "ru": "Она помешала горячее молоко палочкой корицы." },
+        { "en": "Remove the sticks before you serve the sauce.", "ru": "Выньте палочки перед подачей соуса." }
+      ]
+    }
+  ]
+}

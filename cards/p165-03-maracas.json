@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-03-maracas",
+  "english": "maracas",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["маракасы", "маракас"],
+      "meaning": "Ударный инструмент в виде погремушки с ручкой, внутри которой сухие зёрна или шарики; их трясут в такт музыке.",
+      "inBook": true,
+      "examples": [
+        { "en": "She shook the maracas in time with the music.", "ru": "Она трясла маракасами в такт музыке." },
+        { "en": "The children made maracas out of plastic bottles and rice.", "ru": "Дети сделали маракасы из пластиковых бутылок и риса." },
+        { "en": "The two maracas sounded like rain on the roof.", "ru": "Два маракаса звучали, как дождь по крыше." }
+      ]
+    }
+  ],
+  "note": "Обычно их бывает пара, поэтому чаще говорят во множественном числе; один инструмент — maraca."
+}

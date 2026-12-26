@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p174-12-off-side",
+  "english": "off-side",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["положение вне игры", "офсайд"],
+      "meaning": "В футболе и хоккее: ситуация, когда нападающий находится ближе к воротам соперника, чем предпоследний защитник, в момент передачи мяча. За такое нарушение назначают штрафной.",
+      "inBook": true,
+      "examples": [
+        { "en": "The referee blew his whistle for offside.", "ru": "Судья свистнул, зафиксировав положение вне игры." },
+        { "en": "The striker was caught offside before he scored.", "ru": "Нападающего поймали на офсайде до того, как он забил гол." },
+        { "en": "The goal was disallowed because of an offside decision.", "ru": "Гол не засчитали из-за решения о положении вне игры." }
+      ]
+    }
+  ]
+}

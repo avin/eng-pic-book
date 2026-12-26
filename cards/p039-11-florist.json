@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-11-florist",
+  "english": "florist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["флорист"],
+      "meaning": "Человек, который продаёт цветы и составляет из них букеты и композиции.",
+      "inBook": true,
+      "examples": [
+        { "en": "The florist made a beautiful bouquet of tulips for her.", "ru": "Флорист собрал для неё красивый букет тюльпанов." },
+        { "en": "I ordered flowers from the florist for Mum's birthday.", "ru": "Я заказал цветы у флориста на день рождения мамы." }
+      ]
+    }
+  ]
+}

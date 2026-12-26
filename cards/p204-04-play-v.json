@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p204-04-play-v",
+  "english": "play (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["играть"],
+      "meaning": "Участвовать в игре или матче, выполняя свою роль в команде или против соперника.",
+      "inBook": true,
+      "examples": [
+        { "en": "I play for the school team on Saturdays.", "ru": "По субботам я играю за школьную команду." },
+        { "en": "They played cricket in the park all afternoon.", "ru": "Они весь день играли в крикет в парке." },
+        { "en": "Who wants to play first?", "ru": "Кто хочет играть первым?" }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["играть на инструменте"],
+      "meaning": "Извлекать звуки из музыкального инструмента.",
+      "examples": [
+        { "en": "She plays the piano beautifully.", "ru": "Она прекрасно играет на фортепиано." },
+        { "en": "He is learning to play the guitar.", "ru": "Он учится играть на гитаре." },
+        { "en": "Can you play that song again, please?", "ru": "Можешь сыграть эту песню ещё раз, пожалуйста?" }
+      ]
+    }
+  ]
+}

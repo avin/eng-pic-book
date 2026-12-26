@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-07-driver-s-cab",
+  "english": "driver’s cab",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кабина машиниста"],
+      "meaning": "Отсек в передней части локомотива или поезда, где сидит машинист и управляет составом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Children are not allowed inside the driver’s cab.", "ru": "Детям нельзя заходить в кабину машиниста." },
+        { "en": "The driver’s cab has a clear view through a large front window.", "ru": "Из кабины машиниста хорошо видно через большое переднее окно." },
+        { "en": "Before the trip, he showed us the controls in the driver’s cab.", "ru": "Перед поездкой он показал нам органы управления в кабине машиниста." }
+      ]
+    }
+  ]
+}

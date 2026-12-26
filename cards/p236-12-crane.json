@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-12-crane",
+  "english": "crane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["журавль"],
+      "meaning": "Большая длинноногая птица с длинной шеей; перелётная, известна ритуальными танцами в брачный период.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cranes flew over the field in a long line.", "ru": "Журавли летели над полем длинной цепочкой." },
+        { "en": "We watched the cranes dancing in the marsh.", "ru": "Мы смотрели, как журавли танцуют на болоте." },
+        { "en": "The crane stood still in the shallow water, waiting for fish.", "ru": "Журавль неподвижно стоял на мелководье и ждал рыбу." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подъёмный кран"],
+      "meaning": "Машина с длинной стрелой для подъёма и перемещения тяжёлых грузов, например на стройке.",
+      "examples": [
+        { "en": "A large crane lifted the steel beams onto the roof.", "ru": "Большой кран поднял стальные балки на крышу." },
+        { "en": "The crane swung the bricks over the scaffolding.", "ru": "Кран перенёс кирпичи над строительными лесами." },
+        { "en": "Workers stopped the crane when the wind got too strong.", "ru": "Рабочие остановили кран, когда ветер усилился." }
+      ]
+    }
+  ]
+}

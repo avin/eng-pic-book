@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p138-03-parking",
+  "english": "parking",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парковка", "стоянка"],
+      "meaning": "Место, где можно оставить автомобиль на время.",
+      "inBook": true,
+      "examples": [
+        { "en": "Is there any parking near the station?", "ru": "Рядом со станцией есть парковка?" },
+        { "en": "The parking is free after six o'clock.", "ru": "После шести парковка бесплатная." },
+        { "en": "We found a parking space behind the shop.", "ru": "Мы нашли место для парковки за магазином." }
+      ]
+    }
+  ]
+}

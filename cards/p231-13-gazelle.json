@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-13-gazelle",
+  "english": "gazelle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["газель"],
+      "meaning": "Изящная быстрая антилопа с тонкими ногами и длинными рогами; живёт в пустынях и саваннах Африки и Азии.",
+      "inBook": true,
+      "examples": [
+        { "en": "A gazelle leapt over the rocks to escape the cheetah.", "ru": "Газель перепрыгнула через камни, спасаясь от гепарда." },
+        { "en": "Gazelles can run at speeds of up to seventy kilometres an hour.", "ru": "Газели могут бежать со скоростью до семидесяти километров в час." },
+        { "en": "A herd of gazelles grazed at the edge of the desert.", "ru": "Стадо газелей паслось на краю пустыни." }
+      ]
+    }
+  ]
+}

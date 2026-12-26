@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p032-04-mother-in-law",
+  "english": "mother-in-law",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тёща", "свекровь"],
+      "meaning": "Мать твоего супруга или супруги.",
+      "inBook": true,
+      "examples": [
+        { "en": "My mother-in-law lives just round the corner.", "ru": "Моя свекровь живёт прямо за углом." },
+        { "en": "She gets on very well with her mother-in-law.", "ru": "Она очень хорошо ладит со своей тёщей." },
+        { "en": "I bought a birthday present for my mother-in-law.", "ru": "Я купил подарок ко дню рождения своей тёще." }
+      ]
+    }
+  ],
+  "note": "Тёща — мать жены, свекровь — мать мужа. В английском для обеих одно слово."
+}

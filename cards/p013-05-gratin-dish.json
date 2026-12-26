@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-05-gratin-dish",
+  "english": "gratin dish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["форма для запеканки", "гратен-форма"],
+      "meaning": "Неглубокая широкая форма, в которой запекают блюда с сыром или сливочным соусом до румяной корочки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pour the potato mixture into a buttered gratin dish.", "ru": "Выложите картофельную смесь в смазанную маслом форму для запеканки." },
+        { "en": "Sprinkle cheese on top and bake in the gratin dish.", "ru": "Посыпьте сверху сыром и запекайте в форме для запеканки." },
+        { "en": "The cauliflower cheese is ready in the gratin dish.", "ru": "Запеканка из цветной капусты с сыром готова в форме." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-12-flakes",
+  "english": "flakes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хлопья", "пластинки"],
+      "meaning": "Тонкие плоские кусочки чего-либо; о продуктах — сушёные или измельчённые пластинки, например перца или кукурузы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sprinkle some chilli flakes over the pizza.", "ru": "Посыпьте пиццу хлопьями чили." },
+        { "en": "She poured cornflakes into a bowl for breakfast.", "ru": "Она насыпала кукурузные хлопья в миску на завтрак." },
+        { "en": "Snowflakes drifted past the window all afternoon.", "ru": "Весь день за окном медленно кружились снежные хлопья." }
+      ]
+    }
+  ]
+}

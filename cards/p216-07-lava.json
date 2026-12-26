@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-07-lava",
+  "english": "lava",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лава"],
+      "meaning": "Расплавленная горная порода, которая вытекает из вулкана на поверхность и застывает, остывая.",
+      "inBook": true,
+      "examples": [
+        { "en": "Lava flowed slowly down the side of the volcano.", "ru": "Лава медленно стекала по склону вулкана." },
+        { "en": "The lava cooled and turned into hard black rock.", "ru": "Лава остыла и превратилась в твёрдый чёрный камень." },
+        { "en": "The village was buried under lava in 1902.", "ru": "В 1902 году деревня была погребена под лавой." }
+      ]
+    }
+  ]
+}

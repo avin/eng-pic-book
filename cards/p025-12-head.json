@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-12-head",
+  "english": "head",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["голова"],
+      "meaning": "Верхняя часть тела, где находятся мозг, глаза, нос и рот.",
+      "inBook": true,
+      "examples": [
+        { "en": "He hit his head on the low door.", "ru": "Он ударился головой о низкую дверь." },
+        { "en": "She shook her head and said no.", "ru": "Она покачала головой и сказала «нет»." },
+        { "en": "The puppy put its head on my knee.", "ru": "Щенок положил голову мне на колено." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["возглавлять", "направляться"],
+      "meaning": "Руководить группой или двигаться в определённом направлении.",
+      "examples": [
+        { "en": "She heads the design team at the agency.", "ru": "Она возглавляет дизайнерскую команду в агентстве." },
+        { "en": "We are heading home now, it is getting late.", "ru": "Мы сейчас направляемся домой, уже поздно." },
+        { "en": "The ship was heading north when the storm hit.", "ru": "Корабль шёл на север, когда начался шторм." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Head over heels in love.", "ru": "Без памяти влюблённый." }
+  ]
+}

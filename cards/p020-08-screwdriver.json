@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-08-screwdriver",
+  "english": "screwdriver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отвёртка"],
+      "meaning": "Ручной инструмент с рукояткой и стержнем с наконечником, которым закручивают и откручивают винты.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a screwdriver to tighten the hinge.", "ru": "Затяните петлю отвёрткой." },
+        { "en": "She needed a flat screwdriver for the old box.", "ru": "Ей нужна была отвёртка с плоским наконечником для старой коробки." },
+        { "en": "Pass me the screwdriver, please.", "ru": "Передайте мне отвёртку, пожалуйста." }
+      ]
+    }
+  ]
+}

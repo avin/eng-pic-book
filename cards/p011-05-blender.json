@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-05-blender",
+  "english": "blender",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["блендер", "миксер"],
+      "meaning": "Кухонный прибор с ножом внизу кувшина, которым измельчают и перемешивают продукты до однородной массы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Blend the fruit in the blender until smooth.", "ru": "Измельчите фрукты в блендере до однородности." },
+        { "en": "She made a smoothie in the blender.", "ru": "Она приготовила смузи в блендере." },
+        { "en": "The blender is in the cupboard under the worktop.", "ru": "Блендер стоит в шкафчике под столешницей." }
+      ]
+    }
+  ]
+}

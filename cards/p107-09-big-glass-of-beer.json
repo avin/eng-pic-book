@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-09-big-glass-of-beer",
+  "english": "big glass of beer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["большая кружка пива", "большой бокал пива"],
+      "meaning": "Большая порция пива в стакане, обычно целая пинта, то есть около 568 миллилитров в британском пабе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Can I have a big glass of beer, please?", "ru": "Можно большую кружку пива, пожалуйста?" },
+        { "en": "He drank the big glass of beer in five minutes.", "ru": "Он выпил большую кружку пива за пять минут." }
+      ]
+    }
+  ]
+}

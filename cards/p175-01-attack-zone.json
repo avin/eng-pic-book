@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p175-01-attack-zone",
+  "english": "attack zone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зона нападения"],
+      "meaning": "Часть площадки перед воротами соперника, где команда атакует и старается забить шайбу.",
+      "inBook": true,
+      "examples": [
+        { "en": "The forwards moved quickly into the attack zone.", "ru": "Нападающие быстро вышли в зону нападения." },
+        { "en": "Our team spent most of the period in the attack zone.", "ru": "Наша команда большую часть периода провела в зоне нападения." }
+      ]
+    }
+  ]
+}

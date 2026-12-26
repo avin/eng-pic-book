@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-16-shower-cabin",
+  "english": "shower cabin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["душевая кабина"],
+      "meaning": "Отдельная закрытая кабина с поддоном и стенками, в которой принимают душ; обычно ставится в ванной комнате вместо ванны.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had a shower cabin fitted in the small bathroom.", "ru": "Мы установили душевую кабину в маленькой ванной." },
+        { "en": "The glass door of the shower cabin steams up quickly.", "ru": "Стеклянная дверь душевой кабины быстро запотевает." }
+      ]
+    }
+  ]
+}

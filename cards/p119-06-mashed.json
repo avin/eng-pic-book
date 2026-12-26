@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-06-mashed",
+  "english": "mashed",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["пюре", "толчёный", "протёртый"],
+      "meaning": "Размятый или протёртый до мягкой однородной массы; чаще всего так говорят о картофеле, реже об овощах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sausages and mashed potatoes are a classic British meal.", "ru": "Сосиски с картофельным пюре — классический британский обед." },
+        { "en": "The baby ate mashed carrots with a spoon.", "ru": "Малыш ел морковное пюре ложкой." },
+        { "en": "Mashed swede tastes sweet with a little butter.", "ru": "Пюре из брюквы сладкое, с капелькой масла." }
+      ]
+    }
+  ]
+}

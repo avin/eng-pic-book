@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-04-beauty",
+  "english": "beauty",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["косметика"],
+      "meaning": "Средства для ухода за кожей и волосами и для макияжа: кремы, шампуни, помады; также отдел, где их продают.",
+      "inBook": true,
+      "examples": [
+        { "en": "The beauty section sells face creams and lipsticks.", "ru": "В отделе косметики продаются кремы для лица и помады." },
+        { "en": "I bought some new shampoo in beauty.", "ru": "Новый шампунь я купил в отделе косметики." },
+        { "en": "She works in beauty on Saturdays.", "ru": "По субботам она работает в отделе косметики." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["красота"],
+      "meaning": "Качество того, что приятно глазу или вызывает восхищение; внешняя или внутренняя привлекательность.",
+      "examples": [
+        { "en": "She was struck by the beauty of the mountains.", "ru": "Её поразила красота гор." },
+        { "en": "The beauty of the old town lies in its narrow streets.", "ru": "Красота старого города — в его узких улочках." }
+      ]
+    }
+  ]
+}

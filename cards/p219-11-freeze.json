@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p219-11-freeze",
+  "english": "freeze",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мороз"],
+      "meaning": "Период очень холодной погоды, когда температура опускается ниже нуля и вода замерзает.",
+      "inBook": true,
+      "examples": [
+        { "en": "A sudden freeze killed the young plants in the garden.", "ru": "Внезапные заморозки погубили молодые растения в саду." },
+        { "en": "The long freeze made the lake solid enough to skate on.", "ru": "Долгие морозы сделали озеро достаточно крепким для катания на коньках." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["замерзать", "замораживать"],
+      "meaning": "Становиться твёрдым от холода, превращаться в лёд. Также означает замораживать продукты.",
+      "examples": [
+        { "en": "The pond froze overnight, so we could skate on it.", "ru": "За ночь пруд замёрз, и на нём можно было кататься на коньках." },
+        { "en": "Water freezes at zero degrees Celsius.", "ru": "Вода замерзает при нуле градусов Цельсия." }
+      ]
+    }
+  ]
+}

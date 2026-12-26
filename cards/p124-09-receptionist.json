@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p124-09-receptionist",
+  "english": "receptionist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["портье", "администратор"],
+      "meaning": "Сотрудник, который работает на ресепшене: встречает гостей, оформляет заселение и отвечает на вопросы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The receptionist gave us a map and two keys.", "ru": "Портье дал нам карту и два ключа." },
+        { "en": "Ask the receptionist to call a taxi for you.", "ru": "Попросите портье вызвать для вас такси." },
+        { "en": "The receptionist smiled and checked us in.", "ru": "Портье улыбнулся и оформил наше заселение." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-02-accountant",
+  "english": "accountant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бухгалтер"],
+      "meaning": "Специалист, который ведёт финансовый учёт компании или частного лица, готовит отчёты и налоговые декларации.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our accountant files the tax return every January.", "ru": "Наш бухгалтер подаёт налоговую декларацию каждый январь." },
+        { "en": "She checked the figures with an accountant before the meeting.", "ru": "Она сверила цифры с бухгалтером перед встречей." }
+      ]
+    }
+  ]
+}

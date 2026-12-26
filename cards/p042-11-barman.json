@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-11-barman",
+  "english": "barman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "бармен"
+      ],
+      "meaning": "Человек, который работает за стойкой бара: готовит и подаёт напитки посетителям.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The barman poured me a pint of bitter.",
+          "ru": "Бармен налил мне пинту биттера."
+        },
+        {
+          "en": "Ask the barman if they serve food after ten.",
+          "ru": "Спросите бармена, подают ли здесь еду после десяти."
+        },
+        {
+          "en": "He has been a barman in this pub for ten years.",
+          "ru": "Он уже десять лет работает барменом в этом пабе."
+        }
+      ]
+    }
+  ],
+  "note": "В Великобритании barman; в американском английском говорят bartender."
+}

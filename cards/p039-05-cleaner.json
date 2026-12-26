@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-05-cleaner",
+  "english": "cleaner",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["уборщик", "уборщица"],
+      "meaning": "Человек, который убирает помещения: офисы, школы, гостиницы, квартиры.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cleaner arrives at six to mop the office floors.", "ru": "Уборщик приходит в шесть, чтобы помыть полы в офисе." },
+        { "en": "Our cleaner comes twice a week to do the flat.", "ru": "Нанятый уборщик приходит к нам дважды в неделю, чтобы убрать квартиру." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["моющее средство", "чистящее средство"],
+      "meaning": "Жидкость или порошок для мытья и чистки поверхностей, посуды, полов или ванной.",
+      "examples": [
+        { "en": "Use a mild cleaner on the glass table.", "ru": "Используйте мягкое моющее средство для стеклянного стола." },
+        { "en": "This floor cleaner smells of lemon.", "ru": "Это средство для мытья полов пахнет лимоном." }
+      ]
+    }
+  ]
+}

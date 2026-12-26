@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p213-10-southern-hemisphere",
+  "english": "southern hemisphere",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Южное полушарие"],
+      "meaning": "Половина Земли к югу от экватора; здесь больше океанов и находится Антарктида.",
+      "inBook": true,
+      "examples": [
+        { "en": "Australia and Argentina are in the southern hemisphere.", "ru": "Австралия и Аргентина находятся в Южном полушарии." },
+        { "en": "Christmas in the southern hemisphere is often a summer holiday.", "ru": "Рождество в Южном полушарии часто празднуют летом." },
+        { "en": "The seasons in the southern hemisphere are the opposite of those in Europe.", "ru": "Времена года в Южном полушарии противоположны европейским." }
+      ]
+    }
+  ]
+}

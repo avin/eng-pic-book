@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-14-topping",
+  "english": "topping",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["начинка пиццы", "начинка"],
+      "meaning": "Ингредиент, который кладут сверху или внутрь пиццы, например ветчину, грибы или сыр.",
+      "inBook": true,
+      "examples": [
+        { "en": "What toppings would you like on your pizza?", "ru": "Какую начинку ты хочешь на пиццу?" },
+        { "en": "Extra cheese is my favourite topping.", "ru": "Дополнительный сыр — моя любимая начинка." },
+        { "en": "The pizza came with three toppings: ham, olives and peppers.", "ru": "Пицца пришла с тремя начинками: ветчиной, оливками и перцем." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["топпинг", "сироп или посыпка для десерта"],
+      "meaning": "Сладкий соус, крошка или посыпка, которыми украшают мороженое, торт или выпечку.",
+      "examples": [
+        { "en": "I'd like ice cream with chocolate sauce as a topping.", "ru": "Я хочу мороженое с шоколадным соусом сверху." },
+        { "en": "Sprinkles are a popular topping on cupcakes.", "ru": "Разноцветная посыпка — популярный топпинг для капкейков." }
+      ]
+    }
+  ]
+}

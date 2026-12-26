@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-08-mask",
+  "english": "mask",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "маска"
+      ],
+      "meaning": "Предмет, который закрывает лицо и на сцене или на празднике меняет внешность актёра или человека.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The actor wore a mask with a laughing face.",
+          "ru": "Актёр надел маску с весёлым лицом."
+        },
+        {
+          "en": "Ancient Greek actors often performed in masks.",
+          "ru": "Актёры Древней Греции часто выступали в масках."
+        },
+        {
+          "en": "Children wore masks to the school play.",
+          "ru": "На школьный спектакль дети пришли в масках."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "маска для лица"
+      ],
+      "meaning": "Косметическое средство, которое наносят на лицо на несколько минут для ухода за кожей.",
+      "examples": [
+        {
+          "en": "She put on a face mask after work.",
+          "ru": "После работы она нанесла маску для лица."
+        },
+        {
+          "en": "This face mask leaves your skin soft and clean.",
+          "ru": "Эта маска делает кожу мягкой и чистой."
+        },
+        {
+          "en": "Leave the mask on for ten minutes, then rinse it off.",
+          "ru": "Оставьте маску на десять минут, затем смойте её водой."
+        }
+      ]
+    }
+  ]
+}

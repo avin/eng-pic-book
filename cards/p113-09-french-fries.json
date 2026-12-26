@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-09-french-fries",
+  "english": "french fries",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["картофель фри", "картошка фри"],
+      "meaning": "Длинные тонкие ломтики картофеля, обжаренные во фритюре. Их подают горячими, часто с кетчупом.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have the burger with french fries, please.", "ru": "Мне, пожалуйста, бургер с картофелем фри." },
+        { "en": "The french fries were crisp and golden.", "ru": "Картофель фри был хрустящим и золотистым." },
+        { "en": "Kids always want a portion of french fries.", "ru": "Дети всегда хотят порцию картофеля фри." }
+      ]
+    }
+  ],
+  "note": "В британском английском картофель фри обычно называют chips. Слово crisps означает чипсы из пакетика."
+}

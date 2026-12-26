@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p084-04-seed",
+  "english": "seed",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["семечко", "семя", "зёрнышко"],
+      "meaning": "Маленькое зерно внутри плода, из которого может вырасти новое растение.",
+      "inBook": true,
+      "examples": [
+        { "en": "Plant the seed in a pot of soil and water it.", "ru": "Посадите семечко в горшок с землёй и полейте." },
+        { "en": "Pumpkin seeds make a crunchy snack.", "ru": "Семечки тыквы — хрустящая закуска." },
+        { "en": "There are lots of seeds inside a grape.", "ru": "Внутри винограда много косточек." }
+      ]
+    }
+  ]
+}

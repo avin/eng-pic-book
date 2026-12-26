@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-15-baobab",
+  "english": "baobab",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баобаб"],
+      "meaning": "Африканское дерево с очень толстым стволом и короткими ветвями, которое может жить тысячи лет.",
+      "inBook": true,
+      "examples": [
+        { "en": "A baobab can store thousands of litres of water in its trunk.", "ru": "Баобаб может хранить в стволе тысячи литров воды." },
+        { "en": "We saw a huge baobab standing alone on the savanna.", "ru": "В саванне мы увидели огромный баобаб, стоящий в одиночестве." }
+      ]
+    }
+  ]
+}

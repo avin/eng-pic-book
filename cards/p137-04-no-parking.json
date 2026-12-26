@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p137-04-no-parking",
+  "english": "no parking",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["парковка запрещена", "стоянка запрещена"],
+      "meaning": "Надпись на знаке: здесь нельзя оставлять автомобиль.",
+      "inBook": true,
+      "examples": [
+        { "en": "There is a no parking sign outside the shop.", "ru": "У магазина стоит знак «парковка запрещена»." },
+        { "en": "The sign says no parking, so we moved the car.", "ru": "Знак говорит «парковка запрещена», поэтому мы переставили машину." },
+        { "en": "The no parking zone starts just after the corner.", "ru": "Зона, где парковка запрещена, начинается сразу за углом." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-10-cafe",
+  "english": "cafe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кафе"],
+      "meaning": "Небольшое заведение, где подают напитки, закуски и лёгкие блюда.",
+      "inBook": true,
+      "examples": [
+        { "en": "Let's meet at the cafe by the station at ten.", "ru": "Давай встретимся в кафе у вокзала в десять." },
+        { "en": "We had a cup of tea and a cake in a little cafe.", "ru": "Мы выпили чаю с пирожным в маленьком кафе." }
+      ]
+    }
+  ]
+}

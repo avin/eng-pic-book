@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p184-09-pole-vault",
+  "english": "pole vault",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прыжок с шестом"],
+      "meaning": "Вид лёгкой атлетики: спортсмен взлетает над планкой, опираясь на длинный гибкий шест.",
+      "inBook": true,
+      "examples": [
+        { "en": "She set a new school record in the pole vault.", "ru": "Она установила новый школьный рекорд в прыжках с шестом." },
+        { "en": "He practises the pole vault at the indoor arena.", "ru": "Он тренируется в прыжках с шестом в закрытом манеже." },
+        { "en": "The pole vault needs strength and very good timing.", "ru": "Прыжок с шестом требует силы и очень точного расчёта." }
+      ]
+    }
+  ]
+}

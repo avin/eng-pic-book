@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-01-asparagus",
+  "english": "asparagus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спаржа"],
+      "meaning": "Овощ с длинными нежными зелёными побегами; едят отваренным, жареным или запечённым. Особенно вкусна весной.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had grilled asparagus with lemon for lunch.", "ru": "На обед у нас была жареная на гриле спаржа с лимоном." },
+        { "en": "Fresh asparagus is in season in spring.", "ru": "Свежая спаржа бывает в сезон весной." },
+        { "en": "Snap the woody ends off the asparagus before cooking.", "ru": "Отломите жёсткие концы спаржи перед готовкой." }
+      ]
+    }
+  ]
+}

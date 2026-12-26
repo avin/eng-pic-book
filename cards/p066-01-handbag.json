@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-01-handbag",
+  "english": "handbag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["женская сумка", "сумочка"],
+      "meaning": "Женская сумка небольшого или среднего размера, которую носят в руке или на плече. В ней обычно хранят кошелёк, ключи и телефон.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put her keys and phone into her handbag.", "ru": "Она положила ключи и телефон в сумочку." },
+        { "en": "My mum never leaves home without her handbag.", "ru": "Мама никогда не выходит из дома без своей сумочки." }
+      ]
+    }
+  ]
+}

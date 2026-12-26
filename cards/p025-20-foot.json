@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-20-foot",
+  "english": "foot",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ступня"],
+      "meaning": "Нижняя часть ноги ниже лодыжки, на которую человек опирается, стоя или идя.",
+      "inBook": true,
+      "examples": [
+        { "en": "My foot aches after the long walk.", "ru": "Ступня ноет после долгой прогулки." },
+        { "en": "She stubbed her foot on the bed frame.", "ru": "Она ударила ступню о раму кровати." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фут"],
+      "meaning": "Единица длины, около 30 сантиметров; в Британии ещё используется для роста человека.",
+      "examples": [
+        { "en": "The shelf is about three foot wide.", "ru": "Полка примерно три фута в ширину." },
+        { "en": "He is six foot tall.", "ru": "Его рост шесть футов." }
+      ]
+    }
+  ],
+  "note": "Во множественном числе единица измерения пишется feet, но после числа в разговоре часто говорят foot: six foot tall."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-03-long-handled-shears",
+  "english": "long-handled shears",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кусторез", "садовые ножницы с длинными ручками"],
+      "meaning": "Большие садовые ножницы с длинными ручками, которыми стригут живую изгородь и кусты, не поднимаясь на лестницу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use long-handled shears to trim the tall hedge.", "ru": "Используйте кусторез, чтобы подстричь высокую живую изгородь." },
+        { "en": "These long-handled shears reach branches that are too high for secateurs.", "ru": "Кусторез достаёт до веток, которые слишком высоки для секатора." },
+        { "en": "He cut the overgrown bush with long-handled shears.", "ru": "Он подрезал заросший куст кусторезом." }
+      ]
+    }
+  ]
+}

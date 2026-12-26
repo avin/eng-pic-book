@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p171-10-bucket",
+  "english": "bucket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ведёрко", "ведро"],
+      "meaning": "Открытая ёмкость с ручкой для воды или песка; на пляже в такое ведёрко набирают песок, чтобы лепить из него фигуры.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children filled their bucket with wet sand.", "ru": "Дети наполнили своё ведёрко мокрым песком." },
+        { "en": "Can you fetch a bucket of water for the car?", "ru": "Не принесёшь ведро воды для машины?" }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "kick the bucket", "ru": "отбросить копыта (разг.)" }
+  ]
+}

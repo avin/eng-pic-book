@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-06-jaguar",
+  "english": "jaguar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ягуар"],
+      "meaning": "Крупная пятнистая кошка из Южной и Центральной Америки; хорошо плавает и лазает по деревьям.",
+      "inBook": true,
+      "examples": [
+        { "en": "The jaguar moved silently through the rainforest.", "ru": "Ягуар бесшумно пробирался через тропический лес." },
+        { "en": "Jaguars are excellent swimmers and often hunt near rivers.", "ru": "Ягуары отлично плавают и часто охотятся у рек." }
+      ]
+    }
+  ]
+}

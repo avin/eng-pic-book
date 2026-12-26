@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-14-carp",
+  "english": "carp",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карп"],
+      "meaning": "Крупная пресноводная рыба с толстым телом; её разводят в прудах и ловят как спортивную рыбу.",
+      "inBook": true,
+      "examples": [
+        { "en": "The carp swam lazily in the muddy pond.", "ru": "Карп лениво плавал в мутном пруду." },
+        { "en": "They caught a carp weighing ten kilos.", "ru": "Они поймали карпа весом десять килограммов." },
+        { "en": "Carp can live for more than thirty years.", "ru": "Карпы могут прожить больше тридцати лет." }
+      ]
+    }
+  ]
+}

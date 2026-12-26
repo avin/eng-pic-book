@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p074-01-lamb",
+  "english": "lamb",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баранина", "ягнятина"],
+      "meaning": "Мясо молодого барана, ягнёнка; нежное, с характерным вкусом.",
+      "inBook": true,
+      "examples": [
+        { "en": "We're having roast lamb for Sunday lunch.", "ru": "На воскресный обед у нас жареная баранина." },
+        { "en": "Lamb chops are my favourite cut of meat.", "ru": "Бараньи отбивные — мой любимый кусок мяса." },
+        { "en": "The lamb was served with mint sauce.", "ru": "Баранину подали с мятным соусом." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ягнёнок"],
+      "meaning": "Молодая овца, ещё не старше года; обычно так называют детёныша овцы.",
+      "examples": [
+        { "en": "The farmer's lambs were born in early spring.", "ru": "Ягнята фермера родились ранней весной." },
+        { "en": "A lamb ran across the field to find its mother.", "ru": "Ягнёнок побежал через поле к своей маме." },
+        { "en": "Lambs usually stay close to their mothers.", "ru": "Ягнята обычно держатся рядом с матерями." }
+      ]
+    }
+  ]
+}

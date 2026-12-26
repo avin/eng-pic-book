@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p014-02-baby-bath",
+  "english": "baby bath",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["детская ванночка"],
+      "meaning": "Небольшая ванночка для купания новорождённого или маленького ребёнка.",
+      "inBook": true,
+      "examples": [
+        { "en": "We filled the baby bath with warm water.", "ru": "Мы наполнили детскую ванночку тёплой водой." },
+        { "en": "She washed the baby in a bath that sat on the kitchen table.", "ru": "Она купала малыша в ванночке, которая стояла на кухонном столе." },
+        { "en": "The baby bath is too small for him now.", "ru": "Детская ванночка ему уже мала." }
+      ]
+    }
+  ]
+}

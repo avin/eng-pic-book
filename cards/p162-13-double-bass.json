@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-13-double-bass",
+  "english": "double bass",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "контрабас"
+      ],
+      "meaning": "Самый большой смычковый инструмент оркестра; звучит очень низко.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The double bass player tuned his instrument before the concert.",
+          "ru": "Контрабасист настроил свой инструмент перед концертом."
+        },
+        {
+          "en": "A double bass is the largest string instrument in the orchestra.",
+          "ru": "Контрабас — самый большой струнный инструмент в оркестре."
+        },
+        {
+          "en": "She carried her double bass onto the stage.",
+          "ru": "Она вынесла свой контрабас на сцену."
+        }
+      ]
+    }
+  ]
+}

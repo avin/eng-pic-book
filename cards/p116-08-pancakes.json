@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p116-08-pancakes",
+  "english": "pancakes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "блины"
+      ],
+      "meaning": "Тонкие лепёшки из жидкого теста, которые жарят на сковороде; их едят со сладкой начинкой, сиропом или лимоном с сахаром.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We had pancakes with lemon and sugar for breakfast.",
+          "ru": "На завтрак у нас были блины с лимоном и сахаром."
+        },
+        {
+          "en": "She flipped the pancakes in the pan.",
+          "ru": "Она перевернула блины на сковороде."
+        },
+        {
+          "en": "In Britain, pancakes are eaten on Pancake Day, in February or March.",
+          "ru": "В Британии блины едят в День блинов, в феврале или марте."
+        }
+      ]
+    }
+  ],
+  "note": "В Британии pancakes — тонкие блины, как французские crêpes. Толстые оладьи американского типа там называют American pancakes."
+}

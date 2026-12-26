@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-07-musician",
+  "english": "musician",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["музыкант"],
+      "meaning": "Человек, который играет на музыкальном инструменте или сочиняет музыку, часто как профессию.",
+      "inBook": true,
+      "examples": [
+        { "en": "He is a talented musician who plays the violin and the piano.", "ru": "Он талантливый музыкант, играет на скрипке и на пианино." },
+        { "en": "The musicians tuned their instruments before the concert.", "ru": "Музыканты настроили свои инструменты перед концертом." }
+      ]
+    }
+  ]
+}

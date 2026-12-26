@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p085-08-loganberry",
+  "english": "loganberry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["логанова ягода"],
+      "meaning": "Гибрид малины и ежевики: тёмно-красная кисло-сладкая ягода, которая растёт на длинных колючих побегах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Loganberries taste like a mix of raspberry and blackberry.", "ru": "Логанова ягода на вкус напоминает смесь малины и ежевики." },
+        { "en": "She made loganberry jam last summer.", "ru": "Прошлым летом она сварила варенье из логановой ягоды." },
+        { "en": "Loganberries grow on long, prickly canes.", "ru": "Логановы ягоды растут на длинных колючих побегах." }
+      ]
+    }
+  ]
+}

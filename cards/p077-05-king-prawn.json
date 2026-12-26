@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p077-05-king-prawn",
+  "english": "king prawn",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["королевская креветка", "королевские креветки"],
+      "meaning": "Крупная морская креветка с мясистым, сладковатым мясом. Её готовят жареной, запечённой или подают холодной в коктейлях.",
+      "inBook": true,
+      "examples": [
+        { "en": "King prawns cooked in garlic are delicious.", "ru": "Королевские креветки с чесноком очень вкусные." },
+        { "en": "I'd like a king prawn cocktail, please.", "ru": "Мне, пожалуйста, коктейль из королевских креветок." },
+        { "en": "Thread the king prawns onto skewers for the barbecue.", "ru": "Нанижите королевские креветки на шампуры для барбекю." }
+      ]
+    }
+  ]
+}

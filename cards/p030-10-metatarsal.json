@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-10-metatarsal",
+  "english": "metatarsal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плюсневая кость", "плюсна"],
+      "meaning": "Одна из длинных костей стопы между предплюсной и пальцами.",
+      "inBook": true,
+      "examples": [
+        { "en": "A stress fracture in a metatarsal is common among runners.", "ru": "Микротрещина плюсневой кости часто встречается у бегунов." },
+        { "en": "The metatarsals support the arch of the foot.", "ru": "Плюсневые кости поддерживают свод стопы." }
+      ]
+    }
+  ]
+}

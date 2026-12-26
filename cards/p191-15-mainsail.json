@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-15-mainsail",
+  "english": "mainsail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грот"],
+      "meaning": "Основной парус яхты или парусного судна, который крепится к главной мачте и к гику. Обычно это самый большой парус на судне.",
+      "inBook": true,
+      "examples": [
+        { "en": "We hoisted the mainsail as soon as the wind picked up.", "ru": "Мы подняли грот, как только поднялся ветер." },
+        { "en": "Check that the mainsail is not torn before the race.", "ru": "Проверь, не порван ли грот, перед гонкой." },
+        { "en": "The skipper adjusted the mainsail to catch more wind.", "ru": "Шкипер отрегулировал грот, чтобы поймать больше ветра." }
+      ]
+    }
+  ]
+}

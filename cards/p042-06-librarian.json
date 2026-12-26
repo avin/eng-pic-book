@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-06-librarian",
+  "english": "librarian",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["библиотекарь"],
+      "meaning": "Человек, который работает в библиотеке: выдаёт книги, помогает читателям находить нужную информацию и следит за порядком.",
+      "inBook": true,
+      "examples": [
+        { "en": "The librarian helped me find a book about birds.", "ru": "Библиотекарь помог мне найти книгу о птицах." },
+        { "en": "Ask the librarian if this book is still available.", "ru": "Спросите библиотекаря, есть ли эта книга в наличии." }
+      ]
+    }
+  ]
+}

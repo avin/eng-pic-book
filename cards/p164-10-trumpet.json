@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-10-trumpet",
+  "english": "trumpet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["труба"],
+      "meaning": "Медный духовой инструмент с тремя клапанами; звук яркий и громкий.",
+      "inBook": true,
+      "examples": [
+        { "en": "He played a bright tune on the trumpet.", "ru": "Он сыграл яркую мелодию на трубе." },
+        { "en": "The trumpet has three valves that change the pitch.", "ru": "У трубы три клапана, которые меняют высоту звука." },
+        { "en": "She has been learning the trumpet since she was nine.", "ru": "Она учится играть на трубе с девяти лет." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-10-lithosphere",
+  "english": "lithosphere",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["литосфера"],
+      "meaning": "Твёрдая внешняя оболочка Земли, которая включает земную кору и верхнюю часть мантии.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lithosphere is broken into large pieces called plates.", "ru": "Литосфера разбита на крупные куски, которые называются плитами." },
+        { "en": "Earthquakes happen when parts of the lithosphere move.", "ru": "Землетрясения происходят, когда части литосферы смещаются." },
+        { "en": "Volcanoes often form where the lithosphere is thin.", "ru": "Вулканы часто возникают там, где литосфера тонкая." }
+      ]
+    }
+  ]
+}

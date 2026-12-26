@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-02-satellite-navigation",
+  "english": "satellite navigation",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спутниковая навигационная система", "навигатор"],
+      "meaning": "Система определения местоположения по спутникам, которая подсказывает водителю маршрут; так же называют и устройство с картой.",
+      "inBook": true,
+      "examples": [
+        { "en": "My satellite navigation told me to turn left at the roundabout.", "ru": "Мой навигатор велел мне повернуть налево на кольце." },
+        { "en": "We bought a new satellite navigation for the car.", "ru": "Мы купили для машины новый навигатор." },
+        { "en": "The satellite navigation stopped working inside the tunnel.", "ru": "Спутниковая навигация перестала работать внутри туннеля." }
+      ]
+    }
+  ]
+}

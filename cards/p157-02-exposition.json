@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p157-02-exposition",
+  "english": "exposition",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "экспозиция"
+      ],
+      "meaning": "Собрание предметов, которые выставлены в музее или галерее для посетителей, обычно на одну тему.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The museum's new exposition is about ancient Egypt.",
+          "ru": "Новая экспозиция музея посвящена Древнему Египту."
+        },
+        {
+          "en": "The exposition includes paintings from the 1800s.",
+          "ru": "В экспозиции есть картины XIX века."
+        },
+        {
+          "en": "We spent an hour in the exposition on local history.",
+          "ru": "Мы провели час на экспозиции по местной истории."
+        }
+      ]
+    }
+  ],
+  "note": "В разговорной речи чаще говорят exhibition; exposition звучит официально."
+}

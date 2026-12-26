@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-04-hawthorn",
+  "english": "hawthorn",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боярышник"],
+      "meaning": "Колючий кустарник или небольшое дерево с белыми или розовыми цветками и ярко-красными ягодами. Часто его сажают для живых изгородей.",
+      "inBook": true,
+      "examples": [
+        { "en": "A thick hawthorn hedge runs along the lane.", "ru": "Вдоль переулка тянется густая живая изгородь из боярышника." },
+        { "en": "In autumn the hawthorn is covered in red berries.", "ru": "Осенью боярышник покрывается красными ягодами." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p204-07-run-v",
+  "english": "run (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["бежать"],
+      "meaning": "Двигаться быстрыми шагами, при которых на короткое время оба ноги отрываются от земли. В бейсболе: бежать между базами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children run around the playground at break.", "ru": "Дети бегают по площадке во время перемены." },
+        { "en": "He ran as fast as he could to first base.", "ru": "Он бежал так быстро, как мог, к первой базе." },
+        { "en": "I need to run five kilometres before work.", "ru": "Мне нужно пробежать пять километров перед работой." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["управлять", "руководить"],
+      "meaning": "Руководить делом, организацией или процессом.",
+      "examples": [
+        { "en": "She runs a small bakery near the station.", "ru": "Она управляет маленькой пекарней рядом со станцией." },
+        { "en": "My uncle runs the family shop.", "ru": "Мой дядя управляет семейным магазином." },
+        { "en": "Who runs the club now that Tom has left?", "ru": "Кто руководит клубом, теперь, когда Том ушёл?" }
+      ]
+    }
+  ]
+}

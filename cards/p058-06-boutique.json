@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p058-06-boutique",
+  "english": "boutique",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бутик"],
+      "meaning": "Небольшой магазин модной одежды, обуви или подарков, часто с необычным или дорогим ассортиментом.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought a silk scarf in a small boutique in town.", "ru": "Она купила шёлковый шарф в маленьком бутике в центре." },
+        { "en": "The boutique sells expensive designer dresses.", "ru": "В бутике продают дорогие платья известных дизайнеров." },
+        { "en": "We found a boutique with unusual jewellery.", "ru": "Мы нашли бутик с необычными украшениями." }
+      ]
+    }
+  ]
+}

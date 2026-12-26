@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p116-10-porridge",
+  "english": "porridge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["овсяная каша", "овсянка"],
+      "meaning": "Густая каша из овсяных хлопьев, сваренная на молоке или воде; её едят горячей на завтрак.",
+      "inBook": true,
+      "examples": [
+        { "en": "I always start the day with a bowl of porridge.", "ru": "Я всегда начинаю день с миски овсянки." },
+        { "en": "Add a spoonful of honey to the porridge.", "ru": "Добавь ложку мёда в кашу." },
+        { "en": "On a cold morning, the porridge was thick and warm.", "ru": "В холодное утро овсяная каша была густой и горячей." }
+      ]
+    }
+  ]
+}

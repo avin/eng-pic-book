@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p214-04-river",
+  "english": "river",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["река"],
+      "meaning": "Большой природный водный поток, который течёт по суше в одном направлении и впадает в море, озеро или другую реку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The river flows through the centre of the town.", "ru": "Река течёт через центр города." },
+        { "en": "We went fishing in the river at dawn.", "ru": "На рассвете мы ходили на рыбалку на реку." },
+        { "en": "The river is wide and deep near the old bridge.", "ru": "Возле старого моста река широкая и глубокая." }
+      ]
+    }
+  ]
+}

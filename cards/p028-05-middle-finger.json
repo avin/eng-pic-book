@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-05-middle-finger",
+  "english": "middle finger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["средний палец"],
+      "meaning": "Самый длинный палец руки, между указательным и безымянным.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wears a silver ring on his middle finger.", "ru": "Он носит серебряное кольцо на среднем пальце." },
+        { "en": "She measured the length with her middle finger.", "ru": "Она измерила длину средним пальцем." }
+      ]
+    }
+  ]
+}

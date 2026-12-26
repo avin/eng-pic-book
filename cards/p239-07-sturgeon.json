@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-07-sturgeon",
+  "english": "sturgeon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["осётр"],
+      "meaning": "Крупная рыба с костными пластинами на теле; её икру используют для изготовления чёрной икры.",
+      "inBook": true,
+      "examples": [
+        { "en": "A sturgeon can grow to several metres long.", "ru": "Осётр может вырастать до нескольких метров." },
+        { "en": "Sturgeon live in large rivers and seas.", "ru": "Осётры живут в больших реках и морях." },
+        { "en": "Caviar comes from the eggs of a sturgeon.", "ru": "Икру получают из яиц осетра." }
+      ]
+    }
+  ]
+}

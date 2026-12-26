@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-08-ballboy",
+  "english": "ballboy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мальчик, подающий мячи", "подборщик мячей"],
+      "meaning": "Помощник на теннисном турнире, который подбирает мячи во время игры и подаёт их игрокам.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ballboy ran to pick up the ball after the point.", "ru": "После розыгрыша мальчик-подборщик побежал за мячом." },
+        { "en": "Our son was a ballboy at the tournament last summer.", "ru": "Наш сын прошлым летом был подборщиком мячей на турнире." },
+        { "en": "The ballboy handed her a fresh ball before the serve.", "ru": "Перед подачей подборщик передал ей новый мяч." }
+      ]
+    }
+  ],
+  "note": "В английском обычно пишут два слова: ball boy (для девочки — ball girl)."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-11-saxifrage",
+  "english": "saxifrage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["камнеломка"],
+      "meaning": "Низкое растение с мелкими цветками, которое растёт между камнями и в альпийских горках.",
+      "inBook": true,
+      "examples": [
+        { "en": "Saxifrage grows between the stones in the rockery.", "ru": "Камнеломка растёт между камнями в альпийской горке." },
+        { "en": "The saxifrage has small white or pink flowers.", "ru": "У камнеломки мелкие белые или розовые цветки." },
+        { "en": "She planted saxifrage in a crack in the old wall.", "ru": "Она посадила камнеломку в трещину старой стены." }
+      ]
+    }
+  ]
+}

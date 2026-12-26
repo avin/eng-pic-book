@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-11-hawk",
+  "english": "hawk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ястреб"],
+      "meaning": "Хищная птица с короткими широкими крыльями и острым загнутым клювом; охотится на мелких животных и птиц.",
+      "inBook": true,
+      "examples": [
+        { "en": "A hawk hovered above the field, watching for mice.", "ru": "Ястреб висел над полем и высматривал мышей." },
+        { "en": "The hawk swooped down and snatched a pigeon.", "ru": "Ястреб спикировал и схватил голубя." },
+        { "en": "We spotted a hawk perched on a dead tree.", "ru": "Мы заметили ястреба, сидящего на сухом дереве." }
+      ]
+    }
+  ]
+}

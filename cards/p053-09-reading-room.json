@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p053-09-reading-room",
+  "english": "reading room",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["читальный зал"],
+      "meaning": "Специальное помещение в библиотеке или музее, где читают книги и журналы, обычно на месте.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please keep your voice down in the reading room.", "ru": "Пожалуйста, говорите тише в читальном зале." },
+        { "en": "I spent the afternoon in the reading room, revising for my exams.", "ru": "Я провёл вторую половину дня в читальном зале, готовясь к экзаменам." },
+        { "en": "The reading room is open until nine on weekdays.", "ru": "Читальный зал работает до девяти вечера по будням." }
+      ]
+    }
+  ]
+}

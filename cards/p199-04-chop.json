@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p199-04-chop",
+  "english": "chop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тычковый удар", "удар ребром ладони"],
+      "meaning": "Резкий удар ребром ладони, которым в карате или дзюдо разбивают или выводят из строя противника.",
+      "inBook": true,
+      "examples": [
+        { "en": "A well-timed chop to the neck ended the fight.", "ru": "Точно рассчитанный удар ребром ладони по шее закончил бой." },
+        { "en": "The instructor showed us how to deliver a chop.", "ru": "Инструктор показал нам, как наносить тычковый удар." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["рубить", "колоть"],
+      "meaning": "Разрубать что-либо сильными ударами топора или ножа, например дрова или овощи.",
+      "examples": [
+        { "en": "He chopped the wood for the fire.", "ru": "Он наколол дров для костра." },
+        { "en": "Chop the onions into small pieces.", "ru": "Нарежь лук мелкими кусочками." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отбивная"],
+      "meaning": "Кусок мяса, обычно с костью, например из свиной или бараньей корейки, предназначенный для жарки или гриля.",
+      "examples": [
+        { "en": "I ordered a lamb chop with mint sauce.", "ru": "Я заказал баранью отбивную с мятным соусом." },
+        { "en": "Pork chops are cheap and quick to cook.", "ru": "Свиные отбивные дешёвые и быстро готовятся." }
+      ]
+    }
+  ]
+}

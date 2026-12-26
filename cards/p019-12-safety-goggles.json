@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-12-safety-goggles",
+  "english": "safety goggles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["защитные очки"],
+      "meaning": "Очки с плотной оправой, которые защищают глаза от пыли, стружки и брызг во время работы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Always wear safety goggles when you use a drill.", "ru": "Всегда надевайте защитные очки, когда работаете дрелью." },
+        { "en": "The workers put on their safety goggles before cutting the metal.", "ru": "Рабочие надели защитные очки перед резкой металла." },
+        { "en": "These safety goggles fit comfortably over my glasses.", "ru": "Эти защитные очки удобно надеваются поверх моих очков." }
+      ]
+    }
+  ]
+}

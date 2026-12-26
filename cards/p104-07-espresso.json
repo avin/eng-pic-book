@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-07-espresso",
+  "english": "espresso",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["эспрессо"],
+      "meaning": "Крепкий кофе, который готовят, пропуская горячую воду под высоким давлением через молотый кофе. Подаётся в маленькой чашке.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a double espresso, please.", "ru": "Мне, пожалуйста, двойной эспрессо." },
+        { "en": "She drinks an espresso after every meal.", "ru": "Она пьёт эспрессо после каждого приёма пищи." },
+        { "en": "The café makes its espresso from Italian beans.", "ru": "Кафе делает эспрессо из итальянских зёрен." }
+      ]
+    }
+  ]
+}

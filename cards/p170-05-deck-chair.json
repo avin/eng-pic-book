@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p170-05-deck-chair",
+  "english": "deck chair",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шезлонг"],
+      "meaning": "Складное кресло с парусиновым сиденьем и спинкой, которое ставят на улице, на пляже или на палубе.",
+      "inBook": true,
+      "examples": [
+        { "en": "We sat in deck chairs and watched the waves.", "ru": "Мы сидели в шезлонгах и смотрели на волны." },
+        { "en": "Grandad fell asleep in his deck chair in the garden.", "ru": "Дедушка уснул в шезлонге в саду." }
+      ]
+    }
+  ]
+}

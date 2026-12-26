@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-14-bassoon",
+  "english": "bassoon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фагот"],
+      "meaning": "Низкий деревянный духовой инструмент с двойной тростью; длинный корпус сложен пополам.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bassoon makes a deep, warm and slightly comic sound.", "ru": "Фагот издаёт глубокий, тёплый и немного комичный звук." },
+        { "en": "A bassoon player sat at the back of the orchestra.", "ru": "Фаготист сидел в глубине оркестра." }
+      ]
+    }
+  ]
+}

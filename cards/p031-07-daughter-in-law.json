@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-07-daughter-in-law",
+  "english": "daughter-in-law",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["невестка"],
+      "meaning": "Жена твоего сына.",
+      "inBook": true,
+      "examples": [
+        { "en": "My daughter-in-law is a nurse in London.", "ru": "Моя невестка работает медсестрой в Лондоне." },
+        { "en": "Her daughter-in-law lives in Canada with their two children.", "ru": "Её невестка живёт в Канаде с двумя детьми." },
+        { "en": "We are meeting our new daughter-in-law next week.", "ru": "На следующей неделе мы познакомимся с нашей новой невесткой." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p112-05-main-course",
+  "english": "main course",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["основное блюдо"],
+      "meaning": "Самое сытное блюдо обеда или ужина. Его подают после закуски и перед десертом.",
+      "inBook": true,
+      "examples": [
+        { "en": "For the main course, I'll have the roast chicken.", "ru": "На основное блюдо я возьму жареного цыплёнка." },
+        { "en": "The main course was delicious, but the dessert was better.", "ru": "Основное блюдо было вкусным, но десерт понравился больше." },
+        { "en": "Shall we order the main course now?", "ru": "Давайте сейчас закажем основное блюдо?" }
+      ]
+    }
+  ]
+}

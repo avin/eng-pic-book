@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p045-10-file",
+  "english": "file",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скоросшиватель", "папка"],
+      "meaning": "Картонная или пластиковая папка, в которую вкладывают бумаги, чтобы хранить их вместе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put the invoices in the blue file.", "ru": "Положите счета в синий скоросшиватель." },
+        { "en": "She keeps all the contracts in a file on her shelf.", "ru": "Она хранит все договоры в скоросшивателе на полке." },
+        { "en": "Each file is labelled with the client's name.", "ru": "Каждый скоросшиватель подписан именем клиента." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["файл"],
+      "meaning": "Единица данных на компьютере: документ, фото или программа, которым присвоено имя.",
+      "examples": [
+        { "en": "Save the file before you close the window.", "ru": "Сохраните файл, прежде чем закрыть окно." },
+        { "en": "I emailed you the file as an attachment.", "ru": "Я отправил вам файл во вложении." },
+        { "en": "This file is too large to send by email.", "ru": "Этот файл слишком большой, чтобы отправить по почте." }
+      ]
+    }
+  ],
+  "note": "На картинке file — бумажная папка. Компьютерный файл по-английски тоже file."
+}

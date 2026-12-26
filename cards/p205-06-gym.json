@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p205-06-gym",
+  "english": "gym",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "спортивный зал",
+        "фитнес-клуб",
+        "спортзал"
+      ],
+      "meaning": "Помещение с тренажёрами и снарядами для занятий спортом; так же называют и фитнес-клуб.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I go to the gym three times a week.",
+          "ru": "Я хожу в спортзал три раза в неделю."
+        },
+        {
+          "en": "The gym opens at six in the morning.",
+          "ru": "Спортзал открывается в шесть утра."
+        },
+        {
+          "en": "She trains hard at the gym before her marathon.",
+          "ru": "Перед марафоном она усердно тренируется в зале."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "go to the gym",
+      "ru": "ходить в спортзал"
+    }
+  ]
+}

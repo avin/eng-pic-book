@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p221-03-city",
+  "english": "city",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крупный город", "город"],
+      "meaning": "Большой густонаселённый город, обычно с важными учреждениями, музеями и собором.",
+      "inBook": true,
+      "examples": [
+        { "en": "London is one of the biggest cities in Europe.", "ru": "Лондон — один из крупнейших городов Европы." },
+        { "en": "We spent the weekend exploring the city centre.", "ru": "Мы провели выходные, гуляя по центру города." }
+      ]
+    }
+  ]
+}

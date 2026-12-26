@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p063-01-high-heel-shoes",
+  "english": "high heel shoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["туфли на каблуке"],
+      "meaning": "Женские туфли с высоким каблуком; их обычно надевают на торжественные случаи, а не для долгой ходьбы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore high heel shoes to the wedding.", "ru": "На свадьбу она надела туфли на каблуке." },
+        { "en": "High heel shoes are hard to walk in on cobbled streets.", "ru": "В туфлях на каблуке трудно ходить по брусчатке." },
+        { "en": "He bought his wife a pair of red high heel shoes.", "ru": "Он купил жене красные туфли на каблуке." }
+      ]
+    }
+  ]
+}

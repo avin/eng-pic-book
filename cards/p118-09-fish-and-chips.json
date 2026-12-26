@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p118-09-fish-and-chips",
+  "english": "fish and chips",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жареная рыба с картошкой", "рыба с картофелем фри"],
+      "meaning": "Блюдо из рыбы в кляре и жареного картофеля, которое в Британии часто продают в закусочных на вынос.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought fish and chips and ate them on the beach.", "ru": "Мы купили рыбу с картошкой и съели их на пляже." },
+        { "en": "Fish and chips is best eaten with lots of salt and vinegar.", "ru": "Рыбу с картошкой лучше всего есть с солью и уксусом." },
+        { "en": "Let's get fish and chips from the shop on the corner.", "ru": "Давай возьмём рыбу с картошкой в магазинчике на углу." }
+      ]
+    }
+  ]
+}

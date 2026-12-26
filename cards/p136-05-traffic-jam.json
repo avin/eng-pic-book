@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p136-05-traffic-jam",
+  "english": "traffic jam",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пробка", "затор"],
+      "meaning": "Ситуация, когда машины движутся очень медленно или стоят на дороге из-за большого количества транспорта.",
+      "inBook": true,
+      "examples": [
+        { "en": "We were stuck in a traffic jam for an hour.", "ru": "Мы стояли в пробке целый час." },
+        { "en": "Roadworks caused a traffic jam on the bridge.", "ru": "Из-за дорожных работ на мосту образовалась пробка." },
+        { "en": "The traffic jam cleared after the broken car was towed away.", "ru": "Пробка рассосалась, когда сломавшуюся машину увезли на эвакуаторе." }
+      ]
+    }
+  ]
+}

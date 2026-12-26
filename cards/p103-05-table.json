@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p103-05-table",
+  "english": "table",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["столик", "стол"],
+      "meaning": "Предмет мебели с горизонтальной крышкой на ножках; в кафе или ресторане за ним сидят гости.",
+      "inBook": true,
+      "examples": [
+        { "en": "We booked a table for two at eight.", "ru": "Мы заказали столик на двоих на восемь часов." },
+        { "en": "The table by the window is free.", "ru": "Столик у окна свободен." },
+        { "en": "She put the cups on the wooden table.", "ru": "Она поставила чашки на деревянный стол." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["таблица"],
+      "meaning": "Список данных, расположенных в строках и столбцах, чтобы их было легко сравнивать.",
+      "examples": [
+        { "en": "Check the table of cooking times on page five.", "ru": "Проверьте таблицу времени приготовления на пятой странице." },
+        { "en": "The results are shown in a table.", "ru": "Результаты показаны в таблице." },
+        { "en": "Put the figures into a table to compare them.", "ru": "Занесите цифры в таблицу, чтобы их сравнить." }
+      ]
+    }
+  ]
+}

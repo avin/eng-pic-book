@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-15-catcher",
+  "english": "catcher",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кетчер", "ловец"],
+      "meaning": "Игрок защиты в бейсболе, который стоит за домашней базой и ловит мячи, поданные питчером.",
+      "inBook": true,
+      "examples": [
+        { "en": "The catcher crouched behind home plate and caught the fast ball.", "ru": "Кетчер присел за домашней базой и поймал быстрый мяч." },
+        { "en": "The catcher wears a mask and a padded chest protector.", "ru": "Кетчер носит маску и защитный нагрудник с подкладкой." },
+        { "en": "Our catcher signals the pitcher which ball to throw.", "ru": "Наш кетчер подаёт питчеру знаки, какой мяч бросать." }
+      ]
+    }
+  ]
+}

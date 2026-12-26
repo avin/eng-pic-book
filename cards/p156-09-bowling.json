@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-09-bowling",
+  "english": "bowling",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боулинг"],
+      "meaning": "Игра, в которой нужно катить тяжёлый шар по дорожке и сбить как можно больше кеглей.",
+      "inBook": true,
+      "examples": [
+        { "en": "Let's go bowling on Friday night.", "ru": "Давай в пятницу вечером сходим в боулинг." },
+        { "en": "Bowling is a fun activity for the whole family.", "ru": "Боулинг — весёлое занятие для всей семьи." },
+        { "en": "We rented shoes at the bowling alley.", "ru": "Мы взяли напрокат обувь в боулинг-клубе." }
+      ]
+    }
+  ]
+}

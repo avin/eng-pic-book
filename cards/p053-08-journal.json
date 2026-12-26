@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p053-08-journal",
+  "english": "journal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["журнал"],
+      "meaning": "Периодическое издание, в котором печатаются статьи на одну тему; выходит регулярно, например раз в месяц.",
+      "inBook": true,
+      "examples": [
+        { "en": "She reads a medical journal every month for work.", "ru": "Она каждый месяц читает медицинский журнал для работы." },
+        { "en": "The library subscribes to over two hundred academic journals.", "ru": "Библиотека выписывает больше двухсот научных журналов." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дневник"],
+      "meaning": "Личная тетрадь, в которую человек записывает события своей жизни и свои мысли.",
+      "examples": [
+        { "en": "He writes in his journal every night before bed.", "ru": "Он каждый вечер перед сном пишет в дневнике." },
+        { "en": "She kept a journal during her year abroad.", "ru": "Во время годичной поездки за границу она вела дневник." }
+      ]
+    }
+  ]
+}

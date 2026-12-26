@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-09-men-s-bag",
+  "english": "men’s bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мужская сумка", "сумка"],
+      "meaning": "Сумка, которую носит мужчина для работы, учёбы или поездок. Бывает с ручками или на плечевом ремне.",
+      "inBook": true,
+      "examples": [
+        { "en": "He bought a leather men’s bag for his business trips.", "ru": "Для деловых поездок он купил кожаную мужскую сумку." },
+        { "en": "Her brother carries his laptop every day in a men’s bag.", "ru": "Её брат каждый день носит ноутбук в мужской сумке." }
+      ]
+    }
+  ]
+}

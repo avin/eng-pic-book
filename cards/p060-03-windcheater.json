@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-03-windcheater",
+  "english": "windcheater",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ветровка"],
+      "meaning": "Лёгкая куртка, которая защищает от ветра и дождя и обычно застёгивается на молнию.",
+      "inBook": true,
+      "examples": [
+        { "en": "Take a windcheater, it is very windy on the beach.", "ru": "Возьми ветровку, на пляже очень ветрено." },
+        { "en": "He zipped his windcheater up to the neck.", "ru": "Он застегнул ветровку до самого горла." },
+        { "en": "The windcheater is light enough to carry in a bag.", "ru": "Ветровка такая лёгкая, что её можно нести в сумке." }
+      ]
+    }
+  ],
+  "note": "Слово британское; в американском английском говорят windbreaker."
+}

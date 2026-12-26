@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p077-01-scallop",
+  "english": "scallop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["морской гребешок"],
+      "meaning": "Морской моллюск с веерообразной раковиной. Едят обычно только его нежное мясо, быстро обжаривая его на сковороде.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pan-fried scallops with garlic butter make a lovely starter.", "ru": "Морские гребешки, обжаренные на сковороде с чесночным маслом, — прекрасная закуска." },
+        { "en": "Scallops need only a minute on each side.", "ru": "Морским гребешкам достаточно минуты с каждой стороны." },
+        { "en": "The chef served the scallops on a bed of pea purée.", "ru": "Шеф-повар подал гребешки на пюре из гороха." }
+      ]
+    }
+  ]
+}

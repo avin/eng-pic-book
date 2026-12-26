@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-11-cosmetics-bag",
+  "english": "cosmetics bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["косметичка"],
+      "meaning": "Небольшой мешочек или футляр, в котором хранят косметику, например помаду, тушь и пудру.",
+      "inBook": true,
+      "examples": [
+        { "en": "She keeps her lipstick in a small cosmetics bag.", "ru": "Помаду она хранит в маленькой косметичке." },
+        { "en": "Pack the cosmetics bag in your hand luggage.", "ru": "Положи косметичку в ручную кладь." }
+      ]
+    }
+  ]
+}

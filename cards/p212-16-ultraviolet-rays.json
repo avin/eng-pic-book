@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-16-ultraviolet-rays",
+  "english": "ultraviolet rays",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ультрафиолетовые лучи", "ультрафиолет"],
+      "meaning": "Невидимое глазом излучение Солнца, которое может обжечь кожу и повредить глаза; часть его задерживает озоновый слой.",
+      "inBook": true,
+      "examples": [
+        { "en": "Ultraviolet rays can burn your skin in just a few minutes.", "ru": "Ультрафиолетовые лучи могут обжечь кожу всего за несколько минут." },
+        { "en": "Sunglasses protect your eyes from ultraviolet rays.", "ru": "Солнцезащитные очки защищают глаза от ультрафиолетовых лучей." },
+        { "en": "The ozone layer blocks most of the harmful ultraviolet rays.", "ru": "Озоновый слой задерживает большую часть вредных ультрафиолетовых лучей." }
+      ]
+    }
+  ]
+}

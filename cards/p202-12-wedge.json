@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p202-12-wedge",
+  "english": "wedge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клиновидная клюшка", "клин"],
+      "meaning": "Клюшка для гольфа с сильно наклонённой головкой, которой поднимают мяч высоко и близко к лунке или выбивают его из песчаной ловушки.",
+      "inBook": true,
+      "examples": [
+        { "en": "She used a wedge to lift the ball over the bunker.", "ru": "Она использовала клин, чтобы поднять мяч над песчаной ловушкой." },
+        { "en": "A sand wedge is good for getting out of a bunker.", "ru": "Песочный клин хорошо подходит, чтобы выбраться из ловушки." },
+        { "en": "He chipped the ball close to the hole with his wedge.", "ru": "Клином он подкатил мяч совсем близко к лунке." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кусок", "ломтик"],
+      "meaning": "Треугольный кусок чего-либо, например сыра, пирога или фрукта.",
+      "examples": [
+        { "en": "She cut a large wedge of cake for me.", "ru": "Она отрезала мне большой кусок пирога." },
+        { "en": "Add a wedge of lemon to your tea.", "ru": "Добавьте в чай ломтик лимона." },
+        { "en": "He ate a wedge of cheddar with some crackers.", "ru": "Он съел кусок чеддера с крекерами." }
+      ]
+    }
+  ]
+}

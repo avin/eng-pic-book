@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-13-chaffinch",
+  "english": "chaffinch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зяблик"],
+      "meaning": "Маленькая певчая птица с яркой розоватой грудкой и громкой песней; часто встречается в садах и лесах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A chaffinch sang from the top of the hedge.", "ru": "Зяблик пел с верхушки живой изгороди." },
+        { "en": "The male chaffinch has a pinkish chest.", "ru": "У самца зяблика розоватая грудка." },
+        { "en": "We fed the chaffinches with seeds in winter.", "ru": "Зимой мы кормили зябликов семенами." }
+      ]
+    }
+  ]
+}

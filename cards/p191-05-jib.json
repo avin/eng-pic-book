@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-05-jib",
+  "english": "jib",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стаксель", "кливер"],
+      "meaning": "Треугольный парус, который ставится впереди мачты на яхте.",
+      "inBook": true,
+      "examples": [
+        { "en": "The crew hoisted the jib as the wind picked up.", "ru": "Экипаж поднял стаксель, когда ветер усилился." },
+        { "en": "Trim the jib so that it fills smoothly.", "ru": "Подтяните стаксель, чтобы он ровно наполнялся." },
+        { "en": "A jib is smaller than the mainsail but still very useful.", "ru": "Стаксель меньше грота, но всё равно очень полезен." }
+      ]
+    }
+  ]
+}

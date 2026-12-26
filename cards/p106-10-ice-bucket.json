@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p106-10-ice-bucket",
+  "english": "ice bucket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ведёрко для льда", "ведро для льда"],
+      "meaning": "Небольшое ведёрко, в котором держат лёд для напитков, обычно на столе или у бара.",
+      "inBook": true,
+      "examples": [
+        { "en": "The waiter brought an ice bucket with the champagne.", "ru": "Официант принёс ведёрко для льда с шампанским." },
+        { "en": "Fill the ice bucket before the guests arrive.", "ru": "Наполните ведёрко для льда до прихода гостей." },
+        { "en": "Our silver ice bucket is polished for special occasions.", "ru": "Наше серебряное ведёрко для льда начищают к особым случаям." }
+      ]
+    }
+  ]
+}

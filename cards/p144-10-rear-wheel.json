@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p144-10-rear-wheel",
+  "english": "rear wheel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["заднее колесо"],
+      "meaning": "Колесо в задней части автомобиля, велосипеда или другого транспортного средства.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rear wheel of the van needed new tyres.", "ru": "Заднему колесу фургона нужны были новые шины." },
+        { "en": "The rear wheel of this sports car is much wider.", "ru": "Заднее колесо этого спорткара намного шире." },
+        { "en": "Pump up the rear wheel before you go out for a ride.", "ru": "Накачайте заднее колесо, прежде чем ехать кататься." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-09-triceps",
+  "english": "triceps",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трицепс", "трёхглавая мышца"],
+      "meaning": "Мышца на задней стороне плеча, которая разгибает руку в локте.",
+      "inBook": true,
+      "examples": [
+        { "en": "Dips are a great exercise for the triceps.", "ru": "Отжимания на брусьях — отличное упражнение для трицепсов." },
+        { "en": "Her triceps ached after the push-ups.", "ru": "После отжиманий у неё болели трицепсы." }
+      ]
+    }
+  ]
+}

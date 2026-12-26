@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p074-04-scales",
+  "english": "scales",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "весы",
+        "кухонные весы"
+      ],
+      "meaning": "Прибор для взвешивания продуктов; на кухне — весы, которыми отмеряют ингредиенты по массе.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Weigh the flour on the scales.",
+          "ru": "Взвесьте муку на весах."
+        },
+        {
+          "en": "The kitchen scales are digital and very accurate.",
+          "ru": "Кухонные весы электронные и очень точные."
+        },
+        {
+          "en": "Put the bowl on the scales and press zero.",
+          "ru": "Поставьте миску на весы и нажмите на ноль."
+        }
+      ]
+    }
+  ],
+  "note": "Слово всегда стоит во множественном числе, даже если речь об одном приборе: The scales are broken."
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p093-11-whole",
+  "english": "whole",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["цельный", "целый"],
+      "meaning": "Не разрезанный, не измельчённый и не молотый; о специях и продуктах — в том виде, в каком их продают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add two whole cloves to the pot.", "ru": "Добавьте в кастрюлю два целых бутона гвоздики." },
+        { "en": "Buy whole spices and grind them yourself.", "ru": "Купите целые специи и смелите их сами." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["целое"],
+      "meaning": "Всё, что состоит из всех своих частей вместе, в отличие от отдельной части.",
+      "examples": [
+        { "en": "Read the whole of the chapter before the exam.", "ru": "Прочитайте всю главу целиком перед экзаменом." },
+        { "en": "Divide the whole into four equal parts.", "ru": "Разделите целое на четыре равные части." }
+      ]
+    }
+  ]
+}

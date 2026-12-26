@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p205-10-leg-press",
+  "english": "leg press",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ножной пресс", "жим ногами"],
+      "meaning": "Тренажёр, на котором ногами отталкивают платформу с грузом от себя; тренирует мышцы бёдер и ягодиц.",
+      "inBook": true,
+      "examples": [
+        { "en": "He does the leg press twice a week to build stronger thighs.", "ru": "Он делает ножной пресс дважды в неделю, чтобы укрепить бёдра." },
+        { "en": "The leg press was free, so I started straight away.", "ru": "Ножной пресс был свободен, и я сразу начал заниматься." },
+        { "en": "Don't lock your knees at the top of the leg press.", "ru": "Не выпрямляй колени до конца в верхней точке ножного пресса." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-05-businessman",
+  "english": "businessman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бизнесмен", "предприниматель"],
+      "meaning": "Мужчина, который занимается бизнесом, управляет компанией или ведёт коммерческие дела.",
+      "inBook": true,
+      "examples": [
+        { "en": "The businessman flew to Paris for a meeting.", "ru": "Бизнесмен полетел в Париж на встречу." },
+        { "en": "He is a successful businessman who owns three shops.", "ru": "Он успешный бизнесмен, у которого три магазина." },
+        { "en": "Every businessman needs to understand basic accounting.", "ru": "Каждому бизнесмену нужно понимать основы бухгалтерии." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p106-01-glasses",
+  "english": "glasses",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стаканы", "бокалы"],
+      "meaning": "Стеклянная посуда для питья. Во множественном числе говорят о нескольких стаканах или бокалах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could you bring some clean glasses from the kitchen?", "ru": "Принесите, пожалуйста, чистые стаканы с кухни." },
+        { "en": "The bartender polished the glasses behind the bar.", "ru": "Бармен протирал бокалы за стойкой." },
+        { "en": "We need six glasses for the wine and water.", "ru": "Нам нужно шесть бокалов для вина и воды." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["очки"],
+      "meaning": "Приспособление с оправой и линзами для исправления зрения. Почти всегда употребляется во множественном числе.",
+      "examples": [
+        { "en": "Where did I put my reading glasses?", "ru": "Куда я положил свои очки для чтения?" },
+        { "en": "She wears glasses for driving and reading.", "ru": "Она носит очки для вождения и чтения." },
+        { "en": "He took off his glasses and rubbed his eyes.", "ru": "Он снял очки и протёр глаза." }
+      ]
+    }
+  ]
+}

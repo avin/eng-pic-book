@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-08-reiki",
+  "english": "reiki",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рейки"],
+      "meaning": "Нетрадиционная практика, при которой целитель кладёт руки на тело или над ним, считая, что передаёт «жизненную энергию». Научно не подтверждена.",
+      "inBook": true,
+      "examples": [
+        { "en": "She had a reiki session to help her relax.", "ru": "Она пошла на сеанс рейки, чтобы расслабиться." },
+        { "en": "Reiki practitioners place their hands lightly on the body.", "ru": "Практики рейки слегка кладут руки на тело." },
+        { "en": "Some people believe reiki can reduce stress.", "ru": "Некоторые верят, что рейки снижает стресс." }
+      ]
+    }
+  ]
+}

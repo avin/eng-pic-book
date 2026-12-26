@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-06-moth",
+  "english": "moth",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["моль"],
+      "meaning": "Небольшое серое или бежевое насекомое, личинки которого портят шерстяную одежду и ткани.",
+      "inBook": true,
+      "examples": [
+        { "en": "Moths had made holes in my woollen jumper.", "ru": "Моль проела дыры в моём шерстяном свитере." },
+        { "en": "Put some lavender bags in the wardrobe to keep moths away.", "ru": "Положите мешочки с лавандой в шкаф, чтобы моль не появлялась." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "like a moth to a flame", "ru": "как мотылёк на огонь" }
+  ],
+  "note": "Moth — это также ночная бабочка (мотылёк). Слово butterfly обозначает дневных бабочек."
+}

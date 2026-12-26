@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p079-01-sweet-potato",
+  "english": "sweet potato",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["батат", "сладкий картофель"],
+      "meaning": "Клубень с оранжевой или фиолетовой мякотью и сладковатым вкусом; его запекают, жарят или варят, как обычный картофель.",
+      "inBook": true,
+      "examples": [
+        { "en": "Roast the sweet potato in its skin for forty minutes.", "ru": "Запеките батат в кожуре в течение сорока минут." },
+        { "en": "Sweet potato wedges make a good side dish.", "ru": "Дольки из батата — хороший гарнир." },
+        { "en": "Mash the sweet potato with a little butter.", "ru": "Размните батат с небольшим количеством масла." }
+      ]
+    }
+  ]
+}

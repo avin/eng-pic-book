@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p087-08-raisin",
+  "english": "raisin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["изюм", "изюмина"],
+      "meaning": "Сушёный тёмный виноград без косточек; сладкий и мягкий, его добавляют в выпечку, каши и салаты.",
+      "inBook": true,
+      "examples": [
+        { "en": "I put a few raisins in my porridge.", "ru": "Я добавляю несколько изюмин в овсянку." },
+        { "en": "Raisins are a classic ingredient in fruit cake.", "ru": "Изюм — классический ингредиент фруктового кекса." },
+        { "en": "The children ate chocolate raisins after school.", "ru": "Дети ели шоколадный изюм после школы." }
+      ]
+    }
+  ]
+}

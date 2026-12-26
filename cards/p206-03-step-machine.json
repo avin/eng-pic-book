@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p206-03-step-machine",
+  "english": "step machine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["степпер"],
+      "meaning": "Тренажёр, который имитирует подъём по ступенькам: ногами поочерёдно нажимают на педали, движущиеся вверх и вниз.",
+      "inBook": true,
+      "examples": [
+        { "en": "Ten minutes on the step machine left my legs tired.", "ru": "Десять минут на степпере — и ноги устали." },
+        { "en": "He uses the step machine on days when he cannot run.", "ru": "В дни, когда он не может бегать, он занимается на степпере." },
+        { "en": "The step machine helps you practise climbing stairs without leaving the gym.", "ru": "Степпер помогает тренировать подъём по лестнице, не выходя из зала." }
+      ]
+    }
+  ]
+}

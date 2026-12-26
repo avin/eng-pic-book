@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-02-pad",
+  "english": "pad",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["наплечник", "защитная накладка"],
+      "meaning": "Мягкая или твёрдая защитная накладка, которую надевают на плечи, грудь, колени или ноги, чтобы не получить травму от ударов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The player wore shoulder pads under his shirt.", "ru": "Игрок носил наплечники под формой." },
+        { "en": "Hockey players wear pads to protect their bodies.", "ru": "Хоккеисты надевают защитные накладки, чтобы беречь тело." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["блокнот"],
+      "meaning": "Стопка листов бумаги, скреплённых с одного края, для записей, набросков или списков.",
+      "examples": [
+        { "en": "She wrote the shopping list on a notepad.", "ru": "Она записала список покупок в блокнот." },
+        { "en": "He sketched the design in his sketch pad.", "ru": "Он набросал эскиз в своём альбоме для рисования." }
+      ]
+    }
+  ]
+}

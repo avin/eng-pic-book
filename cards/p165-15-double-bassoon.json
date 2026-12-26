@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p165-15-double-bassoon",
+  "english": "double bassoon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["контрафагот"],
+      "meaning": "Очень низкий духовой инструмент, похожий на фагот, но звучит на октаву ниже; в оркестрах встречается редко.",
+      "inBook": true,
+      "examples": [
+        { "en": "The double bassoon adds extra depth to the orchestra's sound.", "ru": "Контрафагот добавляет звуку оркестра дополнительную глубину." },
+        { "en": "Few orchestras own a double bassoon, so it is rarely heard.", "ru": "Немногие оркестры владеют контрафаготом, поэтому его редко слышно." }
+      ]
+    }
+  ]
+}

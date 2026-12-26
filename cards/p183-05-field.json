@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p183-05-field",
+  "english": "field",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стадион", "спортивная площадка"],
+      "meaning": "Открытая спортивная площадка, где играют в футбол или регби и проводят соревнования по лёгкой атлетике.",
+      "inBook": true,
+      "examples": [
+        { "en": "The football field was muddy after the rain.", "ru": "После дождя футбольное поле было в грязи." },
+        { "en": "Athletes warm up on the field before the competition.", "ru": "Спортсмены разминаются на стадионе перед соревнованием." },
+        { "en": "Our school field is used for sports day every summer.", "ru": "Школьная спортивная площадка каждое лето используется для дня спорта." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поле"],
+      "meaning": "Открытый участок земли, обычно покрытый травой или засеянный, например пастбище или поле с урожаем.",
+      "examples": [
+        { "en": "The cows were grazing in the field behind the farm.", "ru": "Коровы паслись в поле за фермой." },
+        { "en": "We walked across a wide field of wheat.", "ru": "Мы шли через широкое пшеничное поле." },
+        { "en": "A tractor worked in the field all morning.", "ru": "Весь день трактор работал в поле." }
+      ]
+    }
+  ]
+}

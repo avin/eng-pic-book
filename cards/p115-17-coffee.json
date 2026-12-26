@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-17-coffee",
+  "english": "coffee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кофе"],
+      "meaning": "Горьковатый тёмный напиток из обжаренных и смолотых зёрен кофейного дерева; его пьют горячим или холодным.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need a strong coffee before work.", "ru": "Мне нужен крепкий кофе перед работой." },
+        { "en": "Would you like milk and sugar in your coffee?", "ru": "Добавить молоко и сахар в кофе?" },
+        { "en": "She drank three cups of coffee during the meeting.", "ru": "Она выпила три чашки кофе во время совещания." }
+      ]
+    }
+  ]
+}

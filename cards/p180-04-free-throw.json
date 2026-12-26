@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p180-04-free-throw",
+  "english": "free throw",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["свободный бросок", "штрафной бросок"],
+      "meaning": "Бросок, который команда получает после нарушения правил соперником; выполняется без помех со стороны защитников.",
+      "inBook": true,
+      "examples": [
+        { "en": "He took a free throw after the defender pushed him.", "ru": "Он выполнил свободный бросок после того, как защитник толкнул его." },
+        { "en": "She scored from the free throw line.", "ru": "Она забила с линии штрафного броска." },
+        { "en": "The referee awarded us a free throw near the goal.", "ru": "Судья назначил нам свободный бросок недалеко от ворот." }
+      ]
+    }
+  ]
+}

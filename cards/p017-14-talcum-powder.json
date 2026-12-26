@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-14-talcum-powder",
+  "english": "talcum powder",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тальк", "детская присыпка"],
+      "meaning": "Мелкий белый порошок, которым присыпают кожу после купания, чтобы она оставалась сухой и гладкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "She dusted the baby with talcum powder after the bath.", "ru": "Она присыпала малыша тальком после купания." },
+        { "en": "The talcum powder left white marks on my dark jacket.", "ru": "Тальк оставил белые пятна на моей тёмной куртке." }
+      ]
+    }
+  ]
+}

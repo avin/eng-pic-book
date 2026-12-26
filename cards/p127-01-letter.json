@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-01-letter",
+  "english": "letter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["письмо"],
+      "meaning": "Текст, написанный на бумаге и отправленный по почте одному человеку или организации.",
+      "inBook": true,
+      "examples": [
+        { "en": "I received a letter from my cousin in Canada.", "ru": "Я получил письмо от своего двоюродного брата из Канады." },
+        { "en": "She wrote a long letter to her grandparents.", "ru": "Она написала длинное письмо своим бабушке и дедушке." },
+        { "en": "Please post this letter on your way to work.", "ru": "Пожалуйста, отправьте это письмо по дороге на работу." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["буква"],
+      "meaning": "Один из знаков алфавита, которым записывают звуки речи.",
+      "examples": [
+        { "en": "The English alphabet has twenty-six letters.", "ru": "В английском алфавите двадцать шесть букв." },
+        { "en": "Her name starts with the letter ‘A’.", "ru": "Её имя начинается с буквы «А»." },
+        { "en": "Write the missing letter in each word.", "ru": "Напишите пропущенную букву в каждом слове." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "follow the instructions to the letter", "ru": "точно следовать инструкциям" }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p055-06-bag",
+  "english": "bag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сумка"],
+      "meaning": "Предмет для переноски вещей с ручкой или ремнём: школьная, дорожная, женская.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put her books in her school bag.", "ru": "Она положила книги в школьную сумку." },
+        { "en": "Can I leave my bag under the table?", "ru": "Можно оставить сумку под столом?" },
+        { "en": "He always carries a small leather bag to work.", "ru": "На работу он всегда носит маленькую кожаную сумку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пакет"],
+      "meaning": "Лёгкий пакет из пластика или бумаги, в который складывают покупки; в магазине его часто продают отдельно.",
+      "examples": [
+        { "en": "Do you need a bag for your shopping?", "ru": "Вам нужен пакет для покупок?" },
+        { "en": "The bag split and the apples rolled across the floor.", "ru": "Пакет порвался, и яблоки раскатились по полу." }
+      ]
+    }
+  ]
+}

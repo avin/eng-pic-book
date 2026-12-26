@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-11-praying-mantis",
+  "english": "praying mantis",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["богомол"],
+      "meaning": "Хищное насекомое с зелёным вытянутым телом и передними лапами, которые оно складывает, как в молитве, когда ждёт добычу.",
+      "inBook": true,
+      "examples": [
+        { "en": "The praying mantis held its front legs together, waiting for a fly.", "ru": "Богомол сложил передние лапы и ждал муху." },
+        { "en": "A praying mantis can turn its head almost all the way round.", "ru": "Богомол может поворачивать голову почти на полный круг." }
+      ]
+    }
+  ]
+}

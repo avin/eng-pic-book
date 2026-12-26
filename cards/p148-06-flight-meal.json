@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p148-06-flight-meal",
+  "english": "flight meal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["еда в самолёте", "бортовое питание"],
+      "meaning": "Еда, которую подают пассажирам во время полёта.",
+      "inBook": true,
+      "examples": [
+        { "en": "The flight meal was chicken with rice.", "ru": "На борту подали курицу с рисом." },
+        { "en": "Vegetarians can ask for a special flight meal.", "ru": "Вегетарианцы могут заказать специальное бортовое питание." },
+        { "en": "They serve the flight meal about an hour after take-off.", "ru": "Еду в самолёте подают примерно через час после взлёта." }
+      ]
+    }
+  ]
+}

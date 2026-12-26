@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-08-glassware",
+  "english": "glassware",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стеклянная посуда", "стеклянная утварь"],
+      "meaning": "Стеклянные предметы для еды и питья, например стаканы, бокалы и графины, собранные вместе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The restaurant has beautiful glassware on every table.", "ru": "В ресторане на каждом столе красивая стеклянная посуда." },
+        { "en": "Handle the glassware with care.", "ru": "Обращайтесь со стеклянной посудой осторожно." },
+        { "en": "She keeps her good glassware in a cabinet.", "ru": "Хорошую стеклянную посуду она хранит в шкафу." }
+      ]
+    }
+  ]
+}

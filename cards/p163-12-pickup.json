@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p163-12-pickup",
+  "english": "pickup",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["адаптер", "звукосниматель"],
+      "meaning": "Устройство на корпусе электрогитары, которое улавливает колебания струн и превращает их в электрический сигнал для усилителя.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pickup sends the sound from the strings to the amplifier.", "ru": "Звукосниматель передаёт звук от струн на усилитель." },
+        { "en": "Replacing the old pickup made the guitar sound brighter.", "ru": "Замена старого звукоснимателя сделала звук гитары ярче." },
+        { "en": "Check that the pickup is firmly fixed to the body.", "ru": "Проверь, надёжно ли звукосниматель закреплён на корпусе." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пикап"],
+      "meaning": "Небольшой грузовик с открытым кузовом в задней части; так называют и сам кузов.",
+      "examples": [
+        { "en": "He drove a pickup full of tools to the farm.", "ru": "Он приехал на ферму на пикапе, полном инструментов." },
+        { "en": "A pickup truck is useful for carrying garden waste.", "ru": "Пикап удобен для вывоза садового мусора." },
+        { "en": "They bought a red pickup for the building work.", "ru": "Для строительных работ они купили красный пикап." }
+      ]
+    }
+  ]
+}

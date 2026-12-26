@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p138-01-petrol-pump",
+  "english": "petrol pump",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бензоколонка", "топливная колонка"],
+      "meaning": "Колонка на заправке, из которой заливают бензин или дизельное топливо в бак автомобиля.",
+      "inBook": true,
+      "examples": [
+        { "en": "Let's stop at the next petrol pump, we are almost out of fuel.", "ru": "Остановимся у следующей бензоколонки, у нас почти кончилось топливо." },
+        { "en": "The petrol pump is out of order.", "ru": "Бензоколонка не работает." },
+        { "en": "Lift the handle of the petrol pump and fill the tank.", "ru": "Поднимите ручку топливной колонки и заправьте бак." }
+      ]
+    }
+  ],
+  "note": "В британском английском — «petrol pump», в американском — «gas pump»."
+}

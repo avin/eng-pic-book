@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-03-diameter",
+  "english": "diameter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["диаметр"],
+      "meaning": "Прямая линия, которая проходит через центр круга или шара от одного края до другого.",
+      "inBook": true,
+      "examples": [
+        { "en": "The diameter of this pizza is thirty centimetres.", "ru": "Диаметр этой пиццы — тридцать сантиметров." },
+        { "en": "Measure the diameter of the pipe.", "ru": "Измерьте диаметр трубы." },
+        { "en": "The plate has a diameter of twenty-five centimetres.", "ru": "Диаметр тарелки — двадцать пять сантиметров." }
+      ]
+    }
+  ]
+}

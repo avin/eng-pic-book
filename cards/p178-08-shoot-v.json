@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-08-shoot-v",
+  "english": "shoot (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["бросать в корзину", "бросать мяч в кольцо"],
+      "meaning": "В баскетболе: бросать мяч в корзину, стараясь забить очко.",
+      "inBook": true,
+      "examples": [
+        { "en": "She shoots from the three-point line with great accuracy.", "ru": "Она бросает с линии трёхочковых с большой точностью." },
+        { "en": "He missed the shot, so he tried to shoot again.", "ru": "Он промахнулся и снова попытался бросить мяч в корзину." },
+        { "en": "Always shoot with your knees bent for more power.", "ru": "Всегда бросайте с согнутыми коленями, чтобы было больше силы." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["стрелять"],
+      "meaning": "Выпускать пулю или заряд из оружия в цель.",
+      "examples": [
+        { "en": "The hunter shot a rabbit in the far field.", "ru": "Охотник подстрелил кролика на дальнем поле." },
+        { "en": "Don't shoot, I'm unarmed!", "ru": "Не стреляйте, я безоружен!" },
+        { "en": "The police shot at the car, but it escaped.", "ru": "Полиция выстрелила в машину, но она скрылась." }
+      ]
+    }
+  ]
+}

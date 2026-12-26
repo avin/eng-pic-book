@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-12-circular-saw",
+  "english": "circular saw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["циркулярная пила"],
+      "meaning": "Электрическая пила с быстро вращающимся круглым диском с зубьями; используется для резки досок и листов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Always wear goggles when you use a circular saw.", "ru": "Всегда надевайте защитные очки, когда работаете с циркулярной пилой." },
+        { "en": "The circular saw cut through the plank in seconds.", "ru": "Циркулярная пила перепилила доску за несколько секунд." }
+      ]
+    }
+  ]
+}

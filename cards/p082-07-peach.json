@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-07-peach",
+  "english": "peach",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["персик"],
+      "meaning": "Круглый мягкий фрукт с бархатистой розовато-жёлтой кожурой, крупной косточкой внутри и сочной сладкой мякотью.",
+      "inBook": true,
+      "examples": [
+        { "en": "A ripe peach feels soft and smells sweet.", "ru": "Спелый персик мягкий на ощупь и хорошо пахнет." },
+        { "en": "Peel the peach by dipping it in boiling water for a minute.", "ru": "Очистите персик, опустив его на минуту в кипяток." },
+        { "en": "The juice ran down my arm as I ate the peach.", "ru": "Пока я ел персик, сок тёк у меня по руке." }
+      ]
+    }
+  ]
+}

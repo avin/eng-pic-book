@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-08-clutch",
+  "english": "clutch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клатч"],
+      "meaning": "Маленькая женская сумочка без ручек или с короткой ручкой, которую держат в руке. Её берут на вечер или на праздник.",
+      "inBook": true,
+      "examples": [
+        { "en": "She carried a small silver clutch to the party.", "ru": "На вечеринку она взяла маленький серебристый клатч." },
+        { "en": "Her clutch matched the colour of her shoes.", "ru": "Её клатч был в тон туфлям." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сцепление"],
+      "meaning": "Педаль в автомобиле, которая отключает двигатель от колёс, чтобы переключать передачи.",
+      "examples": [
+        { "en": "Press the clutch down before you change gear.", "ru": "Нажми сцепление, прежде чем переключить передачу." },
+        { "en": "The clutch on this old car is very stiff.", "ru": "Сцепление у этой старой машины очень тугое." }
+      ]
+    }
+  ]
+}

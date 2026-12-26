@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p130-11-gun",
+  "english": "gun",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пистолет", "оружие"],
+      "meaning": "Оружие, из которого стреляют одной рукой, обычно короткое и помещается в кобуру или карман.",
+      "inBook": true,
+      "examples": [
+        { "en": "The police officer kept his gun in a holster on his belt.", "ru": "Полицейский держал пистолет в кобуре на поясе." },
+        { "en": "The robber pointed a gun at the cashier.", "ru": "Грабитель направил пистолет на кассира." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ружьё"],
+      "meaning": "Длинное огнестрельное оружие, которое держат двумя руками у плеча, например охотничье ружьё.",
+      "examples": [
+        { "en": "The hunter carried his gun over his shoulder.", "ru": "Охотник нёс ружьё на плече." },
+        { "en": "My uncle went out hunting with his new gun.", "ru": "Мой дядя ушёл на охоту со своим новым ружьём." }
+      ]
+    }
+  ]
+}

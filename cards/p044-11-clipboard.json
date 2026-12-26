@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-11-clipboard",
+  "english": "clipboard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["планшет с зажимом", "планшет"],
+      "meaning": "Твёрдая дощечка с металлическим зажимом сверху, на которую закрепляют бумагу, чтобы писать на весу.",
+      "inBook": true,
+      "examples": [
+        { "en": "The nurse wrote the results on her clipboard.", "ru": "Медсестра записала результаты на своём планшете." },
+        { "en": "Hold the clipboard steady while you sign the form.", "ru": "Держите планшет ровно, пока подписываете бланк." },
+        { "en": "He walked around the warehouse with a clipboard and a pen.", "ru": "Он ходил по складу с планшетом и ручкой." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["буфер обмена"],
+      "meaning": "Часть памяти компьютера, куда временно копируют текст или файл, чтобы вставить их в другое место.",
+      "examples": [
+        { "en": "Copy the address and paste it from the clipboard.", "ru": "Скопируйте адрес и вставьте его из буфера обмена." },
+        { "en": "I accidentally cleared the clipboard before pasting.", "ru": "Я случайно очистил буфер обмена до вставки." }
+      ]
+    }
+  ]
+}

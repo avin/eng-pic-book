@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p198-06-wushu",
+  "english": "wushu",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ушу"],
+      "meaning": "Китайское боевое искусство и вид спорта, в котором показывают прыжки, удары и комплексы движений.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children gave a wushu performance at the festival.", "ru": "Дети показали номер ушу на фестивале." },
+        { "en": "Wushu is both a graceful sport and a demanding one.", "ru": "Ушу — изящный и одновременно требовательный вид спорта." },
+        { "en": "He trains in wushu for two hours every evening.", "ru": "Он тренируется в ушу по два часа каждый вечер." }
+      ]
+    }
+  ]
+}

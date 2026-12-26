@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p205-09-dumb-bell",
+  "english": "dumb bell",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "гантель",
+        "гантели"
+      ],
+      "meaning": "Короткий стержень с утолщениями на концах; его поднимают одной или двумя руками для силовых упражнений.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He picked up a dumbbell in each hand.",
+          "ru": "Он взял по гантели в каждую руку."
+        },
+        {
+          "en": "Lift the dumbbell slowly and keep your elbow close to your body.",
+          "ru": "Поднимай гантель медленно и держи локоть ближе к телу."
+        },
+        {
+          "en": "A set of dumbbells is on sale at the sports shop this week.",
+          "ru": "На этой неделе в спортивном магазине распродают наборы гантелей."
+        }
+      ]
+    }
+  ],
+  "note": "В книге написано dumb bell, но правильно пишется dumbbell."
+}

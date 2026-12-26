@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-16-teaspoon",
+  "english": "teaspoon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чайная ложка"],
+      "meaning": "Небольшая ложка для чая и кофе, а также мерка для сыпучих продуктов в рецептах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Stir the tea with a teaspoon.", "ru": "Помешайте чай чайной ложкой." },
+        { "en": "Add one teaspoon of sugar.", "ru": "Добавьте одну чайную ложку сахара." },
+        { "en": "I dropped my teaspoon on the floor.", "ru": "Я уронил чайную ложку на пол." }
+      ]
+    }
+  ]
+}

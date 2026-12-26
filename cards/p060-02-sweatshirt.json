@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-02-sweatshirt",
+  "english": "sweatshirt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свитер", "толстовка", "свитшот"],
+      "meaning": "Мягкий хлопковый трикотажный свитер без воротника и застёжки, с длинными рукавами; носят дома и на спорте.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wore an old grey sweatshirt at home.", "ru": "Дома он ходил в старом сером свитере." },
+        { "en": "The sweatshirt is warm and comfortable for winter.", "ru": "Свитшот тёплый и удобный на зиму." },
+        { "en": "She bought a sweatshirt with the university logo.", "ru": "Она купила толстовку с логотипом университета." }
+      ]
+    }
+  ],
+  "note": "Sweatshirt — хлопковый свитер без капюшона; толстовку с капюшоном англичане называют hoodie."
+}

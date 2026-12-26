@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p058-10-market",
+  "english": "market",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рынок"],
+      "meaning": "Место, где продавцы в палатках или на прилавках торгуют товарами, чаще продуктами, одеждой и цветами.",
+      "inBook": true,
+      "examples": [
+        { "en": "We go to the market every Saturday morning.", "ru": "Каждую субботу утром мы ходим на рынок." },
+        { "en": "The fruit at the market is cheaper than in the shops.", "ru": "Фрукты на рынке дешевле, чем в магазинах." },
+        { "en": "There were stalls selling fish and flowers in the market.", "ru": "На рынке стояли ларьки, где продавали рыбу и цветы." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["продавать", "продвигать на рынке"],
+      "meaning": "Рекламировать и предлагать товар покупателям; в бизнесе — выводить продукт на рынок и продвигать его.",
+      "examples": [
+        { "en": "The company markets its new phone to young people.", "ru": "Компания продвигает свой новый телефон среди молодёжи." },
+        { "en": "They marketed the flat as a perfect home for families.", "ru": "Квартиру продавали как идеальное жильё для семей." },
+        { "en": "The farm markets its vegetables under its own label.", "ru": "Ферма продаёт свои овощи под собственной маркой." }
+      ]
+    }
+  ]
+}

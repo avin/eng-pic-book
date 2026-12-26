@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p092-05-allspice",
+  "english": "allspice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["душистый перец", "пимент"],
+      "meaning": "Сушёные ягоды тропического дерева с ароматом сразу нескольких специй: корицы, гвоздики и мускатного ореха.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add a few allspice berries to the pickling liquid.", "ru": "Добавьте в маринад несколько ягод душистого перца." },
+        { "en": "Ground allspice is good in fruit cake.", "ru": "Молотый душистый перец хорошо подходит к фруктовому кексу." },
+        { "en": "Allspice tastes like cinnamon, cloves and nutmeg together.", "ru": "Душистый перец на вкус похож на корицу, гвоздику и мускатный орех вместе." }
+      ]
+    }
+  ]
+}

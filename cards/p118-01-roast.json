@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p118-01-roast",
+  "english": "roast",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жаркое"],
+      "meaning": "Большой кусок мяса или птицы, запечённый целиком в духовке; обычно его подают с картофелем и овощами.",
+      "inBook": true,
+      "examples": [
+        { "en": "We're having a lamb roast for Sunday lunch.", "ru": "На воскресный обед у нас будет жаркое из баранины." },
+        { "en": "The roast was tender and the gravy was delicious.", "ru": "Жаркое получилось нежным, а подливка очень вкусной." },
+        { "en": "She carved the roast at the table.", "ru": "Она нарезала жаркое за столом." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["жарить", "запекать"],
+      "meaning": "Готовить мясо или овощи в духовке или на открытом огне до румяной корочки.",
+      "examples": [
+        { "en": "Roast the potatoes for about forty minutes.", "ru": "Запекайте картофель примерно сорок минут." },
+        { "en": "We roasted chestnuts on the open fire.", "ru": "Мы жарили каштаны на открытом огне." },
+        { "en": "He roasted a whole chicken with garlic and lemon.", "ru": "Он запёк целую курицу с чесноком и лимоном." }
+      ]
+    }
+  ]
+}

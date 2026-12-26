@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-05-saddlecloth",
+  "english": "saddlecloth",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вальтрап"],
+      "meaning": "Плотная ткань, которую кладут на спину лошади под седло, чтобы защитить её от натирания; часто украшена.",
+      "inBook": true,
+      "examples": [
+        { "en": "The saddlecloth was embroidered with the club's emblem.", "ru": "Вальтрап был вышит эмблемой клуба." },
+        { "en": "Lift the saddle carefully so the saddlecloth stays straight.", "ru": "Аккуратно приподними седло, чтобы вальтрап остался ровным." }
+      ]
+    }
+  ]
+}

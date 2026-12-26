@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-14-asteroid",
+  "english": "asteroid",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["астероид"],
+      "meaning": "Небольшое каменистое небесное тело, которое обращается вокруг Солнца; в основном астероиды движутся между Марсом и Юпитером.",
+      "inBook": true,
+      "examples": [
+        { "en": "A large asteroid may have wiped out the dinosaurs.", "ru": "Большой астероид, возможно, уничтожил динозавров." },
+        { "en": "Scientists track every asteroid that comes close to the Earth.", "ru": "Учёные отслеживают каждый астероид, который подлетает близко к Земле." },
+        { "en": "Most asteroids orbit between Mars and Jupiter.", "ru": "Большинство астероидов движутся между Марсом и Юпитером." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-21-quiver",
+  "english": "quiver",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колчан"],
+      "meaning": "Футляр для стрел, который носят на плече или на поясе; из него лучник берёт стрелы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The archer pulled a fresh arrow from his quiver.", "ru": "Лучник вытащил из колчана новую стрелу." },
+        { "en": "She slung the quiver over her shoulder before the race.", "ru": "Перед гонкой она перекинула колчан через плечо." },
+        { "en": "The quiver held twenty arrows, all neatly feathered.", "ru": "В колчане было двадцать стрел, все аккуратно оперённые." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["дрожать", "трепетать"],
+      "meaning": "Слегка и быстро дрожать от волнения, холода или страха; о голосе или губах — дрожать от сильных чувств.",
+      "examples": [
+        { "en": "Her lip began to quiver when she heard the bad news.", "ru": "Её губы задрожали, когда она услышала плохую новость." },
+        { "en": "The leaves quivered gently in the breeze.", "ru": "Листья слегка трепетали на лёгком ветерке." },
+        { "en": "His voice quivered with excitement as he told us.", "ru": "Его голос дрожал от волнения, когда он нам рассказывал." }
+      ]
+    }
+  ]
+}

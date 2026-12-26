@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p140-04-convertible",
+  "english": "convertible",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кабриолет"],
+      "meaning": "Легковой автомобиль с откидывающейся или снимающейся крышей; на нём ездят летом.",
+      "inBook": true,
+      "examples": [
+        { "en": "He drove a red convertible with the roof down.", "ru": "Он ехал на красном кабриолете с опущенной крышей." },
+        { "en": "A convertible is great fun in the summer.", "ru": "Кабриолет летом — одно удовольствие." },
+        { "en": "They hired a convertible for the holiday on the coast.", "ru": "На время отпуска на побережье они взяли напрокат кабриолет." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["раскладной", "трансформируемый"],
+      "meaning": "О мебели: которую можно превратить во что-то другое, например в спальное место.",
+      "examples": [
+        { "en": "We bought a convertible sofa for the guest room.", "ru": "Мы купили раскладной диван для гостевой комнаты." },
+        { "en": "A convertible sofa is useful in a small flat.", "ru": "Раскладной диван полезен в маленькой квартире." },
+        { "en": "The convertible table turns into a desk in seconds.", "ru": "Трансформируемый стол за несколько секунд превращается в письменный." }
+      ]
+    }
+  ]
+}

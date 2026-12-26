@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p068-09-conveyor-belt",
+  "english": "conveyor belt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["транспортёр", "конвейерная лента"],
+      "meaning": "Длинная движущаяся лента, по которой перемещают товары; на кассе по ней подвозят покупки к кассиру.",
+      "inBook": true,
+      "examples": [
+        { "en": "Unload your shopping onto the conveyor belt.", "ru": "Выкладывайте покупки на транспортёр." },
+        { "en": "The items slid slowly along the conveyor belt.", "ru": "Товары медленно поехали по транспортёру." }
+      ]
+    }
+  ]
+}

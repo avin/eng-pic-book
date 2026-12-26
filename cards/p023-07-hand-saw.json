@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-07-hand-saw",
+  "english": "hand saw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ножовка", "ручная пила"],
+      "meaning": "Пила с узким полотном и деревянной ручкой, которой пилят дерево вручную, без мотора.",
+      "inBook": true,
+      "examples": [
+        { "en": "He cut the old branch off with a hand saw.", "ru": "Он отпилил старую ветку ножовкой." },
+        { "en": "A hand saw is quieter than a power saw.", "ru": "Ножовка тише электропилы." },
+        { "en": "Keep the hand saw sharp so it cuts easily.", "ru": "Держите ножовку острой, чтобы она легко резала." }
+      ]
+    }
+  ]
+}

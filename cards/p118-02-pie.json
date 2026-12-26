@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p118-02-pie",
+  "english": "pie",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пирог"],
+      "meaning": "Блюдо из теста с начинкой, запечённое в форме; в Британии чаще всего мясное, с тестом сверху.",
+      "inBook": true,
+      "examples": [
+        { "en": "Mum made a steak and kidney pie for dinner.", "ru": "Мама приготовила на ужин пирог со стейком и почками." },
+        { "en": "Apple pie with custard is my favourite dessert.", "ru": "Яблочный пирог с заварным кремом — мой любимый десерт." },
+        { "en": "The pie was golden on top and hot inside.", "ru": "Пирог был золотистым сверху и горячим внутри." }
+      ]
+    }
+  ]
+}

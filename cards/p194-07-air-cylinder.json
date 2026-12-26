@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p194-07-air-cylinder",
+  "english": "air cylinder",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пневмоцилиндр", "баллон со сжатым воздухом"],
+      "meaning": "Баллон со сжатым воздухом, который несут за спиной под водой; он входит в снаряжение аквалангиста.",
+      "inBook": true,
+      "examples": [
+        { "en": "He checked the pressure in the air cylinder before diving.", "ru": "Он проверил давление в баллоне перед погружением." },
+        { "en": "The air cylinder is strapped to his back.", "ru": "Баллон закреплён у него на спине." },
+        { "en": "Each air cylinder lasts about an hour under water.", "ru": "Один баллон хватает примерно на час под водой." }
+      ]
+    }
+  ],
+  "note": "В книге — «пневмоцилиндр», но в подводном плавании обычно говорят «баллон» (акваланга)."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-10-marzipan",
+  "english": "marzipan",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["марципан"],
+      "meaning": "Сладкая масса из молотого миндаля и сахара. Её используют для покрытия праздничных тортов и лепят из неё фигурки.",
+      "inBook": true,
+      "examples": [
+        { "en": "A fruit cake often has a layer of marzipan under the icing.", "ru": "Фруктовый торт часто имеет слой марципана под глазурью." },
+        { "en": "She shaped the marzipan into tiny fruits.", "ru": "Она слепила из марципана маленькие фрукты." },
+        { "en": "Some people do not like the taste of marzipan.", "ru": "Некоторым людям не нравится вкус марципана." }
+      ]
+    }
+  ]
+}

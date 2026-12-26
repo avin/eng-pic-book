@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-04-wire-cutters",
+  "english": "wire cutters",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кусачки"],
+      "meaning": "Инструмент с режущими губками, которым перекусывают проволоку и провода.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use wire cutters to snip the cable ties.", "ru": "Перекусите кабельные стяжки кусачками." },
+        { "en": "He cut the fence wire with a pair of wire cutters.", "ru": "Он перекусил проволоку ограды кусачками." },
+        { "en": "Keep the wire cutters away from the children.", "ru": "Держите кусачки подальше от детей." }
+      ]
+    }
+  ]
+}

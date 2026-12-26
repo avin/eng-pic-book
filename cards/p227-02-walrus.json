@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-02-walrus",
+  "english": "walrus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["морж"],
+      "meaning": "Крупное морское млекопитающее с длинными бивнями и густыми усами; живёт в холодных северных морях.",
+      "inBook": true,
+      "examples": [
+        { "en": "The walrus lay on the ice with its tusks showing.", "ru": "Морж лежал на льду, и были видны его бивни." },
+        { "en": "Walruses gather in large herds on Arctic beaches.", "ru": "Моржи собираются большими стадами на арктических берегах." },
+        { "en": "A fully grown walrus can weigh more than a tonne.", "ru": "Взрослый морж может весить больше тонны." }
+      ]
+    }
+  ]
+}

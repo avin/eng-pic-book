@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-02-crucian",
+  "english": "crucian",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["карась"],
+      "meaning": "Пресноводная рыба семейства карповых, похожая на карпа, но без усов; водится в прудах, озёрах и медленных реках.",
+      "inBook": true,
+      "examples": [
+        { "en": "A crucian lay on the bottom of the pond.", "ru": "Карась лежал на дне пруда." },
+        { "en": "Crucian is a common fish in small lakes.", "ru": "Карась — обычная рыба в небольших озёрах." },
+        { "en": "The boy caught three crucian with a rod.", "ru": "Мальчик поймал трёх карасей удочкой." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-04-key",
+  "english": "key",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ключ"],
+      "meaning": "Металлический предмет с зубцами, которым открывают или запирают замок двери, ящика или машины.",
+      "inBook": true,
+      "examples": [
+        { "en": "I can't find my keys anywhere.", "ru": "Я нигде не могу найти свои ключи." },
+        { "en": "Turn the key twice to lock the door.", "ru": "Поверните ключ дважды, чтобы запереть дверь." },
+        { "en": "Who has a spare key to the flat?", "ru": "У кого есть запасной ключ от квартиры?" }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["вводить", "набирать"],
+      "meaning": "Вводить текст, цифры или данные с клавиатуры, например пароль или адрес.",
+      "examples": [
+        { "en": "Please key in your password.", "ru": "Введите, пожалуйста, пароль." },
+        { "en": "She keyed the address into the satnav.", "ru": "Она ввела адрес в навигатор." },
+        { "en": "He keyed the message quickly on his phone.", "ru": "Он быстро набрал сообщение на телефоне." }
+      ]
+    }
+  ]
+}

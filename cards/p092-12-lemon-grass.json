@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p092-12-lemon-grass",
+  "english": "lemon grass",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сорго лимонное", "лемонграсс"],
+      "meaning": "Тропическое растение с длинными стеблями и лимонным ароматом; нарезанные стебли используют в супах и карри, особенно в тайской кухне.",
+      "inBook": true,
+      "examples": [
+        { "en": "Bruise a stalk of lemon grass before adding it to the soup.", "ru": "Разомните стебель лимонного сорго перед тем, как добавить его в суп." },
+        { "en": "Lemon grass gives Thai curries a fresh citrus flavour.", "ru": "Лимонное сорго придаёт тайским карри свежий цитрусовый вкус." },
+        { "en": "Chop the lemon grass finely for the marinade.", "ru": "Мелко нарежьте лимонное сорго для маринада." }
+      ]
+    }
+  ],
+  "note": "Часто пишут слитно: lemongrass."
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-06-mechanic",
+  "english": "mechanic",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["механик"],
+      "meaning": "Специалист, который ремонтирует и обслуживает автомобили и другую технику.",
+      "inBook": true,
+      "examples": [
+        { "en": "The mechanic checked the brakes and changed the oil.", "ru": "Механик проверил тормоза и поменял масло." },
+        { "en": "My car is at the garage, and the mechanic says it is the engine.", "ru": "Моя машина в гараже, механик говорит, что дело в двигателе." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-01-lawyer",
+  "english": "lawyer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "адвокат",
+        "юрист"
+      ],
+      "meaning": "Специалист, который даёт юридические советы, составляет документы и представляет людей в суде.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She hired a lawyer to help her with the contract.",
+          "ru": "Она наняла адвоката, чтобы он помог ей с контрактом."
+        },
+        {
+          "en": "My lawyer advised me not to sign anything yet.",
+          "ru": "Мой адвокат посоветовал мне пока ничего не подписывать."
+        }
+      ]
+    }
+  ],
+  "note": "В Великобритании lawyer — общее слово; solicitor ведёт дела и консультирует, barrister выступает в суде."
+}

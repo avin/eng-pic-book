@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p049-08-coloured-paper",
+  "english": "coloured paper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цветная бумага"],
+      "meaning": "Бумага разных цветов, которую используют для поделок, открыток и аппликаций.",
+      "inBook": true,
+      "examples": [
+        { "en": "We cut shapes out of coloured paper.", "ru": "Мы вырезали фигуры из цветной бумаги." },
+        { "en": "She made a card from coloured paper and glue.", "ru": "Она сделала открытку из цветной бумаги и клея." },
+        { "en": "Buy some more coloured paper for the project.", "ru": "Купите ещё цветной бумаги для проекта." }
+      ]
+    }
+  ]
+}

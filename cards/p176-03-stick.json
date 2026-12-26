@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-03-stick",
+  "english": "stick",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клюшка"],
+      "meaning": "В хоккее: длинная палка с изогнутым концом, которой игрок ведёт и бьёт шайбу.",
+      "inBook": true,
+      "examples": [
+        { "en": "He hit the puck hard with his stick.", "ru": "Он сильно ударил по шайбе клюшкой." },
+        { "en": "The player broke his stick during the game.", "ru": "Игрок сломал клюшку во время игры." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["палка", "палочка"],
+      "meaning": "Тонкая длинная ветка или деревянный брусок; используется для опоры, для костра или как игрушка.",
+      "examples": [
+        { "en": "The dog ran off with a stick in its mouth.", "ru": "Собака убежала, держа палку в зубах." },
+        { "en": "We collected sticks to light the campfire.", "ru": "Мы собрали хворост, чтобы разжечь костёр." }
+      ]
+    }
+  ]
+}

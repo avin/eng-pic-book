@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-06-goggles",
+  "english": "goggles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["очки"],
+      "meaning": "Очки для плавания с мягкой оправой, плотно прилегающие к лицу, чтобы вода не попадала в глаза.",
+      "inBook": true,
+      "examples": [
+        { "en": "Don’t forget your goggles; the chlorine stings your eyes.", "ru": "Не забудь очки: хлорка щиплет глаза." },
+        { "en": "He adjusted the strap of his goggles before diving in.", "ru": "Перед прыжком он поправил ремешок очков." },
+        { "en": "My goggles keep fogging up, so I need new ones.", "ru": "Мои очки постоянно запотевают, поэтому мне нужны новые." }
+      ]
+    }
+  ]
+}

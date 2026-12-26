@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p126-04-counter",
+  "english": "counter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "стойка",
+        "окошко"
+      ],
+      "meaning": "Длинный стол или прилавок, за которым сотрудник обслуживает клиентов в банке, на почте или в магазине.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Take the form to the counter and wait for your number.",
+          "ru": "Отнесите бланк к стойке и дождитесь своей очереди."
+        },
+        {
+          "en": "She leaned on the counter and asked for a stamp.",
+          "ru": "Она облокотилась на прилавок и попросила марку."
+        },
+        {
+          "en": "Pay the cashier at the counter by the door.",
+          "ru": "Заплатите кассиру у стойки возле двери."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "счётчик"
+      ],
+      "meaning": "Прибор, который считает и показывает количество чего-либо, например расход газа или воды.",
+      "examples": [
+        {
+          "en": "The gas counter shows how much fuel we have used.",
+          "ru": "Счётчик газа показывает, сколько топлива мы израсходовали."
+        },
+        {
+          "en": "Press the button to reset the counter to zero.",
+          "ru": "Нажмите кнопку, чтобы сбросить счётчик на ноль."
+        }
+      ]
+    }
+  ]
+}

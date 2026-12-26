@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-05-nurse",
+  "english": "nurse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "медсестра",
+        "медбрат"
+      ],
+      "meaning": "Медицинский работник, который ухаживает за больными и помогает врачу.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The nurse will take your blood pressure now.",
+          "ru": "Медсестра сейчас измерит вам давление."
+        },
+        {
+          "en": "Nurses often work long shifts in the hospital.",
+          "ru": "Медсёстры в больнице часто работают длинными сменами."
+        },
+        {
+          "en": "My auntie trained as a nurse.",
+          "ru": "Моя тётя окончила медучилище и стала медсестрой."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": [
+        "ухаживать за больным",
+        "выхаживать"
+      ],
+      "meaning": "Заботиться о больном человеке, помогать ему восстановиться после болезни или операции.",
+      "examples": [
+        {
+          "en": "She nursed her sick husband through the winter.",
+          "ru": "Она выхаживала больного мужа всю зиму."
+        },
+        {
+          "en": "He was nursed by his sister until he recovered.",
+          "ru": "За ним ухаживала сестра, пока он не поправился."
+        },
+        {
+          "en": "Mum nursed the baby for an hour.",
+          "ru": "Мама кормила ребёнка грудью целый час."
+        }
+      ]
+    }
+  ]
+}

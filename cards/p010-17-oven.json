@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-17-oven",
+  "english": "oven",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["духовка", "духовой шкаф"],
+      "meaning": "Закрытая камера в кухонной плите или отдельный шкаф для запекания и разогрева еды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Preheat the oven to 180 degrees.", "ru": "Разогрейте духовку до 180 градусов." },
+        { "en": "The cake is in the oven.", "ru": "Торт в духовке." },
+        { "en": "The oven is still warm, so be careful.", "ru": "Духовка ещё тёплая, так что будьте осторожны." }
+      ]
+    }
+  ]
+}

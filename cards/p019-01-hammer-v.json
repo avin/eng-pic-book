@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-01-hammer-v",
+  "english": "hammer (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["забивать", "бить молотком"],
+      "meaning": "Ударять молотком, чтобы вогнать что-либо, например гвоздь, в материал.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hammer the nail in gently so the wood doesn't split.", "ru": "Забивайте гвоздь аккуратно, чтобы дерево не треснуло." },
+        { "en": "He hammered the fence posts into the ground all morning.", "ru": "Он весь день забивал столбы для забора в землю." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["молоток"],
+      "meaning": "Ручной инструмент с тяжёлой головкой на рукоятке для забивания и вытаскивания гвоздей.",
+      "examples": [
+        { "en": "Fetch the hammer from the toolbox, please.", "ru": "Принеси, пожалуйста, молоток из ящика с инструментами." },
+        { "en": "A claw hammer can pull out bent nails.", "ru": "Молотком с гвоздодёром можно вытащить погнутые гвозди." }
+      ]
+    }
+  ]
+}

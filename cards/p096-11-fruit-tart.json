@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p096-11-fruit-tart",
+  "english": "fruit tart",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["фруктовая корзиночка", "фруктовый тарт"],
+      "meaning": "Пирожное из песочного теста с заварным кремом и свежими фруктами сверху.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fruit tart was glazed and topped with kiwi slices.", "ru": "Фруктовая корзиночка была покрыта глазурью и украшена ломтиками киви." },
+        { "en": "She bought a fruit tart from the patisserie.", "ru": "Она купила фруктовую корзиночку в кондитерской." },
+        { "en": "Blueberries and raspberries look lovely on a fruit tart.", "ru": "Черника и малина прекрасно смотрятся на фруктовой корзиночке." }
+      ]
+    }
+  ]
+}

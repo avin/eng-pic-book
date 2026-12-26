@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-14-carpentry-bits",
+  "english": "carpentry bits",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["столярные сверла"],
+      "meaning": "Сверла для работы по дереву, с центрирующим остриём, которые дают аккуратное отверстие.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use carpentry bits for drilling clean holes in wood.", "ru": "Для аккуратных отверстий в дереве используйте столярные сверла." },
+        { "en": "The set includes carpentry bits of several sizes.", "ru": "В набор входят столярные сверла нескольких размеров." },
+        { "en": "He put the carpentry bits back in their box.", "ru": "Он положил столярные сверла обратно в коробку." }
+      ]
+    }
+  ]
+}

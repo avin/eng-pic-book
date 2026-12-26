@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p018-06-electric-drill",
+  "english": "electric drill",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["электродрель"],
+      "meaning": "Электрический инструмент для сверления отверстий; работает от розетки через провод.",
+      "inBook": true,
+      "examples": [
+        { "en": "The electric drill is plugged into the socket by the door.", "ru": "Электродрель включена в розетку у двери." },
+        { "en": "An electric drill makes light work of thick wood.", "ru": "Электродрель легко справляется с толстым деревом." }
+      ]
+    }
+  ]
+}

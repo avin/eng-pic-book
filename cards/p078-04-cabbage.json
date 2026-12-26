@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-04-cabbage",
+  "english": "cabbage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["капуста"],
+      "meaning": "Овощ с плотным кочаном из слоистых листьев; его едят свежим в салатах, тушат или квасят.",
+      "inBook": true,
+      "examples": [
+        { "en": "Shred the cabbage finely for the coleslaw.", "ru": "Мелко нашинкуйте капусту для коулслоу." },
+        { "en": "Boiled cabbage can smell quite strong.", "ru": "Вареная капуста может пахнуть довольно сильно." },
+        { "en": "He grows cabbages in his garden every summer.", "ru": "Каждое лето он выращивает капусту на своём огороде." }
+      ]
+    }
+  ]
+}

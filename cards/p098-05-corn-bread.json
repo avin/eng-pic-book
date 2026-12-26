@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-05-corn-bread",
+  "english": "corn bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кукурузный хлеб", "кукурузная лепёшка"],
+      "meaning": "Рыхлый хлеб из кукурузной муки со слегка сладковатым вкусом. Распространён в американской кухне.",
+      "inBook": true,
+      "examples": [
+        { "en": "Corn bread goes very well with chilli.", "ru": "Кукурузный хлеб очень хорошо сочетается с чили." },
+        { "en": "The restaurant serves hot corn bread with honey butter.", "ru": "В ресторане подают горячий кукурузный хлеб с медовым маслом." },
+        { "en": "I baked a corn bread for the barbecue.", "ru": "Я испекла кукурузный хлеб к барбекю." }
+      ]
+    }
+  ]
+}

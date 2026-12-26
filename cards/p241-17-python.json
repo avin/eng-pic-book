@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-17-python",
+  "english": "python",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["питон"],
+      "meaning": "Большой неядовитый удав, который живёт в Африке, Азии и Австралии; душит добычу кольцами своего тела.",
+      "inBook": true,
+      "examples": [
+        { "en": "The python coiled around the branch and waited.", "ru": "Питон обвился вокруг ветки и стал ждать." },
+        { "en": "Pythons kill their prey by squeezing it.", "ru": "Питоны убивают добычу, сжимая её." }
+      ]
+    }
+  ]
+}

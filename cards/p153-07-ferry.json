@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-07-ferry",
+  "english": "ferry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["паром"],
+      "meaning": "Судно, которое регулярно перевозит пассажиров и машины между двумя берегами или островами.",
+      "inBook": true,
+      "examples": [
+        { "en": "We took the ferry to the Isle of Wight.", "ru": "Мы поехали на пароме на остров Уайт." },
+        { "en": "The last ferry leaves at ten o'clock.", "ru": "Последний паром уходит в десять часов." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["перевозить"],
+      "meaning": "Возить людей или грузы туда и обратно на небольшие расстояния.",
+      "examples": [
+        { "en": "He ferried the children to school every morning.", "ru": "Каждое утро он возил детей в школу." },
+        { "en": "Small boats ferried tourists to the beach.", "ru": "Маленькие лодки перевозили туристов на пляж." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-17-rum-and-coke",
+  "english": "rum and coke",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ром с колой"],
+      "meaning": "Коктейль из рома и колы, который обычно подают со льдом. Он популярен в барах и клубах.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered two rum and cokes at the bar.", "ru": "Мы заказали два рома с колой у барной стойки." },
+        { "en": "Rum and coke tastes sweet, so it's easy to drink.", "ru": "Ром с колой сладковатый, поэтому его легко пить." }
+      ]
+    }
+  ]
+}

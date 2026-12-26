@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p229-07-fox",
+  "english": "fox",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лисица", "лиса"],
+      "meaning": "Небольшое хищное млекопитающее с рыжей шерстью и пушистым хвостом; в основном охотится на мелких животных.",
+      "inBook": true,
+      "examples": [
+        { "en": "A red fox crept quietly through the long grass.", "ru": "Рыжая лисица тихо крадётся по высокой траве." },
+        { "en": "The farmer lost a hen to a clever fox.", "ru": "Фермер потерял курицу из-за хитрой лисицы." },
+        { "en": "Foxes often live in towns and dig dens in people's gardens.", "ru": "Лисицы часто живут в городах и роют норы в садах." }
+      ]
+    }
+  ]
+}

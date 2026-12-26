@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p150-03-sea-plane",
+  "english": "sea plane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гидросамолёт"],
+      "meaning": "Самолёт, который взлетает с воды и садится на воду: у него вместо колёс поплавки или лодочный корпус. Часто используют для туристических полётов к далёким островам.",
+      "inBook": true,
+      "examples": [
+        { "en": "The seaplane took off from the lake with a loud roar.", "ru": "Гидросамолёт с громким гулом взлетел с озера." },
+        { "en": "Tourists flew over the islands in a small seaplane.", "ru": "Туристы летели над островами на небольшом гидросамолёте." },
+        { "en": "The seaplane landed gently on the calm water of the bay.", "ru": "Гидросамолёт мягко сел на спокойную воду залива." }
+      ]
+    }
+  ]
+}

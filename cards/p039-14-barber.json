@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-14-barber",
+  "english": "barber",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парикмахер (мужской)", "цирюльник"],
+      "meaning": "Мастер, который стрижёт мужчин и мальчиков и делает им бритьё в мужской парикмахерской.",
+      "inBook": true,
+      "examples": [
+        { "en": "My dad goes to the barber every month for a short back and sides.", "ru": "Мой папа каждый месяц ходит к парикмахеру, чтобы подстричься коротко." },
+        { "en": "The barber shaved him with a cut-throat razor.", "ru": "Парикмахер побрил его опасной бритвой." }
+      ]
+    }
+  ]
+}

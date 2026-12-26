@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-08-martini",
+  "english": "martini",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мартини"],
+      "meaning": "Коктейль из джина или водки и сухого вермута, который подают охлаждённым в конусообразном бокале, часто с оливкой или лимонной цедрой.",
+      "inBook": true,
+      "examples": [
+        { "en": "He ordered a dry martini with a twist of lemon.", "ru": "Он заказал сухой мартини с лимонной цедрой." },
+        { "en": "Martini is served chilled in a special glass.", "ru": "Мартини подают охлаждённым в специальном бокале." }
+      ]
+    }
+  ]
+}

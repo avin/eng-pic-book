@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-15-gin-and-tonic",
+  "english": "gin and tonic",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["джин с тоником"],
+      "meaning": "Коктейль из джина и тоника (газированной воды с хинином), который подают со льдом и долькой лайма или лимона.",
+      "inBook": true,
+      "examples": [
+        { "en": "A gin and tonic is perfect on a hot afternoon.", "ru": "Джин с тоником идеально подходит для жаркого дня." },
+        { "en": "Could I have a gin and tonic with extra ice, please?", "ru": "Можно джин с тоником и побольше льда, пожалуйста?" }
+      ]
+    }
+  ]
+}

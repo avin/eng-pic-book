@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p220-04-street",
+  "english": "street",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["улица"],
+      "meaning": "Дорога в городе или деревне, по обеим сторонам которой стоят дома или магазины.",
+      "inBook": true,
+      "examples": [
+        { "en": "We live on a quiet street near the park.", "ru": "Мы живём на тихой улице рядом с парком." },
+        { "en": "Children were playing football in the street.", "ru": "Дети играли в футбол на улице." }
+      ]
+    }
+  ]
+}

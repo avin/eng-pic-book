@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p118-03-steak",
+  "english": "steak",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стейк", "бифштекс"],
+      "meaning": "Толстый кусок мяса, обычно говядины, жаренный на гриле или на сковороде; степень прожарки может быть разной.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like my steak medium, please.", "ru": "Мне стейк средней прожарки, пожалуйста." },
+        { "en": "The steak was tender and juicy.", "ru": "Стейк был нежным и сочным." },
+        { "en": "We cooked steak and chips on Saturday.", "ru": "В субботу мы приготовили стейк с картошкой фри." }
+      ]
+    }
+  ]
+}

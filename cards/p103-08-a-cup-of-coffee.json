@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p103-08-a-cup-of-coffee",
+  "english": "a cup of coffee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чашка кофе"],
+      "meaning": "Порция кофе в чашке; так обычно заказывают кофе в кафе, когда не уточняют его вид.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a cup of coffee, please.", "ru": "Мне, пожалуйста, чашку кофе." },
+        { "en": "She drinks a cup of coffee every morning.", "ru": "Она пьёт чашку кофе каждое утро." },
+        { "en": "He bought two cups of coffee and a muffin.", "ru": "Он купил две чашки кофе и маффин." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-16-carrier",
+  "english": "carrier",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["носильщик"],
+      "meaning": "Человек, который за плату переносит багаж пассажиров на вокзале или в аэропорту.",
+      "inBook": true,
+      "examples": [
+        { "en": "A carrier took our heavy suitcases to the taxi.", "ru": "Носильщик отнёс наши тяжёлые чемоданы к такси." },
+        { "en": "We found a carrier near the entrance to the station.", "ru": "Мы нашли носильщика возле входа на вокзал." },
+        { "en": "The carrier asked which platform we needed.", "ru": "Носильщик спросил, какая нам нужна платформа." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перевозчик", "авиакомпания"],
+      "meaning": "Компания или транспортное средство, которые перевозят пассажиров или грузы.",
+      "examples": [
+        { "en": "The airline is the largest carrier on this route.", "ru": "Эта авиакомпания — крупнейший перевозчик на этом маршруте." },
+        { "en": "Which carrier are you flying with?", "ru": "С какой авиакомпанией вы летите?" }
+      ]
+    }
+  ]
+}

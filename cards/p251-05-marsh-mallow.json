@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-05-marsh-mallow",
+  "english": "marsh mallow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["алтей"],
+      "meaning": "Травянистое растение с розовыми цветками, которое растёт на болотистых и влажных местах; его корень использовали в лекарствах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Marsh mallow grows in wet places near the river.", "ru": "Алтей растёт на влажных местах у реки." },
+        { "en": "The root of the marsh mallow was once used as medicine.", "ru": "Раньше корень алтея использовали как лекарство." },
+        { "en": "Pale pink marsh mallow flowers appear in late summer.", "ru": "Бледно-розовые цветки алтея появляются в конце лета." }
+      ]
+    }
+  ]
+}

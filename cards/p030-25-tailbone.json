@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-25-tailbone",
+  "english": "tailbone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["копчик"],
+      "meaning": "Маленькая кость в самом низу позвоночника, в основании спины.",
+      "inBook": true,
+      "examples": [
+        { "en": "I fell on the ice and bruised my tailbone.", "ru": "Я упал на льду и ушиб копчик." },
+        { "en": "The tailbone is the last small bone of the spine.", "ru": "Копчик — последняя маленькая кость позвоночника." },
+        { "en": "Sitting on hard chairs for hours can hurt your tailbone.", "ru": "Долгое сидение на твёрдых стульях может причинять боль в копчике." }
+      ]
+    }
+  ]
+}

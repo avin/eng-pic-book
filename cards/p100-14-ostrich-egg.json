@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-14-ostrich-egg",
+  "english": "ostrich egg",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["страусиное яйцо"],
+      "meaning": "Яйцо страуса, самое крупное из птичьих яиц; его скорлупа очень прочная.",
+      "inBook": true,
+      "examples": [
+        { "en": "An ostrich egg is huge, far bigger than a hen’s egg.", "ru": "Страусиное яйцо огромное, гораздо больше куриного." },
+        { "en": "The museum displayed an ostrich egg in a glass case.", "ru": "В музее страусиное яйцо выставили в стеклянной витрине." },
+        { "en": "Ostrich eggs are rare in British shops.", "ru": "Страусиные яйца в британских магазинах встречаются редко." }
+      ]
+    }
+  ]
+}

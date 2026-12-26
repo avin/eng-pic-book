@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-12-bush",
+  "english": "bush",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куст"],
+      "meaning": "Невысокое растение с множеством тонких ветвей, которое растёт прямо от земли, без одного ствола.",
+      "inBook": true,
+      "examples": [
+        { "en": "A small bird was hiding in the bush by the gate.", "ru": "Маленькая птичка пряталась в кусте у ворот." },
+        { "en": "We planted a rose bush in the front garden.", "ru": "Мы посадили розовый куст в палисаднике." }
+      ]
+    }
+  ]
+}

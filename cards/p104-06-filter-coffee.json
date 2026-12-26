@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-06-filter-coffee",
+  "english": "filter coffee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фильтрованный кофе", "кофе из фильтра"],
+      "meaning": "Кофе, заваренный водой, которая проходит через молотые зёрна и фильтр; напиток получается лёгким и мягким.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had filter coffee with a plate of cakes.", "ru": "Мы пили фильтрованный кофе с тарелкой пирожных." },
+        { "en": "The hotel serves filter coffee at breakfast.", "ru": "В отеле на завтрак подают кофе из фильтра." },
+        { "en": "Filter coffee is milder than espresso.", "ru": "Фильтрованный кофе мягче эспрессо." }
+      ]
+    }
+  ]
+}

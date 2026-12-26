@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p046-11-mouse",
+  "english": "mouse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мышка", "компьютерная мышь"],
+      "meaning": "Небольшое устройство, которое двигают по столу, чтобы перемещать курсор на экране и выбирать нужные пункты.",
+      "inBook": true,
+      "examples": [
+        { "en": "Move the mouse to the left to select the text.", "ru": "Переместите мышку влево, чтобы выделить текст." },
+        { "en": "My mouse stopped working, so I bought a new one.", "ru": "Мышка перестала работать, поэтому я купил новую." },
+        { "en": "Click the mouse twice to open the folder.", "ru": "Дважды щёлкните мышкой, чтобы открыть папку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мышь"],
+      "meaning": "Маленький грызун с длинным хвостом, который часто живёт в домах, на складах и в полях.",
+      "examples": [
+        { "en": "A mouse ran across the kitchen floor.", "ru": "Мышь пробежала по полу кухни." },
+        { "en": "The cat caught a mouse in the garden.", "ru": "Кошка поймала мышь в саду." },
+        { "en": "We set a trap because there was a mouse in the attic.", "ru": "Мы поставили ловушку, потому что на чердаке завелась мышь." }
+      ]
+    }
+  ],
+  "note": "Множественное число у животного — mice (мыши)."
+}

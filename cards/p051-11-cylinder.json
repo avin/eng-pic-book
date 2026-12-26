@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-11-cylinder",
+  "english": "cylinder",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цилиндр"],
+      "meaning": "Геометрическое тело с двумя одинаковыми круглыми основаниями и гладкой боковой поверхностью. Банка для консервов по форме похожа на цилиндр.",
+      "inBook": true,
+      "examples": [
+        { "en": "A tin of beans is roughly a cylinder.", "ru": "Банка с фасолью — примерно цилиндр." },
+        { "en": "Calculate the volume of the cylinder.", "ru": "Вычислите объём цилиндра." },
+        { "en": "The radius of the cylinder is five centimetres.", "ru": "Радиус цилиндра равен пяти сантиметрам." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баллон"],
+      "meaning": "Металлический сосуд для хранения газа под давлением, например для газовой плиты или сварки.",
+      "examples": [
+        { "en": "The gas cylinder needs changing this afternoon.", "ru": "Газовый баллон нужно поменять сегодня днём." },
+        { "en": "Store the oxygen cylinder upright in a dry place.", "ru": "Храните кислородный баллон в вертикальном положении в сухом месте." },
+        { "en": "Each cylinder holds about thirteen kilograms of gas.", "ru": "Каждый баллон вмещает около тринадцати килограммов газа." }
+      ]
+    }
+  ]
+}

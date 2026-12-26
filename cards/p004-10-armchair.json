@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-10-armchair",
+  "english": "armchair",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кресло"],
+      "meaning": "Мягкое кресло с подлокотниками для одного человека, обычно стоит в гостиной.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grandad always sat in his favourite armchair.", "ru": "Дедушка всегда сидел в своём любимом кресле." },
+        { "en": "She curled up in the armchair with a book.", "ru": "Она устроилась в кресле с книгой." },
+        { "en": "The armchair is covered in faded green velvet.", "ru": "Кресло обтянуто выцветшим зелёным бархатом." }
+      ]
+    }
+  ]
+}

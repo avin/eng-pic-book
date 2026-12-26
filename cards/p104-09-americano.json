@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-09-americano",
+  "english": "americano",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["американо"],
+      "meaning": "Эспрессо, разбавленный горячей водой. Получается более лёгкий напиток, чем чистый эспрессо.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have an americano with a little milk.", "ru": "Мне, пожалуйста, американо с небольшим количеством молока." },
+        { "en": "An americano is just espresso with hot water added.", "ru": "Американо — это просто эспрессо с добавлением горячей воды." },
+        { "en": "He ordered a large americano and sat by the window.", "ru": "Он заказал большой американо и сел у окна." }
+      ]
+    }
+  ]
+}

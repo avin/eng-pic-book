@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-02-jam",
+  "english": "jam",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["джем", "варенье"],
+      "meaning": "Густое сладкое кушанье из фруктов или ягод, сваренных с сахаром; его намазывают на хлеб или тост.",
+      "inBook": true,
+      "examples": [
+        { "en": "Would you like strawberry jam or honey on your toast?", "ru": "Хочешь клубничный джем или мёд на тост?" },
+        { "en": "We had jam and cream on warm scones.", "ru": "Мы ели джем со сливками на тёплых сконах." },
+        { "en": "Dad made a pot of raspberry jam last summer.", "ru": "Папа сварил банку малинового варенья прошлым летом." }
+      ]
+    }
+  ]
+}

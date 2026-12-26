@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-07-square",
+  "english": "square",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["квадрат"],
+      "meaning": "Фигура с четырьмя равными сторонами и четырьмя прямыми углами.",
+      "inBook": true,
+      "examples": [
+        { "en": "Draw a square with sides of four centimetres.", "ru": "Нарисуйте квадрат со сторонами четыре сантиметра." },
+        { "en": "A square has four equal sides and four right angles.", "ru": "У квадрата четыре равные стороны и четыре прямых угла." },
+        { "en": "Cut the paper into a neat square.", "ru": "Вырежьте из бумаги аккуратный квадрат." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["квадратный"],
+      "meaning": "Имеющий форму квадрата или прямоугольный, с прямыми углами.",
+      "examples": [
+        { "en": "The table is square, not round.", "ru": "Стол квадратный, а не круглый." },
+        { "en": "She has a square jaw and short hair.", "ru": "У неё квадратный подбородок и короткие волосы." },
+        { "en": "He drew a square box on the paper.", "ru": "Он нарисовал на листе квадратную коробку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["площадь"],
+      "meaning": "Открытое место в городе, со всех сторон окружённое домами или улицами.",
+      "examples": [
+        { "en": "We met in the town square at noon.", "ru": "Мы встретились на городской площади в полдень." },
+        { "en": "The market is held in the main square every Saturday.", "ru": "Рынок проходит на главной площади каждую субботу." },
+        { "en": "Children played football in the square.", "ru": "Дети играли в футбол на площади." }
+      ]
+    }
+  ]
+}

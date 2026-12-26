@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p109-05-waiter",
+  "english": "waiter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "официант",
+        "официантка"
+      ],
+      "meaning": "Человек, который обслуживает гостей в ресторане или кафе: принимает заказы и приносит еду.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The waiter brought us the bill.",
+          "ru": "Официант принёс нам счёт."
+        },
+        {
+          "en": "Excuse me, waiter, could we order now?",
+          "ru": "Простите, официант, мы можем сделать заказ?"
+        },
+        {
+          "en": "She works as a waiter in the evenings.",
+          "ru": "По вечерам она работает официанткой."
+        }
+      ]
+    }
+  ],
+  "note": "Женский род — waitress; в британском английском обычно говорят waiter для обоих полов."
+}

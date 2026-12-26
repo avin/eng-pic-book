@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-03-hoop",
+  "english": "hoop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кольцо", "баскетбольная корзина"],
+      "meaning": "Металлическое кольцо с сеткой, закреплённое на щите; в кольцо бросают мяч, чтобы забить очки.",
+      "inBook": true,
+      "examples": [
+        { "en": "He threw the ball through the hoop.", "ru": "Он забросил мяч в кольцо." },
+        { "en": "The hoop is ten feet above the court.", "ru": "Кольцо находится на высоте десяти футов над площадкой." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обруч"],
+      "meaning": "Круглый обруч из дерева, металла или пластика, которым играют дети или занимаются гимнастикой.",
+      "examples": [
+        { "en": "The children rolled a hoop down the street.", "ru": "Дети катили обруч по улице." },
+        { "en": "She twirled a plastic hoop around her waist.", "ru": "Она крутила пластиковый обруч на талии." }
+      ]
+    }
+  ]
+}

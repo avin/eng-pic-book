@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-13-food-processor",
+  "english": "food processor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кухонный комбайн", "кухонный процессор"],
+      "meaning": "Электрический прибор со сменными насадками, который измельчает, режет и перемешивает продукты.",
+      "inBook": true,
+      "examples": [
+        { "en": "Chop the onions quickly in a food processor.", "ru": "Быстро измельчите лук в кухонном комбайне." },
+        { "en": "She made hummus in the food processor.", "ru": "Она приготовила хумус в кухонном комбайне." },
+        { "en": "The food processor is too big for our small kitchen.", "ru": "Кухонный комбайн слишком большой для нашей маленькой кухни." }
+      ]
+    }
+  ]
+}

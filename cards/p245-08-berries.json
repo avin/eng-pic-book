@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-08-berries",
+  "english": "berries",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ягоды"],
+      "meaning": "Мелкие сочные плоды кустарников и растений, обычно с косточками или семенами; многие из них съедобны, а некоторые ядовиты.",
+      "inBook": true,
+      "examples": [
+        { "en": "We picked wild berries in the forest.", "ru": "В лесу мы собирали дикие ягоды." },
+        { "en": "The birds eat the red berries in winter.", "ru": "Зимой птицы клюют красные ягоды." },
+        { "en": "Blueberries and raspberries are my favourite berries.", "ru": "Черника и малина — мои любимые ягоды." }
+      ]
+    }
+  ]
+}

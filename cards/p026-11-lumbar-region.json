@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-11-lumbar-region",
+  "english": "lumbar region",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поясница"],
+      "meaning": "Нижняя часть спины, в области талии, над тазом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The massage eased the tension in her lumbar region.", "ru": "Массаж снял напряжение в пояснице." },
+        { "en": "He hurt his lumbar region lifting heavy boxes.", "ru": "Он потянул поясницу, поднимая тяжёлые коробки." }
+      ]
+    }
+  ]
+}

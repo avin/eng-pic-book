@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-10-wild-boar",
+  "english": "wild boar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кабан"],
+      "meaning": "Дикая свинья с густой жёсткой щетиной и длинными клыками; живёт в лесах и роет землю пятачком в поисках корней.",
+      "inBook": true,
+      "examples": [
+        { "en": "A wild boar rooted up the lawn with its snout.", "ru": "Кабан пятачком взрыл всю лужайку." },
+        { "en": "Wild boars roam the forests at night in search of food.", "ru": "Кабаны ночью бродят по лесам в поисках пищи." },
+        { "en": "The farmer saw a wild boar crossing the field.", "ru": "Фермер увидел, как кабан перебегал поле." }
+      ]
+    }
+  ]
+}

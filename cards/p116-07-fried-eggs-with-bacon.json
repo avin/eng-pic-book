@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p116-07-fried-eggs-with-bacon",
+  "english": "fried eggs with bacon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["яичница с беконом"],
+      "meaning": "Яйца, пожаренные на сковороде вместе с хрустящими ломтиками бекона; классическое блюдо английского завтрака.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have fried eggs with bacon and beans, please.", "ru": "Мне яичницу с беконом и бобами, пожалуйста." },
+        { "en": "Fried eggs with bacon is a traditional cooked breakfast.", "ru": "Яичница с беконом — традиционный горячий завтрак." },
+        { "en": "My dad always cooks fried eggs with bacon on Sundays.", "ru": "Папа по воскресеньям всегда готовит яичницу с беконом." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p169-15-disposable-dishes",
+  "english": "disposable dishes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пластиковая посуда", "одноразовая посуда"],
+      "meaning": "Посуда (тарелки, стаканы, приборы), которую используют один раз и выбрасывают. Её берут на пикник, чтобы не мыть.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought disposable dishes so we did not have to wash up.", "ru": "Мы купили одноразовую посуду, чтобы не мыть её после пикника." },
+        { "en": "Disposable dishes are cheap, but they create a lot of waste.", "ru": "Одноразовая посуда дешёвая, но от неё много мусора." }
+      ]
+    }
+  ]
+}

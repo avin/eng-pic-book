@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p022-11-terrace-garden",
+  "english": "terrace garden",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["террасный сад", "сад на террасах"],
+      "meaning": "Сад на склоне, разбитый на несколько ступенчатых уровней (террас), которые поддерживают стены из камня или дерева.",
+      "inBook": true,
+      "examples": [
+        { "en": "The house has a terrace garden on three levels.", "ru": "У дома террасный сад на трёх уровнях." },
+        { "en": "We sat in the terrace garden with a cup of tea.", "ru": "Мы сидели в террасном саду с чашкой чая." },
+        { "en": "Steps lead down from one part of the terrace garden to the next.", "ru": "Ступени ведут из одной части террасного сада в другую." }
+      ]
+    }
+  ]
+}

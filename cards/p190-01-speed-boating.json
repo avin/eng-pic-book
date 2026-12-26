@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-01-speed-boating",
+  "english": "speed boating",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["водно-моторный спорт", "гонки на скоростных катерах"],
+      "meaning": "Вид спорта и отдыха: гонки или быстрая езда на моторных катерах по воде.",
+      "inBook": true,
+      "examples": [
+        { "en": "Speed boating can be very dangerous, so always wear a life jacket.", "ru": "Гонки на скоростных катерах могут быть очень опасны, поэтому всегда надевайте спасательный жилет." },
+        { "en": "He goes speed boating on the reservoir with his friends every summer.", "ru": "Каждое лето он с друзьями катается на скоростных катерах по водохранилищу." },
+        { "en": "Speed boating has become popular on the coast in recent years.", "ru": "В последние годы водно-моторный спорт стал популярен на побережье." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p027-11-eye",
+  "english": "eye",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["глаз"],
+      "meaning": "Орган зрения; у человека и животных их два.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has blue eyes and freckles.", "ru": "У неё голубые глаза и веснушки." },
+        { "en": "I’ve got something in my eye.", "ru": "Мне что-то попало в глаз." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ушко"],
+      "meaning": "Отверстие на конце иглы, в которое продевают нитку.",
+      "examples": [
+        { "en": "Push the thread through the eye of the needle.", "ru": "Проденьте нитку в ушко иголки." },
+        { "en": "The eye of this needle is very small.", "ru": "Ушко этой иголки очень маленькое." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["разглядывать", "коситься на"],
+      "meaning": "Пристально смотреть на кого-то или что-то, часто с интересом, подозрением или желанием.",
+      "examples": [
+        { "en": "The man eyed the cake hungrily.", "ru": "Мужчина голодными глазами разглядывал торт." },
+        { "en": "She eyed him suspiciously across the room.", "ru": "Она подозрительно косилась на него через всю комнату." }
+      ]
+    }
+  ]
+}

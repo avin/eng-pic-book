@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-02-smoke-alarm",
+  "english": "smoke alarm",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дымовая сигнализация", "датчик дыма"],
+      "meaning": "Небольшое устройство на потолке, которое громко сигналит, когда в воздухе появляется дым.",
+      "inBook": true,
+      "examples": [
+        { "en": "The smoke alarm went off when I burnt the toast.", "ru": "Дымовая сигнализация сработала, когда я подгорел тост." },
+        { "en": "Please check the batteries in the smoke alarm every month.", "ru": "Пожалуйста, проверяйте батарейки в датчике дыма каждый месяц." }
+      ]
+    }
+  ]
+}

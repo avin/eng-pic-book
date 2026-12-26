@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p087-09-currant",
+  "english": "currant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коринка", "сушёная коринка"],
+      "meaning": "Мелкий сушёный тёмный виноград без косточек, кисло-сладкий; его добавляют в выпечку, например в булочки и кексы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put some currants in the scone mixture.", "ru": "Добавьте немного коринки в тесто для сконов." },
+        { "en": "Currants are smaller and darker than raisins.", "ru": "Коринка мельче и темнее изюма." },
+        { "en": "The Christmas cake was full of currants.", "ru": "Рождественский кекс был полон коринки." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["смородина"],
+      "meaning": "Мелкая кисловатая ягода чёрного, красного или белого цвета, которая растёт на кустах; из неё варят варенье и желе.",
+      "examples": [
+        { "en": "Blackcurrant jam is my favourite.", "ru": "Варенье из чёрной смородины — моё любимое." },
+        { "en": "Redcurrants grow along the garden fence.", "ru": "Красная смородина растёт вдоль садового забора." },
+        { "en": "She made a jelly from fresh currants.", "ru": "Она сварила желе из свежей смородины." }
+      ]
+    }
+  ]
+}

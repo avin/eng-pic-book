@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-05-wrist",
+  "english": "wrist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["запястье"],
+      "meaning": "Часть руки между кистью и предплечьем, где рука сгибается.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a silver bracelet on her wrist.", "ru": "Она носила серебряный браслет на запястье." },
+        { "en": "He hurt his wrist when he fell off his bike.", "ru": "Он повредил запястье, упав с велосипеда." }
+      ]
+    }
+  ]
+}

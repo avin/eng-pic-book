@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-12-achilles-tendon",
+  "english": "Achilles tendon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ахиллово сухожилие"],
+      "meaning": "Самое толстое сухожилие тела; оно соединяет икроножную мышцу с пяточной костью.",
+      "inBook": true,
+      "examples": [
+        { "en": "She tore her Achilles tendon while running for the bus.", "ru": "Она порвала ахиллово сухожилие, когда бежала за автобусом." },
+        { "en": "Stretch your calves to protect your Achilles tendon.", "ru": "Растягивайте икры, чтобы защитить ахиллово сухожилие." }
+      ]
+    }
+  ]
+}

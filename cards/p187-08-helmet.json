@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p187-08-helmet",
+  "english": "helmet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["защитный шлем", "шлем"],
+      "meaning": "Твёрдый защитный головной убор, который надевают спортсмены, велосипедисты или мотоциклисты, чтобы защитить голову при падении.",
+      "inBook": true,
+      "examples": [
+        { "en": "Always wear a helmet when you ride your bicycle.", "ru": "Всегда надевай шлем, когда едешь на велосипеде." },
+        { "en": "The skater's helmet protected his head when he fell.", "ru": "Шлем защитил голову конькобежца, когда он упал." }
+      ]
+    }
+  ]
+}

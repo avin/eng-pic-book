@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-17-female",
+  "english": "female",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "женщина",
+        "самка"
+      ],
+      "meaning": "Человек женского пола; о животных и растениях — особь, которая может родить потомство или дать плод.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "A female doctor examined me yesterday.",
+          "ru": "Вчера меня осмотрел врач-женщина."
+        },
+        {
+          "en": "The female of this species is slightly larger.",
+          "ru": "Самка этого вида немного крупнее."
+        },
+        {
+          "en": "Every female in our class joined the choir.",
+          "ru": "Все девочки в нашем классе пошли в хор."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": [
+        "женский"
+      ],
+      "meaning": "Относящийся к женскому полу; используется в анкетах, спорте и при описании животных.",
+      "examples": [
+        {
+          "en": "The female team won the match on Saturday.",
+          "ru": "В субботу женская команда выиграла матч."
+        },
+        {
+          "en": "Tick the box marked female if it applies to you.",
+          "ru": "Отметьте графу «женский», если это относится к вам."
+        },
+        {
+          "en": "Female lions do most of the hunting.",
+          "ru": "Львицы в основном занимаются охотой."
+        }
+      ]
+    }
+  ]
+}

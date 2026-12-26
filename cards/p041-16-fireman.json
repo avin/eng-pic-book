@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-16-fireman",
+  "english": "fireman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "пожарный"
+      ],
+      "meaning": "Человек, работа которого — тушить пожары и спасать людей из опасных мест.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The fireman climbed the ladder to rescue the cat.",
+          "ru": "Пожарный поднялся по лестнице, чтобы спасти кошку."
+        },
+        {
+          "en": "Two firemen arrived within minutes of the call.",
+          "ru": "Два пожарных приехали через несколько минут после вызова."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском всё чаще говорят firefighter; слово fireman звучит старомодно."
+}

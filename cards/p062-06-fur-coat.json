@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-06-fur-coat",
+  "english": "fur coat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шуба"],
+      "meaning": "Тёплое пальто, подбитое или полностью сделанное из меха, которое надевают в холодную погоду.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a long fur coat to the opera.", "ru": "В оперу она пришла в длинной шубе." },
+        { "en": "Her grandmother still keeps a fur coat from the seventies.", "ru": "Бабушка до сих пор хранит шубу семидесятых годов." },
+        { "en": "Many people now prefer a faux fur coat.", "ru": "Многие сейчас предпочитают шубу из искусственного меха." }
+      ]
+    }
+  ]
+}

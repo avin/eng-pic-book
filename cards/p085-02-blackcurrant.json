@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p085-02-blackcurrant",
+  "english": "blackcurrant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чёрная смородина"],
+      "meaning": "Маленькая тёмно-фиолетовая ягода с сильным кисло-сладким вкусом; растёт на кустах. Часто её используют для джемов и сиропов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Blackcurrant juice is rich in vitamin C.", "ru": "Сок из чёрной смородины богат витамином С." },
+        { "en": "Blackcurrants grow on low, leafy bushes.", "ru": "Чёрная смородина растёт на невысоких листвянистых кустах." },
+        { "en": "We made blackcurrant jam for the winter.", "ru": "Мы сварили варенье из чёрной смородины на зиму." }
+      ]
+    }
+  ]
+}

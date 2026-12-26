@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-03-pineapple-juice",
+  "english": "pineapple juice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ананасовый сок"],
+      "meaning": "Сок, выжатый из ананасов. Сладкий и кисловатый на вкус.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pineapple juice mixes well with coconut milk.", "ru": "Ананасовый сок хорошо сочетается с кокосовым молоком." },
+        { "en": "Add a splash of pineapple juice to the punch.", "ru": "Добавьте немного ананасового сока в пунш." },
+        { "en": "He prefers pineapple juice to orange juice.", "ru": "Он предпочитает ананасовый сок апельсиновому." }
+      ]
+    }
+  ]
+}

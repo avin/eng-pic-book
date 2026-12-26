@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-13-crater",
+  "english": "crater",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кратер"],
+      "meaning": "Широкая чашеобразная впадина на вершине вулкана или на поверхности Луны, образованная взрывом или падением тела.",
+      "inBook": true,
+      "examples": [
+        { "en": "A lake fills the crater of an old volcano.", "ru": "В кратере старого вулкана находится озеро." },
+        { "en": "We looked down into the crater from the rim.", "ru": "Мы заглянули в кратер с края." },
+        { "en": "A meteorite left a huge crater in the desert.", "ru": "Метеорит оставил огромный кратер в пустыне." }
+      ]
+    }
+  ]
+}

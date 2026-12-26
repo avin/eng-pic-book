@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p086-07-peanut",
+  "english": "peanut",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["арахис", "земляной орех"],
+      "meaning": "Бобовое растение, которое созревает под землёй в стручках; орехи едят жареными или используют для масла и соусов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Peanuts are cheap and easy to eat as a snack.", "ru": "Арахис — дешёвая и удобная закуска." },
+        { "en": "She spread peanut butter on her toast.", "ru": "Она намазала арахисовую пасту на тост." },
+        { "en": "Peanuts are actually legumes, not true nuts.", "ru": "Арахис на самом деле бобовые, а не настоящие орехи." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "to be paid peanuts", "ru": "получать гроши" }
+  ]
+}

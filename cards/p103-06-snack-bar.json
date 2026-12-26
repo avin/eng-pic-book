@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p103-06-snack-bar",
+  "english": "snack bar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["закусочная", "бар быстрого питания"],
+      "meaning": "Небольшое заведение, где быстро подают простые блюда, например бутерброды, пироги и напитки.",
+      "inBook": true,
+      "examples": [
+        { "en": "We grabbed a quick sandwich at the snack bar.", "ru": "Мы быстро перекусили сэндвичем в закусочной." },
+        { "en": "The snack bar at the station stays open until late.", "ru": "Закусочная на вокзале работает допоздна." },
+        { "en": "They serve hot dogs and crisps at the snack bar.", "ru": "В закусочной подают хот-доги и чипсы." }
+      ]
+    }
+  ]
+}

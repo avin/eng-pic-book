@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-18-cartilage",
+  "english": "cartilage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хрящ"],
+      "meaning": "Гибкая соединительная ткань; она покрывает концы костей в суставах и образует, например, часть носа и ушей.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cartilage cushions the joints and stops the bones rubbing together.", "ru": "Хрящ смягчает суставы и не даёт костям тереться друг о друга." },
+        { "en": "The cartilage in his knee wore away over the years.", "ru": "Хрящ в его колене со временем стёрся." },
+        { "en": "Your nose and ears are partly made of cartilage.", "ru": "Нос и уши частично состоят из хряща." }
+      ]
+    }
+  ]
+}

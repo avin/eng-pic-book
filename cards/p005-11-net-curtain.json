@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p005-11-net-curtain",
+  "english": "net curtain",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тюлевая занавеска", "тюль"],
+      "meaning": "Тонкая полупрозрачная занавеска из лёгкой ткани, которая пропускает свет, но скрывает комнату от взглядов с улицы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The net curtains let the light in but hide the room from the street.", "ru": "Тюлевые занавески пропускают свет, но скрывают комнату от улицы." },
+        { "en": "She washes the net curtains every spring.", "ru": "Она стирает тюлевые занавески каждую весну." }
+      ]
+    }
+  ]
+}

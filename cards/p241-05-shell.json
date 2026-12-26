@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-05-shell",
+  "english": "shell",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["панцирь", "скорлупа"],
+      "meaning": "Твёрдая наружная оболочка черепахи или другого животного, которая защищает тело.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tortoise pulled its head back into its shell.", "ru": "Черепаха втянула голову в панцирь." },
+        { "en": "A crab had moved into an empty shell.", "ru": "Краб поселился в пустой раковине." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["раковина"],
+      "meaning": "Твёрдый домик моллюска, который обычно находят на морском берегу; также скорлупа яйца или ореха.",
+      "examples": [
+        { "en": "She collected a pretty shell from the beach.", "ru": "Она собрала на пляже красивую ракушку." },
+        { "en": "Crack the shell of the egg carefully.", "ru": "Аккуратно разбейте скорлупу яйца." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "come out of your shell", "ru": "выйти из скорлупы, раскрыться" }
+  ]
+}

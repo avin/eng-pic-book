@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-15-audience",
+  "english": "audience",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зрительный зал", "публика", "зрители"],
+      "meaning": "Люди, которые смотрят или слушают спектакль, концерт или фильм; также сам зал, где они сидят.",
+      "inBook": true,
+      "examples": [
+        { "en": "The audience clapped loudly at the end of the concert.", "ru": "В конце концерта публика громко аплодировала." },
+        { "en": "The audience fell silent as the singer began.", "ru": "Когда певица начала петь, зрители замолчали." },
+        { "en": "Thousands of people made up the audience at the stadium.", "ru": "На стадионе зрителями были тысячи людей." }
+      ]
+    }
+  ]
+}

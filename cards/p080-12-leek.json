@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p080-12-leek",
+  "english": "leek",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лук-порей", "порей"],
+      "meaning": "Овощ семейства лука с длинным белым стеблем и широкими зелёными листьями. Его тушат в супах и рагу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Leek and potato soup is warming on a cold day.", "ru": "Суп из порея и картофеля согревает в холодный день." },
+        { "en": "Slice the leek and wash it well, as grit hides between the layers.", "ru": "Нарежьте порей и хорошо промойте: между слоями прячется песок." },
+        { "en": "Add the leeks to the pan and cook for five minutes.", "ru": "Добавьте порей на сковороду и готовьте пять минут." }
+      ]
+    }
+  ]
+}

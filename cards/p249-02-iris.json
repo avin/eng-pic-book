@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-02-iris",
+  "english": "iris",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ирис"],
+      "meaning": "Садовый цветок с мечевидными листьями и крупными цветками, чаще синего или фиолетового цвета.",
+      "inBook": true,
+      "examples": [
+        { "en": "Purple irises grew at the edge of the pond.", "ru": "У края пруда росли фиолетовые ирисы." },
+        { "en": "The irises bloom in early summer.", "ru": "Ирисы цветут в начале лета." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["радужка", "радужная оболочка"],
+      "meaning": "Цветная часть глаза вокруг зрачка; её цвет определяет цвет глаз.",
+      "examples": [
+        { "en": "The doctor looked closely at the iris of my eye.", "ru": "Врач внимательно осмотрел мою радужку." },
+        { "en": "Her irises were a deep shade of green.", "ru": "Её радужки были глубокого зелёного оттенка." }
+      ]
+    }
+  ]
+}

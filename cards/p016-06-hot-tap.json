@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-06-hot-tap",
+  "english": "hot tap",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кран горячей воды"],
+      "meaning": "Кран, из которого течёт горячая вода.",
+      "inBook": true,
+      "examples": [
+        { "en": "Turn the hot tap on slowly, or the water will scald you.", "ru": "Открывайте кран горячей воды медленно, иначе можно обвариться." },
+        { "en": "Let the hot tap run for a minute until the water is warm.", "ru": "Подержите кран горячей воды открытым минуту, пока вода не согреется." },
+        { "en": "The hot tap has been leaking since Monday.", "ru": "Кран горячей воды подтекает с понедельника." }
+      ]
+    }
+  ]
+}

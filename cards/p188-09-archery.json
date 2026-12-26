@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-09-archery",
+  "english": "archery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стрельба из лука"],
+      "meaning": "Вид спорта или занятие, при котором стреляют из лука по мишеням с определённого расстояния.",
+      "inBook": true,
+      "examples": [
+        { "en": "Archery is one of the oldest sports in the world.", "ru": "Стрельба из лука — один из древнейших видов спорта." },
+        { "en": "She has been practising archery since she was eight.", "ru": "Она занимается стрельбой из лука с восьми лет." },
+        { "en": "The archery competition takes place in the park every summer.", "ru": "Соревнования по стрельбе из лука проходят в парке каждое лето." }
+      ]
+    }
+  ]
+}

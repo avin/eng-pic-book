@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-06-leotard",
+  "english": "leotard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["костюм", "гимнастический купальник", "трико"],
+      "meaning": "Облегающий эластичный предмет одежды без рукавов и штанин, который носят гимнастки, танцовщицы и балерины.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a bright blue leotard for the competition.", "ru": "На соревнования она надела ярко-синее трико." },
+        { "en": "Dancers usually wear a leotard during rehearsals.", "ru": "Танцовщицы обычно носят трико на репетициях." }
+      ]
+    }
+  ]
+}

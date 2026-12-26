@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p218-01-sunshine",
+  "english": "sunshine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хорошая погода", "солнечная погода"],
+      "meaning": "Ясная погода с солнечным светом и теплом; также само солнечное тепло и свет.",
+      "inBook": true,
+      "examples": [
+        { "en": "We enjoyed the sunshine on the beach all afternoon.", "ru": "Весь день мы наслаждались солнечной погодой на пляже." },
+        { "en": "After weeks of rain, the sunshine felt wonderful.", "ru": "После недель дождей солнечный свет казался чудесным." },
+        { "en": "Let's sit in the garden while there is sunshine.", "ru": "Давай посидим в саду, пока светит солнце." }
+      ]
+    }
+  ]
+}

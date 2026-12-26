@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-07-halter",
+  "english": "halter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["недоуздок"],
+      "meaning": "Ремённая сбруя, которую надевают на голову лошади, чтобы её можно было вести или привязать; без удил.",
+      "inBook": true,
+      "examples": [
+        { "en": "The groom led the horse by its halter.", "ru": "Конюх повёл лошадь за недоуздок." },
+        { "en": "Tie the halter to the fence before you brush the horse.", "ru": "Привяжи недоуздок к ограде, прежде чем чистить лошадь." }
+      ]
+    }
+  ]
+}

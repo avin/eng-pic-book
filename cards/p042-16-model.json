@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-16-model",
+  "english": "model",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["макет", "модель"],
+      "meaning": "Уменьшенная копия здания, машины или другого объекта, которую делают для показа или изучения.",
+      "inBook": true,
+      "examples": [
+        { "en": "The architect showed us a model of the new school.", "ru": "Архитектор показал нам макет новой школы." },
+        { "en": "He builds model aeroplanes in his spare time.", "ru": "В свободное время он собирает модели самолётов." },
+        { "en": "She made a clay model of a horse for the exhibition.", "ru": "Она вылепила из глины модель лошади для выставки." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["модель", "манекенщица"],
+      "meaning": "Человек, который позирует фотографам или демонстрирует одежду на показах мод и в рекламе.",
+      "examples": [
+        { "en": "She works as a model for a clothes shop.", "ru": "Она работает моделью в магазине одежды." },
+        { "en": "The model walked down the catwalk in a long silk dress.", "ru": "Модель прошла по подиуму в длинном шёлковом платье." }
+      ]
+    }
+  ]
+}

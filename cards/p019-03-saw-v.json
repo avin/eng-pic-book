@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-03-saw-v",
+  "english": "saw (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["пилить"],
+      "meaning": "Резать дерево, металл или другой материал зубчатой пилой.",
+      "inBook": true,
+      "examples": [
+        { "en": "Saw the plank along the pencil line.", "ru": "Распилите доску по линии, отмеченной карандашом." },
+        { "en": "He sawed the dead branch off the old apple tree.", "ru": "Он отпилил сухую ветку старой яблони." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пила"],
+      "meaning": "Ручной или механический инструмент с зубчатым полотном для резки дерева и других материалов.",
+      "examples": [
+        { "en": "Hand me the saw, please.", "ru": "Передай мне, пожалуйста, пилу." },
+        { "en": "This saw has blunt teeth, so it struggles with oak.", "ru": "Этой пилой трудно пилить дуб: зубья затупились." }
+      ]
+    }
+  ]
+}

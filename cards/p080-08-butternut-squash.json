@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p080-08-butternut-squash",
+  "english": "butternut squash",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тыква-горлянка", "мускатная тыква"],
+      "meaning": "Тыква грушевидной формы с гладкой бежевой кожурой и сладкой оранжевой мякотью. Её запекают, варят в супах или делают из неё пюре.",
+      "inBook": true,
+      "examples": [
+        { "en": "Roast the butternut squash with a little olive oil and thyme.", "ru": "Запеките тыкву-горлянку с оливковым маслом и тимьяном." },
+        { "en": "Butternut squash makes a lovely, creamy autumn soup.", "ru": "Из тыквы-горлянки получается нежный кремовый осенний суп." },
+        { "en": "Peel the squash and cut it into small cubes.", "ru": "Очистите тыкву и нарежьте её мелкими кубиками." }
+      ]
+    }
+  ]
+}

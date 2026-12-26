@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p092-06-peppercorn",
+  "english": "peppercorn",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чёрный перец горошком", "перчинка"],
+      "meaning": "Целая высушенная ягода перца, твёрдая как горошина; её кладут в маринады и бульоны или молотят в перечной мельнице.",
+      "inBook": true,
+      "examples": [
+        { "en": "Crush a few peppercorns over the steak.", "ru": "Раздавите несколько горошин перца над стейком." },
+        { "en": "Add six peppercorns to the stock for extra flavour.", "ru": "Добавьте в бульон шесть горошин перца для лучшего вкуса." },
+        { "en": "The pepper mill grinds fresh peppercorns for the salad.", "ru": "Перечная мельница перемалывает свежий перец горошком для салата." }
+      ]
+    }
+  ]
+}

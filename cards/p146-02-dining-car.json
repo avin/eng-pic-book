@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p146-02-dining-car",
+  "english": "dining car",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вагон-ресторан"],
+      "meaning": "Вагон поезда, где пассажиры могут поесть и выпить за столиками.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had lunch in the dining car as the train crossed the hills.", "ru": "Мы пообедали в вагоне-ресторане, пока поезд ехал через холмы." },
+        { "en": "The dining car serves breakfast until ten o'clock.", "ru": "В вагоне-ресторане завтрак подают до десяти часов." },
+        { "en": "Let's go to the dining car for a cup of tea.", "ru": "Пойдём в вагон-ресторан выпьем чаю." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p157-11-sculpture",
+  "english": "sculpture",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["статуя", "скульптура"],
+      "meaning": "Объёмное произведение искусства, вырезанное, отлитое или вылепленное из камня, металла, дерева или другого материала.",
+      "inBook": true,
+      "examples": [
+        { "en": "A bronze sculpture stands in the middle of the square.", "ru": "Бронзовая статуя стоит посреди площади." },
+        { "en": "The museum has a sculpture garden with modern works.", "ru": "В музее есть сад скульптур с современными работами." },
+        { "en": "She spent years carving a wooden sculpture of a horse.", "ru": "Она несколько лет вырезала деревянную скульптуру лошади." }
+      ]
+    }
+  ]
+}

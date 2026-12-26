@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-12-hedgehog",
+  "english": "hedgehog",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ёж"],
+      "meaning": "Маленький ночной зверёк, покрытый острыми иглами; при опасности сворачивается в колючий клубок.",
+      "inBook": true,
+      "examples": [
+        { "en": "The hedgehog rolled into a ball when the dog came near.", "ru": "Ёж свернулся в клубок, когда подбежала собака." },
+        { "en": "We left a bowl of water for the hedgehog in the garden.", "ru": "Мы оставили в саду миску с водой для ежа." },
+        { "en": "A hedgehog came out to look for slugs after dark.", "ru": "После наступления темноты ёж вышел искать слизней." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p180-01-handball",
+  "english": "handball",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гандбольный мяч", "гандбол"],
+      "meaning": "Мяч для игры в гандбол; также название командной игры, в которой мяч бросают руками в ворота.",
+      "inBook": true,
+      "examples": [
+        { "en": "The handball was smaller than I expected.", "ru": "Гандбольный мяч оказался меньше, чем я ожидал." },
+        { "en": "We play handball in the school gym on Fridays.", "ru": "По пятницам мы играем в гандбол в школьном спортзале." },
+        { "en": "She threw the handball hard into the top corner.", "ru": "Она сильно бросила гандбольный мяч в верхний угол." }
+      ]
+    }
+  ]
+}

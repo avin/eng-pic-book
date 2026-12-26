@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p120-11-ice-cream",
+  "english": "ice cream",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "мороженое"
+      ],
+      "meaning": "Сладкий замороженный десерт из молока или сливок с сахаром и ароматизаторами.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Let's buy an ice cream from the van.",
+          "ru": "Давайте купим мороженое у фургончика."
+        },
+        {
+          "en": "She had chocolate ice cream for pudding.",
+          "ru": "На десерт она ела шоколадное мороженое."
+        },
+        {
+          "en": "Ice cream melts quickly on a hot day.",
+          "ru": "Мороженое быстро тает в жаркий день."
+        }
+      ]
+    }
+  ]
+}

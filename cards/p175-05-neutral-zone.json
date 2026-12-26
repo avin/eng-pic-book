@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p175-05-neutral-zone",
+  "english": "neutral zone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["средняя зона", "нейтральная зона"],
+      "meaning": "Центральная часть площадки между двумя синими линиями, где ни одна из команд не имеет преимущества и шайба переходит от одной команды к другой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The puck spent most of the game in the neutral zone.", "ru": "Большую часть матча шайба находилась в средней зоне." },
+        { "en": "The defenders stopped the attack at the edge of the neutral zone.", "ru": "Защитники остановили атаку на границе средней зоны." }
+      ]
+    }
+  ]
+}

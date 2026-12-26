@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-12-sharpening-stone",
+  "english": "sharpening stone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["точильный камень"],
+      "meaning": "Брусок из абразивного материала, которым затачивают лезвия ножей, долот и других инструментов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a sharpening stone to sharpen the kitchen knife.", "ru": "Наточите кухонный нож на точильном камне." },
+        { "en": "Soak the sharpening stone in water for ten minutes.", "ru": "Замочите точильный камень в воде на десять минут." },
+        { "en": "He keeps a sharpening stone in his workshop.", "ru": "Он держит точильный камень в своей мастерской." }
+      ]
+    }
+  ]
+}

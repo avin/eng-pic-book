@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p140-07-vintage",
+  "english": "vintage",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["антикварный автомобиль", "старинный автомобиль"],
+      "meaning": "Старый автомобиль, сделанный обычно в первой половине XX века и ценимый коллекционерами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rally was full of beautiful vintages from the 1930s.", "ru": "На ралли было много красивых старинных автомобилей тридцатых годов." },
+        { "en": "He spends his weekends restoring a vintage he bought at auction.", "ru": "Все выходные он реставрирует старинный автомобиль, купленный на аукционе." },
+        { "en": "Owning a vintage is expensive, but very rewarding.", "ru": "Владеть антикварным автомобилем дорого, но это очень увлекательно." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["винтажный", "старинный"],
+      "meaning": "Старинный, из прошлой эпохи, но ценимый за качество и стиль; о вещах, одежде, мебели.",
+      "examples": [
+        { "en": "She wears a vintage dress from the sixties.", "ru": "Она носит винтажное платье шестидесятых годов." },
+        { "en": "I found a vintage lamp at the flea market.", "ru": "На блошином рынке я нашёл старинную лампу." },
+        { "en": "The café has vintage posters on every wall.", "ru": "На каждой стене в кафе висят старинные плакаты." }
+      ]
+    }
+  ]
+}

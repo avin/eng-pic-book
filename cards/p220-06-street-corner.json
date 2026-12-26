@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p220-06-street-corner",
+  "english": "street corner",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["угол улицы"],
+      "meaning": "Место, где одна улица пересекается с другой, обычно у здания или перекрёстка.",
+      "inBook": true,
+      "examples": [
+        { "en": "They met on the street corner by the bus stop.", "ru": "Они встретились на углу улицы у автобусной остановки." },
+        { "en": "A newspaper seller stood on the street corner every morning.", "ru": "Каждое утро на углу улицы стоял продавец газет." }
+      ]
+    }
+  ]
+}

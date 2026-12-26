@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-15-lapel",
+  "english": "lapel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лацкан"],
+      "meaning": "Отворот на груди пиджака или пальто, отогнутый от воротника вниз к пуговицам.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pinned a small badge to his lapel.", "ru": "Он приколол значок к лацкану." },
+        { "en": "The lapels of the jacket are wide and smart.", "ru": "Лацканы пиджака широкие и элегантные." },
+        { "en": "She straightened his lapel before the photo.", "ru": "Перед фотографией она поправила ему лацкан." }
+      ]
+    }
+  ]
+}

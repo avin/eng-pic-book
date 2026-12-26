@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-09-tape-measure",
+  "english": "tape measure",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рулетка"],
+      "meaning": "Гибкая измерительная лента, намотанная на катушку в корпусе, которой измеряют длину и расстояния.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a tape measure to check the width of the window.", "ru": "Измерьте ширину окна рулеткой." },
+        { "en": "He pulled out the tape measure and marked the wall.", "ru": "Он вытянул рулетку и отметил место на стене." },
+        { "en": "Always keep a tape measure in your pocket when you shop for furniture.", "ru": "Всегда носите рулетку в кармане, когда выбираете мебель." }
+      ]
+    }
+  ]
+}

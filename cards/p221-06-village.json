@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p221-06-village",
+  "english": "village",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["деревня"],
+      "meaning": "Небольшой населённый пункт в сельской местности, где живёт меньше людей, чем в городе.",
+      "inBook": true,
+      "examples": [
+        { "en": "My grandparents live in a village near the coast.", "ru": "Мои бабушка и дедушка живут в деревне у побережья." },
+        { "en": "Everyone in the village knows each other.", "ru": "Все в деревне знают друг друга." }
+      ]
+    }
+  ]
+}

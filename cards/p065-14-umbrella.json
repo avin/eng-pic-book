@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-14-umbrella",
+  "english": "umbrella",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зонтик", "зонт"],
+      "meaning": "Складная или раскладная штука на ручке, которую держат над головой, чтобы не промокнуть под дождём или не обгореть на солнце.",
+      "inBook": true,
+      "examples": [
+        { "en": "Take an umbrella, it might rain later.", "ru": "Возьми зонтик, позже может пойти дождь." },
+        { "en": "She opened her umbrella as soon as it started to pour.", "ru": "Как только начался ливень, она раскрыла зонтик." }
+      ]
+    }
+  ]
+}

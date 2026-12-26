@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-12-tiller",
+  "english": "tiller",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["румпель", "руль"],
+      "meaning": "Рычаг, закреплённый на руле лодки или яхты; рулевой поворачивает им судно.",
+      "inBook": true,
+      "examples": [
+        { "en": "The helmsman pushed the tiller to the left to turn the boat.", "ru": "Рулевой отвёл румпель влево, чтобы повернуть лодку." },
+        { "en": "Keep one hand on the tiller and the other on the sheet.", "ru": "Держите одну руку на румпеле, а другой — на шкоте." },
+        { "en": "The tiller turns the rudder at the back of the boat.", "ru": "Румпель поворачивает руль на корме лодки." }
+      ]
+    }
+  ]
+}

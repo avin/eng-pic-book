@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-05-periscope",
+  "english": "periscope",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перископ"],
+      "meaning": "Длинная труба с зеркалами или линзами, которая позволяет видеть предметы над водой из-под воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sailor looked through the periscope.", "ru": "Матрос посмотрел в перископ." },
+        { "en": "Through the periscope, they could see the coast.", "ru": "В перископ они видели берег." }
+      ]
+    }
+  ]
+}

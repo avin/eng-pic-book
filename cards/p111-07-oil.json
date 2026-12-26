@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p111-07-oil",
+  "english": "oil",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["масло"],
+      "meaning": "Жидкость, которую получают из растений или животных. Её используют для жарки, заправок и приготовления блюд.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fry the onions in a little olive oil.", "ru": "Обжарьте лук на небольшом количестве оливкового масла." },
+        { "en": "This salad dressing is made with oil and vinegar.", "ru": "Эта заправка для салата сделана из масла и уксуса." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["смазывать"],
+      "meaning": "Покрывать поверхность маслом или смазкой, чтобы она не прилипала или не скрипела.",
+      "examples": [
+        { "en": "Oil the hinges so the door stops squeaking.", "ru": "Смажьте петли, чтобы дверь перестала скрипеть." },
+        { "en": "Lightly oil the baking tray before you add the dough.", "ru": "Слегка смажьте противень маслом перед тем, как класть тесто." }
+      ]
+    }
+  ]
+}

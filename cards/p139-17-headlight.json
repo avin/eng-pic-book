@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-17-headlight",
+  "english": "headlight",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фара"],
+      "meaning": "Яркий фонарь спереди машины, который освещает дорогу в темноте.",
+      "inBook": true,
+      "examples": [
+        { "en": "Turn on your headlights when it gets dark.", "ru": "Включайте фары, когда стемнеет." },
+        { "en": "One of the headlights was broken.", "ru": "Одна из фар была разбита." },
+        { "en": "A deer stood in the road, lit up by our headlights.", "ru": "Посреди дороги стоял олень, освещённый нашими фарами." }
+      ]
+    }
+  ]
+}

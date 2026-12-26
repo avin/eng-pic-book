@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-11-stabilizing-fin",
+  "english": "stabilizing fin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стабилизатор"],
+      "meaning": "Неподвижная пластина на хвосте ракеты или снаряда, которая помогает ему лететь прямо и не вращаться.",
+      "inBook": true,
+      "examples": [
+        { "en": "The stabilizing fins keep the rocket on course.", "ru": "Стабилизаторы удерживают ракету на курсе." },
+        { "en": "Two stabilizing fins were bent during the landing.", "ru": "Два стабилизатора погнулись во время посадки." },
+        { "en": "The missile has four stabilizing fins at its tail.", "ru": "У ракеты четыре стабилизатора в хвостовой части." }
+      ]
+    }
+  ]
+}

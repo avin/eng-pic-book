@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p196-03-uppercut",
+  "english": "uppercut",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["апперкот"],
+      "meaning": "Мощный удар снизу вверх, который наносят согнутой рукой по подбородку или корпусу соперника.",
+      "inBook": true,
+      "examples": [
+        { "en": "He landed a powerful uppercut to the chin.", "ru": "Он нанёс мощный апперкот в подбородок." },
+        { "en": "The uppercut knocked his opponent off balance.", "ru": "Апперкот выбил соперника из равновесия." },
+        { "en": "Keep your elbow tucked in when you throw an uppercut.", "ru": "Прижимай локоть к телу, когда наносишь апперкот." }
+      ]
+    }
+  ]
+}

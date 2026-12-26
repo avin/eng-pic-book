@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-05-horn",
+  "english": "horn",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клаксон", "сигнальный гудок"],
+      "meaning": "Устройство в автомобиле, которое издаёт громкий звук, чтобы предупредить других водителей или пешеходов.",
+      "inBook": true,
+      "examples": [
+        { "en": "He sounded the horn to warn the cyclist.", "ru": "Он нажал на клаксон, чтобы предупредить велосипедиста." },
+        { "en": "Don't use your horn in the residential street after midnight.", "ru": "Не сигналь клаксоном на жилой улице после полуночи." },
+        { "en": "The horn on the old van was so loud that everyone jumped.", "ru": "Клаксон на старом фургоне был так громок, что все вздрогнули." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["валторна"],
+      "meaning": "Духовой музыкальный инструмент с длинной изогнутой медной трубкой и широким раструбом.",
+      "examples": [
+        { "en": "My daughter plays the horn in the school orchestra.", "ru": "Моя дочь играет на валторне в школьном оркестре." },
+        { "en": "The horn section played a loud, cheerful melody.", "ru": "Группа валторн сыграла громкую весёлую мелодию." },
+        { "en": "He bought a secondhand horn from a music shop.", "ru": "Он купил подержанную валторну в музыкальном магазине." }
+      ]
+    }
+  ]
+}

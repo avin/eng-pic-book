@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p112-06-side-order",
+  "english": "side order",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гарнир"],
+      "meaning": "Небольшая порция дополнительного блюда, которую заказывают отдельно к основному, например картофель или салат.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like a side order of onion rings, please.", "ru": "Мне, пожалуйста, порцию луковых колец в качестве гарнира." },
+        { "en": "The burger comes without chips, so we ordered a side order.", "ru": "Бургер подают без картошки, поэтому мы заказали гарнир отдельно." },
+        { "en": "Would you like a side order of green beans with that?", "ru": "Хотите к этому гарнир из стручковой фасоли?" }
+      ]
+    }
+  ]
+}

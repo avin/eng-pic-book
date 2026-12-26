@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-03-half-back",
+  "english": "half back",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["полузащитник"],
+      "meaning": "Игрок, который играет в середине поля между нападающими и защитниками и помогает и атаке, и обороне.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our half back won the ball and passed it forward.", "ru": "Наш полузащитник отобрал мяч и отдал его вперёд." },
+        { "en": "He is a skilful half back with great vision.", "ru": "Он умелый полузащитник с отличным видением поля." }
+      ]
+    }
+  ],
+  "note": "В современном английском чаще говорят midfielder."
+}

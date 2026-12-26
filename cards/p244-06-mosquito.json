@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-06-mosquito",
+  "english": "mosquito",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["комар"],
+      "meaning": "Мелкое насекомое с длинным хоботком и тонкими ногами; самки кусают людей и животных и пьют их кровь.",
+      "inBook": true,
+      "examples": [
+        { "en": "A mosquito bit me on the arm last night.", "ru": "Прошлой ночью комар укусил меня за руку." },
+        { "en": "Mosquitoes are most active in the evening.", "ru": "Комары особенно активны вечером." },
+        { "en": "We put a net over the bed to keep mosquitoes away.", "ru": "Мы повесили над кроватью сетку, чтобы не пускать комаров." }
+      ]
+    }
+  ]
+}

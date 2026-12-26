@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-05-peanuts",
+  "english": "peanuts",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["арахис", "арахисовые орехи"],
+      "meaning": "Плоды растения, которое созревает под землёй. Арахис солят и подают как закуску, в том числе в пабах и барах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A bowl of salted peanuts sat on the bar.", "ru": "На барной стойке стояла миска солёного арахиса." },
+        { "en": "He spilled peanuts all over the floor.", "ru": "Он рассыпал арахис по всему полу." }
+      ]
+    }
+  ]
+}

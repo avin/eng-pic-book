@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-05-flag",
+  "english": "flag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["флажок"],
+      "meaning": "В гольфе — маленький флажок на длинном древке, который втыкают в лунку и который показывает её положение издалека.",
+      "inBook": true,
+      "examples": [
+        { "en": "Aim at the flag, not the bunker.", "ru": "Целься в флажок, а не в песчаную ловушку." },
+        { "en": "The red flag marks the hole from far away.", "ru": "Красный флажок издалека отмечает лунку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["флаг"],
+      "meaning": "Кусок ткани с символикой страны, организации или команды, который вывешивают на флагштоке.",
+      "examples": [
+        { "en": "The flag of the country flew above the school.", "ru": "Флаг страны развевался над школой." },
+        { "en": "Every house on the street had a flag for the wedding.", "ru": "На каждом доме улицы к свадьбе висел флаг." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-09-desk",
+  "english": "desk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["парта"],
+      "meaning": "Стол, за которым сидят ученики в классе; обычно с откидной крышкой для тетрадей и книг.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sit down at your desk and open your book.", "ru": "Сядь за парту и открой книгу." },
+        { "en": "Somebody has carved their name into the desk.", "ru": "Кто-то вырезал своё имя на парте." },
+        { "en": "Keep your desk tidy before the test.", "ru": "Держи парту в порядке перед контрольной." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["письменный стол", "стол"],
+      "meaning": "Стол для работы, письма или учёбы, обычно дома или в офисе.",
+      "examples": [
+        { "en": "She keeps her pens in the top drawer of her desk.", "ru": "Она держит ручки в верхнем ящике своего письменного стола." },
+        { "en": "He works at a desk by the window.", "ru": "Он работает за столом у окна." },
+        { "en": "The lamp on my desk is broken.", "ru": "Лампа на моём письменном столе сломалась." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p177-10-number",
+  "english": "number",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["номер"],
+      "meaning": "Цифра или набор цифр, которым обозначают игрока, дом, телефон или другой предмет.",
+      "inBook": true,
+      "examples": [
+        { "en": "What number is on your shirt?", "ru": "Какой номер у тебя на футболке?" },
+        { "en": "Write your phone number here, please.", "ru": "Пожалуйста, напишите здесь свой номер телефона." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["число", "количество"],
+      "meaning": "Числовое значение или количество предметов и людей.",
+      "examples": [
+        { "en": "A large number of people came to the match.", "ru": "На матч пришло большое количество людей." },
+        { "en": "The number of students in the class has grown.", "ru": "Количество учеников в классе выросло." }
+      ]
+    }
+  ]
+}

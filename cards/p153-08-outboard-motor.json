@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-08-outboard-motor",
+  "english": "outboard motor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подвесной мотор"],
+      "meaning": "Мотор, который крепится снаружи к корме лодки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The outboard motor started on the third pull.", "ru": "Подвесной мотор завёлся с третьей попытки." },
+        { "en": "He bought a new outboard motor for the dinghy.", "ru": "Он купил новый подвесной мотор для лодки." }
+      ]
+    }
+  ]
+}

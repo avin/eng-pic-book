@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p206-09-aerobics",
+  "english": "aerobics",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "аэробика"
+      ],
+      "meaning": "Комплекс динамических упражнений, обычно под музыку, для выносливости и работы сердца.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She goes to aerobics classes on Tuesday evenings.",
+          "ru": "По вторникам вечером она ходит на занятия аэробикой."
+        },
+        {
+          "en": "Aerobics is a fun way to burn calories.",
+          "ru": "Аэробика — весёлый способ сжечь калории."
+        },
+        {
+          "en": "The aerobics instructor counted the moves over the loud music.",
+          "ru": "Инструктор по аэробике считал движения под громкую музыку."
+        }
+      ]
+    }
+  ]
+}

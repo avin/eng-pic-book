@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p090-01-lentils",
+  "english": "lentils",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чечевица"],
+      "meaning": "Мелкие плоские бобовые семена, которые быстро варятся и используются в супах, карри и салатах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Red lentils cook in about twenty minutes.", "ru": "Красная чечевица готовится около двадцати минут." },
+        { "en": "She made a warming soup with lentils and carrots.", "ru": "Она сварила согревающий суп с чечевицей и морковью." },
+        { "en": "Lentils are a cheap source of protein.", "ru": "Чечевица — недорогой источник белка." }
+      ]
+    }
+  ]
+}

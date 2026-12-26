@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p023-04-gardening-gloves",
+  "english": "gardening gloves",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["садовые перчатки"],
+      "meaning": "Прочные перчатки для работы в саду, которые защищают руки от земли, шипов и мозолей.",
+      "inBook": true,
+      "examples": [
+        { "en": "Always wear gardening gloves when you handle thorny roses.", "ru": "Всегда надевайте садовые перчатки, когда работаете с колючими розами." },
+        { "en": "I bought a new pair of gardening gloves yesterday.", "ru": "Вчера я купил новую пару садовых перчаток." },
+        { "en": "Her gardening gloves are covered in mud.", "ru": "Её садовые перчатки все в грязи." }
+      ]
+    }
+  ]
+}

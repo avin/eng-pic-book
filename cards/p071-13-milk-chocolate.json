@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p071-13-milk-chocolate",
+  "english": "milk chocolate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["молочный шоколад"],
+      "meaning": "Сладкий шоколад с добавлением молока; самый распространённый вид шоколада, светло-коричневого цвета.",
+      "inBook": true,
+      "examples": [
+        { "en": "The kids love milk chocolate more than dark chocolate.", "ru": "Дети любят молочный шоколад больше, чем тёмный." },
+        { "en": "Milk chocolate melts quickly in your hand.", "ru": "Молочный шоколад быстро тает в руке." },
+        { "en": "I always pick the milk chocolate from the selection box.", "ru": "Из набора конфет я всегда выбираю молочный шоколад." }
+      ]
+    }
+  ]
+}

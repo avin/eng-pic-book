@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p126-08-greetings-card",
+  "english": "greetings card",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поздравительная открытка"],
+      "meaning": "Открытка с поздравлением, которую дарят или посылают к празднику, дню рождения или другому событию.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sent me a greetings card for my birthday.", "ru": "Она прислала мне поздравительную открытку на день рождения." },
+        { "en": "He bought a greetings card for his mum’s anniversary.", "ru": "Он купил поздравительную открытку к годовщине своей мамы." },
+        { "en": "Please write a short message inside the greetings card.", "ru": "Пожалуйста, напишите короткое сообщение внутри поздравительной открытки." }
+      ]
+    }
+  ]
+}

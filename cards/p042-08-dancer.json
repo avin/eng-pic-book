@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-08-dancer",
+  "english": "dancer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["балерина", "танцор", "танцовщица"],
+      "meaning": "Человек, который танцует, часто на сцене или в балете как профессия.",
+      "inBook": true,
+      "examples": [
+        { "en": "The dancer spun across the stage in a red dress.", "ru": "Балерина закружилась по сцене в красном платье." },
+        { "en": "My daughter wants to be a dancer and goes to classes twice a week.", "ru": "Моя дочь хочет стать танцовщицей и ходит на занятия дважды в неделю." },
+        { "en": "The dancers rehearsed the routine for three hours.", "ru": "Танцоры репетировали номер три часа." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-12-trefoil",
+  "english": "trefoil",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трилистник"],
+      "meaning": "Декоративный мотив из трёх дуг, похожий на лист клевера; часто встречается в готических окнах и узорах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The window is decorated with a carved trefoil at the top.", "ru": "Окно украшено резным трилистником наверху." },
+        { "en": "A trefoil pattern runs along the wall of the chapel.", "ru": "Узор из трилистников тянется по стене часовни." }
+      ]
+    }
+  ]
+}

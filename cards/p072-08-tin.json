@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-08-tin",
+  "english": "tin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жестяная банка", "консервная банка"],
+      "meaning": "Металлическая банка с крышкой; для хранения печенья или чая, а также для консервов.",
+      "inBook": true,
+      "examples": [
+        { "en": "The biscuits came in a decorative tin.", "ru": "Печенье было в красивой жестяной банке." },
+        { "en": "Open the tin of tomatoes and add them to the pan.", "ru": "Откройте банку с томатами и добавьте их на сковороду." },
+        { "en": "She keeps her tea in an old tin.", "ru": "Чай она хранит в старой жестяной банке." }
+      ]
+    }
+  ]
+}

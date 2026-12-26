@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p109-06-glass",
+  "english": "glass",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "бокал",
+        "стакан"
+      ],
+      "meaning": "Посуда для напитков из стекла, обычно с ножкой или без неё. Также так называют и само налитое в неё.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She raised her glass and made a toast.",
+          "ru": "Она подняла бокал и произнесла тост."
+        },
+        {
+          "en": "A glass of red wine, please.",
+          "ru": "Бокал красного вина, пожалуйста."
+        },
+        {
+          "en": "The waiter poured sparkling water into my glass.",
+          "ru": "Официант налил газированную воду в мой стакан."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "стекло"
+      ],
+      "meaning": "Твёрдый прозрачный материал, из которого делают окна, посуду и зеркала.",
+      "examples": [
+        {
+          "en": "The window is made of thick glass.",
+          "ru": "Окно сделано из толстого стекла."
+        },
+        {
+          "en": "Be careful, there is broken glass on the floor.",
+          "ru": "Осторожно, на полу битое стекло."
+        },
+        {
+          "en": "The bottle is made of green glass.",
+          "ru": "Эта бутылка сделана из зелёного стекла."
+        }
+      ]
+    }
+  ]
+}

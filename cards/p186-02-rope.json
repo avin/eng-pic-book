@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-02-rope",
+  "english": "rope",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скакалка"],
+      "meaning": "Короткая верёвка с ручками на концах, через которую прыгают, вращая её над головой. Упражнение с ней входит в художественную гимнастику.",
+      "inBook": true,
+      "examples": [
+        { "en": "She skipped with a rope for ten minutes.", "ru": "Она десять минут прыгала со скакалкой." },
+        { "en": "The boys were turning the rope for their friends.", "ru": "Мальчики крутили скакалку для своих друзей." },
+        { "en": "She bought a new rope to use in the park.", "ru": "Она купила новую скакалку для занятий в парке." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["верёвка", "канат"],
+      "meaning": "Прочный толстый шнур из скрученных волокон, который используют для связывания, подъёма и буксировки.",
+      "examples": [
+        { "en": "Tie the boat to the post with a rope.", "ru": "Привяжи лодку к столбу верёвкой." },
+        { "en": "The climber held tightly to the rope.", "ru": "Альпинист крепко держался за верёвку." },
+        { "en": "We used a thick rope to pull the car out of the mud.", "ru": "Мы вытащили машину из грязи толстым канатом." }
+      ]
+    }
+  ]
+}

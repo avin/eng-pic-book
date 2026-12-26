@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p168-10-surfing",
+  "english": "surfing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сёрфинг"],
+      "meaning": "Катание на волнах на доске для сёрфинга; обычно это делают в море, недалеко от берега.",
+      "inBook": true,
+      "examples": [
+        { "en": "Surfing is very popular on the beaches of Cornwall.", "ru": "Сёрфинг очень популярен на пляжах Корнуолла." },
+        { "en": "My brother is learning surfing with an instructor this summer.", "ru": "Этим летом мой брат учится сёрфингу с инструктором." }
+      ]
+    }
+  ]
+}

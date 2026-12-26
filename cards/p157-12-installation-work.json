@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p157-12-installation-work",
+  "english": "installation work",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["инсталляция"],
+      "meaning": "Художественная работа, которая занимает целое пространство комнаты и состоит из предметов, света или звука, через которые зритель проходит внутрь.",
+      "inBook": true,
+      "examples": [
+        { "en": "The artist's installation fills the whole gallery.", "ru": "Инсталляция художника занимает всю галерею." },
+        { "en": "Visitors can walk inside the installation work made of mirrors.", "ru": "Посетители могут зайти внутрь инсталляции из зеркал." },
+        { "en": "The installation work was created for the city's arts festival.", "ru": "Инсталляция создана для городского фестиваля искусств." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p208-04-saturn",
+  "english": "Saturn",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Сатурн"],
+      "meaning": "Шестая планета от Солнца, знаменитая широкими кольцами из льда и камня.",
+      "inBook": true,
+      "examples": [
+        { "en": "Saturn is famous for its beautiful rings.", "ru": "Сатурн знаменит своими красивыми кольцами." },
+        { "en": "Saturn is a gas giant, much bigger than the Earth.", "ru": "Сатурн — газовый гигант, намного больше Земли." },
+        { "en": "Saturn has more than a hundred moons.", "ru": "У Сатурна больше ста спутников." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p126-05-customer",
+  "english": "customer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "клиент",
+        "покупатель"
+      ],
+      "meaning": "Человек, который пользуется услугами банка, магазина или другого заведения или покупает там товары.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The customer asked for a higher limit on her card.",
+          "ru": "Клиентка попросила повысить лимит по её карте."
+        },
+        {
+          "en": "The shop assistant served the next customer in the queue.",
+          "ru": "Продавец обслужил следующего покупателя в очереди."
+        },
+        {
+          "en": "Our regular customers get a discount every month.",
+          "ru": "Наши постоянные клиенты получают скидку каждый месяц."
+        }
+      ]
+    }
+  ]
+}

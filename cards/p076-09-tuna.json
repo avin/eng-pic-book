@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p076-09-tuna",
+  "english": "tuna",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тунец"],
+      "meaning": "Крупная морская рыба с плотным розовым мясом. Её продают свежей, а также консервированной в масле или в собственном соку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Tuna and sweetcorn is a classic sandwich filling.", "ru": "Тунец с кукурузой — классическая начинка для бутербродов." },
+        { "en": "Tinned tuna is cheap and keeps for years in the cupboard.", "ru": "Консервированный тунец дешёвый и хранится годами в шкафу." },
+        { "en": "Seared tuna with sesame seeds is a favourite starter.", "ru": "Тунец с кунжутом, обжаренный снаружи, — любимая закуска." }
+      ]
+    }
+  ]
+}

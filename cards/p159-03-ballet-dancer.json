@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p159-03-ballet-dancer",
+  "english": "ballet dancer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["артист балета", "балерина", "балетный танцовщик"],
+      "meaning": "Танцовщик или танцовщица, которые профессионально исполняют классический балет на сцене.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ballet dancer leapt across the stage.", "ru": "Артист балета прыгнул через всю сцену." },
+        { "en": "Many ballet dancers start training when they are young.", "ru": "Многие артисты балета начинают заниматься в детстве." },
+        { "en": "The ballet dancer took a bow at the end of the performance.", "ru": "В конце спектакля артист балета поклонился публике." }
+      ]
+    }
+  ]
+}

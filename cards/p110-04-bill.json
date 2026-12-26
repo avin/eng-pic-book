@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p110-04-bill",
+  "english": "bill",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "счёт"
+      ],
+      "meaning": "Документ с перечнем блюд и напитков и общей суммой, которую гость должен заплатить в ресторане или баре. Официант приносит его к столу.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Could we have the bill, please?",
+          "ru": "Можно счёт, пожалуйста?"
+        },
+        {
+          "en": "The bill came to forty pounds with the service charge.",
+          "ru": "Счёт составил сорок фунтов с учётом обслуживания."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском в ресторане говорят bill, в американском — check."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p077-03-oyster",
+  "english": "oyster",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["устрица"],
+      "meaning": "Морской моллюск в твёрдой раковине. Устрицы часто едят сырыми, с лимоном, и считают деликатесом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Oysters are often eaten raw with a squeeze of lemon.", "ru": "Устриц часто едят сырыми, с каплей лимонного сока." },
+        { "en": "We ordered a dozen oysters and a glass of white wine.", "ru": "Мы заказали дюжину устриц и бокал белого вина." },
+        { "en": "The oyster beds in the bay are protected by law.", "ru": "Устричные банки в заливе охраняются законом." }
+      ]
+    }
+  ]
+}

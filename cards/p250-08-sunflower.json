@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-08-sunflower",
+  "english": "sunflower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подсолнечник", "подсолнух"],
+      "meaning": "Высокое растение с огромным жёлтым цветком, похожим на солнце; из его семян делают масло.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sunflowers in the field all turned towards the sun.", "ru": "Подсолнухи в поле все поворачивались к солнцу." },
+        { "en": "Sunflowers can grow taller than a grown man.", "ru": "Подсолнечник может вырасти выше взрослого человека." },
+        { "en": "She bought a bag of sunflower seeds for the birds.", "ru": "Она купила пакет семечек подсолнечника для птиц." }
+      ]
+    }
+  ]
+}

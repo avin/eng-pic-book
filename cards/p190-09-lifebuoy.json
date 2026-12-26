@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-09-lifebuoy",
+  "english": "lifebuoy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "спасательный круг"
+      ],
+      "meaning": "Плавучее кольцо из пробки или пены, которое бросают человеку, упавшему в воду, чтобы он мог за него держаться.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Throw the lifebuoy to the man in the water!",
+          "ru": "Бросьте спасательный круг человеку в воде!"
+        },
+        {
+          "en": "A red lifebuoy hung on the wall next to the deck door.",
+          "ru": "Красный спасательный круг висел на стене рядом с дверью на палубу."
+        },
+        {
+          "en": "He grabbed the lifebuoy and held on until the boat came.",
+          "ru": "Он схватился за спасательный круг и держался, пока не пришла лодка."
+        }
+      ]
+    }
+  ]
+}

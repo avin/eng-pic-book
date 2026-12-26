@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p144-06-bus-ticket",
+  "english": "bus ticket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["автобусный билет"],
+      "meaning": "Билет на проезд в автобусе; его обычно покупают у водителя или в приложении при посадке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Buy a bus ticket from the driver when you get on.", "ru": "Купите автобусный билет у водителя, когда сядете." },
+        { "en": "I lost my bus ticket and had to pay again.", "ru": "Я потерял автобусный билет и был вынужден заплатить снова." },
+        { "en": "A day ticket gives you unlimited bus travel around the city.", "ru": "Дневной билет даёт неограниченное количество поездок на автобусе по городу." }
+      ]
+    }
+  ]
+}

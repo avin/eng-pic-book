@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-18-drinking-straw",
+  "english": "drinking straw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["соломинка", "трубочка для коктейля"],
+      "meaning": "Тонкая трубочка, через которую пьют напитки из стакана или бутылки.",
+      "inBook": true,
+      "examples": [
+        { "en": "She drank her juice through a bendy drinking straw.", "ru": "Она пила сок через гнутую соломинку." },
+        { "en": "Could I have a drinking straw with my lemonade, please?", "ru": "Можно мне соломинку к лимонаду, пожалуйста?" },
+        { "en": "The children blew bubbles with their drinking straws.", "ru": "Дети пускали пузыри через соломинки." }
+      ]
+    }
+  ]
+}

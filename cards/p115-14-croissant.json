@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-14-croissant",
+  "english": "croissant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["круассан"],
+      "meaning": "Слоёная булочка в форме полумесяца из теста с большим количеством масла; её едят на завтрак, часто с кофе.",
+      "inBook": true,
+      "examples": [
+        { "en": "She ate a warm croissant with her coffee.", "ru": "Она съела тёплый круассан с кофе." },
+        { "en": "The bakery sells fresh croissants every morning.", "ru": "Пекарня каждое утро продаёт свежие круассаны." },
+        { "en": "Butter croissants are my favourite treat on Sundays.", "ru": "Круассаны с маслом — моё любимое лакомство по воскресеньям." }
+      ]
+    }
+  ]
+}

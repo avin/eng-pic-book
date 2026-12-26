@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-06-left-field",
+  "english": "left field",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["левое поле"],
+      "meaning": "Левая часть внешнего поля в бейсболе, если смотреть от домашней базы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The batter hit a high fly ball into left field.", "ru": "Отбивающий отбил высокий мяч на левое поле." },
+        { "en": "The left fielder ran back and caught the ball near the wall.", "ru": "Игрок левого поля побежал назад и поймал мяч у стены." },
+        { "en": "Nobody wanted to play in left field on such a windy day.", "ru": "В такой ветреный день никто не хотел играть на левом поле." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-14-boa",
+  "english": "boa",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["удав"],
+      "meaning": "Большая неядовитая змея из Америки; убивает добычу, обвивая её и сжимая кольцами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The boa wrapped itself around the branch.", "ru": "Удав обвился вокруг ветки." },
+        { "en": "A boa constrictor squeezes its prey until it stops breathing.", "ru": "Удав-констриктор сжимает добычу, пока та не перестанет дышать." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боа"],
+      "meaning": "Длинный мягкий шарф из перьев или меха, который носят на плечах.",
+      "examples": [
+        { "en": "She wore a long pink feather boa to the party.", "ru": "На вечеринку она надела длинное розовое боа из перьев." },
+        { "en": "A fur boa looks elegant with a black dress.", "ru": "Меховое боа хорошо смотрится с чёрным платьем." }
+      ]
+    }
+  ]
+}

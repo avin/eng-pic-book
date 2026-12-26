@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-06-tub",
+  "english": "tub",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пластиковая коробка", "контейнер", "баночка"],
+      "meaning": "Низкая круглая или прямоугольная ёмкость с крышкой из пластика или картона для йогурта, маргарина, мороженого.",
+      "inBook": true,
+      "examples": [
+        { "en": "I bought a tub of ice cream for dessert.", "ru": "Я купил контейнер мороженого на десерт." },
+        { "en": "Put the leftovers in a plastic tub and keep them in the fridge.", "ru": "Уберите остатки еды в пластиковый контейнер и поставьте в холодильник." },
+        { "en": "The margarine comes in a large tub.", "ru": "Маргарин продаётся в большой баночке." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p125-04-single-room",
+  "english": "single room",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["одноместный номер", "одноместный"],
+      "meaning": "Номер в гостинице с одной кроватью для одного человека.",
+      "inBook": true,
+      "examples": [
+        { "en": "I booked a single room for three nights.", "ru": "Я забронировал одноместный номер на три ночи." },
+        { "en": "The single room has a small desk and a shower.", "ru": "В одноместном номере есть маленький стол и душ." },
+        { "en": "Single rooms are cheaper than doubles.", "ru": "Одноместные номера дешевле двухместных." }
+      ]
+    }
+  ]
+}

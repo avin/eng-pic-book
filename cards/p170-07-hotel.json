@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p170-07-hotel",
+  "english": "hotel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отель", "гостиница"],
+      "meaning": "Гостиница, где за плату можно снять номер на одну или несколько ночей.",
+      "inBook": true,
+      "examples": [
+        { "en": "We stayed in a small hotel near the beach.", "ru": "Мы остановились в небольшом отеле недалеко от пляжа." },
+        { "en": "The hotel has a swimming pool and a restaurant.", "ru": "В отеле есть бассейн и ресторан." }
+      ]
+    }
+  ]
+}

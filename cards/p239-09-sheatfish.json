@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p239-09-sheatfish",
+  "english": "sheatfish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сом"],
+      "meaning": "Крупная пресноводная рыба без чешуи с длинными усами; ведёт ночной образ жизни и держится на дне рек.",
+      "inBook": true,
+      "examples": [
+        { "en": "A sheatfish has long whiskers around its mouth.", "ru": "У сома длинные усы вокруг рта." },
+        { "en": "The sheatfish hides in deep holes by the bank.", "ru": "Сом прячется в глубоких ямах у берега." },
+        { "en": "Anglers hoped to catch a huge sheatfish.", "ru": "Рыбаки надеялись поймать огромного сома." }
+      ]
+    }
+  ]
+}

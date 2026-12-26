@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p056-04-children-s-goods",
+  "english": "children’s goods",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["детские товары"],
+      "meaning": "Одежда, игрушки, коляски и другие вещи для детей; также отдел магазина, где их продают.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children's goods department sells prams and high chairs.", "ru": "В отделе детских товаров продаются коляски и детские стульчики." },
+        { "en": "We bought a new car seat in children's goods.", "ru": "Автокресло мы купили в отделе детских товаров." },
+        { "en": "Children's goods are on the top floor of the shop.", "ru": "Детские товары находятся на верхнем этаже магазина." }
+      ]
+    }
+  ]
+}

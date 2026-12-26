@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-08-vase",
+  "english": "vase",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ваза"],
+      "meaning": "Сосуд для цветов, часто красивой формы; его ставят на стол, полку или подоконник.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put fresh roses in the vase.", "ru": "Она поставила свежие розы в вазу." },
+        { "en": "The antique vase is worth a lot of money.", "ru": "Старинная ваза стоит очень больших денег." },
+        { "en": "Don't knock the vase off the table.", "ru": "Не сбей вазу со стола." }
+      ]
+    }
+  ]
+}

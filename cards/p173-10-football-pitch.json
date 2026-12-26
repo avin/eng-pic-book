@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-10-football-pitch",
+  "english": "football pitch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["футбольное поле"],
+      "meaning": "Прямоугольное травяное поле с разметкой и воротами, на котором играют в футбол.",
+      "inBook": true,
+      "examples": [
+        { "en": "The football pitch was muddy after the rain.", "ru": "После дождя футбольное поле было покрыто грязью." },
+        { "en": "Our school has a football pitch behind the gym.", "ru": "У нашей школы есть футбольное поле за спортзалом." }
+      ]
+    }
+  ],
+  "note": "В британском английском спортивное поле называют pitch, а не field."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-20-curling-stone",
+  "english": "curling stone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["камень"],
+      "meaning": "Тяжёлый гладкий каменный снаряд с ручкой, который скользит по льду в кёрлинге; команды по очереди пускают его к центру мишени.",
+      "inBook": true,
+      "examples": [
+        { "en": "The curling stone slid smoothly across the ice towards the target.", "ru": "Керлинговый камень плавно скользнул по льду к мишени." },
+        { "en": "She released the curling stone gently, trying to stop it in the centre.", "ru": "Она осторожно выпустила камень, стараясь остановить его в центре." },
+        { "en": "Each team throws eight curling stones in every end of the game.", "ru": "В каждом энде игры каждая команда бросает по восемь камней." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-17-surfboard",
+  "english": "surfboard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["доска для сёрфинга", "доска"],
+      "meaning": "Длинная узкая доска, на которой сёрфингист стоит и катится на волне.",
+      "inBook": true,
+      "examples": [
+        { "en": "He carried his surfboard down to the water.", "ru": "Он понёс свою доску для сёрфинга к воде." },
+        { "en": "The surfboard is made of foam and fibreglass.", "ru": "Доска для сёрфинга сделана из пенопласта и стекловолокна." },
+        { "en": "She waxed the surfboard before going out for the morning session.", "ru": "Она натёрла доску для сёрфинга воском перед утренним заплывом." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-11-plunger",
+  "english": "plunger",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вантуз"],
+      "meaning": "Резиновая присоска на деревянной ручке, которой прочищают засор в раковине или унитазе.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a plunger to clear the blocked sink.", "ru": "Прочистите засорённую раковину вантузом." },
+        { "en": "The plunger did not work on the toilet.", "ru": "Вантуз не помог с унитазом." },
+        { "en": "Keep a plunger in the bathroom for emergencies.", "ru": "Держите вантуз в ванной на всякий случай." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-12-tail",
+  "english": "tail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "хвост"
+      ],
+      "meaning": "Задняя часть животного или предмета. Для самолёта — хвостовая часть фюзеляжа с оперением.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The dog wagged its tail when it saw me.",
+          "ru": "Собака завиляла хвостом, когда увидела меня."
+        },
+        {
+          "en": "The plane's tail was damaged in the storm.",
+          "ru": "Хвост самолёта был повреждён во время шторма."
+        },
+        {
+          "en": "The tail of the queue stretched around the block.",
+          "ru": "Хвост очереди тянулся вокруг всего квартала."
+        }
+      ]
+    }
+  ]
+}

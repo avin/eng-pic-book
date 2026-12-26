@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p014-08-bumper",
+  "english": "bumper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["защитный буфер", "мягкий бортик"],
+      "meaning": "Мягкая подушка-бортик, которой обкладывают внутреннюю сторону детской кроватки, чтобы ребёнок не ударялся о прутья.",
+      "inBook": true,
+      "examples": [
+        { "en": "We tied the bumper round the inside of the cot.", "ru": "Мы привязали мягкий бортик по внутренней стороне кроватки." },
+        { "en": "Take the bumper out once the baby can pull himself up.", "ru": "Уберите бортик, когда ребёнок научится подтягиваться." },
+        { "en": "The bumper is padded, so the baby will not bang his head.", "ru": "Бортик мягкий, поэтому малыш не ударит головой." }
+      ]
+    }
+  ],
+  "note": "Слово bumper также означает «бампер» автомобиля; в значении детской кроватки речь о мягком бортике."
+}

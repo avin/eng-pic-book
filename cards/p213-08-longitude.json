@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p213-08-longitude",
+  "english": "longitude",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["долгота"],
+      "meaning": "Угловое расстояние точки на Земле к востоку или западу от нулевого меридиана, проходящего через Гринвич.",
+      "inBook": true,
+      "examples": [
+        { "en": "Lines of longitude run from the North Pole to the South Pole.", "ru": "Линии долготы идут от Северного полюса к Южному." },
+        { "en": "The Greenwich meridian is at zero degrees longitude.", "ru": "Гринвичский меридиан имеет нулевую долготу." },
+        { "en": "Pilots use longitude and latitude to find their position.", "ru": "Пилоты используют долготу и широту, чтобы определить своё местоположение." }
+      ]
+    }
+  ]
+}

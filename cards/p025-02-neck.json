@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-02-neck",
+  "english": "neck",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шея"],
+      "meaning": "Часть тела, которая соединяет голову с туловищем.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore a warm scarf around her neck.", "ru": "Она носила тёплый шарф на шее." },
+        { "en": "He hurt his neck when he fell off the bike.", "ru": "Он повредил шею, когда упал с велосипеда." },
+        { "en": "Giraffes have a very long neck.", "ru": "У жирафов очень длинная шея." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["горлышко"],
+      "meaning": "Узкая верхняя часть бутылки или вазы, которая соединяет её с основной частью.",
+      "examples": [
+        { "en": "Hold the bottle by its neck.", "ru": "Держите бутылку за горлышко." },
+        { "en": "The neck of the vase is very thin.", "ru": "Горлышко вазы очень тонкое." },
+        { "en": "A cork was stuck in the neck of the bottle.", "ru": "В горлышке бутылки застряла пробка." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Neck and neck.", "ru": "Ноздря в ноздрю." }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p118-12-grilled",
+  "english": "grilled",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["на гриле", "жареный на гриле"],
+      "meaning": "Приготовленный на решётке гриля или на открытом огне; на продукте остаются характерные полоски от решётки.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like the grilled salmon, please.", "ru": "Мне, пожалуйста, лосося на гриле." },
+        { "en": "The burgers were grilled over charcoal.", "ru": "Бургеры жарили на углях." },
+        { "en": "Grilled vegetables make a healthy side dish.", "ru": "Овощи на гриле — полезный гарнир." }
+      ]
+    }
+  ]
+}

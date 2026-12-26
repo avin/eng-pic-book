@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-07-notes",
+  "english": "notes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["заметки", "записи"],
+      "meaning": "Короткие записи, которые делают во время урока, встречи или чтения, чтобы не забыть главное. Обычно употребляется во множественном числе.",
+      "inBook": true,
+      "examples": [
+        { "en": "I took notes during the presentation.", "ru": "Я делал заметки во время презентации." },
+        { "en": "Please check your notes before the exam.", "ru": "Проверьте свои конспекты перед экзаменом." },
+        { "en": "She read her notes aloud to the team.", "ru": "Она вслух зачитала свои записи команде." }
+      ]
+    }
+  ]
+}

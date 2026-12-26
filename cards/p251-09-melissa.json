@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-09-melissa",
+  "english": "melissa",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мелисса", "лимонная мелисса"],
+      "meaning": "Травянистое растение с лимонным запахом; его листья заваривают как чай и используют для успокоения.",
+      "inBook": true,
+      "examples": [
+        { "en": "Melissa tea is good for relaxing before bedtime.", "ru": "Чай из мелиссы хорошо помогает расслабиться перед сном." },
+        { "en": "She grows melissa in a pot on the balcony.", "ru": "Она выращивает мелиссу в горшке на балконе." },
+        { "en": "Add a few fresh melissa leaves to the salad.", "ru": "Добавьте в салат несколько свежих листьев мелиссы." }
+      ]
+    }
+  ]
+}

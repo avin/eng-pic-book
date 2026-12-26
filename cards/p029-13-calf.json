@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-13-calf",
+  "english": "calf",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["икроножная мышца", "икра"],
+      "meaning": "Мышца на задней стороне голени, которая поднимает пятку и сгибает стопу.",
+      "inBook": true,
+      "examples": [
+        { "en": "He felt a cramp in his calf during the run.", "ru": "Во время бега у него свело икроножную мышцу." },
+        { "en": "Standing on tiptoes works the calf muscles.", "ru": "Стояние на носках нагружает икроножные мышцы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["телёнок"],
+      "meaning": "Детёныш коровы, слона, кита или другого крупного животного.",
+      "examples": [
+        { "en": "The farmer watched the calf take its first steps.", "ru": "Фермер смотрел, как телёнок делает первые шаги." },
+        { "en": "The cow gave birth to a healthy calf in the spring.", "ru": "Весной корова родила здорового телёнка." }
+      ]
+    }
+  ]
+}

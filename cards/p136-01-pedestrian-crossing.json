@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p136-01-pedestrian-crossing",
+  "english": "pedestrian crossing",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пешеходный переход"],
+      "meaning": "Специально обозначенное место на дороге, где пешеходы переходят проезжую часть, а водители обязаны их пропускать.",
+      "inBook": true,
+      "examples": [
+        { "en": "Always use the pedestrian crossing to cross the road.", "ru": "Всегда переходите дорогу по пешеходному переходу." },
+        { "en": "The car stopped at the pedestrian crossing to let us pass.", "ru": "Машина остановилась у пешеходного перехода и пропустила нас." },
+        { "en": "There is a pedestrian crossing outside the school.", "ru": "Возле школы есть пешеходный переход." }
+      ]
+    }
+  ]
+}

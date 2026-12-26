@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p149-03-overhead-locker",
+  "english": "overhead locker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["багажное отделение", "багажная полка над сиденьями"],
+      "meaning": "Закрытый шкафчик над сиденьями в салоне самолёта, куда пассажиры кладут ручную кладь.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please put your bag in the overhead locker.", "ru": "Пожалуйста, положите сумку в багажное отделение над сиденьем." },
+        { "en": "The overhead lockers were full, so we put our bags under the seats.", "ru": "Багажные отделения были заполнены, и мы поставили сумки под сиденья." },
+        { "en": "Keep the overhead locker closed during take-off.", "ru": "Во время взлёта багажные отделения должны быть закрыты." }
+      ]
+    }
+  ],
+  "note": "В американском английском говорят overhead bin."
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-03-smash",
+  "english": "smash",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["смэш", "мощный удар сверху"],
+      "meaning": "В теннисе: сильный удар сверху, направленный вниз на сторону соперника, после которого мяч трудно вернуть.",
+      "inBook": true,
+      "examples": [
+        { "en": "He won the point with a powerful smash.", "ru": "Он выиграл розыгрыш мощным смэшем." },
+        { "en": "Her smash went straight past the other player.", "ru": "Её смэш прошёл мимо соперника." },
+        { "en": "A good smash is hard to return.", "ru": "Хороший смэш трудно отбить." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["разбивать", "разбиваться"],
+      "meaning": "Ломать что-либо, ударив с силой, так что предмет раскалывается на куски.",
+      "examples": [
+        { "en": "The glass smashed when it fell off the shelf.", "ru": "Стакан разбился, когда упал с полки." },
+        { "en": "Someone smashed the window during the night.", "ru": "Ночью кто-то разбил окно." },
+        { "en": "He smashed the plate on the floor in anger.", "ru": "В гневе он швырнул тарелку об пол, и она разбилась." }
+      ]
+    }
+  ]
+}

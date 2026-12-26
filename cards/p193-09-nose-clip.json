@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p193-09-nose-clip",
+  "english": "nose clip",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["носовая прищепка"],
+      "meaning": "Небольшая прищепка, которую надевают на нос, чтобы вода не попадала в нос при прыжках и плавании.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put on a nose clip before you dive from the tower.", "ru": "Надень носовую прищепку, прежде чем прыгать с вышки." },
+        { "en": "I never swim without a nose clip.", "ru": "Я никогда не плаваю без носовой прищепки." },
+        { "en": "The nose clip pinched a little, but it kept the water out.", "ru": "Прищепка немного давила, зато не давала воде попадать в нос." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p175-07-defending-zone",
+  "english": "defending zone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зона защиты"],
+      "meaning": "Часть площадки перед собственными воротами, которую команда обороняет от атак соперника.",
+      "inBook": true,
+      "examples": [
+        { "en": "The defenders stayed in the defending zone all night.", "ru": "Защитники весь матч оставались в зоне защиты." },
+        { "en": "Our goalkeeper made three saves in the defending zone.", "ru": "Наш вратарь сделал три сейва в зоне защиты." }
+      ]
+    }
+  ]
+}

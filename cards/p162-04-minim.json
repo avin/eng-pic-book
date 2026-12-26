@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p162-04-minim",
+  "english": "minim",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["половинная нота", "половинная"],
+      "meaning": "Нота, которая звучит две доли и вдвое короче целой; обозначается пустым овалом со штилем.",
+      "inBook": true,
+      "examples": [
+        { "en": "A minim lasts two beats, so it is half as long as a semibreve.", "ru": "Половинная нота звучит две доли, то есть вдвое короче целой." },
+        { "en": "Count two beats for each minim in the first line.", "ru": "Считай по две доли на каждую половинную ноту в первой строке." },
+        { "en": "Most of the melody is written in minims and crotchets.", "ru": "Большая часть мелодии записана половинными и четвертными нотами." }
+      ]
+    }
+  ],
+  "note": "В американской нотации её называют half note."
+}

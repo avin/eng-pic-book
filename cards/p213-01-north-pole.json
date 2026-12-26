@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p213-01-north-pole",
+  "english": "North Pole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Северный полюс"],
+      "meaning": "Самая северная точка Земли, находящаяся в Северном Ледовитом океане; через неё проходит земная ось.",
+      "inBook": true,
+      "examples": [
+        { "en": "Explorers have tried to reach the North Pole for centuries.", "ru": "Исследователи столетиями пытались достичь Северного полюса." },
+        { "en": "The North Pole is covered by a thick layer of sea ice.", "ru": "Северный полюс покрыт толстым слоем морского льда." },
+        { "en": "In winter, the sun does not rise at the North Pole for months.", "ru": "Зимой на Северном полюсе солнце не восходит месяцами." }
+      ]
+    }
+  ]
+}

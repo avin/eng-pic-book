@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p163-05-neck",
+  "english": "neck",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гриф"],
+      "meaning": "Длинная часть струнного инструмента, на которой расположены лады и колки; по ней ведут пальцами левой руки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The guitarist held the neck with his left hand.", "ru": "Гитарист держал гриф левой рукой." },
+        { "en": "The frets run along the neck of the guitar.", "ru": "Лады идут вдоль грифа гитары." },
+        { "en": "A cracked neck can ruin a good instrument.", "ru": "Треснувший гриф может испортить хороший инструмент." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шея"],
+      "meaning": "Часть тела между головой и плечами.",
+      "examples": [
+        { "en": "She wore a scarf wrapped twice around her neck.", "ru": "Она обмотала шарф вокруг шеи дважды." },
+        { "en": "The giraffe has a very long neck.", "ru": "У жирафа очень длинная шея." },
+        { "en": "My neck hurts from sleeping in a strange position.", "ru": "У меня болит шея от того, что я спал в неудобной позе." }
+      ]
+    }
+  ]
+}

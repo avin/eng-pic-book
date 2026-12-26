@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p184-08-pole",
+  "english": "pole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шест"],
+      "meaning": "Длинный прямой предмет из дерева или металла. В спорте так называют шест для прыжков с шестом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The vaulter held the pole tightly before the jump.", "ru": "Перед прыжком прыгун крепко держал шест." },
+        { "en": "She used a long pole to push the boat along the river.", "ru": "Она толкала лодку по реке длинным шестом." },
+        { "en": "The pole had a rubber grip at one end.", "ru": "На одном конце шеста была резиновая рукоятка." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["полюс"],
+      "meaning": "Северная или южная точка Земли, где сходятся все меридианы. Также так называют концы магнита.",
+      "examples": [
+        { "en": "The explorers reached the North Pole after three months.", "ru": "Через три месяца путешественники достигли Северного полюса." },
+        { "en": "Penguins live near the South Pole.", "ru": "Пингвины живут недалеко от Южного полюса." },
+        { "en": "A magnet has a north pole and a south pole.", "ru": "У магнита есть северный полюс и южный полюс." }
+      ]
+    }
+  ]
+}

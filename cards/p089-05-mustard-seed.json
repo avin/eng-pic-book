@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p089-05-mustard-seed",
+  "english": "mustard seed",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["горчичное семя", "горчичное зерно"],
+      "meaning": "Мелкое круглое семя горчицы; его используют целиком или молотым для приправ и маринадов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Fry the mustard seeds in oil until they pop.", "ru": "Обжарьте горчичные семена в масле, пока они не начнут лопаться." },
+        { "en": "Mustard seeds give the dish a sharp taste.", "ru": "Горчичные семена придают блюду резкий вкус." },
+        { "en": "Indian cooks often add mustard seed to curries.", "ru": "Индийские повара часто добавляют горчичное семя в карри." }
+      ]
+    }
+  ]
+}

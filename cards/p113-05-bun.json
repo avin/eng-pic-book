@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-05-bun",
+  "english": "bun",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["булочка"],
+      "meaning": "Маленький круглый мягкий хлеб, в который кладут начинку, например для гамбургера или хот-дога.",
+      "inBook": true,
+      "examples": [
+        { "en": "The burger came in a soft sesame bun.", "ru": "Бургер подали в мягкой булочке с кунжутом." },
+        { "en": "Warm the bun before you add the filling.", "ru": "Подогрейте булочку, прежде чем добавлять начинку." },
+        { "en": "She bought a bag of fresh buns from the bakery.", "ru": "Она купила в пекарне пакет свежих булочек." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пучок"],
+      "meaning": "Волосы, собранные и закреплённые на затылке или макушке в аккуратный шар.",
+      "examples": [
+        { "en": "She wore her hair in a neat bun for work.", "ru": "На работу она собирала волосы в аккуратный пучок." },
+        { "en": "A few strands had escaped from her bun.", "ru": "Из пучка выбилось несколько прядей." },
+        { "en": "Grandma still wears her hair in a bun.", "ru": "Бабушка до сих пор носит волосы в пучке." }
+      ]
+    }
+  ]
+}

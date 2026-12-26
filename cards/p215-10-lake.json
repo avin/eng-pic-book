@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p215-10-lake",
+  "english": "lake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["озеро"],
+      "meaning": "Большой водоём пресной или солёной воды, окружённый сушей и не связанный с морем.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went swimming in the lake on a hot day.", "ru": "В жаркий день мы поплавали в озере." },
+        { "en": "The lake froze over during the winter.", "ru": "Зимой озеро покрылось льдом." },
+        { "en": "There is a small wooden boat on the lake.", "ru": "На озере есть маленькая деревянная лодка." }
+      ]
+    }
+  ]
+}

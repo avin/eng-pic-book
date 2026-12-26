@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-13-handles",
+  "english": "handles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ручки", "ручки сумки"],
+      "meaning": "Части сумки или чемодана, за которые её поднимают и несут в руке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hold the bag by its handles, not the strap.", "ru": "Держи сумку за ручки, а не за ремешок." },
+        { "en": "One of the handles on her bag has come off.", "ru": "У её сумки отломилась одна ручка." }
+      ]
+    }
+  ]
+}

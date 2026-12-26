@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-08-pitcher-s-mound",
+  "english": "pitcher’s mound",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["питчерская горка", "горка питчера"],
+      "meaning": "Невысокий земляной холм в центре бейсбольного поля, на котором стоит питчер и подаёт мяч отбивающему.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pitcher stood on the mound and threw the first pitch.", "ru": "Питчер встал на горку и подал первый мяч." },
+        { "en": "The groundskeeper smoothed the pitcher’s mound before the match.", "ru": "Перед матчем смотритель поля выровнял питчерскую горку." },
+        { "en": "The mound is slightly higher than the rest of the field.", "ru": "Горка немного выше остальной части поля." }
+      ]
+    }
+  ]
+}

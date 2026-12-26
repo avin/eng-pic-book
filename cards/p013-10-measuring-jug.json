@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p013-10-measuring-jug",
+  "english": "measuring jug",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мерная кружка", "мерный стакан"],
+      "meaning": "Прозрачная кружка с делениями на боку, которой отмеряют жидкие продукты по объёму.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pour 200 millilitres of milk into the measuring jug.", "ru": "Налейте 200 миллилитров молока в мерную кружку." },
+        { "en": "Check the level on the side of the measuring jug.", "ru": "Посмотрите уровень по делениям на боку мерной кружки." },
+        { "en": "She used a measuring jug to get the right amount of water.", "ru": "Она использовала мерную кружку, чтобы отмерить нужное количество воды." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-10-builder",
+  "english": "builder",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["строитель"],
+      "meaning": "Рабочий, который строит здания или делает ремонт: кладёт кирпичи, заливает бетон, штукатурит стены.",
+      "inBook": true,
+      "examples": [
+        { "en": "The builders are putting up a new wall in the garden.", "ru": "Строители возводят новую стену в саду." },
+        { "en": "My neighbour is a builder and runs his own company.", "ru": "Мой сосед строитель и владеет собственной фирмой." }
+      ]
+    }
+  ]
+}

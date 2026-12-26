@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-04-knead-v",
+  "english": "knead (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["месить"],
+      "meaning": "Сильно нажимать и растягивать тесто руками, чтобы оно стало гладким и эластичным.",
+      "inBook": true,
+      "examples": [
+        { "en": "Knead the dough for about ten minutes.", "ru": "Месите тесто около десяти минут." },
+        { "en": "She kneaded the bread on a floured board.", "ru": "Она месила хлеб на доске, посыпанной мукой." },
+        { "en": "Kneading the dough helps it become elastic.", "ru": "Замешивание помогает тесту стать эластичным." }
+      ]
+    }
+  ]
+}

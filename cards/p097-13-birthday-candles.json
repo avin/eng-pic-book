@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-13-birthday-candles",
+  "english": "birthday candles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["именинные свечи", "свечи на торт"],
+      "meaning": "Тонкие свечи, которые ставят на торт в день рождения и зажигают перед тем, как загадать желание.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put five birthday candles on the cake for Lily.", "ru": "Поставьте на торт для Лили пять именинных свечей." },
+        { "en": "Who is going to light the birthday candles?", "ru": "Кто будет зажигать именинные свечи?" },
+        { "en": "The birthday candles flickered while we sang the song.", "ru": "Именинные свечи мерцали, пока мы пели песню." }
+      ]
+    }
+  ]
+}

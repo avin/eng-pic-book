@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-03-sponge-fingers",
+  "english": "sponge fingers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бисквитные палочки", "савоярди"],
+      "meaning": "Сухое бисквитное печенье продолговатой формы, похожее на палец. Его едят с чаем или используют в десертах, например в трайфле и тирамису.",
+      "inBook": true,
+      "examples": [
+        { "en": "Dip the sponge fingers in tea before you add the cream.", "ru": "Перед тем как добавить крем, обмакните бисквитные палочки в чай." },
+        { "en": "The trifle is made with sponge fingers soaked in sherry.", "ru": "Для трайфла берут бисквитные палочки, пропитанные хересом." },
+        { "en": "Sponge fingers are great for dunking in your tea.", "ru": "Бисквитные палочки хорошо макать в чай." }
+      ]
+    }
+  ]
+}

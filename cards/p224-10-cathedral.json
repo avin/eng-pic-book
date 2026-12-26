@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p224-10-cathedral",
+  "english": "cathedral",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "собор"
+      ],
+      "meaning": "Главная церковь большого города или епархии, обычно очень крупная и богато украшенная.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "St Paul's Cathedral has a famous dome.",
+          "ru": "У собора Святого Павла знаменитый купол."
+        },
+        {
+          "en": "We climbed the tower of the cathedral for the view.",
+          "ru": "Мы поднялись на башню собора, чтобы полюбоваться видом."
+        }
+      ]
+    }
+  ]
+}

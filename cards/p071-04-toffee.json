@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p071-04-toffee",
+  "english": "toffee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ирис", "тянучка", "карамель"],
+      "meaning": "Плотная карамель из сахара и масла, которая тает во рту или тянется, если её жевать.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grandma always gave us a piece of toffee after lunch.", "ru": "Бабушка всегда давала нам по кусочку ириса после обеда." },
+        { "en": "The toffee stuck to my teeth.", "ru": "Ирис прилип к зубам." },
+        { "en": "She makes homemade toffee every Christmas.", "ru": "Она делает домашнюю карамель каждое Рождество." }
+      ]
+    }
+  ]
+}

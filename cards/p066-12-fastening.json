@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-12-fastening",
+  "english": "fastening",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["застёжка", "замок"],
+      "meaning": "Приспособление, которым что-то закрывают или соединяют, например замок, защёлку, кнопка или молния на сумке или одежде.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fastening on the bag is a small metal clip.", "ru": "Застёжка на сумке — маленький металлический зажим." },
+        { "en": "This dress has a zip fastening at the back.", "ru": "У этого платья застёжка-молния на спине." }
+      ]
+    }
+  ]
+}

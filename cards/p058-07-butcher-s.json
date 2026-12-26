@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p058-07-butcher-s",
+  "english": "butcher’s",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мясной магазин", "мясная лавка"],
+      "meaning": "Магазин, где продают мясо и мясные продукты: говядину, баранину, фарш, колбасы.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need to pick up some lamb chops from the butcher’s.", "ru": "Мне нужно зайти в мясной магазин за бараньими отбивными." },
+        { "en": "The butcher’s is closed on Mondays.", "ru": "Мясной магазин по понедельникам закрыт." },
+        { "en": "Ask at the butcher’s for some minced beef.", "ru": "Спросите в мясном магазине фарш из говядины." }
+      ]
+    }
+  ]
+}

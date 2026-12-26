@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p148-05-departure-lounge",
+  "english": "departure lounge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зал вылета", "зал ожидания"],
+      "meaning": "Зона аэропорта за пунктом контроля, где пассажиры ждут начала посадки на свой рейс.",
+      "inBook": true,
+      "examples": [
+        { "en": "We will wait in the departure lounge until boarding starts.", "ru": "Мы будем ждать в зале вылета, пока не начнётся посадка." },
+        { "en": "The departure lounge has shops and a coffee bar.", "ru": "В зале вылета есть магазины и кафе." },
+        { "en": "Our gate is at the far end of the departure lounge.", "ru": "Наш выход находится в дальнем конце зала вылета." }
+      ]
+    }
+  ]
+}

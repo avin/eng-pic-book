@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p163-08-fret",
+  "english": "fret",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лад", "порожек"],
+      "meaning": "Металлическая планка на грифе гитары; прижимая струну между ладами, меняют высоту звука.",
+      "inBook": true,
+      "examples": [
+        { "en": "Press the string just behind the third fret.", "ru": "Прижми струну прямо за третьим ладом." },
+        { "en": "The guitar has nineteen frets along its neck.", "ru": "На грифе этой гитары девятнадцать ладов." },
+        { "en": "A worn fret can cause a buzzing sound.", "ru": "Изношенный лад может вызывать дребезжание." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["волноваться", "переживать"],
+      "meaning": "Беспокоиться и сильно переживать о чём-то, часто без явной причины; обычно говорят fret about.",
+      "examples": [
+        { "en": "Don't fret, the exam is easier than you think.", "ru": "Не волнуйся, экзамен легче, чем ты думаешь." },
+        { "en": "She began to fret about the cost of the trip.", "ru": "Она начала переживать из-за стоимости поездки." },
+        { "en": "Stop fretting, everything will be fine.", "ru": "Хватит переживать, всё будет хорошо." }
+      ]
+    }
+  ]
+}

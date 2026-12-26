@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-15-rosemary",
+  "english": "rosemary",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["розмарин"],
+      "meaning": "Вечнозелёное пряное растение с узкими жёсткими листьями и сильным хвойным ароматом; его используют с мясом и картофелем.",
+      "inBook": true,
+      "examples": [
+        { "en": "Roast the potatoes with rosemary and garlic.", "ru": "Запеките картофель с розмарином и чесноком." },
+        { "en": "Rosemary grows well in hot, dry gardens.", "ru": "Розмарин хорошо растёт в жарких и сухих садах." },
+        { "en": "She pushed sprigs of rosemary into the lamb.", "ru": "Она вставила веточки розмарина в баранину." }
+      ]
+    }
+  ]
+}

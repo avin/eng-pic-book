@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p042-03-architect",
+  "english": "architect",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["архитектор"],
+      "meaning": "Специалист, который проектирует здания и отвечает за их внешний вид, планировку и безопасность.",
+      "inBook": true,
+      "examples": [
+        { "en": "The architect drew plans for a new library.", "ru": "Архитектор нарисовал планы новой библиотеки." },
+        { "en": "My sister wants to be an architect when she grows up.", "ru": "Моя сестра хочет стать архитектором, когда вырастет." }
+      ]
+    }
+  ]
+}

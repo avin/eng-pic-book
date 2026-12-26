@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-13-wooden-spoon",
+  "english": "wooden spoon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["деревянная ложка"],
+      "meaning": "Ложка из дерева, которой помешивают и перемешивают еду в кастрюле, не царапая посуду.",
+      "inBook": true,
+      "examples": [
+        { "en": "Stir the sauce slowly with a wooden spoon.", "ru": "Медленно помешивайте соус деревянной ложкой." },
+        { "en": "Use a wooden spoon so you don't scratch the pan.", "ru": "Пользуйтесь деревянной ложкой, чтобы не поцарапать сковороду." },
+        { "en": "My grandmother's wooden spoon is worn smooth.", "ru": "Деревянная ложка моей бабушки стала гладкой от частого использования." }
+      ]
+    }
+  ]
+}

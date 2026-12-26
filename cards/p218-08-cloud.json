@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p218-08-cloud",
+  "english": "cloud",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["облако", "туча"],
+      "meaning": "Видимое скопление мелких капель воды или ледяных кристаллов в небе; дождевые облака бывают тёмными и тяжёлыми.",
+      "inBook": true,
+      "examples": [
+        { "en": "A small white cloud drifted across the sky.", "ru": "По небу плыло маленькое белое облако." },
+        { "en": "The sky was full of dark grey clouds.", "ru": "Небо было полно тёмно-серых туч." },
+        { "en": "Thick cloud covered the mountains all day.", "ru": "Весь день горы были закрыты густыми облаками." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "every cloud has a silver lining", "ru": "нет худа без добра" }
+  ]
+}

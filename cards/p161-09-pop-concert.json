@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p161-09-pop-concert",
+  "english": "pop-concert",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["поп-концерт"],
+      "meaning": "Концерт поп-музыки с известными исполнителями, запоминающимися песнями и танцами.",
+      "inBook": true,
+      "examples": [
+        { "en": "We went to a pop-concert in the city centre.", "ru": "Мы ходили на поп-концерт в центре города." },
+        { "en": "The pop-concert was full of catchy songs and dancing.", "ru": "Поп-концерт был полон запоминающихся песен и танцев." },
+        { "en": "Tickets for the pop-concert went on sale yesterday.", "ru": "Вчера в продажу поступили билеты на поп-концерт." }
+      ]
+    }
+  ]
+}

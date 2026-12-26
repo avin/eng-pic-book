@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p002-11-tile",
+  "english": "tile",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["черепица"],
+      "meaning": "Плоская пластина из обожжённой глины, которой покрывают крышу; такие пластины лежат рядами и защищают от дождя.",
+      "inBook": true,
+      "examples": [
+        { "en": "Several tiles had blown off the roof in the storm.", "ru": "Во время шторма с крыши сорвалось несколько черепиц." },
+        { "en": "The roof is covered with red clay tiles.", "ru": "Крыша покрыта красной глиняной черепицей." },
+        { "en": "A tile slipped and smashed on the path.", "ru": "Черепица соскользнула и разбилась о дорожку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плитка", "кафельная плитка"],
+      "meaning": "Тонкая плоская пластина из керамики или камня, которой облицовывают пол, стены или ванную.",
+      "examples": [
+        { "en": "The bathroom floor is covered with white tiles.", "ru": "Пол в ванной покрыт белой плиткой." },
+        { "en": "We need to replace the cracked tile by the sink.", "ru": "Нам нужно заменить треснувшую плитку у раковины." },
+        { "en": "She wiped the kitchen tiles with a damp cloth.", "ru": "Она протёрла кухонную плитку влажной тряпкой." }
+      ]
+    }
+  ]
+}

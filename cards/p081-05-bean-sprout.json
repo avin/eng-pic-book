@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p081-05-bean-sprout",
+  "english": "bean sprout",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["проростки соевых бобов", "ростки фасоли"],
+      "meaning": "Нежный белый росток бобов, обычно мунг или сои. Его едят сырым в салатах или быстро обжаривают в азиатских блюдах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Stir-fry the bean sprouts for just a minute.", "ru": "Обжаривайте ростки всего одну минуту." },
+        { "en": "Add crunchy bean sprouts to the noodle soup.", "ru": "Добавьте в лапшичный суп хрустящие ростки." },
+        { "en": "Raw bean sprouts taste crisp and slightly sweet.", "ru": "Сырые ростки на вкус хрустящие и слегка сладковатые." }
+      ]
+    }
+  ]
+}

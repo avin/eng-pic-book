@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p034-07-sore-throat",
+  "english": "sore throat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боль в горле"],
+      "meaning": "Боль или раздражение в горле, чаще всего при простуде или ангине; из-за неё неприятно глотать.",
+      "inBook": true,
+      "examples": [
+        { "en": "I've got a sore throat and a runny nose.", "ru": "У меня болит горло и течёт из носа." },
+        { "en": "She couldn't swallow properly because of a sore throat.", "ru": "Из-за боли в горле она не могла нормально глотать." },
+        { "en": "A sore throat usually goes away within a few days.", "ru": "Боль в горле обычно проходит через несколько дней." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-15-elk",
+  "english": "elk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лось"],
+      "meaning": "Самый крупный представитель семейства оленей; живёт в лесах Северной Европы, Азии и Северной Америки. У самцов огромные ветвистые рога.",
+      "inBook": true,
+      "examples": [
+        { "en": "An elk crossed the forest road in front of our car.", "ru": "Лось перебежал лесную дорогу перед нашей машиной." },
+        { "en": "Male elk grow enormous antlers every year.", "ru": "Самцы лосей каждый год отращивают огромные рога." },
+        { "en": "The elk drank from the lake at sunrise.", "ru": "На восходе лось пил воду из озера." }
+      ]
+    }
+  ],
+  "note": "В Северной Америке это же животное называют moose; слово elk там означает другой вид оленя."
+}

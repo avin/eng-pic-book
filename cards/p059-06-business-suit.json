@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p059-06-business-suit",
+  "english": "business suit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["деловой костюм"],
+      "meaning": "Костюм из пиджака и брюк одной ткани, который носят на работе и на важных встречах.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wears a dark business suit to every meeting.", "ru": "На каждое совещание он приходит в тёмном деловом костюме." },
+        { "en": "A business suit is required for the interview.", "ru": "Для собеседования нужен деловой костюм." },
+        { "en": "She bought a grey business suit for work.", "ru": "Она купила серый деловой костюм для работы." }
+      ]
+    }
+  ]
+}

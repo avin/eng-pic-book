@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-14-boxer-shorts",
+  "english": "boxer shorts",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боксеры", "трусы-боксеры"],
+      "meaning": "Мужские трусы свободного покроя, похожие на короткие шорты. Слово употребляется во множественном числе.",
+      "inBook": true,
+      "examples": [
+        { "en": "He bought three pairs of boxer shorts.", "ru": "Он купил три пары боксеров." },
+        { "en": "Boxer shorts are more comfortable than briefs for many men.", "ru": "Многим мужчинам боксеры удобнее, чем трусы-слипы." },
+        { "en": "The boxer shorts are in the top drawer.", "ru": "Боксеры лежат в верхнем ящике." }
+      ]
+    }
+  ]
+}

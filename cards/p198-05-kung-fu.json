@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p198-05-kung-fu",
+  "english": "kung fu",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кунг-фу"],
+      "meaning": "Общее название китайских боевых искусств, которые развивают силу, гибкость и контроль над телом.",
+      "inBook": true,
+      "examples": [
+        { "en": "He has practised kung fu since he was a child.", "ru": "Он занимается кунг-фу с самого детства." },
+        { "en": "Kung fu films are popular all over the world.", "ru": "Фильмы про кунг-фу популярны во всём мире." },
+        { "en": "The old master taught kung fu in a small village.", "ru": "Старый мастер учил кунг-фу в маленькой деревне." }
+      ]
+    }
+  ]
+}

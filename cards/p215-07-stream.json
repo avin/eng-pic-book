@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p215-07-stream",
+  "english": "stream",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ручей"],
+      "meaning": "Небольшая узкая река или поток пресной воды, текущий по земле, обычно впадающий в более крупную реку.",
+      "inBook": true,
+      "examples": [
+        { "en": "We paddled our feet in the cold stream.", "ru": "Мы опустили ноги в холодный ручей." },
+        { "en": "A small stream runs along the edge of the field.", "ru": "Вдоль края поля течёт небольшой ручей." },
+        { "en": "The children jumped across the stream on stones.", "ru": "Дети перепрыгивали через ручей по камням." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["поток"],
+      "meaning": "Непрерывное движение большого числа людей, машин или вещей в одном направлении.",
+      "examples": [
+        { "en": "A steady stream of cars left the city on Friday.", "ru": "В пятницу из города непрерывным потоком выезжали машины." },
+        { "en": "There was a constant stream of visitors at the museum.", "ru": "В музее постоянно шёл поток посетителей." }
+      ]
+    }
+  ]
+}

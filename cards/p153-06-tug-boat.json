@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p153-06-tug-boat",
+  "english": "tug boat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["буксир"],
+      "meaning": "Небольшое мощное судно, которое тянет или толкает другие суда.",
+      "inBook": true,
+      "examples": [
+        { "en": "A tug boat guided the liner into the port.", "ru": "Буксир провёл лайнер в порт." },
+        { "en": "The tug boat pulled the stranded barge free.", "ru": "Буксир вытащил застрявшую баржу." }
+      ]
+    }
+  ]
+}

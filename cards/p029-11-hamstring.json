@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-11-hamstring",
+  "english": "hamstring",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подколенное сухожилие", "задняя мышца бедра"],
+      "meaning": "Группа мышц и сухожилий на задней стороне бедра; они сгибают колено.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pulled a hamstring during the football match.", "ru": "Во время футбольного матча он потянул подколенное сухожилие." },
+        { "en": "Stretching helps keep the hamstrings flexible.", "ru": "Растяжка помогает сохранить гибкость задних мышц бедра." }
+      ]
+    }
+  ]
+}

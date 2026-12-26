@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p181-19-table-tennis",
+  "english": "table tennis",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["настольный теннис", "пинг-понг"],
+      "meaning": "Игра, в которой лёгкий мяч перебрасывают через сетку на столе маленькими ракетками.",
+      "inBook": true,
+      "examples": [
+        { "en": "We played table tennis in the youth club.", "ru": "Мы играли в настольный теннис в молодёжном клубе." },
+        { "en": "Table tennis is a fast game that needs quick reactions.", "ru": "Настольный теннис — быстрая игра, требующая хорошей реакции." },
+        { "en": "My brother beat me three times at table tennis.", "ru": "Брат три раза обыграл меня в настольный теннис." }
+      ]
+    }
+  ]
+}

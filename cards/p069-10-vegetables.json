@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p069-10-vegetables",
+  "english": "vegetables",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["овощи"],
+      "meaning": "Съедобные части растений, например картофель, морковь или капуста; их готовят или едят в сыром виде.",
+      "inBook": true,
+      "examples": [
+        { "en": "Eat plenty of fresh fruit and vegetables.", "ru": "Ешьте побольше свежих фруктов и овощей." },
+        { "en": "I'm making soup with leeks and root vegetables.", "ru": "Я варю суп с пореем и корнеплодами." }
+      ]
+    }
+  ]
+}

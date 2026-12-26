@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p187-02-short-track",
+  "english": "short track",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шорт-трек"],
+      "meaning": "Скоростной бег на коньках по короткой дорожке, где несколько спортсменов стартуют одновременно и борются на крутых поворотах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Short track is a fast sport with very tight corners.", "ru": "Шорт-трек — быстрый вид спорта с очень крутыми поворотами." },
+        { "en": "She won a bronze medal in the short track relay.", "ru": "Она выиграла бронзовую медаль в эстафете по шорт-треку." }
+      ]
+    }
+  ]
+}

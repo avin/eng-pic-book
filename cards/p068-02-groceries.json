@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p068-02-groceries",
+  "english": "groceries",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["продукты", "бакалейные товары"],
+      "meaning": "Продукты питания и товары повседневного спроса, которые покупают в магазине на неделю.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need to do the weekly groceries this afternoon.", "ru": "Мне нужно сходить за продуктами на неделю сегодня днём." },
+        { "en": "The bags of groceries are in the boot.", "ru": "Пакеты с продуктами лежат в багажнике." }
+      ]
+    }
+  ]
+}

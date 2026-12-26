@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-01-mug",
+  "english": "mug",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кружка"],
+      "meaning": "Высокая чашка с ручкой, из которой обычно пьют горячие напитки, например чай или кофе.",
+      "inBook": true,
+      "examples": [
+        { "en": "I always drink my tea from a big blue mug.", "ru": "Я всегда пью чай из большой синей кружки." },
+        { "en": "She put a mug of hot chocolate on the table.", "ru": "Она поставила на стол кружку горячего шоколада." },
+        { "en": "This mug is dishwasher safe.", "ru": "Эту кружку можно мыть в посудомоечной машине." }
+      ]
+    }
+  ]
+}

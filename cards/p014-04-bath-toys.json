@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p014-04-bath-toys",
+  "english": "bath toys",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["игрушки для купания", "игрушки для ванны"],
+      "meaning": "Игрушки, которые берут в ванну: резиновые уточки, лодочки, кубики и т. п.",
+      "inBook": true,
+      "examples": [
+        { "en": "He splashes happily with his bath toys.", "ru": "Он весело плещется со своими игрушками для купания." },
+        { "en": "Put the bath toys in the net bag so they can dry.", "ru": "Положите игрушки для ванны в сетку, чтобы они высохли." },
+        { "en": "The rubber duck is her favourite bath toy.", "ru": "Резиновая уточка — её любимая игрушка для купания." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-03-pumice-stone",
+  "english": "pumice stone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пемза"],
+      "meaning": "Лёгкий пористый камень, которым трут огрубевшую кожу на пятках и локтях.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a pumice stone to remove rough skin from your heels.", "ru": "Используйте пемзу, чтобы убрать огрубевшую кожу на пятках." },
+        { "en": "This pumice stone is light and full of tiny holes.", "ru": "Эта пемза лёгкая и вся в мелких дырочках." }
+      ]
+    }
+  ]
+}

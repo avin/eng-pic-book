@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-07-ribbon",
+  "english": "ribbon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лента", "ленточка"],
+      "meaning": "Узкая полоска ткани, которой украшают подарки, причёски и торты. Её обычно завязывают бантом.",
+      "inBook": true,
+      "examples": [
+        { "en": "She tied the present with a red ribbon.", "ru": "Она завязала подарок красной лентой." },
+        { "en": "The cake had a pink ribbon around its base.", "ru": "Торт был украшен розовой лентой по основанию." },
+        { "en": "Her hair was held back with a blue ribbon.", "ru": "Её волосы были закреплены синей лентой." }
+      ]
+    }
+  ]
+}

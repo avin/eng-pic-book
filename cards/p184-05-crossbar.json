@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p184-05-crossbar",
+  "english": "crossbar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["планка"],
+      "meaning": "Горизонтальная перекладина, которую перепрыгивают в прыжках в высоту или с шестом. Её кладут на две стойки.",
+      "inBook": true,
+      "examples": [
+        { "en": "She knocked the crossbar with her leg and lost the jump.", "ru": "Она задела планку ногой и проиграла прыжок." },
+        { "en": "The crossbar was raised by five centimetres.", "ru": "Планку подняли на пять сантиметров." },
+        { "en": "He cleared the crossbar at two metres ten.", "ru": "Он взял планку на высоте два метра десять сантиметров." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перекладина"],
+      "meaning": "Горизонтальная верхняя штанга футбольных или хоккейных ворот.",
+      "examples": [
+        { "en": "The ball hit the crossbar and bounced out.", "ru": "Мяч ударился в перекладину и отскочил." },
+        { "en": "The goalkeeper jumped to reach the top corner of the crossbar.", "ru": "Вратарь прыгнул, чтобы дотянуться до верхнего угла перекладины." },
+        { "en": "The goal has a metal crossbar painted white.", "ru": "У ворот металлическая перекладина, окрашенная в белый цвет." }
+      ]
+    }
+  ]
+}

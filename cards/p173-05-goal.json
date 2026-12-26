@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-05-goal",
+  "english": "goal",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "ворота"
+      ],
+      "meaning": "Рама с сеткой в конце футбольного поля, в которую нужно загнать мяч, чтобы забить гол.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The keeper stood in front of the goal.",
+          "ru": "Вратарь стоял перед воротами."
+        },
+        {
+          "en": "The ball hit the post and bounced out of the goal.",
+          "ru": "Мяч ударился о штангу и отскочил от ворот."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "гол"
+      ],
+      "meaning": "Очко, которое команда получает, когда мяч полностью пересекает линию ворот соперника.",
+      "examples": [
+        {
+          "en": "Our team scored a goal in the last minute.",
+          "ru": "Наша команда забила гол за минуту до конца."
+        },
+        {
+          "en": "That was the best goal of the season.",
+          "ru": "Это был лучший гол сезона."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "own goal",
+      "ru": "автогол"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p067-07-daffodil",
+  "english": "daffodil",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нарцисс"],
+      "meaning": "Жёлтый весенний цветок с трубчатой серединкой; один из первых цветов, которые распускаются весной.",
+      "inBook": true,
+      "examples": [
+        { "en": "Daffodils bloom in early spring.", "ru": "Нарциссы цветут ранней весной." },
+        { "en": "The park was full of golden daffodils.", "ru": "Парк был полон золотистых нарциссов." }
+      ]
+    }
+  ]
+}

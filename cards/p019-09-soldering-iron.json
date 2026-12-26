@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-09-soldering-iron",
+  "english": "soldering iron",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["паяльник"],
+      "meaning": "Инструмент с нагревающимся стержнем для расплавления припоя при пайке проводов и электронных деталей.",
+      "inBook": true,
+      "examples": [
+        { "en": "Let the soldering iron heat up for five minutes.", "ru": "Дайте паяльнику прогреться пять минут." },
+        { "en": "Never leave a soldering iron on the table unattended.", "ru": "Никогда не оставляйте паяльник на столе без присмотра." }
+      ]
+    }
+  ]
+}

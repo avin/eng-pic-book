@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-10-chrysanthemum",
+  "english": "chrysanthemum",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "хризантема"
+      ],
+      "meaning": "Пышный цветок с множеством лепестков, который цветёт поздней осенью; часто используется в букетах и для украшения сада.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Chrysanthemums are popular flowers in autumn.",
+          "ru": "Хризантемы — популярные цветы осенью."
+        },
+        {
+          "en": "My granny grows chrysanthemums in her garden.",
+          "ru": "Моя бабушка выращивает хризантемы в саду."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p205-05-weight-bar",
+  "english": "weight bar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "штанга"
+      ],
+      "meaning": "Длинный металлический стержень с насадками-блинами по краям; им поднимают тяжести при силовых упражнениях.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He loaded more plates onto the weight bar.",
+          "ru": "Он навесил на штангу ещё несколько блинов."
+        },
+        {
+          "en": "Lift the weight bar slowly and keep your back straight.",
+          "ru": "Поднимай штангу медленно и держи спину прямо."
+        },
+        {
+          "en": "The weight bar was far too heavy for her.",
+          "ru": "Штанга оказалась для неё слишком тяжёлой."
+        }
+      ]
+    }
+  ],
+  "note": "В английском чаще говорят barbell, это то же самое."
+}

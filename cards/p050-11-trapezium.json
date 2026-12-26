@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-11-trapezium",
+  "english": "trapezium",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трапеция"],
+      "meaning": "Четырёхугольник, у которого только две стороны параллельны друг другу.",
+      "inBook": true,
+      "examples": [
+        { "en": "A trapezium has one pair of parallel sides.", "ru": "У трапеции одна пара параллельных сторон." },
+        { "en": "The roof window is shaped like a trapezium.", "ru": "Окно в крыше имеет форму трапеции." },
+        { "en": "Draw a trapezium with two parallel lines at the top and bottom.", "ru": "Нарисуйте трапецию с двумя параллельными линиями сверху и снизу." }
+      ]
+    }
+  ],
+  "note": "В британском английском трапеция — trapezium, в американском — trapezoid."
+}

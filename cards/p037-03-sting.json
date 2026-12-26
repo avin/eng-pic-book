@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-03-sting",
+  "english": "sting",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["укус насекомого", "жало"],
+      "meaning": "Укол насекомого или растения, обычно болезненный и часто оставляющий припухлость или покраснение.",
+      "inBook": true,
+      "examples": [
+        { "en": "A wasp sting can be very painful.", "ru": "Укус осы может быть очень болезненным." },
+        { "en": "The sting swelled up within a few minutes.", "ru": "Место укуса распухло через несколько минут." },
+        { "en": "Put some cream on the sting.", "ru": "Намажьте место укуса кремом." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["жалить", "щипать"],
+      "meaning": "Уколоть или укусить жалом; также вызывать жгучую боль.",
+      "examples": [
+        { "en": "Be careful, a bee can sting you on the hand.", "ru": "Пчела ужалила меня в руку." },
+        { "en": "Nettles sting if you touch them.", "ru": "Крапива жалит, если её потрогать." },
+        { "en": "Salt water stings my eyes when I swim.", "ru": "Солёная вода щипала мне глаза." }
+      ]
+    }
+  ]
+}

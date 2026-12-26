@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p055-04-ground-floor",
+  "english": "ground floor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цокольный этаж", "первый этаж"],
+      "meaning": "Этаж на уровне улицы, куда ведёт вход в здание; это не подвал.",
+      "inBook": true,
+      "examples": [
+        { "en": "The shop is on the ground floor, next to the entrance.", "ru": "Магазин находится на первом этаже, рядом со входом." },
+        { "en": "Please wait for me on the ground floor.", "ru": "Подождите меня на первом этаже." },
+        { "en": "The bank is on the ground floor of the building.", "ru": "Банк находится на первом этаже здания." }
+      ]
+    }
+  ],
+  "note": "Ground floor — это уровень улицы, в обычной речи его чаще называют «первым этажом». Слово «цокольный» в книге ближе к basement, то есть к подвалу."
+}

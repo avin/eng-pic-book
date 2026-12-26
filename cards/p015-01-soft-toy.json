@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p015-01-soft-toy",
+  "english": "soft toy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мягкая игрушка", "плюшевая игрушка"],
+      "meaning": "Игрушка из мягкой ткани, набитая синтепоном или ватой; чаще всего это плюшевый мишка или зверёк.",
+      "inBook": true,
+      "examples": [
+        { "en": "She cuddles her soft toy every night before bed.", "ru": "Каждый вечер перед сном она обнимает свою мягкую игрушку." },
+        { "en": "The shop sells soft toys in every shape and colour.", "ru": "В магазине продают мягкие игрушки всех форм и цветов." },
+        { "en": "Wash the soft toy on a gentle cycle.", "ru": "Постирайте мягкую игрушку на деликатном режиме." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-05-bureau-de-change",
+  "english": "bureau de change",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обменный пункт", "пункт обмена валюты"],
+      "meaning": "Пункт, где можно обменять деньги одной страны на валюту другой страны.",
+      "inBook": true,
+      "examples": [
+        { "en": "I changed my pounds into euros at the bureau de change.", "ru": "Я обменял фунты на евро в обменном пункте." },
+        { "en": "The bureau de change at the airport charges high fees.", "ru": "Обменный пункт в аэропорту берёт высокие комиссии." },
+        { "en": "Is there a bureau de change near the station?", "ru": "Есть ли обменный пункт рядом с вокзалом?" }
+      ]
+    }
+  ]
+}

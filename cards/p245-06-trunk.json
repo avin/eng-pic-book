@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-06-trunk",
+  "english": "trunk",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ствол"],
+      "meaning": "Главная толстая часть дерева между корнями и кроной, от которой отходят ветви.",
+      "inBook": true,
+      "examples": [
+        { "en": "The trunk of the old oak was thick and rough.", "ru": "Ствол старого дуба был толстым и шершавым." },
+        { "en": "The squirrel ran up the trunk of the tree.", "ru": "Белка взбежала по стволу дерева." },
+        { "en": "Moss grew on the north side of the trunk.", "ru": "С северной стороны ствола рос мох." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хобот"],
+      "meaning": "Длинный подвижный нос слона, которым он берёт пищу, пьёт воду и поднимает предметы.",
+      "examples": [
+        { "en": "The elephant sprayed water over itself with its trunk.", "ru": "Слон обрызгал себя водой с помощью хобота." },
+        { "en": "A baby elephant held my hand with its trunk.", "ru": "Слонёнок взял мою руку своим хоботом." },
+        { "en": "The elephant used its trunk to pick up the hay.", "ru": "Слон хоботом подобрал сено." }
+      ]
+    }
+  ]
+}

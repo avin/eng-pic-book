@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p032-09-sister-in-law",
+  "english": "sister-in-law",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["невестка", "золовка", "свояченица"],
+      "meaning": "Сестра твоего супруга или супруги, а также жена твоего брата.",
+      "inBook": true,
+      "examples": [
+        { "en": "My sister-in-law is a nurse in London.", "ru": "Моя невестка работает медсестрой в Лондоне." },
+        { "en": "She is my wife's sister, so she is my sister-in-law.", "ru": "Она сестра моей жены, поэтому она моя свояченица." },
+        { "en": "I am going shopping with my sister-in-law this afternoon.", "ru": "Сегодня днём я иду по магазинам со своей золовкой." }
+      ]
+    }
+  ],
+  "note": "Золовка — сестра мужа, свояченица — сестра жены, невестка — жена брата. В английском одно слово."
+}

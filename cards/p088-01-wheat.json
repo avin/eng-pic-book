@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p088-01-wheat",
+  "english": "wheat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пшеница"],
+      "meaning": "Злаковое растение, зёрна которого мелют в муку; основа хлеба, выпечки и макаронных изделий.",
+      "inBook": true,
+      "examples": [
+        { "en": "The farmer harvested the wheat in August.", "ru": "Фермер убрал пшеницу в августе." },
+        { "en": "Wheat flour is used to make most bread.", "ru": "Пшеничную муку используют для выпечки большей части хлеба." },
+        { "en": "Golden fields of wheat stretched for miles.", "ru": "Золотистые поля пшеницы тянулись на многие мили." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p229-04-panda",
+  "english": "panda",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["панда"],
+      "meaning": "Крупное чёрно-белое медвежье животное из Китая, которое питается в основном бамбуком.",
+      "inBook": true,
+      "examples": [
+        { "en": "Giant pandas eat bamboo for most of the day.", "ru": "Гигантские панды большую часть дня едят бамбук." },
+        { "en": "The zoo has two pandas that everyone wants to see.", "ru": "В зоопарке есть две панды, которых все хотят увидеть." },
+        { "en": "The panda's black and white fur makes it easy to recognise.", "ru": "Чёрно-белый мех делает панду легко узнаваемой." }
+      ]
+    }
+  ]
+}

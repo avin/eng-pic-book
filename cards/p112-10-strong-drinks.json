@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p112-10-strong-drinks",
+  "english": "strong drinks",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["алкогольные напитки", "крепкие напитки"],
+      "meaning": "Напитки с высоким содержанием алкоголя, например виски, водка или джин.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bar only serves strong drinks after eight o'clock.", "ru": "Бар подаёт алкогольные напитки только после восьми вечера." },
+        { "en": "He doesn't drink strong drinks, only beer.", "ru": "Он не пьёт крепкие напитки, только пиво." },
+        { "en": "Strong drinks are not allowed in the stadium.", "ru": "В стадион нельзя проносить алкогольные напитки." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p174-07-free-kick",
+  "english": "free kick",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свободный удар"],
+      "meaning": "Удар с места фола, который назначается команде после нарушения правил соперником.",
+      "inBook": true,
+      "examples": [
+        { "en": "The striker scored a goal from the free kick.", "ru": "Нападающий забил гол со свободного удара." },
+        { "en": "The referee awarded a free kick for a foul.", "ru": "Судья назначил свободный удар за фол." }
+      ]
+    }
+  ]
+}

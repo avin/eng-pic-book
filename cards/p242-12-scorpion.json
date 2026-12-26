@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-12-scorpion",
+  "english": "scorpion",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "Скорпион"
+      ],
+      "meaning": "Восьмой знак зодиака, примерно с 23 октября по 21 ноября; люди, родившиеся в это время, тоже называются скорпионами.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "My husband is a Scorpion and very determined.",
+          "ru": "Мой муж Скорпион, и он очень целеустремлённый."
+        },
+        {
+          "en": "Scorpions are said to be passionate and loyal.",
+          "ru": "Говорят, Скорпионы страстные и верные."
+        },
+        {
+          "en": "Her birthday is on 1 November, so she's a Scorpion.",
+          "ru": "Её день рождения 1 ноября, поэтому она Скорпион."
+        }
+      ]
+    }
+  ]
+}

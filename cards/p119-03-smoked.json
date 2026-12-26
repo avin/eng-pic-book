@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-03-smoked",
+  "english": "smoked",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["копчёный"],
+      "meaning": "Обработанный дымом от горящей древесины, чтобы продукт получил характерный вкус и дольше сохранялся.",
+      "inBook": true,
+      "examples": [
+        { "en": "I love smoked salmon on toast for breakfast.", "ru": "Я люблю копчёного лосося на тосте на завтрак." },
+        { "en": "The smoked bacon gave the soup a rich flavour.", "ru": "Копчёный бекон придал супу богатый вкус." },
+        { "en": "Smoked haddock is a traditional British breakfast fish.", "ru": "Копчёная пикша — традиционная британская рыба к завтраку." }
+      ]
+    }
+  ]
+}

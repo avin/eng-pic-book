@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-03-club-sandwich",
+  "english": "club sandwich",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клубный сэндвич"],
+      "meaning": "Сэндвич из трёх ломтиков хлеба и нескольких слоёв начинки, обычно курицы, бекона, салата и помидоров. Его разрезают на треугольники.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have the club sandwich with chips.", "ru": "Я возьму клубный сэндвич с картошкой фри." },
+        { "en": "The club sandwich was cut into four triangles.", "ru": "Клубный сэндвич разрезали на четыре треугольника." },
+        { "en": "A club sandwich is a meal in itself.", "ru": "Клубный сэндвич — это сытная еда сама по себе." }
+      ]
+    }
+  ]
+}

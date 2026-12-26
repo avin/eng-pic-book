@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p095-08-goat-s-milk",
+  "english": "goat’s milk",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["козье молоко"],
+      "meaning": "Молоко коз; у него более заметный вкус, чем у коровьего, и из него делают сыры и йогурты.",
+      "inBook": true,
+      "examples": [
+        { "en": "Goat’s milk has a slightly stronger taste than cow’s milk.", "ru": "Козье молоко имеет чуть более выраженный вкус, чем коровье." },
+        { "en": "She makes soap from goat’s milk.", "ru": "Она делает мыло из козьего молока." },
+        { "en": "Some people find goat’s milk easier to digest.", "ru": "Некоторым людям козье молоко легче усваивать." }
+      ]
+    }
+  ]
+}

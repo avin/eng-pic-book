@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-09-calculator",
+  "english": "calculator",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["калькулятор"],
+      "meaning": "Небольшое электронное устройство для быстрых арифметических вычислений.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a calculator to check your answer.", "ru": "Проверьте ответ с помощью калькулятора." },
+        { "en": "My calculator has run out of batteries again.", "ru": "В моём калькуляторе снова сели батарейки." },
+        { "en": "Can you lend me your calculator for the test?", "ru": "Можешь одолжить мне калькулятор на контрольную?" }
+      ]
+    }
+  ]
+}

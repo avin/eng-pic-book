@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-02-backboard",
+  "english": "backboard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["щит", "баскетбольный щит"],
+      "meaning": "Прямоугольный щит, закреплённый над площадкой, на котором висит кольцо для броска в баскетболе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ball bounced off the backboard into the hoop.", "ru": "Мяч отскочил от щита и влетел в кольцо." },
+        { "en": "The backboard is made of clear glass.", "ru": "Щит сделан из прозрачного стекла." }
+      ]
+    }
+  ]
+}

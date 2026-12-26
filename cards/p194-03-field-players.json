@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p194-03-field-players",
+  "english": "field players",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["полевые игроки", "игроки поля"],
+      "meaning": "Все игроки команды по водному поло, кроме вратаря; они атакуют и защищают, а не стоят у ворот.",
+      "inBook": true,
+      "examples": [
+        { "en": "The field players must keep moving while they swim.", "ru": "Полевые игроки должны постоянно двигаться, пока плывут." },
+        { "en": "There are six field players in each team.", "ru": "В каждой команде шесть полевых игроков." },
+        { "en": "Two field players were sent out for fouls.", "ru": "Два полевых игрока были удалены за фолы." }
+      ]
+    }
+  ]
+}

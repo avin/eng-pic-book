@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p003-10-staircase",
+  "english": "staircase",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лестница", "лестничный пролёт"],
+      "meaning": "Внутренняя лестница в доме или здании, соединяющая этажи; состоит из ступенек, перил и опор.",
+      "inBook": true,
+      "examples": [
+        { "en": "The staircase leads up to the bedrooms.", "ru": "Лестница ведёт на второй этаж, где находятся спальни." },
+        { "en": "She slipped on the bottom step of the staircase.", "ru": "Она поскользнулась на нижней ступеньке лестницы." },
+        { "en": "A painting hangs on the wall of the staircase.", "ru": "На стене лестничного пролёта висит картина." }
+      ]
+    }
+  ]
+}

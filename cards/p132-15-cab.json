@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-15-cab",
+  "english": "cab",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кабина"],
+      "meaning": "Отсек в грузовике, автобусе или пожарной машине, где сидит водитель и пассажиры.",
+      "inBook": true,
+      "examples": [
+        { "en": "The driver sat in the cab with the window open.", "ru": "Водитель сидел в кабине с открытым окном." },
+        { "en": "The fire engine's cab has room for four firefighters.", "ru": "В кабине пожарной машины помещаются четыре пожарных." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["такси"],
+      "meaning": "Легковой автомобиль с водителем, который везёт пассажира за плату; в разговорной речи — «тачка».",
+      "examples": [
+        { "en": "We took a cab from the station to the hotel.", "ru": "Мы взяли такси от вокзала до гостиницы." },
+        { "en": "Could you call me a cab, please?", "ru": "Не могли бы вы вызвать мне такси?" }
+      ]
+    }
+  ]
+}

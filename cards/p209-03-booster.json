@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-03-booster",
+  "english": "booster",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ускоритель", "ракетный ускоритель"],
+      "meaning": "Дополнительная ракетная ступень, которая помогает основной ракете набрать скорость и подняться; после работы её отделяют.",
+      "inBook": true,
+      "examples": [
+        { "en": "The booster fell back into the sea after the launch.", "ru": "Ускоритель упал обратно в море после запуска." },
+        { "en": "Two boosters helped the rocket leave the ground.", "ru": "Два ускорителя помогли ракете оторваться от земли." },
+        { "en": "Engineers checked the booster before the flight.", "ru": "Инженеры проверили ускоритель перед полётом." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бустерная доза", "ревакцинация"],
+      "meaning": "Дополнительная прививка или доза вакцины, которую делают через некоторое время после основной, чтобы поддержать защиту организма.",
+      "examples": [
+        { "en": "She had a tetanus booster at the clinic.", "ru": "Она сделала ревакцинацию от столбняка в поликлинике." },
+        { "en": "Do you need a booster before the trip?", "ru": "Тебе нужна бустерная доза перед поездкой?" }
+      ]
+    }
+  ]
+}

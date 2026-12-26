@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-13-nail",
+  "english": "nail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гвоздь"],
+      "meaning": "Тонкий металлический стержень с острым концом и плоской шляпкой; его забивают молотком, чтобы соединить или закрепить детали.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need a few nails to fix this shelf.", "ru": "Мне нужно несколько гвоздей, чтобы прибить эту полку." },
+        { "en": "The carpenter took a handful of nails from his pocket.", "ru": "Плотник достал из кармана горсть гвоздей." },
+        { "en": "He pulled the rusty nail out of the old fence.", "ru": "Он вытащил ржавый гвоздь из старого забора." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ноготь"],
+      "meaning": "Твёрдая роговая пластинка на конце пальца руки или ноги.",
+      "examples": [
+        { "en": "She painted her nails bright red for the party.", "ru": "Она покрасила ногти в ярко-красный цвет к вечеринке." },
+        { "en": "Stop biting your nails, it is a horrible habit.", "ru": "Перестань грызть ногти, это ужасная привычка." },
+        { "en": "He cut his nails before the interview.", "ru": "Он подстриг ногти перед собеседованием." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["прибивать", "приколачивать"],
+      "meaning": "Закреплять что-либо гвоздями, забивая их молотком.",
+      "examples": [
+        { "en": "We nailed the sign to the garden fence.", "ru": "Мы прибили табличку к садовому забору." },
+        { "en": "He nailed the boards together to make a box.", "ru": "Он сколотил доски гвоздями, чтобы сделать ящик." },
+        { "en": "Someone had nailed a notice to the door.", "ru": "Кто-то прибил объявление к двери." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Her answer hit the nail on the head.", "ru": "Её ответ попал в точку." },
+    { "en": "We need to nail down the details before Friday.", "ru": "Нам нужно окончательно уточнить детали до пятницы." }
+  ]
+}

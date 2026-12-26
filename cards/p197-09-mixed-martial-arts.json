@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-09-mixed-martial-arts",
+  "english": "mixed martial arts",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["смешанные боевые искусства", "ММА"],
+      "meaning": "Боевой вид спорта, в котором бойцы используют приёмы разных единоборств: удары, борьбу и захваты на земле.",
+      "inBook": true,
+      "examples": [
+        { "en": "Mixed martial arts combines striking and wrestling.", "ru": "Смешанные боевые искусства сочетают удары и борьбу." },
+        { "en": "He trains in mixed martial arts three times a week.", "ru": "Он тренируется в смешанных боевых искусствах три раза в неделю." },
+        { "en": "Mixed martial arts bouts take place inside a cage.", "ru": "Бои по смешанным боевым искусствам проходят в клетке." }
+      ]
+    }
+  ]
+}

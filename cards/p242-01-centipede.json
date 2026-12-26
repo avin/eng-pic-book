@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p242-01-centipede",
+  "english": "centipede",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сороконожка"],
+      "meaning": "Членистоногое с длинным плоским телом и многими парами ножек; хищник, который живёт в тёмных влажных местах.",
+      "inBook": true,
+      "examples": [
+        { "en": "A centipede scuttled under the damp stone.", "ru": "Сороконожка юркнула под влажный камень." },
+        { "en": "Centipedes have one pair of legs on each body segment.", "ru": "У сороконожек на каждом сегменте тела по паре ножек." }
+      ]
+    }
+  ]
+}

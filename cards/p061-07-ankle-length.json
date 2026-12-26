@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-07-ankle-length",
+  "english": "ankle length",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["макси", "до щиколотки"],
+      "meaning": "О платье, юбке или пальто: доходящие до щиколоток, то есть очень длинные.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore an ankle-length skirt with flat sandals.", "ru": "Она носила юбку макси с плоскими сандалиями." },
+        { "en": "This coat is ankle length and keeps your legs warm.", "ru": "Это пальто до щиколоток, и ноги в нём не мёрзнут." },
+        { "en": "The bridesmaids wore ankle-length gowns in pale green.", "ru": "Подружки невесты были в платьях макси бледно-зелёного цвета." }
+      ]
+    }
+  ]
+}

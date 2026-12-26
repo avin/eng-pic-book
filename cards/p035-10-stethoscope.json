@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p035-10-stethoscope",
+  "english": "stethoscope",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стетоскоп"],
+      "meaning": "Медицинский прибор с трубками и круглым наконечником, которым врач слушает сердце и лёгкие.",
+      "inBook": true,
+      "examples": [
+        { "en": "The doctor listened to my chest with a stethoscope.", "ru": "Врач послушал мою грудь стетоскопом." },
+        { "en": "Doctors often wear a stethoscope round their neck.", "ru": "Врачи часто носят стетоскоп на шее." },
+        { "en": "Breathe in, please, while I move the stethoscope.", "ru": "Вдохните, пожалуйста, пока я перемещаю стетоскоп." }
+      ]
+    }
+  ]
+}

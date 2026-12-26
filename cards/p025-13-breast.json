@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-13-breast",
+  "english": "breast",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["молочная железа", "грудь"],
+      "meaning": "Железистая часть женского тела на груди, которая вырабатывает молоко для кормления ребёнка.",
+      "inBook": true,
+      "examples": [
+        { "en": "The baby drinks milk from the mother's breast.", "ru": "Ребёнок пьёт молоко из материнской груди." },
+        { "en": "The doctor explained how breast tissue changes with age.", "ru": "Врач объяснил, как ткани молочной железы меняются с возрастом." },
+        { "en": "She was breastfeeding her son for six months.", "ru": "Она кормила сына грудью шесть месяцев." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грудка"],
+      "meaning": "Мясо с грудной части птицы, которое используют в готовке.",
+      "examples": [
+        { "en": "I would like a chicken breast with salad, please.", "ru": "Пожалуйста, куриную грудку с салатом." },
+        { "en": "Roast the duck breast for about twenty minutes.", "ru": "Запекайте утиную грудку примерно двадцать минут." },
+        { "en": "Slice the turkey breast thinly before serving.", "ru": "Перед подачей нарежьте индюшачью грудку тонкими ломтиками." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-10-pip",
+  "english": "pip",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["косточка", "зёрнышко"],
+      "meaning": "Маленькое твёрдое семя внутри яблока, груши, апельсина и подобных фруктов.",
+      "inBook": true,
+      "examples": [
+        { "en": "I spat the pip out onto my plate.", "ru": "Я выплюнул косточку на тарелку." },
+        { "en": "Each orange has lots of pips inside.", "ru": "Внутри каждого апельсина много косточек." },
+        { "en": "Remove the pips before you make the jam.", "ru": "Удалите косточки перед тем, как варить варенье." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["очко"],
+      "meaning": "Точка на игральной кости, домино или карте; по количеству точек определяют очки.",
+      "examples": [
+        { "en": "The top of the die showed six pips.", "ru": "На верхней грани кубика было шесть очков." },
+        { "en": "He rolled the dice and got five pips.", "ru": "Он бросил кубики и выбросил пять очков." },
+        { "en": "The card had four red pips in the corner.", "ru": "На карте в углу было четыре красных значка." }
+      ]
+    }
+  ]
+}

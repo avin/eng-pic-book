@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-08-swimmer",
+  "english": "swimmer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пловец", "пловчиха"],
+      "meaning": "Человек, который плавает, особенно тот, кто занимается плаванием или участвует в соревнованиях.",
+      "inBook": true,
+      "examples": [
+        { "en": "The young swimmer won a gold medal at the championship.", "ru": "Юный пловец выиграл золотую медаль на чемпионате." },
+        { "en": "I’m not a strong swimmer, so I stay in the shallow end.", "ru": "Я не очень сильный пловец, поэтому остаюсь на мелководье." },
+        { "en": "The swimmers lined up on the starting blocks.", "ru": "Пловцы выстроились у стартовых тумб." }
+      ]
+    }
+  ]
+}

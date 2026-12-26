@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p147-08-control-tower",
+  "english": "control tower",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["диспетчерская вышка"],
+      "meaning": "Высокое здание в аэропорту, откуда диспетчеры следят за самолётами и дают разрешения на взлёт и посадку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The control tower gave the pilot permission to land.", "ru": "Диспетчерская вышка дала пилоту разрешение на посадку." },
+        { "en": "Air traffic controllers work in the control tower all night.", "ru": "Авиадиспетчеры работают в диспетчерской вышке всю ночь." },
+        { "en": "Can you hear the control tower on the radio?", "ru": "Вы слышите диспетчерскую вышку по радио?" }
+      ]
+    }
+  ]
+}

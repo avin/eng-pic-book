@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-06-podium",
+  "english": "podium",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подиум", "пьедестал"],
+      "meaning": "Небольшая возвышенная площадка, на которой стоят дирижёр, оратор или победитель соревнования.",
+      "inBook": true,
+      "examples": [
+        { "en": "The conductor walked up to the podium and bowed.", "ru": "Дирижёр поднялся на подиум и поклонился." },
+        { "en": "The speaker stood at the podium and read her speech.", "ru": "Выступающая встала за трибуну и зачитала свою речь." },
+        { "en": "The winner stepped onto the podium to receive her medal.", "ru": "Победительница поднялась на пьедестал, чтобы получить медаль." }
+      ]
+    }
+  ]
+}

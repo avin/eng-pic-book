@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-11-giraffe",
+  "english": "giraffe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["жираф"],
+      "meaning": "Самое высокое животное на Земле с очень длинной шеей и пятнистой шкурой; живёт в африканских саваннах и ест листья с деревьев.",
+      "inBook": true,
+      "examples": [
+        { "en": "The giraffe stretched its long neck to reach the leaves.", "ru": "Жираф вытянул длинную шею, чтобы достать листья." },
+        { "en": "Giraffes are the tallest animals on Earth.", "ru": "Жирафы — самые высокие животные на Земле." },
+        { "en": "A baby giraffe is already about two metres tall at birth.", "ru": "Новорождённый жирафёнок уже около двух метров ростом." }
+      ]
+    }
+  ]
+}

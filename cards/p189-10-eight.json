@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-10-eight",
+  "english": "eight",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["восьмёрка"],
+      "meaning": "Самая большая и быстрая гоночная лодка в академической гребле: восемь гребцов и рулевой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The university eight pulled away from the rest of the field.", "ru": "Университетская восьмёрка оторвалась от остальных." },
+        { "en": "The crew of an eight includes eight rowers and a cox.", "ru": "В экипаж восьмёрки входят восемь гребцов и рулевой." },
+        { "en": "They spent the summer training in the eight on the river.", "ru": "Всё лето они тренировались в восьмёрке на реке." }
+      ]
+    }
+  ]
+}

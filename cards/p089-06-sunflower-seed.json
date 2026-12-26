@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p089-06-sunflower-seed",
+  "english": "sunflower seed",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["семя подсолнечника", "семечко подсолнечника"],
+      "meaning": "Серые полосатые семена подсолнуха; их грызут или добавляют в хлеб, салаты и мюсли.",
+      "inBook": true,
+      "examples": [
+        { "en": "He was eating sunflower seeds at the bus stop.", "ru": "Он грыз семечки подсолнечника на автобусной остановке." },
+        { "en": "Sprinkle sunflower seeds on the salad for crunch.", "ru": "Посыпьте салат семечками подсолнечника для хруста." },
+        { "en": "The bread is covered with sunflower seeds.", "ru": "Хлеб покрыт семечками подсолнечника." }
+      ]
+    }
+  ]
+}

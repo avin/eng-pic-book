@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p050-08-centre",
+  "english": "centre",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["центр", "середина"],
+      "meaning": "Средняя точка или часть чего-либо, наиболее удалённая от краёв.",
+      "inBook": true,
+      "examples": [
+        { "en": "The centre of the circle is marked with a dot.", "ru": "Центр круга отмечен точкой." },
+        { "en": "They sat in the centre of the room.", "ru": "Они сидели в центре комнаты." },
+        { "en": "There is a fountain in the town centre.", "ru": "В центре города есть фонтан." }
+      ]
+    }
+  ],
+  "note": "В британском английском пишется centre, в американском — center."
+}

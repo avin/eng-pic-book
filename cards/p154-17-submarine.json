@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-17-submarine",
+  "english": "submarine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подводная лодка", "субмарина"],
+      "meaning": "Судно, которое может плавать под водой и обычно используется военными или исследователями.",
+      "inBook": true,
+      "examples": [
+        { "en": "The submarine stayed hidden beneath the waves.", "ru": "Подводная лодка пряталась под волнами." },
+        { "en": "The crew spent three months on the submarine.", "ru": "Экипаж провёл на подводной лодке три месяца." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["подводный"],
+      "meaning": "Находящийся или происходящий под поверхностью воды.",
+      "examples": [
+        { "en": "Scientists explored a submarine volcano.", "ru": "Учёные исследовали подводный вулкан." },
+        { "en": "Divers found a submarine cable on the seabed.", "ru": "Водолазы нашли подводный кабель на дне." }
+      ]
+    }
+  ]
+}

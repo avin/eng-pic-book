@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p220-05-kerb",
+  "english": "kerb",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бордюр"],
+      "meaning": "Край тротуара, которым он граничит с проезжей частью дороги. Обычно сделан из камня или бетона.",
+      "inBook": true,
+      "examples": [
+        { "en": "Don't park with your wheels on the kerb.", "ru": "Не паркуйтесь, поставив колёса на бордюр." },
+        { "en": "He stepped off the kerb and looked both ways.", "ru": "Он сошёл с бордюра и посмотрел в обе стороны." }
+      ]
+    }
+  ],
+  "note": "В британском английском пишется kerb, в американском — curb."
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-07-tortoise",
+  "english": "tortoise",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["черепаха"],
+      "meaning": "Сухопутная черепаха с толстым куполообразным панцирем; передвигается очень медленно.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tortoise moved slowly across the lawn.", "ru": "Черепаха медленно ползла по газону." },
+        { "en": "My grandad keeps a tortoise in his garden.", "ru": "Мой дедушка держит черепаху у себя в саду." }
+      ]
+    }
+  ]
+}

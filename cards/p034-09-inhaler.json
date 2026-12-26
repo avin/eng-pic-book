@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p034-09-inhaler",
+  "english": "inhaler",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ингалятор"],
+      "meaning": "Небольшое карманное устройство, из которого вдыхают лекарство в виде аэрозоля, например при астме.",
+      "inBook": true,
+      "examples": [
+        { "en": "She always carries her inhaler in her bag.", "ru": "Она всегда носит ингалятор в сумке." },
+        { "en": "He took two puffs from his inhaler.", "ru": "Он сделал два вдоха из ингалятора." },
+        { "en": "The nurse showed me how to use the inhaler.", "ru": "Медсестра показала мне, как пользоваться ингалятором." }
+      ]
+    }
+  ]
+}

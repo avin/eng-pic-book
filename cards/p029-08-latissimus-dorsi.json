@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-08-latissimus-dorsi",
+  "english": "latissimus dorsi",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["широчайшая мышца спины", "спинная мышца"],
+      "meaning": "Самая широкая мышца спины; помогает отводить руку назад и тянуть её вниз.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pull-ups are excellent for building the latissimus dorsi.", "ru": "Подтягивания отлично развивают широчайшие мышцы спины." },
+        { "en": "The latissimus dorsi covers much of the lower back.", "ru": "Широчайшая мышца спины покрывает большую часть нижней части спины." }
+      ]
+    }
+  ]
+}

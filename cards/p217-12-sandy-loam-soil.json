@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p217-12-sandy-loam-soil",
+  "english": "sandy-loam soil",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["супесчаные почвы", "супесь"],
+      "meaning": "Лёгкая почва, в которой песка больше, чем глины; хорошо пропускает воду и легко обрабатывается.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sandy-loam soil warms up quickly in spring.", "ru": "Супесчаная почва быстро прогревается весной." },
+        { "en": "Carrots grow well in sandy-loam soil.", "ru": "Морковь хорошо растёт в супесчаной почве." },
+        { "en": "This sandy-loam soil is easy to dig.", "ru": "Эту супесчаную почву легко копать." }
+      ]
+    }
+  ]
+}

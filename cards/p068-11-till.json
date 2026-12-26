@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p068-11-till",
+  "english": "till",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кассовый аппарат", "касса"],
+      "meaning": "Кассовый аппарат: устройство, где хранятся деньги и печатается чек.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cashier opened the till and gave me my change.", "ru": "Кассир открыл кассу и отдал мне сдачу." },
+        { "en": "Two of the tills were closed at lunchtime.", "ru": "В обед две кассы были закрыты." }
+      ]
+    },
+    {
+      "partOfSpeech": "preposition",
+      "translations": ["до"],
+      "meaning": "Указывает время, до которого что-то продолжается; означает то же, что until, но говорят чаще в разговоре.",
+      "examples": [
+        { "en": "The shop is open till nine o'clock.", "ru": "Магазин открыт до девяти часов." },
+        { "en": "I'll wait here till you come back.", "ru": "Я подожду здесь, пока ты не вернёшься." }
+      ]
+    }
+  ]
+}

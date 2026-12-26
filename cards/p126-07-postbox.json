@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p126-07-postbox",
+  "english": "postbox",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["почтовый ящик"],
+      "meaning": "Металлический ящик на улице, куда бросают письма и открытки для отправки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Drop the card in the postbox on the corner.", "ru": "Бросьте открытку в почтовый ящик на углу." },
+        { "en": "The postbox is painted bright red.", "ru": "Почтовый ящик выкрашен в ярко-красный цвет." },
+        { "en": "She posted the letter in the postbox outside the shop.", "ru": "Она опустила письмо в почтовый ящик у магазина." }
+      ]
+    }
+  ],
+  "note": "Не путайте с «letterbox» — щелью для писем в двери дома."
+}

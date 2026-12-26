@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-05-wedding-dress",
+  "english": "wedding dress",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свадебное платье"],
+      "meaning": "Платье, которое невеста надевает на свадьбу; обычно белое или кремовое.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bride's wedding dress had long lace sleeves.", "ru": "На невесте было свадебное платье с длинными кружевными рукавами." },
+        { "en": "She went shopping with her mum to find a wedding dress.", "ru": "Она пошла по магазинам с мамой, чтобы найти свадебное платье." },
+        { "en": "The designer finished the wedding dress just in time.", "ru": "Дизайнер закончил свадебное платье как раз вовремя." }
+      ]
+    }
+  ]
+}

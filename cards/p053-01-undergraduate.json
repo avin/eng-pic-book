@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p053-01-undergraduate",
+  "english": "undergraduate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["студент", "студент бакалавриата"],
+      "meaning": "Студент, который учится в университете на первую степень (бакалавра) и ещё не получил её.",
+      "inBook": true,
+      "examples": [
+        { "en": "She is an undergraduate studying history at Leeds.", "ru": "Она студентка бакалавриата, изучает историю в Лидсе." },
+        { "en": "Most undergraduates live in halls during their first year.", "ru": "Большинство студентов первого курса живут в общежитиях." },
+        { "en": "As an undergraduate, he studied three languages.", "ru": "Будучи студентом бакалавриата, он изучал три языка." }
+      ]
+    }
+  ],
+  "note": "В британском английском undergraduate — студент до получения первой степени; тот, кто уже учится в магистратуре или аспирантуре, — postgraduate."
+}

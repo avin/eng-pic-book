@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-11-tick",
+  "english": "tick",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клещ"],
+      "meaning": "Мелкое паукообразное животное, которое прицепляется к коже человека или животного и сосёт кровь; может переносить болезни.",
+      "inBook": true,
+      "examples": [
+        { "en": "The dog came home with a tick on its ear.", "ru": "Собака пришла домой с клещом на ухе." },
+        { "en": "Check your legs for ticks after a walk in the woods.", "ru": "После прогулки в лесу проверь ноги на наличие клещей." },
+        { "en": "A tick can carry serious diseases.", "ru": "Клещ может переносить серьёзные болезни." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["галочка", "отметка"],
+      "meaning": "Короткая галочка, которой отмечают выполненное, правильное или выбранное; часто ставят в списке или в квадратике.",
+      "examples": [
+        { "en": "Put a tick next to the words you already know.", "ru": "Поставь галочку рядом со словами, которые уже знаешь." },
+        { "en": "She marked each item on the list with a tick.", "ru": "Она отметила каждый пункт списка галочкой." },
+        { "en": "Tick the box if you agree with the terms.", "ru": "Отметь квадратик, если согласен с условиями." }
+      ]
+    }
+  ]
+}

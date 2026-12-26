@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-04-cushion",
+  "english": "cushion",
+  "note": "Cushion — мягкая подушка на диване или стуле, а не постельная подушка (pillow).",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["диванная подушка", "подушка"],
+      "meaning": "Мягкая подушка, которую кладут на диван или стул для удобства и украшения.",
+      "inBook": true,
+      "examples": [
+        { "en": "She plumped up the cushions on the sofa.", "ru": "Она взбила подушки на диване." },
+        { "en": "Put a cushion behind your back for support.", "ru": "Подложите подушку под спину, чтобы было удобнее." },
+        { "en": "The dog had made a nest on the cushion.", "ru": "Собака устроила себе гнездо на подушке." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p171-07-flippers",
+  "english": "flippers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ласты"],
+      "meaning": "Резиновые ласты, которые надевают на ноги, чтобы плавать быстрее и дальше.",
+      "inBook": true,
+      "examples": [
+        { "en": "He swam fast across the pool wearing his flippers.", "ru": "Он быстро переплыл бассейн в ластах." },
+        { "en": "Put on your flippers and dive down for the coins.", "ru": "Надень ласты и нырни за монетами." }
+      ]
+    }
+  ]
+}

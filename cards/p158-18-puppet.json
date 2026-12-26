@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-18-puppet",
+  "english": "puppet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кукла", "марионетка"],
+      "meaning": "Фигурка человека или животного, которой управляют рукой или с помощью нитей; используется в кукольном театре.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children watched a puppet dance on the stage.", "ru": "Дети смотрели, как кукла танцует на сцене." },
+        { "en": "He made a puppet from an old sock.", "ru": "Он сделал куклу из старого носка." },
+        { "en": "The puppeteer moved the puppet with long thin strings.", "ru": "Кукловод двигал марионетку длинными тонкими нитями." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["марионетка", "ставленник"],
+      "meaning": "Человек, который только выполняет чужую волю и которым управляют в чужих интересах, как куклой.",
+      "examples": [
+        { "en": "The minister was a puppet of the party leaders.", "ru": "Министр был марионеткой в руках лидеров партии." },
+        { "en": "She refused to be a puppet for her boss.", "ru": "Она не хотела быть марионеткой у своего начальника." },
+        { "en": "The government was accused of being a puppet.", "ru": "Правительство обвинили в том, что оно — марионетка." }
+      ]
+    }
+  ]
+}

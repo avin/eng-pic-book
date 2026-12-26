@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-13-horseshoe",
+  "english": "horseshoe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подкова"],
+      "meaning": "Полукруглая металлическая пластина, которую прибивают к копыту лошади, чтобы защитить его от стирания.",
+      "inBook": true,
+      "examples": [
+        { "en": "The farrier nailed a new horseshoe onto the hoof.", "ru": "Кузнец прибил новую подкову к копыту." },
+        { "en": "They say a horseshoe over the door brings good luck.", "ru": "Говорят, подкова над дверью приносит удачу." }
+      ]
+    }
+  ]
+}

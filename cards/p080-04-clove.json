@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p080-04-clove",
+  "english": "clove",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зубчик", "долька"],
+      "meaning": "Отдельная долька головки чеснока; её кладут в блюдо целиком или измельчают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Peel three cloves of garlic and crush them.", "ru": "Очистите три зубчика чеснока и раздавите их." },
+        { "en": "Add a whole clove of garlic to the pan with the lamb.", "ru": "Добавьте в сковороду с бараниной целый зубчик чеснока." },
+        { "en": "Each bulb contains about ten cloves.", "ru": "В каждой головке примерно десять зубчиков." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гвоздика"],
+      "meaning": "Высушенный бутон тропического дерева с острым сладковатым ароматом; его добавляют в выпечку, глинтвейн и маринады.",
+      "examples": [
+        { "en": "Add a few cloves and a cinnamon stick to the mulled wine.", "ru": "Добавьте в глинтвейн несколько гвоздик и палочку корицы." },
+        { "en": "The ham was studded with cloves and brown sugar.", "ru": "Ветчину нашпиговали гвоздикой и коричневым сахаром." },
+        { "en": "Ground cloves give gingerbread its warm flavour.", "ru": "Молотая гвоздика придаёт имбирным пряникам тёплый вкус." }
+      ]
+    }
+  ],
+  "note": "У слова clove два значения: зубчик чеснока и гвоздика (пряность)."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-02-coffee-cup",
+  "english": "coffee cup",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кофейная чашка", "чашка для кофе"],
+      "meaning": "Небольшая чашка с ручкой для кофе или эспрессо; обычно она меньше, чем кружка.",
+      "inBook": true,
+      "examples": [
+        { "en": "She poured the espresso into a small coffee cup.", "ru": "Она налила эспрессо в маленькую кофейную чашку." },
+        { "en": "Could I have a clean coffee cup, please?", "ru": "Можно мне чистую кофейную чашку, пожалуйста?" },
+        { "en": "There was a lipstick mark on the coffee cup.", "ru": "На кофейной чашке остался след от помады." }
+      ]
+    }
+  ]
+}

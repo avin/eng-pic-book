@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p166-11-open-top",
+  "english": "open-top",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["открытый сверху", "с открытым верхом"],
+      "meaning": "О транспорте без крыши или с открытой крышей: открытый автобус, открытая машина.",
+      "inBook": true,
+      "examples": [
+        { "en": "We rode around the city on an open-top bus.", "ru": "Мы ездили по городу на автобусе с открытым верхом." },
+        { "en": "The open-top car let us feel the warm breeze.", "ru": "В машине с открытым верхом было приятно ощущать тёплый ветер." }
+      ]
+    }
+  ]
+}

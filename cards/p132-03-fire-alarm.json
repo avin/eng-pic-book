@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-03-fire-alarm",
+  "english": "fire alarm",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пожарная сигнализация", "пожарный извещатель"],
+      "meaning": "Устройство или система, которые громко звучат при пожаре, чтобы люди успели выйти из здания.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fire alarm rang during the lesson, so we all went outside.", "ru": "Во время урока зазвенела пожарная сигнализация, и мы все вышли на улицу." },
+        { "en": "We had a fire drill, and the alarm sounded for five minutes.", "ru": "У нас была пожарная тренировка, и сигнал звучал пять минут." }
+      ]
+    }
+  ]
+}

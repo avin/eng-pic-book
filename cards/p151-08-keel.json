@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-08-keel",
+  "english": "keel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["киль"],
+      "meaning": "Главная продольная балка в нижней части корабля или лодки. Она идёт вдоль днища, помогает держать курс и не даёт судну опрокинуться.",
+      "inBook": true,
+      "examples": [
+        { "en": "The keel of the yacht sits deep below the waterline.", "ru": "Киль яхты уходит глубоко под ватерлинию." },
+        { "en": "Divers checked the keel for damage after the storm.", "ru": "После шторма водолазы проверили киль на повреждения." },
+        { "en": "The boat has a heavy lead keel to keep it upright.", "ru": "У лодки тяжёлый свинцовый киль, который держит её в вертикальном положении." }
+      ]
+    }
+  ]
+}

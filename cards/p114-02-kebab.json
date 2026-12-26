@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-02-kebab",
+  "english": "kebab",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шашлык", "кебаб"],
+      "meaning": "Кусочки мяса, нанизанные на шампур и поджаренные на огне. В Британии так также называют донер в лепёшке.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought chicken kebabs from the takeaway on the corner.", "ru": "Мы купили куриный шашлык в закусочной на углу." },
+        { "en": "The lamb kebabs were grilled over charcoal.", "ru": "Шашлыки из баранины жарили на углях." },
+        { "en": "I'll have a doner kebab with extra chilli sauce.", "ru": "Я возьму донер с дополнительным острым соусом." }
+      ]
+    }
+  ]
+}

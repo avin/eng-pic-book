@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-05-coat",
+  "english": "coat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пальто"],
+      "meaning": "Длинная тёплая верхняя одежда, которую надевают поверх остальной одежды на улицу.",
+      "inBook": true,
+      "examples": [
+        { "en": "She put on her long wool coat and went out.", "ru": "Она надела длинное шерстяное пальто и вышла." },
+        { "en": "It is cold, so take your coat.", "ru": "Холодно, так что возьми пальто." },
+        { "en": "He hung his coat on the hook by the door.", "ru": "Он повесил пальто на крючок у двери." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["слой"],
+      "meaning": "Тонкий слой краски, лака или другого покрытия на поверхности.",
+      "examples": [
+        { "en": "The wall needs a second coat of paint.", "ru": "Стене нужен второй слой краски." },
+        { "en": "Apply a thin coat of varnish and leave it to dry.", "ru": "Нанесите тонкий слой лака и дайте высохнуть." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-02-business-lunch",
+  "english": "business lunch",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["деловой завтрак", "деловой ланч"],
+      "meaning": "Встреча за едой, на которой обсуждают работу, обычно в ресторане. Так называют и саму такую встречу, и деловой обед.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had a business lunch with our new client yesterday.", "ru": "Вчера мы устроили деловой завтрак с новым клиентом." },
+        { "en": "The business lunch lasted two hours and ended with a signed contract.", "ru": "Деловой завтрак длился два часа и закончился подписанием контракта." },
+        { "en": "Let's book a table for a business lunch on Thursday.", "ru": "Давай забронируем столик для делового ланча в четверг." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p167-09-painting",
+  "english": "painting",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["живопись", "картина"],
+      "meaning": "Искусство создавать изображения красками; также готовая картина, написанная красками на холсте или бумаге.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has studied painting at art college for three years.", "ru": "Она три года изучала живопись в художественном колледже." },
+        { "en": "The painting hangs above the fireplace in the hall.", "ru": "Картина висит над камином в холле." }
+      ]
+    }
+  ]
+}

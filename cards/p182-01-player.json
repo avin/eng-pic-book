@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-01-player",
+  "english": "player",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["теннисист", "игрок"],
+      "meaning": "Человек, который играет в спортивную игру, например в теннис или футбол.",
+      "inBook": true,
+      "examples": [
+        { "en": "The player hit a powerful forehand down the line.", "ru": "Теннисист нанёс мощный удар справа по линии." },
+        { "en": "She is one of the best young players in the club.", "ru": "Она один из лучших молодых игроков в клубе." },
+        { "en": "Each player has two chances to serve.", "ru": "У каждого игрока есть две попытки подать мяч." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["музыкант", "исполнитель"],
+      "meaning": "Человек, который играет на музыкальном инструменте.",
+      "examples": [
+        { "en": "My brother is a good piano player.", "ru": "Мой брат хороший пианист." },
+        { "en": "The band needs a new bass player.", "ru": "Группе нужен новый бас-гитарист." },
+        { "en": "She was the first player to join the orchestra.", "ru": "Она была первым музыкантом, который вступил в оркестр." }
+      ]
+    }
+  ]
+}

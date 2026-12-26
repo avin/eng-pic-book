@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p002-01-gutter",
+  "english": "gutter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["водосток", "желоб"],
+      "meaning": "Жёлоб вдоль края крыши, который собирает дождевую воду и отводит её в водосточную трубу.",
+      "inBook": true,
+      "examples": [
+        { "en": "Leaves had blocked the gutter, so the rain ran down the wall.", "ru": "Листья забили водосток, и дождь стекал по стене." },
+        { "en": "We need to clean the gutters before winter.", "ru": "Нам нужно почистить водостоки до зимы." },
+        { "en": "A loose gutter rattled in the wind all night.", "ru": "Отошедший водосток всю ночь громыхал на ветру." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сточная канава", "кювет"],
+      "meaning": "Канава или лоток вдоль края улицы или дороги, по которому стекает дождевая и грязная вода.",
+      "examples": [
+        { "en": "He dropped his sweet wrapper into the gutter.", "ru": "Он бросил фантик от конфеты в канаву." },
+        { "en": "A coin rolled off the pavement and into the gutter.", "ru": "Монета скатилась с тротуара в канаву." },
+        { "en": "Rainwater flowed along the gutter towards the drain.", "ru": "Дождевая вода текла по лотку к ливневой решётке." }
+      ]
+    }
+  ]
+}

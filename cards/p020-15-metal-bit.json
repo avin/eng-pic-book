@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p020-15-metal-bit",
+  "english": "metal bit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сверло по металлу"],
+      "meaning": "Сверло с прочными режущими кромками для сверления отверстий в металле.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a metal bit with oil when drilling through steel.", "ru": "Сверлите сталь сверлом по металлу, смазывая его маслом." },
+        { "en": "This metal bit is too blunt to drill through the sheet.", "ru": "Это сверло по металлу слишком тупое, чтобы просверлить лист." },
+        { "en": "Buy a proper metal bit for this job.", "ru": "Купите подходящее сверло по металлу для этой работы." }
+      ]
+    }
+  ]
+}

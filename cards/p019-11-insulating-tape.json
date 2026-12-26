@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p019-11-insulating-tape",
+  "english": "insulating tape",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["изоляционная лента"],
+      "meaning": "Липкая пластиковая лента, которой обматывают провода, чтобы изолировать их и защитить от короткого замыкания.",
+      "inBook": true,
+      "examples": [
+        { "en": "Wrap the join in insulating tape.", "ru": "Обмотайте соединение изоляционной лентой." },
+        { "en": "The old wire was held together with insulating tape.", "ru": "Старый провод был скреплён изоляционной лентой." },
+        { "en": "Keep a roll of insulating tape in the toolbox.", "ru": "Держите рулон изоляционной ленты в ящике с инструментами." }
+      ]
+    }
+  ],
+  "note": "В британском английском — insulating tape; в американском чаще electrical tape."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-09-chicken-nuggets",
+  "english": "chicken nuggets",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["куриные наггетсы", "куриные кусочки в панировке"],
+      "meaning": "Небольшие кусочки куриного филе в панировке, которые обжаривают или запекают. Их часто едят дети.",
+      "inBook": true,
+      "examples": [
+        { "en": "My son eats chicken nuggets with tomato ketchup.", "ru": "Мой сын ест куриные наггетсы с томатным кетчупом." },
+        { "en": "The chicken nuggets were crispy and piping hot.", "ru": "Куриные наггетсы были хрустящими и очень горячими." },
+        { "en": "Chicken nuggets are cheap, but not very healthy.", "ru": "Куриные наггетсы дешёвые, но не очень полезные." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p077-09-octopus",
+  "english": "octopus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["осьминог"],
+      "meaning": "Морской головоногий моллюск с мягким телом и восемью щупальцами; умеет менять цвет и выпускать чернила, когда ему угрожает опасность.",
+      "inBook": true,
+      "examples": [
+        { "en": "An octopus can change its colour in seconds.", "ru": "Осьминог может менять цвет за считаные секунды." },
+        { "en": "The octopus wrapped its tentacles around the rock.", "ru": "Осьминог обвил щупальцами камень." },
+        { "en": "We had grilled octopus with lemon for dinner.", "ru": "На ужин у нас был жареный на гриле осьминог с лимоном." }
+      ]
+    }
+  ],
+  "note": "Множественное число обычно octopuses; форма octopi встречается реже."
+}

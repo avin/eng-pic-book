@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-03-doctor",
+  "english": "doctor",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "врач"
+      ],
+      "meaning": "Специалист, который лечит больных и назначает лечение; обычно имеет медицинское образование.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "You should see a doctor about that cough.",
+          "ru": "Тебе стоит показаться врачу с этим кашлем."
+        },
+        {
+          "en": "My mum is a doctor at the local hospital.",
+          "ru": "Моя мама — врач в местной больнице."
+        },
+        {
+          "en": "The doctor will see you in five minutes.",
+          "ru": "Врач примет вас через пять минут."
+        }
+      ]
+    }
+  ],
+  "note": "В Великобритании обычного врача общей практики чаще называют GP (general practitioner), а слово «doctor» употребляется как общее название врача."
+}

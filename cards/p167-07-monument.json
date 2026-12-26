@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p167-07-monument",
+  "english": "monument",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["памятник"],
+      "meaning": "Скульптура, здание или сооружение, которое ставят в честь человека или важного события.",
+      "inBook": true,
+      "examples": [
+        { "en": "A statue of the king stands on top of the monument.", "ru": "На вершине памятника стоит статуя короля." },
+        { "en": "The war memorial is a monument to those who died.", "ru": "Военный мемориал — памятник тем, кто погиб на войне." }
+      ]
+    }
+  ]
+}

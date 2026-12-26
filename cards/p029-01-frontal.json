@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p029-01-frontal",
+  "english": "frontal",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["лобная", "лобный"],
+      "meaning": "Относящийся ко лбу; лобная мышца поднимает брови и образует морщины на лбу.",
+      "inBook": true,
+      "examples": [
+        { "en": "The frontal muscle lifts your eyebrows when you are surprised.", "ru": "Лобная мышца поднимает брови, когда вы удивлены." },
+        { "en": "Wrinkles appear on the forehead when the frontal muscle tightens.", "ru": "На лбу появляются морщины, когда напрягается лобная мышца." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["фронтальный", "лобовой"],
+      "meaning": "Направленный прямо спереди; о нападении или столкновении — с передней стороны.",
+      "examples": [
+        { "en": "The army made a frontal attack on the village.", "ru": "Армия пошла в лобовую атаку на деревню." },
+        { "en": "The car had a frontal collision with a lorry.", "ru": "Машина получила лобовое столкновение с грузовиком." }
+      ]
+    }
+  ]
+}

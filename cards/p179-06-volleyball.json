@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p179-06-volleyball",
+  "english": "volleyball",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["волейбольный мяч", "волейбол"],
+      "meaning": "Мяч для игры в волейбол; также само название командной игры, в которой мяч перебрасывают через сетку.",
+      "inBook": true,
+      "examples": [
+        { "en": "She pumped up the volleyball before the match.", "ru": "Перед матчем она накачала волейбольный мяч." },
+        { "en": "We play volleyball every Tuesday after school.", "ru": "Каждый вторник после школы мы играем в волейбол." },
+        { "en": "The volleyball flew over the net and landed out.", "ru": "Волейбольный мяч перелетел через сетку и упал за линию." }
+      ]
+    }
+  ]
+}

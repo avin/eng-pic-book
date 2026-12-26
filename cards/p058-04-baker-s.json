@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p058-04-baker-s",
+  "english": "baker’s",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["булочная"],
+      "meaning": "Магазин, где продают хлеб, булочки и другую выпечку.",
+      "inBook": true,
+      "examples": [
+        { "en": "I bought a warm loaf at the baker’s on the corner.", "ru": "Я купил тёплый батон в булочной на углу." },
+        { "en": "The baker’s opens at seven every morning.", "ru": "Булочная открывается каждое утро в семь." },
+        { "en": "Mum sends me to the baker’s for rolls on Sundays.", "ru": "По воскресеньям мама посылает меня в булочную за булочками." }
+      ]
+    }
+  ]
+}

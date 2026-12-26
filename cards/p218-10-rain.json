@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p218-10-rain",
+  "english": "rain",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дождь"],
+      "meaning": "Вода, которая падает с неба каплями. Также так называют сам период дождливой погоды.",
+      "inBook": true,
+      "examples": [
+        { "en": "We got soaked in the heavy rain yesterday.", "ru": "Вчера нас промочил насквозь сильный дождь." },
+        { "en": "The rain has stopped, so we can go out now.", "ru": "Дождь наконец закончился, так что теперь можно выйти." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["идти (о дожде)"],
+      "meaning": "О дожде: падать с неба. Обычно употребляется с it: it rains.",
+      "examples": [
+        { "en": "It's raining again, so take an umbrella.", "ru": "Опять идёт дождь, так что возьми зонт." },
+        { "en": "It rained all weekend and we stayed indoors.", "ru": "Все выходные шёл дождь, и мы сидели дома." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "rain or shine", "ru": "в любую погоду" }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p192-13-stroke",
+  "english": "stroke",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["взмах", "гребок"],
+      "meaning": "В плавании — одно полное движение руки, которым пловец продвигается в воде.",
+      "inBook": true,
+      "examples": [
+        { "en": "She takes long, smooth strokes through the water.", "ru": "Она делает длинные, плавные гребки в воде." },
+        { "en": "He lost speed after only a few strokes.", "ru": "После нескольких гребков он потерял скорость." },
+        { "en": "Each stroke should be powerful and steady.", "ru": "Каждый гребок должен быть сильным и ровным." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["гладить", "погладить"],
+      "meaning": "Мягко проводить рукой по чему-либо, например по волосам или шерсти животного.",
+      "examples": [
+        { "en": "She stroked the cat gently on the head.", "ru": "Она нежно погладила кошку по голове." },
+        { "en": "He stroked his beard while he thought.", "ru": "Он поглаживал бороду, пока думал." },
+        { "en": "Stroke the dog gently; it likes that.", "ru": "Гладь собаку нежно, ей это нравится." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "He solved the problem at a stroke.", "ru": "Он решил проблему одним махом." }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-09-handsaw",
+  "english": "handsaw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ножовка", "ножовка по дереву"],
+      "meaning": "Ручная пила с широким полотном и рукояткой, которой пилят древесину.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a handsaw to cut the wooden plank.", "ru": "Распилите деревянную доску ножовкой." },
+        { "en": "The handsaw is very sharp, so be careful.", "ru": "Ножовка очень острая, будьте осторожны." },
+        { "en": "My grandfather still uses an old handsaw.", "ru": "Мой дедушка до сих пор пользуется старой ножовкой." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p089-08-caraway",
+  "english": "caraway",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тмин"],
+      "meaning": "Небольшое продолговатое тёмное семя растения из семейства зонтичных; у него пряный вкус, его используют в хлебе, сырах и квашеной капусте.",
+      "inBook": true,
+      "examples": [
+        { "en": "Rye bread often contains caraway seeds.", "ru": "В ржаном хлебе часто есть семена тмина." },
+        { "en": "Add a pinch of caraway to the cabbage.", "ru": "Добавьте щепотку тмина в капусту." },
+        { "en": "Caraway gives this cheese a strong flavour.", "ru": "Тмин придаёт этому сыру сильный вкус." }
+      ]
+    }
+  ],
+  "note": "Тмин (caraway) — не то же самое, что зира (cumin)."
+}

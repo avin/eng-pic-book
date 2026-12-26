@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-03-holdall",
+  "english": "holdall",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дорожная сумка", "сумка-баул"],
+      "meaning": "Большая мягкая сумка на молнии с ручками, в которую укладывают одежду для поездки или спорта.",
+      "inBook": true,
+      "examples": [
+        { "en": "He packed his clothes into a holdall for the weekend.", "ru": "На выходные он уложил вещи в дорожную сумку." },
+        { "en": "The holdall was so heavy that I used both hands.", "ru": "Дорожная сумка была такой тяжёлой, что я держал её обеими руками." }
+      ]
+    }
+  ]
+}

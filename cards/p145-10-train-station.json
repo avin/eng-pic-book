@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-10-train-station",
+  "english": "train station",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вокзал"],
+      "meaning": "Здание и территория, где поезда отправляются и прибывают, а пассажиры садятся в поезд и выходят из него.",
+      "inBook": true,
+      "examples": [
+        { "en": "We met at the train station at eight o'clock.", "ru": "Мы встретились на вокзале в восемь часов." },
+        { "en": "The train station is a ten-minute walk from our hotel.", "ru": "До вокзала от нашей гостиницы десять минут пешком." },
+        { "en": "Can you give me a lift to the train station?", "ru": "Не подбросишь меня до вокзала?" }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят railway station; train station — американский вариант, но его тоже понимают."
+}

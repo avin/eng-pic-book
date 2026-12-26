@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-07-dog",
+  "english": "dog",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["собака"],
+      "meaning": "Домашнее животное, которое издавна живёт рядом с человеком; бывает много пород и размеров.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our dog loves chasing sticks in the park.", "ru": "Наша собака любит гоняться за палками в парке." },
+        { "en": "Don't forget to walk the dog before breakfast.", "ru": "Не забудь выгулять собаку до завтрака." },
+        { "en": "That friendly dog wagged its tail at every visitor.", "ru": "Эта дружелюбная собака виляла хвостом перед каждым гостем." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Every dog has its day, so keep trying.", "ru": "И на нашей улице будет праздник, так что не сдавайся." }
+  ]
+}

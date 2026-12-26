@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-07-outside-lane",
+  "english": "outside lane",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["левый ряд"],
+      "meaning": "Крайний ряд проезжей части, самый дальний от обочины; здесь обычно едут быстрее всего и обгоняют.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use the outside lane only when you want to overtake.", "ru": "Используйте левый ряд только для обгона." },
+        { "en": "A fast car came up behind me in the outside lane.", "ru": "Быстрая машина быстро приближалась ко мне сзади по левому ряду." },
+        { "en": "The outside lane was empty, so we sped up.", "ru": "Левый ряд был свободен, и мы прибавили скорость." }
+      ]
+    }
+  ]
+}

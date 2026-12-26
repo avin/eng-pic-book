@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p202-10-putter",
+  "english": "putter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["паттер", "клюшка для put-ударов"],
+      "meaning": "Клюшка с плоской головкой, которой делают короткие удары по мячу на грине, чтобы загнать его в лунку.",
+      "inBook": true,
+      "examples": [
+        { "en": "She sank the putt with her putter from two metres.", "ru": "С двух метров она загнала мяч в лунку паттером." },
+        { "en": "He chose his putter for the short shot on the green.", "ru": "Для короткого удара по грину он выбрал паттер." },
+        { "en": "A new putter can improve your score a lot.", "ru": "Новый паттер может сильно улучшить ваш результат." }
+      ]
+    }
+  ]
+}

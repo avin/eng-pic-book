@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p214-06-rocks",
+  "english": "rocks",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["утёсы", "скалы"],
+      "meaning": "Большие каменистые выступы на побережье или на склоне, которые часто возвышаются над водой или землёй.",
+      "inBook": true,
+      "examples": [
+        { "en": "Waves crashed against the rocks at the foot of the cliff.", "ru": "Волны разбивались о скалы у подножия утёса." },
+        { "en": "We climbed over the rocks to reach the hidden beach.", "ru": "Мы перелезли через скалы, чтобы добраться до укромного пляжа." },
+        { "en": "The boat hit the rocks in the thick fog.", "ru": "Лодка налетела на скалы в густом тумане." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "on the rocks", "ru": "со льдом" }
+  ]
+}

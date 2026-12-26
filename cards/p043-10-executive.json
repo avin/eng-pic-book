@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-10-executive",
+  "english": "executive",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "исполнитель",
+        "руководящий работник"
+      ],
+      "meaning": "Сотрудник высокого уровня, который управляет компанией или её важной частью и принимает ключевые решения.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Two senior executives from the bank attended the meeting.",
+          "ru": "На встрече присутствовали два старших руководителя банка."
+        },
+        {
+          "en": "The executive decided to close the factory in March.",
+          "ru": "Руководящий работник решил закрыть завод в марте."
+        },
+        {
+          "en": "She is an executive at a large insurance company.",
+          "ru": "Она руководитель в крупной страховой компании."
+        }
+      ]
+    }
+  ],
+  "note": "В книге «исполнитель», но в этом значении executive — руководящий сотрудник, а не исполнитель."
+}

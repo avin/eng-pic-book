@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p009-15-jug",
+  "english": "jug",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кувшин", "кувшинчик"],
+      "meaning": "Посуда с ручкой и носиком для воды, сока, молока или соуса.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could we have a jug of water, please?", "ru": "Можно нам кувшин воды, пожалуйста?" },
+        { "en": "She poured the milk from the jug into her coffee.", "ru": "Она долила молоко из кувшинчика в кофе." },
+        { "en": "The jug is full of fresh lemonade.", "ru": "Кувшин полон свежего лимонада." }
+      ]
+    }
+  ],
+  "note": "В британском английском jug — кувшин или графин; в американском для того же используют pitcher."
+}

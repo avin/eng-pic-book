@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-03-lime",
+  "english": "lime",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лайм"],
+      "meaning": "Небольшой зелёный цитрусовый фрукт с кисловатым соком и ароматной цедрой. Используют в напитках, соусах и блюдах из рыбы и мяса.",
+      "inBook": true,
+      "examples": [
+        { "en": "Squeeze a lime over the grilled fish.", "ru": "Выжмите лайм на рыбу с гриля." },
+        { "en": "Add a little lime juice to the sauce for a sharp taste.", "ru": "Добавьте в соус немного лаймового сока для острого вкуса." },
+        { "en": "Mojitos are made with mint, sugar and lime.", "ru": "Мохито готовят из мяты, сахара и лайма." }
+      ]
+    }
+  ]
+}

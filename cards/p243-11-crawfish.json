@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p243-11-crawfish",
+  "english": "crawfish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рак"],
+      "meaning": "Пресноводное ракообразное с клешнями и твёрдым панцирем; живёт в реках и озёрах.",
+      "inBook": true,
+      "examples": [
+        { "en": "The crawfish hid under a stone in the stream.", "ru": "Рак спрятался под камнем в ручье." },
+        { "en": "We went fishing for crawfish in the river.", "ru": "Мы пошли ловить раков в реке." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят crayfish; crawfish — в основном американский вариант."
+}

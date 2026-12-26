@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-06-narcissus",
+  "english": "narcissus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["нарцисс"],
+      "meaning": "Весенний луковичный цветок с белыми или жёлтыми лепестками и сильным запахом.",
+      "inBook": true,
+      "examples": [
+        { "en": "She planted narcissus bulbs in the garden last autumn.", "ru": "Прошлой осенью она посадила луковицы нарциссов в саду." },
+        { "en": "The garden smelt sweet with narcissus in April.", "ru": "В апреле сад сладко пах нарциссами." },
+        { "en": "Narcissi usually bloom early in the spring.", "ru": "Нарциссы обычно зацветают ранней весной." }
+      ]
+    }
+  ],
+  "note": "Во множественном числе обычно narcissi или narcissuses."
+}

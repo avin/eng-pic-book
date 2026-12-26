@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-11-aurochs",
+  "english": "aurochs",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зубр", "тур"],
+      "meaning": "Вымершее дикое крупное животное из семейства бычьих, предок домашнего скота. Слово встречается в исторических и научных текстах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Aurochs roamed the forests of Europe thousands of years ago.", "ru": "Тысячи лет назад туры бродили по лесам Европы." },
+        { "en": "The cave painting shows an aurochs with huge curved horns.", "ru": "На наскальной росписи изображён тур с огромными изогнутыми рогами." },
+        { "en": "Aurochs died out in Europe in the seventeenth century.", "ru": "Туры вымерли в Европе в семнадцатом веке." }
+      ]
+    }
+  ],
+  "note": "Не путать с bison, которое по-русски тоже зубр, но обозначает ныне живущее животное."
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-12-blow-out-v",
+  "english": "blow out (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["задуть", "погасить дутьём"],
+      "meaning": "Выдохнуть воздух, чтобы погасить огонь, например свечу или спичку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Make a wish and blow out the candles.", "ru": "Загадайте желание и задуйте свечи." },
+        { "en": "She blew out the match before it burnt her fingers.", "ru": "Она задула спичку, пока та не обожгла ей пальцы." },
+        { "en": "Could you blow out the lamp before you go to bed?", "ru": "Не могли бы вы погасить лампу, прежде чем ложиться спать?" }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["лопнуть", "перегореть"],
+      "meaning": "Внезапно выйти из строя: о шине — лопнуть, о предохранителе — перегореть.",
+      "examples": [
+        { "en": "The front tyre blew out on the motorway.", "ru": "Переднее колесо лопнуло на шоссе." },
+        { "en": "The fuse blew out and all the lights went off.", "ru": "Предохранитель перегорел, и весь свет погас." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-13-owl",
+  "english": "owl",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сова"],
+      "meaning": "Ночная хищная птица с большими круглыми глазами; летает почти бесшумно и охотится в основном ночью.",
+      "inBook": true,
+      "examples": [
+        { "en": "An owl hooted in the trees behind the house.", "ru": "За домом в деревьях ухала сова." },
+        { "en": "The owl silently swooped down on a mouse in the field.", "ru": "Сова бесшумно спикировала на мышь в поле." },
+        { "en": "We saw a barn owl sitting on the fence at dusk.", "ru": "На закате мы увидели сипуху, сидящую на заборе." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "night owl", "ru": "сова; человек, который ложится спать очень поздно" }
+  ]
+}

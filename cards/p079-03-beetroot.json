@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p079-03-beetroot",
+  "english": "beetroot",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свёкла", "столовая свёкла"],
+      "meaning": "Корнеплод тёмно-красного цвета; его варят, запекают или маринуют, а сок сильно окрашивает всё, с чем соприкасается.",
+      "inBook": true,
+      "examples": [
+        { "en": "Roast the beetroot whole in foil for an hour.", "ru": "Запеките свёклу целиком в фольге в течение часа." },
+        { "en": "Beetroot can stain your hands bright purple.", "ru": "Свёкла может окрасить руки в ярко-фиолетовый цвет." },
+        { "en": "The salad had grated beetroot and goat's cheese.", "ru": "В салате была тёртая свёкла и козий сыр." }
+      ]
+    }
+  ],
+  "note": "В британском английском beetroot, в американском — beet."
+}

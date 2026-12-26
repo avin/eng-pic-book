@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p139-12-indicator",
+  "english": "indicator",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["указатель поворота", "поворотник"],
+      "meaning": "Мигающий огонёк на машине, который показывает другим водителям, что вы собираетесь повернуть или перестроиться.",
+      "inBook": true,
+      "examples": [
+        { "en": "Always use your indicator before you turn.", "ru": "Всегда включайте поворотник перед поворотом." },
+        { "en": "The indicator on the left was flashing.", "ru": "Левый поворотник мигал." },
+        { "en": "He forgot to switch off the indicator after the bend.", "ru": "Он забыл выключить поворотник после поворота." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["показатель", "признак"],
+      "meaning": "Признак или показатель, по которому можно судить о состоянии или развитии чего-либо.",
+      "examples": [
+        { "en": "Rising prices are an indicator of inflation.", "ru": "Рост цен — признак инфляции." },
+        { "en": "Doctors use blood pressure as an indicator of health.", "ru": "Врачи используют давление как показатель состояния здоровья." },
+        { "en": "Sales figures are a good indicator of customer interest.", "ru": "Данные о продажах хорошо показывают интерес покупателей." }
+      ]
+    }
+  ]
+}

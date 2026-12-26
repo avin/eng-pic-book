@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p119-07-baked",
+  "english": "baked",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["запечённый", "запечённый в духовке"],
+      "meaning": "Приготовленный в духовке сухим жаром, без варки или жарки на сковороде.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had baked potatoes with cheese for lunch.", "ru": "На обед у нас была запечённая картошка с сыром." },
+        { "en": "Baked beans on toast is a childhood favourite.", "ru": "Фасоль, запечённая в томатном соусе, на тосте — любимое детское блюдо." },
+        { "en": "The fish was baked with lemon and herbs.", "ru": "Рыбу запекли с лимоном и травами." }
+      ]
+    }
+  ]
+}

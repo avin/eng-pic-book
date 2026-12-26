@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p136-03-toll-booth",
+  "english": "toll booth",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["контрольный пункт", "пункт сбора платы"],
+      "meaning": "Будка на платной дороге или мосту, где водитель платит за проезд.",
+      "inBook": true,
+      "examples": [
+        { "en": "We stopped at the toll booth and paid two pounds.", "ru": "Мы остановились у будки и заплатили два фунта." },
+        { "en": "The toll booth was closed, so the barrier was up.", "ru": "Будка была закрыта, поэтому шлагбаум был поднят." },
+        { "en": "Every car has to stop at the toll booth.", "ru": "Каждая машина должна остановиться у пункта сбора платы." }
+      ]
+    }
+  ]
+}

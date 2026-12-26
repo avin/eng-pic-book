@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-02-daisy",
+  "english": "daisy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ромашка"],
+      "meaning": "Небольшой полевой или садовый цветок с белыми лепестками и жёлтой серединкой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lawn was covered with tiny white daisies.", "ru": "Газон был усыпан маленькими белыми ромашками." },
+        { "en": "She picked a daisy and tucked it behind her ear.", "ru": "Она сорвала ромашку и заложила её за ухо." },
+        { "en": "Daisies always open in the morning sunshine.", "ru": "Ромашки всегда раскрываются под утренним солнцем." }
+      ]
+    }
+  ]
+}

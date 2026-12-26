@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-07-crispbread",
+  "english": "crispbread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "хрустящие хлебцы",
+        "хлебцы"
+      ],
+      "meaning": "Тонкие сухие хрустящие лепёшки из злаков. Их часто едят на диете или с сыром и паштетом.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "She eats crispbread with cottage cheese for lunch.",
+          "ru": "На обед она ест хрустящие хлебцы с творогом."
+        },
+        {
+          "en": "Crispbread is light, crunchy and low in calories.",
+          "ru": "Хлебцы лёгкие, хрустящие и низкокалорийные."
+        },
+        {
+          "en": "I spread some soft cheese on a crispbread.",
+          "ru": "Я намазал мягкий сыр на хрустящий хлебец."
+        }
+      ]
+    }
+  ]
+}

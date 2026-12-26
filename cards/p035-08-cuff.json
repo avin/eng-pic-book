@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p035-08-cuff",
+  "english": "cuff",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["манжета"],
+      "meaning": "Часть, которой что-то охватывает руку или запястье; в медицине — надувная манжета тонометра.",
+      "inBook": true,
+      "examples": [
+        { "en": "The nurse wrapped the cuff around my arm.", "ru": "Медсестра обернула манжету вокруг моей руки." },
+        { "en": "Tighten the cuff until it is snug but not painful.", "ru": "Затяните манжету, чтобы она плотно сидела, но не причиняла боли." },
+        { "en": "The cuff inflates automatically when you press the button.", "ru": "Манжета сама надувается, когда вы нажимаете кнопку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["обшлаг", "отворот"],
+      "meaning": "Нижний край рукава рубашки или пиджака, часто отделанный отдельной полоской ткани.",
+      "examples": [
+        { "en": "He rolled up the cuffs of his shirt.", "ru": "Он закатал обшлага рубашки." },
+        { "en": "The cuffs of her coat were trimmed with fur.", "ru": "Обшлага её пальто были отделаны мехом." },
+        { "en": "She kept a pen tucked inside her shirt cuff.", "ru": "Она держала ручку, заткнув её за обшлаг рубашки." }
+      ]
+    }
+  ],
+  "note": "Отвороты брюк в Британии называют «turn-ups», а в США — «cuffs»."
+}

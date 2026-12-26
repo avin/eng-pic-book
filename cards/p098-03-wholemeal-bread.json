@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-03-wholemeal-bread",
+  "english": "wholemeal bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "серый хлеб",
+        "цельнозерновой хлеб"
+      ],
+      "meaning": "Хлеб из муки грубого помола, в которой сохранены отруби и зародыши зерна. Он сытный, коричневатого цвета.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I try to eat wholemeal bread every day.",
+          "ru": "Я стараюсь есть цельнозерновой хлеб каждый день."
+        },
+        {
+          "en": "A wholemeal sandwich keeps you full for longer.",
+          "ru": "Бутерброд из цельнозернового хлеба дольше держит сытость."
+        },
+        {
+          "en": "We bought a wholemeal loaf from the health-food shop.",
+          "ru": "Мы купили буханку цельнозернового хлеба в магазине здорового питания."
+        }
+      ]
+    }
+  ],
+  "note": "В американском английском этот хлеб называют whole wheat bread."
+}

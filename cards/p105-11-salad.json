@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-11-salad",
+  "english": "salad",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["салат"],
+      "meaning": "Блюдо из свежих или отварных овощей, часто с зеленью и заправкой. Подаётся как закуска или гарнир.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like the chicken salad, please.", "ru": "Мне, пожалуйста, салат с курицей." },
+        { "en": "She added cucumber and tomato to the green salad.", "ru": "Она добавила огурец и помидор в зелёный салат." },
+        { "en": "We had a simple salad with olive oil and lemon.", "ru": "Мы ели простой салат с оливковым маслом и лимоном." }
+      ]
+    }
+  ]
+}

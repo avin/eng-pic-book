@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-01-slug",
+  "english": "slug",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["слизняк"],
+      "meaning": "Моллюск без раковины или с очень маленькой раковиной, который ползает по земле и ест растения; похож на улитку, но домика не имеет.",
+      "inBook": true,
+      "examples": [
+        { "en": "The slug left a silver trail across the garden path.", "ru": "Слизняк оставил серебристый след на садовой дорожке." },
+        { "en": "We found a slug under the wet flowerpot.", "ru": "Мы нашли слизняка под мокрым цветочным горшком." },
+        { "en": "Slugs love to eat young lettuce leaves.", "ru": "Слизняки очень любят молодые листья салата." }
+      ]
+    }
+  ]
+}

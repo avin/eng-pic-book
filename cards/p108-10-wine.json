@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-10-wine",
+  "english": "wine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вино"],
+      "meaning": "Алкогольный напиток, который делают из сброженного виноградного сока. Бывает красным, белым и розовым.",
+      "inBook": true,
+      "examples": [
+        { "en": "We drank a bottle of red wine with dinner.", "ru": "За ужином мы выпили бутылку красного вина." },
+        { "en": "Would you like a glass of white wine?", "ru": "Хотите бокал белого вина?" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-14-sloth",
+  "english": "sloth",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ленивец"],
+      "meaning": "Медлительное животное из Южной Америки, которое почти всю жизнь проводит, вися на деревьях.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sloth hung upside down from a branch, barely moving.", "ru": "Ленивец висел вниз головой на ветке и почти не двигался." },
+        { "en": "A sloth can take several days to digest its food.", "ru": "Ленивцу могут понадобиться несколько дней, чтобы переварить пищу." }
+      ]
+    }
+  ]
+}

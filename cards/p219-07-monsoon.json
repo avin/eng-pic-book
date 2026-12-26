@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p219-07-monsoon",
+  "english": "monsoon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["муссон"],
+      "meaning": "Сезонный ветер, который приносит сильные дожди, особенно в Южной и Восточной Азии летом. Также так называют сам сезон дождей.",
+      "inBook": true,
+      "examples": [
+        { "en": "The monsoon brings heavy rain to India every summer.", "ru": "Муссон каждое лето приносит в Индию сильные дожди." },
+        { "en": "Farmers are waiting eagerly for the monsoon to arrive.", "ru": "Фермеры с нетерпением ждут начала муссона." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-07-arm",
+  "english": "arm",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рука"],
+      "meaning": "Вся рука целиком, от плеча до кисти.",
+      "inBook": true,
+      "examples": [
+        { "en": "She broke her arm when she fell off the swing.", "ru": "Она сломала руку, упав с качелей." },
+        { "en": "He put his arm around his little sister.", "ru": "Он обнял младшую сестру за плечи." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["вооружать", "вооружаться"],
+      "meaning": "Снабдить оружием или взять оружие в руки.",
+      "examples": [
+        { "en": "Police officers are not usually armed in Britain.", "ru": "В Британии полицейские обычно не вооружены." },
+        { "en": "The rebels armed themselves with old rifles.", "ru": "Повстанцы вооружились старыми винтовками." }
+      ]
+    }
+  ]
+}

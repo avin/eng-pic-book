@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-09-thruster",
+  "english": "thruster",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["двигатель малой тяги"],
+      "meaning": "Небольшой реактивный двигатель, который создаёт слабую тягу и служит для разворота, стабилизации или коррекции движения космического аппарата.",
+      "inBook": true,
+      "examples": [
+        { "en": "The spacecraft uses small thrusters to turn in space.", "ru": "Космический аппарат использует двигатели малой тяги, чтобы разворачиваться в космосе." },
+        { "en": "One thruster failed during the test.", "ru": "Во время испытания отказал один двигатель малой тяги." },
+        { "en": "The thrusters fired briefly to adjust the satellite's position.", "ru": "Двигатели малой тяги ненадолго включились, чтобы скорректировать положение спутника." }
+      ]
+    }
+  ]
+}

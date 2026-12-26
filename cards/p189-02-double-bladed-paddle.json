@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-02-double-bladed-paddle",
+  "english": "double-bladed paddle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["двухлопастное весло"],
+      "meaning": "Весло с лопастью на каждом конце; гребец опускает его в воду то справа, то слева. Используется в байдарках.",
+      "inBook": true,
+      "examples": [
+        { "en": "The kayaker dipped the double-bladed paddle into the water on each side.", "ru": "Байдарочник по очереди опускал двухлопастное весло в воду с каждой стороны." },
+        { "en": "Kayakers use a double-bladed paddle, not an oar.", "ru": "Байдарочники гребут двухлопастным веслом, а не вёслами." },
+        { "en": "Hold the shaft of the double-bladed paddle with both hands.", "ru": "Держите ручку двухлопастного весла обеими руками." }
+      ]
+    }
+  ]
+}

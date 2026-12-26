@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p094-10-soft-cheese",
+  "english": "soft cheese",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["мягкий сыр"],
+      "meaning": "Общее название сыров с нежной текстурой, которые легко намазываются или текут, например бри и камамбер.",
+      "inBook": true,
+      "examples": [
+        { "en": "Soft cheese is delicious spread on crackers.", "ru": "Мягкий сыр вкусно намазывать на крекеры." },
+        { "en": "Cream cheese is a soft cheese often eaten with bagels.", "ru": "Сливочный сыр — мягкий сыр, который часто едят с бейглами." },
+        { "en": "Keep soft cheese in the fridge and eat it quickly.", "ru": "Храните мягкий сыр в холодильнике и съешьте его быстро." }
+      ]
+    }
+  ]
+}

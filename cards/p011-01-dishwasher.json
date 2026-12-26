@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-01-dishwasher",
+  "english": "dishwasher",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["посудомоечная машина", "посудомойка"],
+      "meaning": "Бытовая техника, которая моет и сушит посуду; её загружают грязной посудой и включают.",
+      "inBook": true,
+      "examples": [
+        { "en": "Load the dishwasher after dinner.", "ru": "После ужина загрузите посудомоечную машину." },
+        { "en": "The dishwasher is full, so we'll wash these by hand.", "ru": "Посудомоечная машина полная, поэтому эту посуду помоем вручную." },
+        { "en": "Run the dishwasher on the eco setting.", "ru": "Запускайте посудомоечную машину в эко-режиме." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["посудомойщик", "посудомойка"],
+      "meaning": "Человек, который моет посуду в ресторане, кафе или столовой.",
+      "examples": [
+        { "en": "He worked as a dishwasher in a café during the summer.", "ru": "Летом он работал посудомойщиком в кафе." },
+        { "en": "The dishwasher at the restaurant starts at six.", "ru": "Посудомойщица в ресторане выходит в шесть." },
+        { "en": "Our dishwasher helped clear the tables after the wedding.", "ru": "Наш посудомойщик помог убрать столы после свадьбы." }
+      ]
+    }
+  ]
+}

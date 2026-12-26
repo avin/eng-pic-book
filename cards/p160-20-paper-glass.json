@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p160-20-paper-glass",
+  "english": "paper glass",
+  "note": "В британском английском чаще говорят «paper cup».",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бумажный стаканчик"],
+      "meaning": "Одноразовый стаканчик из бумаги или картона для горячих и холодных напитков.",
+      "inBook": true,
+      "examples": [
+        { "en": "She poured the tea into a paper glass.", "ru": "Она налила чай в бумажный стаканчик." },
+        { "en": "Please throw the empty paper glass in the bin.", "ru": "Пожалуйста, выбросите пустой стаканчик в урну." },
+        { "en": "The café serves coffee in paper glasses.", "ru": "Кафе подаёт кофе в бумажных стаканчиках." }
+      ]
+    }
+  ]
+}

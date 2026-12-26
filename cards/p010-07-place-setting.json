@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p010-07-place-setting",
+  "english": "place setting",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["столовые приборы", "сервировка на одну персону"],
+      "meaning": "Набор тарелок, приборов и бокалов, разложенный на столе для одного гостя.",
+      "inBook": true,
+      "examples": [
+        { "en": "There was a place setting for each guest.", "ru": "Для каждого гостя была своя сервировка." },
+        { "en": "She arranged a simple place setting with a fork, knife and plate.", "ru": "Она накрыла простую сервировку: вилка, нож и тарелка." },
+        { "en": "The formal place setting includes three forks.", "ru": "Торжественная сервировка включает три вилки." }
+      ]
+    }
+  ]
+}

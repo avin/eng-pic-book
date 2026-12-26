@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p223-06-empire-style",
+  "english": "empire style",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ампир"],
+      "meaning": "Стиль в архитектуре, мебели и интерьере начала XIX века, времён Наполеона: строгие формы, античные мотивы, золото и символы власти.",
+      "inBook": true,
+      "examples": [
+        { "en": "The drawing room is decorated in empire style, with gold eagles and red velvet.", "ru": "Гостиная оформлена в стиле ампир: золотые орлы и красный бархат." },
+        { "en": "The chairs have straight legs, typical of empire style furniture.", "ru": "У стульев прямые ножки, характерные для мебели в стиле ампир." }
+      ]
+    }
+  ]
+}

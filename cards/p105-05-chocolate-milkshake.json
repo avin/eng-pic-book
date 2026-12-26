@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-05-chocolate-milkshake",
+  "english": "chocolate milkshake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шоколадный молочный коктейль", "шоколадный милкшейк"],
+      "meaning": "Холодный напиток из молока, мороженого и шоколадного сиропа, взбитый до густой пенистой консистенции.",
+      "inBook": true,
+      "examples": [
+        { "en": "My son ordered a chocolate milkshake with a straw.", "ru": "Мой сын заказал шоколадный молочный коктейль с трубочкой." },
+        { "en": "The chocolate milkshake was thick and icy cold.", "ru": "Шоколадный молочный коктейль был густым и ледяным." },
+        { "en": "Let's share a chocolate milkshake after the cinema.", "ru": "Давай разделим шоколадный молочный коктейль после кино." }
+      ]
+    }
+  ]
+}

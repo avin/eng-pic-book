@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p138-08-air-supply",
+  "english": "air supply",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["компрессор", "насос для накачки шин"],
+      "meaning": "Устройство на заправке, из которого можно бесплатно или за монету накачать воздух в шины.",
+      "inBook": true,
+      "examples": [
+        { "en": "Check the tyre pressure at the air supply before the long journey.", "ru": "Перед долгой поездкой проверьте давление в шинах на компрессоре." },
+        { "en": "The air supply by the petrol pump was broken, so we went elsewhere.", "ru": "Компрессор у колонки был сломан, поэтому мы поехали в другое место." },
+        { "en": "Use the air supply to fill up the spare wheel.", "ru": "Накачайте запасное колесо на компрессоре." }
+      ]
+    }
+  ]
+}

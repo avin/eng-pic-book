@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-16-tripod",
+  "english": "tripod",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["штатив"],
+      "meaning": "Подставка на трёх ножках, на которую устанавливают фотоаппарат, камеру или телескоп, чтобы они стояли неподвижно.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use a tripod to keep the camera steady in the dark.", "ru": "Используй штатив, чтобы камера не дрожала в темноте." },
+        { "en": "The photographer set up his tripod on the beach.", "ru": "Фотограф установил штатив на пляже." },
+        { "en": "The telescope sits on a sturdy tripod.", "ru": "Телескоп стоит на прочном штативе." }
+      ]
+    }
+  ]
+}

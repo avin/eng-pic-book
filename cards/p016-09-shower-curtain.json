@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-09-shower-curtain",
+  "english": "shower curtain",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["занавеска для душа", "шторка для душа"],
+      "meaning": "Водонепроницаемая занавеска, которая не даёт воде из душа разбрызгиваться по ванной.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pull the shower curtain closed before you turn on the water.", "ru": "Задёрните занавеску для душа, прежде чем открыть воду." },
+        { "en": "The shower curtain is covered in mould.", "ru": "Занавеска для душа покрыта плесенью." },
+        { "en": "We bought a new shower curtain with a fish pattern.", "ru": "Мы купили новую занавеску для душа с рисунком рыбок." }
+      ]
+    }
+  ]
+}

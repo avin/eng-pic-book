@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-02-snail",
+  "english": "snail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["улитка"],
+      "meaning": "Моллюск с закрученной спиральной раковиной на спине; ползает очень медленно и прячется в свой домик при опасности.",
+      "inBook": true,
+      "examples": [
+        { "en": "A snail carries its house on its back.", "ru": "Улитка носит свой домик на спине." },
+        { "en": "The snail crawled slowly up the garden wall.", "ru": "Улитка медленно ползла вверх по садовой стене." },
+        { "en": "We watched a snail leave a shiny trail on the leaf.", "ru": "Мы смотрели, как улитка оставляет блестящий след на листе." }
+      ]
+    }
+  ]
+}

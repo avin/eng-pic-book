@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p201-01-hole",
+  "english": "hole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лунка"],
+      "meaning": "В гольфе — углубление в грине, в которое нужно загнать мяч; также вся дистанция от площадки для удара до лунки.",
+      "inBook": true,
+      "examples": [
+        { "en": "He sank the ball in the hole with one putt.", "ru": "Он загнал мяч в лунку одним ударом по грину." },
+        { "en": "This is a long hole, so use a driver from the tee.", "ru": "Это длинная лунка, поэтому от площадки начни драйвером." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дыра", "отверстие"],
+      "meaning": "Пустое место, углубление или отверстие в чём-либо.",
+      "examples": [
+        { "en": "There is a hole in my sock.", "ru": "В моём носке дыра." },
+        { "en": "The mouse ran into a small hole in the wall.", "ru": "Мышь забежала в маленькую дырку в стене." }
+      ]
+    }
+  ]
+}

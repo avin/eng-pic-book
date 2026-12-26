@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-08-wasp",
+  "english": "wasp",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["оса"],
+      "meaning": "Жалящее насекомое с тонкой талией и жёлто-чёрной полосатой окраской; в отличие от пчелы, может ужалить несколько раз.",
+      "inBook": true,
+      "examples": [
+        { "en": "A wasp kept buzzing around our picnic table.", "ru": "Оса всё время кружила над нашим столом для пикника." },
+        { "en": "Be careful, wasps can sting you more than once.", "ru": "Осторожно, осы могут ужалить несколько раз." },
+        { "en": "She was stung by a wasp on her foot.", "ru": "Оса ужалила её в ногу." }
+      ]
+    }
+  ]
+}

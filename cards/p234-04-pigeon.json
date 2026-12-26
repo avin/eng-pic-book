@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p234-04-pigeon",
+  "english": "pigeon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["голубь"],
+      "meaning": "Птица с серым оперением, которая живёт в городах и кормится на улицах и площадях.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pigeons gathered round the old man feeding them crumbs.", "ru": "Голуби собрались вокруг старика, который кормил их крошками." },
+        { "en": "A pigeon sat on the statue in the square.", "ru": "Голубь сидел на статуе на площади." }
+      ]
+    }
+  ]
+}

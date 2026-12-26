@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p063-06-slip-ons",
+  "english": "slip-ons",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мокасины", "слипоны"],
+      "meaning": "Лёгкая обувь без шнурков и застёжек, которую просто надевают на ногу.",
+      "inBook": true,
+      "examples": [
+        { "en": "He wore slip-ons with his jeans.", "ru": "Он носил мокасины с джинсами." },
+        { "en": "Slip-ons are quick to put on and take off.", "ru": "Мокасины легко надевать и снимать." },
+        { "en": "I bought a pair of brown leather slip-ons.", "ru": "Я купила пару коричневых кожаных мокасин." }
+      ]
+    }
+  ]
+}

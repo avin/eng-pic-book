@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p113-15-home-delivery",
+  "english": "home delivery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["доставка на дом"],
+      "meaning": "Доставка товара или еды прямо к двери покупателя, а не самовывоз.",
+      "inBook": true,
+      "examples": [
+        { "en": "Do you offer home delivery on Sundays?", "ru": "Вы доставляете на дом по воскресеньям?" },
+        { "en": "Orders over thirty pounds qualify for free home delivery.", "ru": "Заказы на сумму больше тридцати фунтов доставляют на дом бесплатно." },
+        { "en": "We ordered our groceries online with home delivery.", "ru": "Мы заказали продукты через интернет с доставкой на дом." }
+      ]
+    }
+  ]
+}

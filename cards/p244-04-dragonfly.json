@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-04-dragonfly",
+  "english": "dragonfly",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стрекоза"],
+      "meaning": "Крупное насекомое с длинным тонким телом и двумя парами прозрачных крыльев; живёт у воды и ловит других насекомых на лету.",
+      "inBook": true,
+      "examples": [
+        { "en": "A blue dragonfly hovered above the pond.", "ru": "Синяя стрекоза зависла над прудом." },
+        { "en": "The dragonfly landed on a reed for a moment.", "ru": "Стрекоза ненадолго села на тростинку." },
+        { "en": "Dragonflies can hover in one place for several seconds.", "ru": "Стрекозы могут несколько секунд неподвижно висеть в воздухе." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p209-15-lunar-module",
+  "english": "lunar module",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лунный модуль"],
+      "meaning": "Космический аппарат, который доставляет астронавтов с орбиты на поверхность Луны и обратно.",
+      "inBook": true,
+      "examples": [
+        { "en": "The lunar module landed gently on the surface of the Moon.", "ru": "Лунный модуль мягко сел на поверхность Луны." },
+        { "en": "Two astronauts climbed out of the lunar module.", "ru": "Два астронавта вышли из лунного модуля." },
+        { "en": "The lunar module carried the crew down to the Moon.", "ru": "Лунный модуль доставил экипаж на Луну." }
+      ]
+    }
+  ]
+}

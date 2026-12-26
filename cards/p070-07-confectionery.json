@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-07-confectionery",
+  "english": "confectionery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кондитерские изделия", "сладости"],
+      "meaning": "Сладкие продукты: конфеты, шоколад, печенье и торты, которые продают в кондитерском отделе магазина.",
+      "inBook": true,
+      "examples": [
+        { "en": "The confectionery aisle is full of sweets for children.", "ru": "В кондитерском отделе полно сладостей для детей." },
+        { "en": "Confectionery is bad for your teeth if you eat too much.", "ru": "Кондитерские изделия вредны для зубов, если есть их слишком много." }
+      ]
+    }
+  ]
+}

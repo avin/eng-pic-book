@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p218-09-ice",
+  "english": "ice",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лёд"],
+      "meaning": "Твёрдая замёрзшая вода; образуется при низкой температуре и покрывает озёра и дороги зимой.",
+      "inBook": true,
+      "examples": [
+        { "en": "The pond was covered with thick ice in January.", "ru": "В январе пруд был покрыт толстым льдом." },
+        { "en": "Be careful, the pavement is covered in ice.", "ru": "Осторожно, тротуар покрыт льдом." },
+        { "en": "Put some ice in my drink, please.", "ru": "Положите, пожалуйста, льда в мой напиток." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["покрыть глазурью"],
+      "meaning": "Покрыть торт или печенье сахарной глазурью (icing) для украшения; обычно говорят об украшении выпечки.",
+      "examples": [
+        { "en": "We iced the birthday cake with pink frosting.", "ru": "Мы покрыли праздничный торт розовой глазурью." },
+        { "en": "Mum iced the buns with lemon glaze.", "ru": "Мама покрыла булочки лимонной глазурью." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "break the ice", "ru": "растопить лёд, разрядить обстановку" }
+  ]
+}

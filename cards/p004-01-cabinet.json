@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p004-01-cabinet",
+  "english": "cabinet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сервант", "шкаф"],
+      "meaning": "Высокий шкаф с полками и дверцами, где хранят посуду, книги или красивые вещи, которые хотят показать.",
+      "inBook": true,
+      "examples": [
+        { "en": "The best china is kept in the glass cabinet.", "ru": "Лучший фарфор хранится в застеклённом серванте." },
+        { "en": "She arranged the figurines inside the cabinet.", "ru": "Она расставила статуэтки внутри серванта." },
+        { "en": "There is a cabinet full of old books in the study.", "ru": "В кабинете стоит шкаф, полный старых книг." }
+      ]
+    }
+  ]
+}

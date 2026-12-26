@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p220-07-school",
+  "english": "school",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["школа"],
+      "meaning": "Учебное заведение, где дети учатся примерно с пяти до шестнадцати лет.",
+      "inBook": true,
+      "examples": [
+        { "en": "My daughter walks to school with her friends.", "ru": "Моя дочь ходит в школу с подругами." },
+        { "en": "The school has a large playground and a library.", "ru": "В школе есть большая игровая площадка и библиотека." }
+      ]
+    }
+  ]
+}

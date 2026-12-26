@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-04-stock-exchange",
+  "english": "stock exchange",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фондовая биржа"],
+      "meaning": "Рынок, где покупают и продают акции и другие ценные бумаги компаний.",
+      "inBook": true,
+      "examples": [
+        { "en": "The London Stock Exchange opens at eight o'clock.", "ru": "Лондонская фондовая биржа открывается в восемь часов." },
+        { "en": "Many small companies are not listed on the stock exchange.", "ru": "Многие небольшие компании не котируются на фондовой бирже." },
+        { "en": "Prices on the stock exchange rise and fall every day.", "ru": "Цены на фондовой бирже каждый день растут и падают." }
+      ]
+    }
+  ]
+}

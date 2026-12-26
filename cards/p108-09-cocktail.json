@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-09-cocktail",
+  "english": "cocktail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коктейль"],
+      "meaning": "Смешанный алкогольный напиток из нескольких ингредиентов: спиртного, соков, сиропов и льда.",
+      "inBook": true,
+      "examples": [
+        { "en": "The barman shook a cocktail in a metal shaker.", "ru": "Бармен взбил коктейль в металлическом шейкере." },
+        { "en": "She ordered a fruity cocktail with a paper umbrella.", "ru": "Она заказала фруктовый коктейль с бумажным зонтиком." }
+      ]
+    }
+  ]
+}

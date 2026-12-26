@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p126-06-post-office",
+  "english": "post office",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["почтовое отделение", "почта"],
+      "meaning": "Место, где принимают и отправляют письма и посылки, продают марки и оплачивают почтовые услуги.",
+      "inBook": true,
+      "examples": [
+        { "en": "The post office is open until half past five.", "ru": "Почта открыта до половины шестого." },
+        { "en": "I need to send this parcel from the post office.", "ru": "Мне нужно отправить эту посылку с почты." },
+        { "en": "There is a post office next to the bank.", "ru": "Рядом с банком есть почтовое отделение." }
+      ]
+    }
+  ]
+}

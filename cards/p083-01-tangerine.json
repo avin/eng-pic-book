@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p083-01-tangerine",
+  "english": "tangerine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мандарин"],
+      "meaning": "Небольшой цитрусовый фрукт с тонкой кожурой, которую легко снять, и сладкой дольчатой мякотью. Похож на апельсин, но меньше.",
+      "inBook": true,
+      "examples": [
+        { "en": "The children peeled a tangerine and shared the segments.", "ru": "Дети очистили мандарин и поделились дольками." },
+        { "en": "Tangerines are easy to peel by hand.", "ru": "Мандарины легко очистить руками." },
+        { "en": "Clementines and tangerines are sold in boxes at Christmas.", "ru": "На Рождество мандарины и клементины продают в коробках." }
+      ]
+    }
+  ]
+}

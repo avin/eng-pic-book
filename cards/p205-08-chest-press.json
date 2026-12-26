@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p205-08-chest-press",
+  "english": "chest press",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "грудной пресс",
+        "жим от груди"
+      ],
+      "meaning": "Упражнение на тренажёре или со штангой: руки толкают вес вперёд от груди, тренируя грудные мышцы.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I do three sets of chest press on the machine.",
+          "ru": "Я делаю три подхода грудного пресса на тренажёре."
+        },
+        {
+          "en": "The chest press works your chest, shoulders and arms.",
+          "ru": "Жим от груди нагружает грудь, плечи и руки."
+        },
+        {
+          "en": "Start with a light weight for the chest press.",
+          "ru": "Для упражнения на грудь начни с небольшого веса."
+        }
+      ]
+    }
+  ],
+  "note": "«Пресс» здесь значит жим, а не мышцы живота: для них говорят abs."
+}

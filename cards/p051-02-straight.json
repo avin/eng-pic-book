@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p051-02-straight",
+  "english": "straight",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["прямой"],
+      "meaning": "Без изгибов и поворотов; например, прямая линия, которая нигде не отклоняется в сторону.",
+      "inBook": true,
+      "examples": [
+        { "en": "Draw a straight line between the two dots.", "ru": "Проведите прямую линию между двумя точками." },
+        { "en": "The road runs straight for ten kilometres.", "ru": "Дорога идёт прямо на протяжении десяти километров." },
+        { "en": "Keep the stick straight while you measure it.", "ru": "Держите палку ровно, пока её измеряете." }
+      ]
+    },
+    {
+      "partOfSpeech": "adverb",
+      "translations": ["прямо"],
+      "meaning": "Без поворотов и отклонений, по прямой дороге или в прямом направлении.",
+      "examples": [
+        { "en": "Go straight on at the next junction.", "ru": "На следующем перекрёстке езжайте прямо." },
+        { "en": "The bus goes straight to the station.", "ru": "Автобус идёт прямо до вокзала." },
+        { "en": "He looked me straight in the eye.", "ru": "Он посмотрел мне прямо в глаза." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "straight away", "ru": "сразу, немедленно" }
+  ]
+}

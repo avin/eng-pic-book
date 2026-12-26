@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p035-01-chill",
+  "english": "chill",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["озноб"],
+      "meaning": "Ощущение холода и дрожи, которое часто появляется в начале болезни или при высокой температуре.",
+      "inBook": true,
+      "examples": [
+        { "en": "She has a chill and a high temperature.", "ru": "У неё озноб и высокая температура." },
+        { "en": "I woke up with a chill and aching joints.", "ru": "Я проснулся с ознобом и ломотой в суставах." },
+        { "en": "A chill often comes before a fever.", "ru": "Озноб часто начинается раньше жара." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прохлада", "холодок"],
+      "meaning": "Лёгкое ощущение холода в воздухе, особенно вечером или ранним утром.",
+      "examples": [
+        { "en": "There was a chill in the air this morning.", "ru": "Сегодня утром в воздухе чувствовалась прохлада." },
+        { "en": "A sudden chill ran down my spine.", "ru": "По спине вдруг пробежал холодок." },
+        { "en": "Let's go inside before the evening chill sets in.", "ru": "Пойдём в дом, пока не наступила вечерняя прохлада." }
+      ]
+    }
+  ]
+}

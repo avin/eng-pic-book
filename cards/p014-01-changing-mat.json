@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p014-01-changing-mat",
+  "english": "changing mat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пеленальный столик", "пеленальная подстилка"],
+      "meaning": "Мягкая подстилка, которую кладут на стол или комод, чтобы переодевать и пеленать ребёнка.",
+      "inBook": true,
+      "examples": [
+        { "en": "I laid the baby on the changing mat and took off her nappy.", "ru": "Я уложила малышку на пеленальный столик и сняла с неё подгузник." },
+        { "en": "Keep the wipes and clean nappies within reach of the changing mat.", "ru": "Держите салфетки и чистые подгузники рядом с пеленальным столиком." },
+        { "en": "The changing mat folds up small enough for the bag.", "ru": "Пеленальная подстилка складывается так, что легко помещается в сумку." }
+      ]
+    }
+  ],
+  "note": "В британском английском подгузник называется nappy, в американском — diaper."
+}

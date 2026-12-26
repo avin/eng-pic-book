@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p233-03-sperm-whale",
+  "english": "sperm whale",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кашалот"],
+      "meaning": "Самый крупный зубатый кит с огромной головой; глубоко ныряет за кальмарами.",
+      "inBook": true,
+      "examples": [
+        { "en": "A sperm whale can dive more than a kilometre deep.", "ru": "Кашалот может нырнуть глубже километра." },
+        { "en": "The sperm whale has the largest brain of any animal.", "ru": "У кашалота самый большой мозг среди всех животных." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p094-07-semi-soft-cheese",
+  "english": "semi-soft cheese",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["полумягкий сыр"],
+      "meaning": "Сыр средней плотности: мягче твёрдых сыров, но не такой текучий, как бри; хорошо режется ломтиками.",
+      "inBook": true,
+      "examples": [
+        { "en": "Semi-soft cheese is easy to slice for sandwiches.", "ru": "Полумягкий сыр легко нарезается ломтиками для бутербродов." },
+        { "en": "This semi-soft cheese melts well on toast.", "ru": "Этот полумягкий сыр хорошо плавится на тосте." },
+        { "en": "Havarti is a popular Danish semi-soft cheese.", "ru": "Хаварти — популярный датский полумягкий сыр." }
+      ]
+    }
+  ]
+}

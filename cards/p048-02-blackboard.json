@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-02-blackboard",
+  "english": "blackboard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["классная доска", "школьная доска"],
+      "meaning": "Большая доска, обычно тёмная или зелёная, на которой учитель пишет мелом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The teacher wrote the date on the blackboard.", "ru": "Учитель написал дату на классной доске." },
+        { "en": "Copy the sentences from the blackboard into your notebook.", "ru": "Перепишите предложения с доски в тетрадь." },
+        { "en": "Clean the blackboard before the next lesson starts.", "ru": "Вытрите доску перед началом следующего урока." }
+      ]
+    }
+  ],
+  "note": "В современных классах чаще используют белую доску — whiteboard."
+}

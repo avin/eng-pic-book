@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p096-08-cream",
+  "english": "cream",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крем", "заварной крем"],
+      "meaning": "Нежная сладкая масса из молока, яиц и сахара или из взбитых сливок; её используют для начинки и украшения пирожных.",
+      "inBook": true,
+      "examples": [
+        { "en": "The éclair was filled with vanilla cream.", "ru": "Эклер был начинён ванильным кремом." },
+        { "en": "She piped cream onto the top of the cake.", "ru": "Она выложила крем поверх торта кондитерским мешком." },
+        { "en": "Spread some cream between the two sponge layers.", "ru": "Нанесите крем между двумя коржами бисквита." }
+      ]
+    }
+  ]
+}

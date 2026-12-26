@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p218-05-storm",
+  "english": "storm",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гроза", "буря"],
+      "meaning": "Сильная непогода с ветром, дождём, а часто и молниями с громом.",
+      "inBook": true,
+      "examples": [
+        { "en": "We stayed indoors because a storm was coming.", "ru": "Мы остались дома, потому что приближалась гроза." },
+        { "en": "The storm knocked down trees across the road.", "ru": "Буря повалила деревья поперёк дороги." },
+        { "en": "The power went off during the storm.", "ru": "Во время грозы отключили электричество." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шквал", "буря"],
+      "meaning": "Перен. внезапная бурная волна чего-либо, например критики, протестов или эмоций.",
+      "examples": [
+        { "en": "The announcement caused a storm of criticism.", "ru": "Это объявление вызвало шквал критики." },
+        { "en": "There was a storm of protest outside parliament.", "ru": "Перед парламентом поднялась буря протестов." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "a storm in a teacup", "ru": "буря в стакане воды" }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p122-09-signature",
+  "english": "signature",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подпись"],
+      "meaning": "Собственное имя или росчерк, которое человек пишет от руки на документе, чтобы подтвердить его.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please add your signature at the bottom of the form.", "ru": "Пожалуйста, поставьте подпись внизу бланка." },
+        { "en": "The cheque needs two signatures before the bank will pay it.", "ru": "Банк выплатит по чеку, только если на нём две подписи." },
+        { "en": "Her signature on the card looked different from the one on file.", "ru": "Её подпись на карте отличалась от той, что была в банке." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["фирменный", "коронный"],
+      "meaning": "Особенный, характерный для конкретного шефа или заведения; так называют блюдо, по которому известен ресторан.",
+      "examples": [
+        { "en": "The restaurant is famous for its signature beef stew.", "ru": "Ресторан славится фирменным говяжьим рагу." },
+        { "en": "What is the chef's signature dish?", "ru": "Какое фирменное блюдо у шефа?" },
+        { "en": "Bright colours and bold patterns are her signature style.", "ru": "Яркие цвета и смелые узоры — её фирменный стиль." }
+      ]
+    }
+  ]
+}

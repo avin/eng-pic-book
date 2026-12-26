@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p027-03-eyebrow",
+  "english": "eyebrow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бровь"],
+      "meaning": "Полоска коротких волос над глазом.",
+      "inBook": true,
+      "examples": [
+        { "en": "She raised one eyebrow in surprise.", "ru": "Она от удивления подняла одну бровь." },
+        { "en": "He plucked a few stray hairs from his eyebrows.", "ru": "Он выщипал несколько лишних волосков с бровей." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p186-14-epee",
+  "english": "épée",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шпага"],
+      "meaning": "Фехтовальное оружие с тяжёлым жёстким клинком; в поединке засчитывается укол в любую часть тела соперника.",
+      "inBook": true,
+      "examples": [
+        { "en": "The épée is heavier than the foil and has a rigid blade.", "ru": "Шпага тяжелее рапиры и имеет жёсткий клинок." },
+        { "en": "She won the gold medal in the épée final.", "ru": "Она выиграла золотую медаль в финале по шпаге." }
+      ]
+    }
+  ]
+}

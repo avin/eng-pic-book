@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p183-03-finishing-line",
+  "english": "finishing line",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["линия финиша"],
+      "meaning": "Линия, которую спортсмен должен пересечь первым, чтобы выиграть гонку.",
+      "inBook": true,
+      "examples": [
+        { "en": "The first runner crossed the finishing line and cheered.", "ru": "Первый бегун пересёк линию финиша и заликовал." },
+        { "en": "Stand behind the finishing line until the race starts.", "ru": "Встаньте за линией финиша, пока гонка не началась." },
+        { "en": "A photographer took pictures at the finishing line.", "ru": "У линии финиша фотограф снимал участников." }
+      ]
+    }
+  ],
+  "note": "В американском английском чаще говорят finish line."
+}

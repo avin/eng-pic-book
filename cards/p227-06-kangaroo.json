@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-06-kangaroo",
+  "english": "kangaroo",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кенгуру"],
+      "meaning": "Австралийское сумчатое животное с сильными задними лапами; передвигается прыжками и носит детёныша в сумке.",
+      "inBook": true,
+      "examples": [
+        { "en": "The kangaroo hopped across the dusty field.", "ru": "Кенгуру прыгал через пыльное поле." },
+        { "en": "A baby kangaroo lives in its mother's pouch.", "ru": "Детёныш кенгуру живёт в сумке у матери." },
+        { "en": "Kangaroos can leap several metres in a single bound.", "ru": "Кенгуру может перепрыгнуть на несколько метров одним прыжком." }
+      ]
+    }
+  ]
+}

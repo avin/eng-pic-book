@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-12-bar",
+  "english": "bar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кусок", "брусок"],
+      "meaning": "Кусок мыла или другого вещества, имеющий форму бруска или плитки.",
+      "inBook": true,
+      "examples": [
+        { "en": "She bought a bar of soap for the bathroom.", "ru": "Она купила кусок мыла для ванной." },
+        { "en": "Wrap the bar of soap in paper to keep it dry.", "ru": "Заверните кусок мыла в бумагу, чтобы он не намок." },
+        { "en": "I washed my hands with a bar of soap.", "ru": "Я помыл руки куском мыла." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бар", "барная стойка"],
+      "meaning": "Заведение или стойка, где подают напитки, в том числе алкогольные, и иногда лёгкие закуски.",
+      "examples": [
+        { "en": "We met for a drink at a bar in town.", "ru": "Мы встретились выпить в баре в центре города." },
+        { "en": "The bar was crowded on Friday night.", "ru": "В пятницу вечером бар был переполнен." },
+        { "en": "Ask the barman at the bar for a glass of water.", "ru": "Попросите бармена у стойки стакан воды." }
+      ]
+    }
+  ]
+}

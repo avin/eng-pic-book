@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-10-ladle",
+  "english": "ladle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["половник", "черпак"],
+      "meaning": "Большая глубокая ложка с длинной ручкой для разливания супа или другой жидкой еды.",
+      "inBook": true,
+      "examples": [
+        { "en": "Serve the soup with a ladle.", "ru": "Разливайте суп половником." },
+        { "en": "Put one ladle of stew into each bowl.", "ru": "Положите в каждую миску по половнику тушёного мяса." },
+        { "en": "The ladle is hanging on the hook by the cooker.", "ru": "Половник висит на крючке у плиты." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["разливать половником", "черпать"],
+      "meaning": "Зачерпнуть жидкость половником и разлить её по тарелкам или чашкам; чаще говорят о супе.",
+      "examples": [
+        { "en": "Ladle the soup into the bowls.", "ru": "Разлейте суп по тарелкам половником." },
+        { "en": "She ladled out hot chocolate for the children.", "ru": "Она разлила горячий шоколад детям по чашкам." }
+      ]
+    }
+  ]
+}

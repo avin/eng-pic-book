@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p235-06-jackdaw",
+  "english": "jackdaw",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["галка"],
+      "meaning": "Небольшая чёрная птица из семейства воронов с серым затылком и светлыми глазами; часто селится колониями на старых зданиях и башнях.",
+      "inBook": true,
+      "examples": [
+        { "en": "Jackdaws nest in holes in the old church tower.", "ru": "Галки гнездятся в дырах старой церковной колокольни." },
+        { "en": "A jackdaw landed on the chimney pot and called loudly.", "ru": "Галка села на дымоход и громко закричала." },
+        { "en": "The jackdaws flew around the castle walls at dusk.", "ru": "На закате галки кружили над стенами замка." }
+      ]
+    }
+  ]
+}

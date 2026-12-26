@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p135-03-junction",
+  "english": "junction",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["слияние", "развязка", "перекрёсток"],
+      "meaning": "Место, где сходятся или пересекаются дороги и где водители поворачивают, сливаются с потоком или перестраиваются.",
+      "inBook": true,
+      "examples": [
+        { "en": "Slow down when you approach a busy junction.", "ru": "Снизьте скорость, когда подъезжаете к оживлённой развязке." },
+        { "en": "The accident happened at the junction near the station.", "ru": "Авария произошла на перекрёстке рядом со станцией." },
+        { "en": "Turn left at the next junction.", "ru": "На следующем перекрёстке поверните налево." }
+      ]
+    }
+  ]
+}

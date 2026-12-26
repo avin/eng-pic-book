@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p221-04-suburb",
+  "english": "suburb",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["предместье", "пригород"],
+      "meaning": "Жилой район на окраине большого города, где много домов с садами.",
+      "inBook": true,
+      "examples": [
+        { "en": "They moved from the city to a quiet suburb.", "ru": "Они переехали из города в тихий пригород." },
+        { "en": "The suburbs are full of family houses with gardens.", "ru": "В пригородах много семейных домов с садами." }
+      ]
+    }
+  ]
+}

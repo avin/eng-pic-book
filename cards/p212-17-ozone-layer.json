@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-17-ozone-layer",
+  "english": "ozone layer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["озоновый слой"],
+      "meaning": "Слой в стратосфере с повышенным содержанием озона, который защищает Землю от вредного ультрафиолетового излучения Солнца.",
+      "inBook": true,
+      "examples": [
+        { "en": "A hole in the ozone layer lets more harmful radiation reach the ground.", "ru": "Дыра в озоновом слое пропускает к земле больше вредного излучения." },
+        { "en": "The ozone layer protects us from the sun's strongest rays.", "ru": "Озоновый слой защищает нас от самых сильных солнечных лучей." },
+        { "en": "Scientists monitor the ozone layer every year.", "ru": "Учёные каждый год следят за состоянием озонового слоя." }
+      ]
+    }
+  ]
+}

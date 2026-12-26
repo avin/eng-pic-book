@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p174-03-tackle-v",
+  "english": "tackle (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["делать подкат"],
+      "meaning": "Отбирать мяч у соперника, выставив ногу и подкатившись к нему.",
+      "inBook": true,
+      "examples": [
+        { "en": "He tackled the striker and won the ball.", "ru": "Он подкатился под нападающего и отобрал мяч." },
+        { "en": "Never tackle from behind, it is a dangerous foul.", "ru": "Никогда не подкатывайся сзади — это опасный фол." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["браться за (проблему)", "решать"],
+      "meaning": "Начинать решать трудную задачу или проблему.",
+      "examples": [
+        { "en": "We need to tackle the problem before it gets worse.", "ru": "Нам нужно решить проблему, пока она не стала хуже." },
+        { "en": "The team tackled the project with great energy.", "ru": "Команда взялась за проект с большим энтузиазмом." }
+      ]
+    }
+  ]
+}

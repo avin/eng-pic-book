@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p183-07-race-walking",
+  "english": "race walking",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спортивная ходьба"],
+      "meaning": "Вид лёгкой атлетики, в котором нельзя бежать: одна нога всегда должна касаться земли.",
+      "inBook": true,
+      "examples": [
+        { "en": "She trains for race walking every morning.", "ru": "Она тренируется в спортивной ходьбе каждое утро." },
+        { "en": "In race walking, one foot must always touch the ground.", "ru": "В спортивной ходьбе одна нога всегда должна касаться земли." },
+        { "en": "He won a medal in the twenty-kilometre race walking event.", "ru": "Он выиграл медаль в спортивной ходьбе на двадцать километров." }
+      ]
+    }
+  ]
+}

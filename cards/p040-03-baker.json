@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-03-baker",
+  "english": "baker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пекарь"],
+      "meaning": "Человек, который печёт хлеб, булочки и выпечку, обычно в пекарне или булочной.",
+      "inBook": true,
+      "examples": [
+        { "en": "The baker gets up at four to make fresh bread.", "ru": "Пекарь встаёт в четыре утра, чтобы испечь свежий хлеб." },
+        { "en": "I bought a warm loaf from the baker's this morning.", "ru": "Сегодня утром я купил тёплую буханку в булочной." }
+      ]
+    }
+  ]
+}

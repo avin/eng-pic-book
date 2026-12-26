@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-09-male",
+  "english": "male",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мужчина", "самец"],
+      "meaning": "Человек мужского пола; о животных и растениях — особь, которая может оплодотворять.",
+      "inBook": true,
+      "examples": [
+        { "en": "Two males and one female attended the meeting.", "ru": "На собрание пришли двое мужчин и одна женщина." },
+        { "en": "The male of this bird species has bright feathers.", "ru": "У самца этого вида птиц яркое оперение." },
+        { "en": "Every male in the family is tall.", "ru": "Все мужчины в семье высокого роста." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["мужской"],
+      "meaning": "Относящийся к мужскому полу; употребляется в анкетах, медицине и при описании животных.",
+      "examples": [
+        { "en": "The form asks for your sex: male or female.", "ru": "В анкете спрашивают ваш пол: мужской или женский." },
+        { "en": "The male voice choir sang beautifully.", "ru": "Мужской хор пел очень красиво." },
+        { "en": "Only male students could join the old school.", "ru": "В эту старую школу могли поступать только мальчики." }
+      ]
+    }
+  ]
+}

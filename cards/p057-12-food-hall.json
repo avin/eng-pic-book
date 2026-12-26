@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-12-food-hall",
+  "english": "food hall",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["продукты", "продуктовый отдел"],
+      "meaning": "Отдел большого магазина или торгового центра, где продают продукты питания: мясо, рыбу, хлеб и сладости.",
+      "inBook": true,
+      "examples": [
+        { "en": "We picked up some cheese and bread from the food hall.", "ru": "Сыр и хлеб мы купили в продуктовом отделе." },
+        { "en": "The food hall is always busy on Saturday mornings.", "ru": "По субботам утром в продуктовом отделе всегда людно." },
+        { "en": "Fresh fish and cakes are sold in the food hall.", "ru": "В продуктовом отделе продают свежую рыбу и пирожные." }
+      ]
+    }
+  ]
+}

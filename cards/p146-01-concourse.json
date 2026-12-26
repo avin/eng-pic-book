@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p146-01-concourse",
+  "english": "concourse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вестибюль вокзала", "главный зал вокзала"],
+      "meaning": "Большой общий зал на вокзале или в аэропорту, куда выходят платформы, кассы и магазины.",
+      "inBook": true,
+      "examples": [
+        { "en": "Meet me in the main concourse under the clock.", "ru": "Встретимся в главном зале под часами." },
+        { "en": "The concourse was crowded with travellers and their bags.", "ru": "Вестибюль был полон путешественников и их сумок." },
+        { "en": "There are shops and cafés in the station concourse.", "ru": "В вестибюле вокзала есть магазины и кафе." }
+      ]
+    }
+  ]
+}

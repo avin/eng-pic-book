@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p065-04-handkerchief",
+  "english": "handkerchief",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["носовой платок", "платок"],
+      "meaning": "Небольшой квадратный кусок ткани, которым вытирают нос или лицо. Обычно его носят в кармане и стирают после использования.",
+      "inBook": true,
+      "examples": [
+        { "en": "He blew his nose on a clean white handkerchief.", "ru": "Он высморкался в чистый белый платок." },
+        { "en": "Always carry a handkerchief in your pocket.", "ru": "Всегда носи платок в кармане." }
+      ]
+    }
+  ]
+}

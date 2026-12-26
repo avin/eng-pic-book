@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p060-13-briefs",
+  "english": "briefs",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трусы", "мужские трусы"],
+      "meaning": "Мужское нижнее бельё: короткие, плотно облегающие трусы. Слово употребляется во множественном числе.",
+      "inBook": true,
+      "examples": [
+        { "en": "He packed clean socks and briefs for the trip.", "ru": "В поездку он положил чистые носки и трусы." },
+        { "en": "Briefs are sold in packs of three.", "ru": "Трусы продают упаковками по три штуки." },
+        { "en": "My briefs need a wash.", "ru": "Мои трусы нужно постирать." }
+      ]
+    }
+  ]
+}

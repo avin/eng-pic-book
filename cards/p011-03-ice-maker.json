@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-03-ice-maker",
+  "english": "ice maker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["отделение для льда", "льдогенератор"],
+      "meaning": "Встроенное в холодильник устройство, которое само делает кубики льда и складывает их в отдельный контейнер.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ice maker produces cubes every hour.", "ru": "Льдогенератор выдаёт кубики льда каждый час." },
+        { "en": "Our fridge has an ice maker in the door.", "ru": "В дверце нашего холодильника есть отделение для льда." },
+        { "en": "Empty the ice maker tray before we go on holiday.", "ru": "Перед отпуском освободите лоток для льда." }
+      ]
+    }
+  ]
+}

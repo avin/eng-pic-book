@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p011-15-toaster",
+  "english": "toaster",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тостер"],
+      "meaning": "Электрический прибор для поджаривания ломтиков хлеба до хрустящей корочки.",
+      "inBook": true,
+      "examples": [
+        { "en": "I put two slices of bread in the toaster.", "ru": "Я положил в тостер два ломтика хлеба." },
+        { "en": "The toaster burnt my toast again.", "ru": "Тостер снова пережарил мой тост." },
+        { "en": "Pop the bagel in the toaster for a minute.", "ru": "Положите бейгл в тостер минуты на две." }
+      ]
+    }
+  ]
+}

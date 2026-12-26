@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p132-10-fire-fighters",
+  "english": "fire fighters",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пожарный", "пожарные"],
+      "meaning": "Человек, работа которого — тушить пожары и спасать людей из горящих зданий.",
+      "inBook": true,
+      "examples": [
+        { "en": "The fire fighters arrived within ten minutes of the call.", "ru": "Пожарные приехали через десять минут после вызова." },
+        { "en": "Two fire fighters carried the child out of the smoke.", "ru": "Два пожарных вынесли ребёнка из дыма." }
+      ]
+    }
+  ],
+  "note": "Обычно пишется слитно: firefighter, во множественном числе firefighters."
+}

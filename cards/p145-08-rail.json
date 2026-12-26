@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p145-08-rail",
+  "english": "rail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рельс", "рельсы"],
+      "meaning": "Стальная полоса, по которой катятся колёса поезда или трамвая. Во множественном числе rails обозначает весь железнодорожный путь.",
+      "inBook": true,
+      "examples": [
+        { "en": "The train left the rails near the bridge.", "ru": "Поезд сошёл с рельсов возле моста." },
+        { "en": "The rails were covered in snow this morning.", "ru": "Сегодня утром рельсы были покрыты снегом." },
+        { "en": "Children should never play near the rails.", "ru": "Детям нельзя играть рядом с путями." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["железная дорога", "железнодорожный транспорт"],
+      "meaning": "Перевозка людей и грузов поездами. Чаще встречается в выражении by rail, то есть «поездом».",
+      "examples": [
+        { "en": "We decided to travel by rail instead of driving.", "ru": "Мы решили ехать поездом, а не на машине." },
+        { "en": "Most of the coal is moved by rail.", "ru": "Большую часть угля перевозят по железной дороге." }
+      ]
+    }
+  ]
+}

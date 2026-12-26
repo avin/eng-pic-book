@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-05-florentine",
+  "english": "florentine",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["флорентийское печенье", "флорентин"],
+      "meaning": "Хрустящее тонкое печенье из карамели, орехов и цукатов. Часто одна сторона покрыта шоколадом.",
+      "inBook": true,
+      "examples": [
+        { "en": "I bought a box of florentines from the bakery.", "ru": "Я купил в булочной коробку флорентийского печенья." },
+        { "en": "Florentines are thin, crisp biscuits with nuts and candied fruit.", "ru": "Флорентины — тонкое хрустящее печенье с орехами и цукатами." },
+        { "en": "She dipped one side of the florentine in dark chocolate.", "ru": "Она окунула одну сторону флорентина в тёмный шоколад." }
+      ]
+    }
+  ]
+}

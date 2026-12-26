@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p036-03-head-injury",
+  "english": "head injury",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["травма головы"],
+      "meaning": "Повреждение головы, например от удара или падения; может затронуть мозг, поэтому его нужно проверить врачу.",
+      "inBook": true,
+      "examples": [
+        { "en": "He suffered a head injury in the car accident.", "ru": "Он получил травму головы в автокатастрофе." },
+        { "en": "Anyone with a head injury should see a doctor.", "ru": "Любому, у кого травма головы, нужно показаться врачу." },
+        { "en": "She was taken to hospital with a head injury.", "ru": "Её увезли в больницу с травмой головы." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p213-02-south-pole",
+  "english": "South Pole",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Южный полюс"],
+      "meaning": "Самая южная точка Земли, расположенная в центре материка Антарктида; через неё проходит земная ось.",
+      "inBook": true,
+      "examples": [
+        { "en": "The South Pole is in the middle of Antarctica.", "ru": "Южный полюс находится в центре Антарктиды." },
+        { "en": "Scientists live at a research station near the South Pole.", "ru": "Учёные живут на исследовательской станции недалеко от Южного полюса." },
+        { "en": "It is much colder at the South Pole than at the North Pole.", "ru": "На Южном полюсе гораздо холоднее, чем на Северном." }
+      ]
+    }
+  ]
+}

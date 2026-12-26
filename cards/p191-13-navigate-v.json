@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-13-navigate-v",
+  "english": "navigate (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["вести судно", "прокладывать курс"],
+      "meaning": "Управлять судном, определяя курс по карте, компасу и приборам, чтобы безопасно добраться до нужного места.",
+      "inBook": true,
+      "examples": [
+        { "en": "The captain navigated the yacht safely through the narrow channel.", "ru": "Капитан безопасно провёл яхту через узкий канал." },
+        { "en": "He navigated the boat into the harbour in thick fog.", "ru": "Он провёл лодку в гавань в густом тумане." },
+        { "en": "The crew took turns to navigate during the long night.", "ru": "Экипаж по очереди вёл судно в течение долгой ночи." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["ориентироваться", "находить дорогу"],
+      "meaning": "Находить правильный путь на местности, в городе или на дороге.",
+      "examples": [
+        { "en": "Can you navigate us to the station, please?", "ru": "Ты сможешь вывести нас к вокзалу?" },
+        { "en": "The app helps drivers navigate busy city roads.", "ru": "Приложение помогает водителям ориентироваться на загруженных городских дорогах." },
+        { "en": "Blind people learn to navigate with a stick.", "ru": "Слепые люди учатся ориентироваться с помощью трости." }
+      ]
+    }
+  ]
+}

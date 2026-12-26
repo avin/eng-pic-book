@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p204-10-tag-v",
+  "english": "tag (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["осалить", "запятнать"],
+      "meaning": "В бейсболе и детской игре в салки: коснуться игрока, чтобы его признали выбывшим или осаленным.",
+      "inBook": true,
+      "examples": [
+        { "en": "The catcher tagged the runner before he reached home.", "ru": "Кетчер осалил бегуна до того, как тот добежал до дома." },
+        { "en": "You are it! Now tag someone else.", "ru": "Ты водишь! Теперь осаль кого-нибудь другого." },
+        { "en": "The second baseman tagged him out at the bag.", "ru": "Игрок второй базы осалил его у базы." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["помечать", "вешать ярлык"],
+      "meaning": "Прикреплять к предмету ярлык или метку с информацией о нём.",
+      "examples": [
+        { "en": "Please tag each box with the date.", "ru": "Пожалуйста, пометьте каждую коробку датой." },
+        { "en": "All the photos on the website are tagged with keywords.", "ru": "Все фотографии на сайте помечены ключевыми словами." },
+        { "en": "He tagged his luggage before the flight.", "ru": "Перед полётом он прикрепил бирки к багажу." }
+      ]
+    }
+  ]
+}

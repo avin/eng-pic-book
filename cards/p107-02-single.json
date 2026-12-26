@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-02-single",
+  "english": "single",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["одинарная", "одинарный"],
+      "meaning": "О стандартной порции спиртного в баре (около 25 мл). Удвоенная порция называется double.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll have a single whisky with ice, please.", "ru": "Мне, пожалуйста, одинарный виски со льдом." },
+        { "en": "The gin and tonic comes as a single or a double.", "ru": "Джин с тоником подают одинарной или двойной порцией." },
+        { "en": "Could I just have a single, please?", "ru": "Можно мне просто одинарную порцию?" }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["холостой", "незамужняя"],
+      "meaning": "Не состоящий в браке и не живущий в отношениях. Обычно говорят о человеке, который не женат или не замужем.",
+      "examples": [
+        { "en": "She has been single since her divorce.", "ru": "Она одна с тех пор, как развелась." },
+        { "en": "Are you single, or are you seeing anyone?", "ru": "Ты свободен или с кем-то встречаешься?" },
+        { "en": "Many single people enjoy living in the city.", "ru": "Многим холостякам нравится жить в городе." }
+      ]
+    }
+  ]
+}

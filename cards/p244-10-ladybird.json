@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p244-10-ladybird",
+  "english": "ladybird",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["божья коровка"],
+      "meaning": "Небольшой округлый жук ярко-красного или оранжевого цвета с чёрными точками; питается тлёй, которая вредит растениям.",
+      "inBook": true,
+      "examples": [
+        { "en": "A ladybird landed on my hand.", "ru": "Божья коровка села мне на руку." },
+        { "en": "Ladybirds eat aphids that damage the plants.", "ru": "Божьи коровки едят тлю, которая портит растения." },
+        { "en": "The little red ladybird had seven black spots.", "ru": "У маленькой красной божьей коровки было семь чёрных точек." }
+      ]
+    }
+  ],
+  "note": "В американском английском говорят ladybug."
+}

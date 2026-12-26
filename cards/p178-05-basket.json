@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-05-basket",
+  "english": "basket",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "корзина",
+        "корзинка"
+      ],
+      "meaning": "Плетёный или пластиковый контейнер для вещей, продуктов или цветов; в супермаркете покупатели берут его для покупок.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Put the milk and bread in your basket.",
+          "ru": "Положите молоко и хлеб в корзину."
+        },
+        {
+          "en": "She carried a basket full of eggs.",
+          "ru": "Она несла корзину, полную яиц."
+        }
+      ]
+    }
+  ]
+}

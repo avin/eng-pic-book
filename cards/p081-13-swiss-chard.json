@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p081-13-swiss-chard",
+  "english": "swiss chard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мангольд", "листовая свёкла"],
+      "meaning": "Листовой овощ с широкими зелёными листьями и яркими красными или жёлтыми черешками. Листья и стебли варят или тушат.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sauté the chard stalks first, then add the leaves.", "ru": "Сначала обжарьте черешки мангольда, потом добавьте листья." },
+        { "en": "Swiss chard has bright red stems.", "ru": "У мангольда яркие красные черешки." },
+        { "en": "Wilted chard makes a healthy side dish.", "ru": "Тушёный мангольд — полезный гарнир." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p084-11-lychee",
+  "english": "lychee",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["личи"],
+      "meaning": "Маленький круглый плод с тонкой красновато-коричневой кожурой, белой полупрозрачной сладкой мякотью и крупной косточкой внутри.",
+      "inBook": true,
+      "examples": [
+        { "en": "Lychees have a sweet, floral taste.", "ru": "У личи сладкий цветочный вкус." },
+        { "en": "Peel the lychee and eat the white flesh.", "ru": "Очистите личи и съешьте белую мякоть." },
+        { "en": "She popped a lychee into her mouth.", "ru": "Она отправила личи в рот." }
+      ]
+    }
+  ]
+}

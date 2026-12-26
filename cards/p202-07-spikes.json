@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p202-07-spikes",
+  "english": "spikes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шипы", "шиповки"],
+      "meaning": "Острые выступы на подошве спортивной обуви, которые помогают не скользить по траве. Также так называют беговые кроссовки с шипами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The spikes on his shoes grip the wet grass.", "ru": "Шипы на его обуви цепляются за мокрую траву." },
+        { "en": "She ran the hundred metres in her new spikes.", "ru": "Она пробежала стометровку в новых шиповках." },
+        { "en": "Golfers wear shoes with spikes to stop them slipping on the grass.", "ru": "Игроки в гольф носят обувь с шипами, чтобы не скользить по траве." }
+      ]
+    }
+  ]
+}

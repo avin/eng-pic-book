@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p195-07-spring-supported-punch-ball",
+  "english": "spring-supported punch ball",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["боксёрская груша", "скоростная груша"],
+      "meaning": "Небольшая груша, подвешенная на резинках или пружинах; после каждого удара она быстро возвращается, и на ней тренируют скорость и точность ударов.",
+      "inBook": true,
+      "examples": [
+        { "en": "He practised quick jabs on the spring-supported punch ball.", "ru": "Он отрабатывал быстрые джебы на скоростной груше." },
+        { "en": "The punch ball bounces back fast after every hit.", "ru": "Скоростная груша быстро возвращается после каждого удара." },
+        { "en": "Every boxer needs to work on the punch ball.", "ru": "Каждому боксёру нужно тренироваться на груше." }
+      ]
+    }
+  ]
+}

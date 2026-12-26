@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p124-10-counter",
+  "english": "counter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стойка регистрации", "стойка"],
+      "meaning": "Стойка у входа в гостиницу, аэропорт или банк, за которой регистрируют гостей и пассажиров или принимают заказы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Check in at the counter by the main entrance.", "ru": "Регистрируйтесь у стойки у главного входа." },
+        { "en": "The queue at the counter was very long.", "ru": "Очередь к стойке была очень длинной." },
+        { "en": "Leave your bags behind the counter for a moment.", "ru": "Оставьте сумки за стойкой на минутку." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кухонная столешница"],
+      "meaning": "Длинная рабочая поверхность на кухне, на которой готовят еду.",
+      "examples": [
+        { "en": "Put the bread on the kitchen counter.", "ru": "Положите хлеб на кухонную столешницу." },
+        { "en": "She wiped the counter with a damp cloth.", "ru": "Она протёрла столешницу влажной тряпкой." }
+      ]
+    }
+  ]
+}

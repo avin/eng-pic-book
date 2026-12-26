@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p177-01-basketball-player",
+  "english": "basketball player",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["баскетболист"],
+      "meaning": "Человек, который играет в баскетбол, обычно в составе команды.",
+      "inBook": true,
+      "examples": [
+        { "en": "He is a talented basketball player.", "ru": "Он талантливый баскетболист." },
+        { "en": "The tall basketball player scored twenty points.", "ru": "Высокий баскетболист набрал двадцать очков." }
+      ]
+    }
+  ]
+}

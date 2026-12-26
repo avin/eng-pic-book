@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p052-07-art-college",
+  "english": "art college",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["художественная школа", "художественный колледж"],
+      "meaning": "Учебное заведение, где учат рисунку, живописи, скульптуре и дизайну. Обычно поступают в него после школы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She studied painting at an art college in London.", "ru": "Она училась живописи в художественном колледже в Лондоне." },
+        { "en": "He applied to art college after leaving school.", "ru": "После школы он подал документы в художественный колледж." },
+        { "en": "The art college has a large studio for sculpture.", "ru": "В художественном колледже есть большая мастерская для скульптуры." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p164-15-saxophone",
+  "english": "saxophone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["саксофон"],
+      "meaning": "Духовой инструмент из латуни с одной деревянной тростью; играет в джазе и в эстрадной музыке.",
+      "inBook": true,
+      "examples": [
+        { "en": "He played a smooth solo on the saxophone.", "ru": "Он сыграл плавное соло на саксофоне." },
+        { "en": "The saxophone is made of brass but is a woodwind instrument.", "ru": "Саксофон сделан из латуни, но относится к деревянным духовым." },
+        { "en": "Her son is learning the saxophone at music school.", "ru": "Её сын учится играть на саксофоне в музыкальной школе." }
+      ]
+    }
+  ]
+}

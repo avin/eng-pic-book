@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p014-09-bars",
+  "english": "bars",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прутья кроватки", "прутья"],
+      "meaning": "Вертикальные прутья по бокам детской кроватки, которые не дают ребёнку выпасть.",
+      "inBook": true,
+      "examples": [
+        { "en": "The baby pressed her face between the bars of the cot.", "ru": "Малышка просунула личико между прутьями кроватки." },
+        { "en": "Check that the bars are firmly fixed in place.", "ru": "Проверьте, что прутья кроватки крепко закреплены." },
+        { "en": "He grabbed the bars and pulled himself up.", "ru": "Он схватился за прутья и подтянулся." }
+      ]
+    }
+  ]
+}

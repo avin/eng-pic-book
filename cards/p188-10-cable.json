@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-10-cable",
+  "english": "cable",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тетива", "трос"],
+      "meaning": "Прочная нить или трос на луке, который натягивают перед выстрелом; в блочном луке он соединяет плечи лука с блоками.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cable snapped during the competition.", "ru": "Тетива лопнула во время соревнований." },
+        { "en": "He checked the cable of his compound bow before the match.", "ru": "Он проверил тетиву своего блочного лука перед матчем." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кабель", "провод"],
+      "meaning": "Толстый провод из нескольких жил в защитной оболочке, по которому передают электричество или сигнал.",
+      "examples": [
+        { "en": "The electrician pulled a new cable through the wall.", "ru": "Электрик протянул новый кабель через стену." },
+        { "en": "Please plug the cable into the back of the television.", "ru": "Пожалуйста, подключите кабель к задней панели телевизора." }
+      ]
+    }
+  ]
+}

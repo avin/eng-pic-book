@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-04-windsurfer",
+  "english": "windsurfer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["виндсёрфингист", "виндсёрфер"],
+      "meaning": "Человек, который катается на доске с парусом и управляет парусом руками, меняя положение тела.",
+      "inBook": true,
+      "examples": [
+        { "en": "The windsurfer raced across the bay with his sail full of wind.", "ru": "Виндсёрфингист мчался по заливу, и его парус был полон ветра." },
+        { "en": "Several windsurfers were gliding over the waves near the beach.", "ru": "Несколько виндсёрфингистов скользили по волнам у пляжа." },
+        { "en": "Every beginner windsurfer falls off many times.", "ru": "Каждый начинающий виндсёрфингист много раз падает в воду." }
+      ]
+    }
+  ]
+}

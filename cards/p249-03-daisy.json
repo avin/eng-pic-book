@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p249-03-daisy",
+  "english": "daisy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["маргаритка", "ромашка"],
+      "meaning": "Невысокий цветок с белыми лепестками и жёлтым центром; растёт на газонах и лугах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Tiny daisies dotted the lawn in spring.", "ru": "Весной на газоне были разбросаны маленькие маргаритки." },
+        { "en": "She made a chain of daisies for her hair.", "ru": "Она сплела венок из маргариток для волос." }
+      ]
+    }
+  ]
+}

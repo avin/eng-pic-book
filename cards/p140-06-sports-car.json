@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p140-06-sports-car",
+  "english": "sports car",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спортивный автомобиль", "спорткар"],
+      "meaning": "Низкий быстрый автомобиль, рассчитанный на скорость и хорошую управляемость; обычно с двумя дверями.",
+      "inBook": true,
+      "examples": [
+        { "en": "He dreams of owning a red sports car.", "ru": "Он мечтает о красном спортивном автомобиле." },
+        { "en": "The sports car zoomed past us on the motorway.", "ru": "Спорткар промчался мимо нас по трассе." },
+        { "en": "A sports car is expensive to insure.", "ru": "Страховка на спортивный автомобиль стоит дорого." }
+      ]
+    }
+  ]
+}

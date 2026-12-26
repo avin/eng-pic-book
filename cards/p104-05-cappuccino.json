@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p104-05-cappuccino",
+  "english": "cappuccino",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["капучино"],
+      "meaning": "Кофе с эспрессо, горячим молоком и толстым слоем молочной пены сверху.",
+      "inBook": true,
+      "examples": [
+        { "en": "A cappuccino with chocolate on top, please.", "ru": "Капучино с шоколадом сверху, пожалуйста." },
+        { "en": "She ordered a cappuccino and a croissant.", "ru": "Она заказала капучино и круассан." },
+        { "en": "The cappuccino was served in a large cup.", "ru": "Капучино подали в большой чашке." }
+      ]
+    }
+  ]
+}

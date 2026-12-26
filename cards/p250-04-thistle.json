@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p250-04-thistle",
+  "english": "thistle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чертополох"],
+      "meaning": "Колючее растение с фиолетовыми или розовыми соцветиями; в Шотландии его считают национальным символом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Be careful, that thistle has very sharp prickles.", "ru": "Осторожно, у этого чертополоха очень острые колючки." },
+        { "en": "A purple thistle was growing by the old stone wall.", "ru": "У старой каменной стены рос фиолетовый чертополох." },
+        { "en": "Goldfinches love to eat thistle seeds.", "ru": "Щеглы очень любят семена чертополоха." }
+      ]
+    }
+  ]
+}

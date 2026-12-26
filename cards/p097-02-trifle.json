@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-02-trifle",
+  "english": "trifle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трайфл", "бисквитный десерт с фруктовым желе и взбитыми сливками"],
+      "meaning": "Английский десерт из слоёв бисквита, фруктового желе, заварного крема и взбитых сливок. Обычно его подают в прозрачной стеклянной креманке.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had trifle for pudding after the Sunday roast.", "ru": "На десерт после воскресного обеда мы ели трайфл." },
+        { "en": "Mum makes a trifle with fresh raspberries and custard.", "ru": "Мама делает трайфл со свежей малиной и заварным кремом." },
+        { "en": "The trifle was layered with sponge, jelly and cream.", "ru": "Трайфл был слоистым: бисквит, желе и сливки." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пустяк", "мелочь"],
+      "meaning": "Что-то незначительное, не стоящее внимания. В выражении «a trifle» означает «немного, чуть-чуть».",
+      "examples": [
+        { "en": "She got upset over a trifle.", "ru": "Она расстроилась из-за пустяка." },
+        { "en": "He is a trifle nervous before the exam.", "ru": "Он немного нервничает перед экзаменом." }
+      ]
+    }
+  ]
+}

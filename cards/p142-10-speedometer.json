@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-10-speedometer",
+  "english": "speedometer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спидометр"],
+      "meaning": "Прибор на приборной панели, который показывает текущую скорость автомобиля.",
+      "inBook": true,
+      "examples": [
+        { "en": "Check your speedometer, because you are well over the limit.", "ru": "Посмотрите на спидометр: вы сильно превышаете ограничение." },
+        { "en": "The speedometer needle reached one hundred on the motorway.", "ru": "Стрелка спидометра дошла до ста на автостраде." },
+        { "en": "My old car's speedometer no longer works properly.", "ru": "Спидометр моей старой машины больше нормально не работает." }
+      ]
+    }
+  ]
+}

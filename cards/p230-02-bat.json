@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-02-bat",
+  "english": "bat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["летучая мышь"],
+      "meaning": "Летающее ночное млекопитающее с кожистыми крыльями; ориентируется в темноте с помощью эха.",
+      "inBook": true,
+      "examples": [
+        { "en": "Bats sleep upside down during the day.", "ru": "Летучие мыши днём спят вниз головой." },
+        { "en": "A bat flew out of the old barn at dusk.", "ru": "Летучая мышь вылетела из старого амбара на закате." },
+        { "en": "Bats use echoes to find insects in the dark.", "ru": "Летучие мыши находят насекомых в темноте по эхо." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бита"],
+      "meaning": "Длинная деревянная палка, которой отбивают мяч в крикете или бейсболе.",
+      "examples": [
+        { "en": "The batsman swung his bat and hit the ball for six.", "ru": "Бэтсмен взмахнул битой и отправил мяч за пределы поля." },
+        { "en": "Dad bought a new cricket bat for the summer.", "ru": "Папа купил новую крикетную биту на лето." },
+        { "en": "She held the bat firmly before the first ball.", "ru": "Перед первым мячом она крепко держала биту." }
+      ]
+    }
+  ]
+}

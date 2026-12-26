@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-21-bridle",
+  "english": "bridle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["уздечка"],
+      "meaning": "Сбруя из ремней и удил, которую надевают на голову лошади для управления ею.",
+      "inBook": true,
+      "examples": [
+        { "en": "The bridle was made of soft brown leather.", "ru": "Уздечка была сделана из мягкой коричневой кожи." },
+        { "en": "Put the bridle on the horse before the lesson.", "ru": "Надень уздечку на лошадь перед занятием." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["взнуздывать", "надеть уздечку"],
+      "meaning": "Надеть уздечку на лошадь, подготовив её к верховой езде.",
+      "examples": [
+        { "en": "She bridled the horse carefully before the ride.", "ru": "Перед поездкой она аккуратно взнуздала лошадь." },
+        { "en": "The groom bridled the pony in a few minutes.", "ru": "Конюх взнуздал пони за несколько минут." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-01-stockbroker",
+  "english": "stockbroker",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["биржевой маклер", "брокер"],
+      "meaning": "Специалист, который покупает и продаёт акции и другие ценные бумаги по поручению клиентов.",
+      "inBook": true,
+      "examples": [
+        { "en": "My uncle is a stockbroker in the City of London.", "ru": "Мой дядя работает биржевым маклером в лондонском Сити." },
+        { "en": "The stockbroker advised him to sell the shares.", "ru": "Маклер посоветовал ему продать акции." },
+        { "en": "She rang her stockbroker to buy some shares.", "ru": "Она позвонила своему брокеру, чтобы купить акции." }
+      ]
+    }
+  ]
+}

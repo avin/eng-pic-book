@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p173-24-stadium",
+  "english": "stadium",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стадион"],
+      "meaning": "Большое спортивное сооружение с трибунами для зрителей, где проходят матчи и соревнования.",
+      "inBook": true,
+      "examples": [
+        { "en": "Over sixty thousand fans filled the stadium.", "ru": "Больше шестидесяти тысяч болельщиков заполнили стадион." },
+        { "en": "We walked to the stadium to watch the match.", "ru": "Мы пошли на стадион смотреть матч." }
+      ]
+    }
+  ]
+}

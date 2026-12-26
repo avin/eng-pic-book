@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p214-01-mountain",
+  "english": "mountain",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гора"],
+      "meaning": "Очень высокая часть земной поверхности, которая намного выше холма и обычно имеет крутые склоны и вершину.",
+      "inBook": true,
+      "examples": [
+        { "en": "We climbed to the top of the mountain before lunch.", "ru": "Мы поднялись на вершину горы до обеда." },
+        { "en": "The mountain is covered with snow for most of the year.", "ru": "Большую часть года гора покрыта снегом." },
+        { "en": "There is a small village at the foot of the mountain.", "ru": "У подножия горы есть небольшая деревня." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["целая гора", "груда"],
+      "meaning": "Очень большое количество чего-либо; о задачах, делах или вещах, которых слишком много.",
+      "examples": [
+        { "en": "She has a mountain of homework to finish tonight.", "ru": "У неё сегодня целая гора домашнего задания." },
+        { "en": "There is a mountain of paperwork on his desk.", "ru": "На его столе громоздится гора бумаг." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "make a mountain out of a molehill", "ru": "делать из мухи слона" }
+  ]
+}

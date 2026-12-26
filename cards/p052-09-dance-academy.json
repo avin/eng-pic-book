@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p052-09-dance-academy",
+  "english": "dance academy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["школа танца", "академия танца"],
+      "meaning": "Учебное заведение, где готовят танцоров и преподавателей танца: балет, современные и бальные танцы.",
+      "inBook": true,
+      "examples": [
+        { "en": "She trained at a famous dance academy in London.", "ru": "Она училась в известной школе танца в Лондоне." },
+        { "en": "The dance academy holds a show every summer.", "ru": "Школа танца каждое лето устраивает спектакль." },
+        { "en": "He applied to the dance academy after leaving school.", "ru": "После школы он подал документы в академию танца." }
+      ]
+    }
+  ]
+}

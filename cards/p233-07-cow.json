@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p233-07-cow",
+  "english": "cow",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["корова"],
+      "meaning": "Крупное домашнее животное, которое дают молоко и мясо; взрослая самка крупного рогатого скота.",
+      "inBook": true,
+      "examples": [
+        { "en": "The farmer milks the cows every morning at six.", "ru": "Фермер доит коров каждое утро в шесть." },
+        { "en": "A cow was grazing peacefully in the green field.", "ru": "Корова спокойно паслась на зелёном поле." }
+      ]
+    }
+  ]
+}

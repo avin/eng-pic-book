@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p085-07-gooseberry",
+  "english": "gooseberry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крыжовник"],
+      "meaning": "Небольшая кисловатая ягода с тонкой полупрозрачной кожицей и мелкими семенами; растёт на колючих кустах.",
+      "inBook": true,
+      "examples": [
+        { "en": "Gooseberries are green or red and quite sour.", "ru": "Крыжовник бывает зелёным или красным и довольно кислый." },
+        { "en": "We made a gooseberry fool for dessert.", "ru": "На десерт мы приготовили крыжовниковый мусс со сливками." },
+        { "en": "She picked gooseberries from the bush at the end of the garden.", "ru": "Она собрала крыжовник с куста в конце сада." }
+      ]
+    }
+  ]
+}

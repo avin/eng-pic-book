@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p216-12-volcano",
+  "english": "volcano",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вулкан"],
+      "meaning": "Гора или холм, через отверстие в которых на поверхность выходят лава, пепел и газы из недр Земли.",
+      "inBook": true,
+      "examples": [
+        { "en": "The volcano last erupted over two hundred years ago.", "ru": "Вулкан в последний раз извергался больше двухсот лет назад." },
+        { "en": "Mount Vesuvius is a famous volcano near Naples.", "ru": "Везувий — знаменитый вулкан недалеко от Неаполя." },
+        { "en": "Smoke was rising from the top of the volcano.", "ru": "С вершины вулкана поднимался дым." }
+      ]
+    }
+  ],
+  "note": "Множественное число — volcanoes (реже volcanos)."
+}

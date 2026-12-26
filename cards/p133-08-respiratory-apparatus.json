@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p133-08-respiratory-apparatus",
+  "english": "respiratory apparatus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дыхательный аппарат", "аппарат для дыхания"],
+      "meaning": "Прибор с баллоном сжатого воздуха, который пожарные надевают, чтобы дышать в задымлённом помещении.",
+      "inBook": true,
+      "examples": [
+        { "en": "The firefighters put on their respiratory apparatus before going inside.", "ru": "Пожарные надели дыхательные аппараты, прежде чем войти внутрь." },
+        { "en": "Respiratory apparatus lets them breathe in thick smoke.", "ru": "Дыхательный аппарат позволяет дышать в густом дыму." },
+        { "en": "They checked the respiratory apparatus before the rescue.", "ru": "Перед спасением они проверили дыхательные аппараты." }
+      ]
+    }
+  ]
+}

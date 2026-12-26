@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p103-02-awning",
+  "english": "awning",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тент", "навес"],
+      "meaning": "Полотняный или пластиковый навес над окном, дверью или витриной, который защищает от солнца и дождя.",
+      "inBook": true,
+      "examples": [
+        { "en": "The shop had a striped awning over the door.", "ru": "Над дверью магазина был полосатый тент." },
+        { "en": "We sat under the awning to avoid the rain.", "ru": "Мы сидели под навесом, чтобы не промокнуть под дождём." },
+        { "en": "Pull down the awning when the sun gets too hot.", "ru": "Опустите тент, когда станет слишком жарко." }
+      ]
+    }
+  ]
+}

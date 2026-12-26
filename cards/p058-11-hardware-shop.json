@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p058-11-hardware-shop",
+  "english": "hardware shop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хозяйственный магазин", "магазин скобяных товаров"],
+      "meaning": "Магазин, где продают инструменты, гвозди, краски и товары для дома и ремонта.",
+      "inBook": true,
+      "examples": [
+        { "en": "I need a new drill, so I’ll go to the hardware shop.", "ru": "Мне нужна новая дрель, поэтому зайду в хозяйственный магазин." },
+        { "en": "The hardware shop sells paint, screws and garden tools.", "ru": "В хозяйственном магазине продают краску, шурупы и садовый инвентарь." },
+        { "en": "Dad likes to browse the hardware shop on Sundays.", "ru": "По воскресеньям папа любит бродить по хозяйственному магазину." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p103-11-a-bottle-of-mineral-water",
+  "english": "a bottle of mineral water",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бутылка воды", "бутылка минеральной воды"],
+      "meaning": "Бутылка воды из природного источника с природными минеральными солями; её пьют с газом или без газа.",
+      "inBook": true,
+      "examples": [
+        { "en": "Could I have a bottle of mineral water, please?", "ru": "Можно мне бутылку минеральной воды, пожалуйста?" },
+        { "en": "After the run, she drank half a bottle of mineral water.", "ru": "После пробежки она выпила полбутылки минеральной воды." },
+        { "en": "A bottle of mineral water costs two pounds here.", "ru": "Здесь бутылка минеральной воды стоит два фунта." }
+      ]
+    }
+  ]
+}

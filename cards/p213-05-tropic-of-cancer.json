@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p213-05-tropic-of-cancer",
+  "english": "tropic of Cancer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["Северный тропик"],
+      "meaning": "Воображаемая параллель примерно на 23,5° к северу от экватора; отмечает северную границу тропической зоны.",
+      "inBook": true,
+      "examples": [
+        { "en": "The tropic of Cancer passes through northern Africa and India.", "ru": "Северный тропик проходит через Северную Африку и Индию." },
+        { "en": "Hawaii lies just south of the tropic of Cancer.", "ru": "Гавайи лежат чуть южнее Северного тропика." },
+        { "en": "The tropic of Cancer marks the northern edge of the tropics.", "ru": "Северный тропик обозначает северную границу тропиков." }
+      ]
+    }
+  ]
+}

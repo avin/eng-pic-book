@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p127-04-postmark",
+  "english": "postmark",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["почтовый штемпель"],
+      "meaning": "Отметка на конверте или марке, которую ставит почта: показывает место и дату отправки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The postmark shows that the letter was sent from Leeds.", "ru": "Почтовый штемпель показывает, что письмо отправили из Лидса." },
+        { "en": "Check the postmark to see when the card was posted.", "ru": "Посмотрите на почтовый штемпель, чтобы узнать, когда отправили открытку." },
+        { "en": "The stamp had a faint black postmark on it.", "ru": "На марке был слабый чёрный почтовый штемпель." }
+      ]
+    }
+  ]
+}

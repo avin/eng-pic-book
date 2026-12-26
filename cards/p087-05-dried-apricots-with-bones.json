@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p087-05-dried-apricots-with-bones",
+  "english": "dried apricots with bones",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["урюк"],
+      "meaning": "Сушёные абрикосы вместе с косточками внутри; вкус у них более насыщенный и кислый. Часто используют в восточной кухне и для компотов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Dried apricots with bones have a stronger flavour.", "ru": "Урюк имеет более насыщенный вкус." },
+        { "en": "We cooked a compote with dried apricots with bones.", "ru": "Мы сварили компот из урюка." },
+        { "en": "The stones are still inside the dried apricots with bones.", "ru": "Косточки всё ещё находятся внутри урюка." }
+      ]
+    }
+  ],
+  "note": "Курагу сушат без косточек, а урюк — вместе с косточками."
+}

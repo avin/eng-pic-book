@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p156-10-billiards",
+  "english": "billiards",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бильярд"],
+      "meaning": "Игра, в которой шарами ударяют кием по зелёному столу с лузами и стараются загнать шары в лузы.",
+      "inBook": true,
+      "examples": [
+        { "en": "My grandfather plays billiards every Sunday.", "ru": "Мой дедушка играет в бильярд каждое воскресенье." },
+        { "en": "The billiards hall is upstairs, next to the bar.", "ru": "Бильярдный зал находится наверху, рядом с баром." },
+        { "en": "He practised for hours on the billiards table.", "ru": "Он часами тренировался за бильярдным столом." }
+      ]
+    }
+  ]
+}

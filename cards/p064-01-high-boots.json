@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p064-01-high-boots",
+  "english": "high boots",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сапоги"],
+      "meaning": "Обувь, которая закрывает ногу выше щиколотки, а иногда и до колена. Её носят в дождь, по грязи или в холод.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wore high boots with her long coat.", "ru": "Она надела сапоги с длинным пальто." },
+        { "en": "It was muddy, so he put on his high boots.", "ru": "Было грязно, поэтому он надел высокие сапоги." }
+      ]
+    }
+  ]
+}

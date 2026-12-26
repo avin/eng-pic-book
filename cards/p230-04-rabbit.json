@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-04-rabbit",
+  "english": "rabbit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кролик"],
+      "meaning": "Небольшой зверёк с длинными ушами и коротким хвостом; живёт группами в норах и часто встречается на полях.",
+      "inBook": true,
+      "examples": [
+        { "en": "A rabbit hopped across the lawn at dawn.", "ru": "На рассвете кролик прыгал по лужайке." },
+        { "en": "Our children keep a pet rabbit called Biscuit.", "ru": "Наши дети держат домашнего кролика по имени Бисквит." },
+        { "en": "Rabbits dig burrows in the sandy field.", "ru": "Кролики роют норы на песчаном поле." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["болтать", "трещать"],
+      "meaning": "Говорить долго и без умолку, часто о пустяках. Разговорное британское выражение.",
+      "examples": [
+        { "en": "Grandad would rabbit on about football all evening.", "ru": "Дедушка весь вечер болтал о футболе." },
+        { "en": "Stop rabbiting on and let me speak!", "ru": "Перестань трещать и дай мне сказать!" },
+        { "en": "She rabbited on about her holiday for ages.", "ru": "Она целую вечность рассказывала про свой отпуск." }
+      ]
+    }
+  ]
+}

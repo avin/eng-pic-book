@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-08-soldier",
+  "english": "soldier",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["солдат"],
+      "meaning": "Военнослужащий, который служит в армии и выполняет приказы; обычно рядовой, а не офицер.",
+      "inBook": true,
+      "examples": [
+        { "en": "My grandfather was a soldier in the Second World War.", "ru": "Мой дедушка был солдатом во время Второй мировой войны." },
+        { "en": "The soldiers marched through the town on Remembrance Sunday.", "ru": "Солдаты прошли маршем через город в День памяти." }
+      ]
+    }
+  ]
+}

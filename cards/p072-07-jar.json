@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-07-jar",
+  "english": "jar",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стеклянная банка", "банка"],
+      "meaning": "Стеклянная банка с широким горлом и крышкой для варенья, мёда, соусов, солений.",
+      "inBook": true,
+      "examples": [
+        { "en": "She spread jam from the jar onto her toast.", "ru": "Она намазала на тост варенье из банки." },
+        { "en": "There is a jar of honey in the cupboard.", "ru": "В шкафу стоит банка мёда." },
+        { "en": "We bought a jar of pickled onions at the market.", "ru": "На рынке мы купили банку маринованного лука." }
+      ]
+    }
+  ]
+}

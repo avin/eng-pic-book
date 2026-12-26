@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-13-postman",
+  "english": "postman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["почтальон"],
+      "meaning": "Человек, который разносит письма и посылки по адресам.",
+      "inBook": true,
+      "examples": [
+        { "en": "The postman delivers our letters before lunch.", "ru": "Почтальон приносит нам письма до обеда." },
+        { "en": "I heard the postman drop the letters through the letterbox.", "ru": "Я слышал, как почтальон бросил письма в почтовый ящик." }
+      ]
+    }
+  ],
+  "note": "В британском английском также говорят postie; в американском — mail carrier."
+}

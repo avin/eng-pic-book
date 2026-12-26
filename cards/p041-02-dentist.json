@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-02-dentist",
+  "english": "dentist",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стоматолог", "зубной врач"],
+      "meaning": "Врач, который лечит зубы и дёсны, ставит пломбы и проверяет состояние полости рта.",
+      "inBook": true,
+      "examples": [
+        { "en": "I have to see the dentist about a painful tooth.", "ru": "Мне нужно сходить к стоматологу из-за больного зуба." },
+        { "en": "The dentist cleaned my teeth and filled a small cavity.", "ru": "Стоматолог почистил мне зубы и запломбировал маленькую дырку." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p213-11-equator",
+  "english": "equator",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["экватор"],
+      "meaning": "Воображаемая линия на нулевой широте, которая делит Землю на Северное и Южное полушария.",
+      "inBook": true,
+      "examples": [
+        { "en": "Ecuador is named after the equator, which runs through it.", "ru": "Эквадор получил название от экватора, который проходит через его территорию." },
+        { "en": "Twice a year, the sun is directly overhead at the equator.", "ru": "Дважды в год солнце стоит прямо над экватором." },
+        { "en": "It is very hot all year round near the equator.", "ru": "Возле экватора круглый год очень жарко." }
+      ]
+    }
+  ]
+}

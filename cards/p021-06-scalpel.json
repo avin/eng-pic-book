@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p021-06-scalpel",
+  "english": "scalpel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["скальпель"],
+      "meaning": "Маленький очень острый нож с тонкой ручкой; хирурги им делают надрезы, а в мастерской им режут бумагу и мелкие детали.",
+      "inBook": true,
+      "examples": [
+        { "en": "The surgeon picked up a scalpel.", "ru": "Хирург взял скальпель." },
+        { "en": "Use a scalpel to trim the edges of the paper.", "ru": "Срежьте лишнюю бумагу скальпелем." },
+        { "en": "Keep the scalpel blade in a safe container.", "ru": "Храните лезвие скальпеля в безопасном контейнере." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p168-08-parachute-jumping",
+  "english": "parachute jumping",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["прыжки с парашютом"],
+      "meaning": "Спорт или развлечение: прыжки с самолёта или вышки с последующим раскрытием парашюта.",
+      "inBook": true,
+      "examples": [
+        { "en": "Parachute jumping is not for people who are afraid of heights.", "ru": "Прыжки с парашютом не для тех, кто боится высоты." },
+        { "en": "He went parachute jumping for his birthday last summer.", "ru": "Прошлым летом на свой день рождения он прыгнул с парашютом." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p168-02-jogging",
+  "english": "jogging",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бег трусцой"],
+      "meaning": "Медленный бег для удовольствия или для поддержания хорошей физической формы.",
+      "inBook": true,
+      "examples": [
+        { "en": "I go jogging round the park before work.", "ru": "Перед работой я бегаю трусцой вокруг парка." },
+        { "en": "Jogging every morning has really improved my fitness.", "ru": "Бег трусцой каждое утро заметно улучшил мою форму." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p197-05-wrestling-shoes",
+  "english": "wrestling shoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "борцовки"
+      ],
+      "meaning": "Лёгкая низкая спортивная обувь с мягкой подошвой, которую борцы надевают на ковёр.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Put on your wrestling shoes before the warm-up.",
+          "ru": "Надень борцовки перед разминкой."
+        },
+        {
+          "en": "Her wrestling shoes gripped the mat firmly.",
+          "ru": "Её борцовки крепко держались на ковре."
+        },
+        {
+          "en": "Wrestling shoes are lighter than normal trainers.",
+          "ru": "Борцовки легче обычных кроссовок."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском обычные кроссовки называют trainers."
+}

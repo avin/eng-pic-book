@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-03-meat-tenderizer",
+  "english": "meat tenderizer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["молоток для мяса", "отбивалка для мяса"],
+      "meaning": "Инструмент с шипами или плоской головкой, которым отбивают мясо, чтобы оно стало мягче.",
+      "inBook": true,
+      "examples": [
+        { "en": "Beat the steak with a meat tenderizer before frying it.", "ru": "Отбейте стейк молотком для мяса перед жаркой." },
+        { "en": "The meat tenderizer breaks down the tough fibres.", "ru": "Молоток для мяса разрушает жёсткие волокна." },
+        { "en": "Flatten the chicken breast with a meat tenderizer.", "ru": "Отбейте куриную грудку молотком для мяса." }
+      ]
+    }
+  ]
+}

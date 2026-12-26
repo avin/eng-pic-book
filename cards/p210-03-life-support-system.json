@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p210-03-life-support-system",
+  "english": "life support system",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ранцевая система жизнеобеспечения", "система жизнеобеспечения"],
+      "meaning": "Набор приборов и баллонов с кислородом, который астронавт носит в ранце. Система поддерживает дыхание, давление и температуру в скафандре.",
+      "inBook": true,
+      "examples": [
+        { "en": "The life support system provides oxygen for six hours.", "ru": "Система жизнеобеспечения подаёт кислород на шесть часов." },
+        { "en": "Check the life support system before you go outside.", "ru": "Проверь систему жизнеобеспечения, прежде чем выходить наружу." },
+        { "en": "A broken life support system can be fatal in space.", "ru": "Неисправная система жизнеобеспечения в космосе может стать смертельной." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аппарат жизнеобеспечения"],
+      "meaning": "В медицине: оборудование, которое поддерживает дыхание и работу сердца тяжелобольного человека.",
+      "examples": [
+        { "en": "He depended on a life support system after the accident.", "ru": "После аварии он зависел от аппарата жизнеобеспечения." },
+        { "en": "The patient was connected to a life support system.", "ru": "Пациента подключили к аппарату жизнеобеспечения." }
+      ]
+    }
+  ]
+}

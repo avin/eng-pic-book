@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-04-shower-head",
+  "english": "shower head",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["насадка душа", "душевая насадка"],
+      "meaning": "Часть душа с множеством маленьких отверстий, через которые вода льётся на тело.",
+      "inBook": true,
+      "examples": [
+        { "en": "The water pressure is weak because the shower head is blocked.", "ru": "Напор воды слабый, потому что душевая насадка засорилась." },
+        { "en": "Unscrew the shower head and clean the holes with vinegar.", "ru": "Открутите насадку душа и прочистите отверстия уксусом." },
+        { "en": "We fitted a new shower head with three settings.", "ru": "Мы установили новую душевую насадку с тремя режимами." }
+      ]
+    }
+  ]
+}

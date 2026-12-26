@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p005-01-study",
+  "english": "study",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кабинет"],
+      "meaning": "Небольшая комната в доме, где работают, читают или хранят книги и бумаги.",
+      "inBook": true,
+      "examples": [
+        { "en": "She keeps all her books in a small study upstairs.", "ru": "Она хранит все книги в маленьком кабинете наверху." },
+        { "en": "Dad works in his study every evening.", "ru": "Папа каждый вечер работает в своём кабинете." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["изучать", "учиться"],
+      "meaning": "Заниматься, чтобы получить знания по предмету, например в школе или университете.",
+      "examples": [
+        { "en": "I study English three times a week.", "ru": "Я занимаюсь английским три раза в неделю." },
+        { "en": "She is studying medicine at the university.", "ru": "Она учится на медицинском факультете университета." }
+      ]
+    }
+  ]
+}

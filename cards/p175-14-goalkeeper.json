@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p175-14-goalkeeper",
+  "english": "goalkeeper",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "вратарь"
+      ],
+      "meaning": "Игрок, который стоит в воротах и не даёт мячу попасть в ворота своей команды; только он может брать мяч руками в своей штрафной площадке.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The goalkeeper dived to his left and saved the shot.",
+          "ru": "Вратарь бросился влево и отбил удар."
+        },
+        {
+          "en": "Our goalkeeper made three great saves in the first half.",
+          "ru": "Наш вратарь сделал три отличных спасения в первом тайме."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-05-notebook",
+  "english": "notebook",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тетрадь", "блокнот"],
+      "meaning": "Небольшая тетрадь или блокнот, в которую записывают заметки, уроки и домашние задания.",
+      "inBook": true,
+      "examples": [
+        { "en": "She wrote the homework in her notebook.", "ru": "Она записала домашнее задание в тетрадь." },
+        { "en": "Bring a notebook and two pencils to class.", "ru": "Принесите на урок тетрадь и два карандаша." },
+        { "en": "I left my notebook on the bus.", "ru": "Я оставил свой блокнот в автобусе." }
+      ]
+    }
+  ],
+  "note": "Слово «ноутбук» по-английски — laptop. Notebook в британском английском значит тетрадь или блокнот."
+}

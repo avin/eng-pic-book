@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p090-09-green-peas",
+  "english": "green peas",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зелёный горох"],
+      "meaning": "Незрелый горох с мягкими сладковатыми зелёными семенами; его варят, тушат или покупают замороженным.",
+      "inBook": true,
+      "examples": [
+        { "en": "Frozen green peas are quick and easy to cook.", "ru": "Замороженный зелёный горох готовится быстро и легко." },
+        { "en": "Mum added some green peas to the risotto.", "ru": "Мама добавила в ризотто немного зелёного гороха." },
+        { "en": "Fresh green peas taste sweet and tender.", "ru": "Свежий зелёный горох на вкус сладкий и нежный." }
+      ]
+    }
+  ]
+}

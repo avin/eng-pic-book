@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p031-12-son-in-law",
+  "english": "son-in-law",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зять"],
+      "meaning": "Муж твоей дочери.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our son-in-law is a dentist in Cardiff.", "ru": "Наш зять — стоматолог в Кардиффе." },
+        { "en": "He gets on well with his son-in-law.", "ru": "Он хорошо ладит со своим зятем." },
+        { "en": "The son-in-law gave a lovely speech at the wedding.", "ru": "Зять произнёс прекрасную речь на свадьбе." }
+      ]
+    }
+  ]
+}

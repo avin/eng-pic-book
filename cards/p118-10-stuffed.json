@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p118-10-stuffed",
+  "english": "stuffed",
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["фаршированный", "с начинкой"],
+      "meaning": "Приготовленный с начинкой внутри: фаршем, хлебом, сыром, овощами или травами.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had a stuffed pepper with rice and mince.", "ru": "Мы ели перец, фаршированный рисом и фаршем." },
+        { "en": "The turkey was stuffed with sage and onion.", "ru": "Индейку нафаршировали шалфеем и луком." },
+        { "en": "Mushrooms stuffed with cheese make a lovely starter.", "ru": "Грибы, фаршированные сыром, — отличная закуска." }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": ["объевшийся", "сытый до отвала"],
+      "meaning": "Разговорное выражение: очень сытый, переевший после большого обеда.",
+      "examples": [
+        { "en": "I can't eat any more, I'm stuffed.", "ru": "Я больше не могу есть, я объелся." },
+        { "en": "After the big lunch, we were all stuffed.", "ru": "После большого обеда мы все объелись." },
+        { "en": "Skip the pudding, you'll be stuffed.", "ru": "Не ешь пудинг, а то объешься." }
+      ]
+    }
+  ]
+}

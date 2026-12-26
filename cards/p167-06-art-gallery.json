@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p167-06-art-gallery",
+  "english": "art gallery",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["картинная галерея", "галерея"],
+      "meaning": "Музей или здание, где выставлены картины и скульптуры для осмотра посетителями.",
+      "inBook": true,
+      "examples": [
+        { "en": "The art gallery has a large collection of English paintings.", "ru": "В картинной галерее собрана большая коллекция английской живописи." },
+        { "en": "We spent the afternoon wandering around the art gallery.", "ru": "Мы провели день, бродя по картинной галерее." }
+      ]
+    }
+  ]
+}

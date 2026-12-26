@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p057-02-toys",
+  "english": "toys",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["игрушки"],
+      "meaning": "Предметы, с которыми играют дети: куклы, машинки, кубики и другие; также отдел магазина, где их продают.",
+      "inBook": true,
+      "examples": [
+        { "en": "The toys in the shop window are very colourful.", "ru": "Игрушки в витрине магазина очень яркие." },
+        { "en": "My son wants to buy every toy in the window.", "ru": "Мой сын хочет купить каждую игрушку из витрины." },
+        { "en": "We keep all the toys in a big box in the hall.", "ru": "Все игрушки мы храним в большой коробке в прихожей." }
+      ]
+    }
+  ]
+}

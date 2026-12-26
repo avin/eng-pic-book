@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p159-06-ballerina",
+  "english": "ballerina",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["балерина"],
+      "meaning": "Женщина, которая профессионально танцует классический балет.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ballerina danced gracefully across the stage.", "ru": "Балерина грациозно танцевала на сцене." },
+        { "en": "She dreams of becoming a ballerina one day.", "ru": "Она мечтает однажды стать балериной." },
+        { "en": "We watched a famous ballerina perform Swan Lake.", "ru": "Мы смотрели, как известная балерина танцует «Лебединое озеро»." }
+      ]
+    }
+  ]
+}

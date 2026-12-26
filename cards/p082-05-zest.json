@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-05-zest",
+  "english": "zest",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цедра"],
+      "meaning": "Тонкий наружный слой кожуры цитрусового плода, в котором много ароматного масла. Его натирают в блюда и выпечку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grate the zest of one lemon into the batter.", "ru": "Натрите цедру одного лимона в тесто." },
+        { "en": "Add the lime zest for a fresher taste.", "ru": "Добавьте цедру лайма для более свежего вкуса." },
+        { "en": "Use only the zest, not the bitter white pith.", "ru": "Берите только тонкий цветной слой кожуры, без горького белого слоя." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["энтузиазм", "азарт"],
+      "meaning": "Сильное желание делать что-то с энергией и удовольствием. Так говорят о человеке, который горит своим делом.",
+      "examples": [
+        { "en": "She threw herself into the project with great zest.", "ru": "Она с большим азартом взялась за проект." },
+        { "en": "He sang the old songs with plenty of zest.", "ru": "Он пел старые песни с огромным энтузиазмом." },
+        { "en": "Her zest for life is contagious.", "ru": "Её жажда жизни заразительна." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p235-04-bullfinch",
+  "english": "bullfinch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["снегирь"],
+      "meaning": "Небольшая птица с круглой чёрной головкой и ярко-розовой или красной грудкой; самцы окрашены ярче самок.",
+      "inBook": true,
+      "examples": [
+        { "en": "A male bullfinch landed on the branch with its bright red chest.", "ru": "Самец снегиря сел на ветку, выставив ярко-красную грудку." },
+        { "en": "We put seeds out to attract bullfinches in winter.", "ru": "Зимой мы выкладываем семена, чтобы привлечь снегирей." },
+        { "en": "The bullfinch whistled a soft little tune from the hedge.", "ru": "Снегирь тихонько насвистывал мелодию из живой изгороди." }
+      ]
+    }
+  ]
+}

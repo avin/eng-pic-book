@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p143-05-bus",
+  "english": "bus",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["автобус"],
+      "meaning": "Большой пассажирский автомобиль, который перевозит людей по определённому маршруту, обычно по расписанию.",
+      "inBook": true,
+      "examples": [
+        { "en": "The number 12 bus goes past our flat every ten minutes.", "ru": "Автобус номер 12 проезжает мимо нашей квартиры каждые десять минут." },
+        { "en": "We missed the last bus and had to walk home.", "ru": "Мы опоздали на последний автобус и пошли домой пешком." },
+        { "en": "Take the bus into town, because it is quicker than walking.", "ru": "Поезжайте в центр на автобусе: так быстрее, чем пешком." }
+      ]
+    }
+  ]
+}

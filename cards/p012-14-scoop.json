@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p012-14-scoop",
+  "english": "scoop",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["порционная ложка", "ложка для мороженого"],
+      "meaning": "Ложка с полукруглой чашей и рукояткой, которой отмеряют и накладывают порции мороженого, пюре или других продуктов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Use an ice cream scoop to make neat balls of sorbet.", "ru": "Используйте порционную ложку, чтобы сделать ровные шарики сорбета." },
+        { "en": "Clean the scoop under hot water after each use.", "ru": "Мойте ложку под горячей водой после каждого использования." },
+        { "en": "The scoop has a spring that releases the mashed potato.", "ru": "У ложки есть пружина, которая выталкивает пюре." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["зачерпывать", "набирать ложкой"],
+      "meaning": "Взять что-либо ложкой или руками и переложить в другую посуду.",
+      "examples": [
+        { "en": "Scoop the ice cream into the bowls.", "ru": "Разложите мороженое по мискам ложкой." },
+        { "en": "Scoop the sugar out of the bag.", "ru": "Зачерпните сахар из пакета." },
+        { "en": "She scooped up the spilt rice with her hands.", "ru": "Она собрала рассыпанный рис руками." }
+      ]
+    }
+  ]
+}

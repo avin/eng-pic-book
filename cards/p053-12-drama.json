@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p053-12-drama",
+  "english": "drama",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["драматургия", "театральное искусство"],
+      "meaning": "Искусство написания и постановки пьес; также театральный жанр литературы и предмет в школе.",
+      "inBook": true,
+      "examples": [
+        { "en": "She studied drama at university before becoming an actress.", "ru": "До того как стать актрисой, она изучала драматургию в университете." },
+        { "en": "Drama is my favourite lesson at school.", "ru": "Театральное искусство — мой любимый урок в школе." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["драма", "переживания"],
+      "meaning": "Напряжённая ситуация с сильными эмоциями, резкими событиями или ссорами; часто используется в разговорной речи.",
+      "examples": [
+        { "en": "The family's sudden move caused a lot of drama.", "ru": "Внезапный переезд семьи вызвал много переживаний." },
+        { "en": "Let's not make a drama out of a small mistake.", "ru": "Не будем устраивать драму из-за маленькой ошибки." }
+      ]
+    }
+  ]
+}

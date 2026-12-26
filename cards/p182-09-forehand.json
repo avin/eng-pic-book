@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-09-forehand",
+  "english": "forehand",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["удар справа", "форхенд"],
+      "meaning": "В теннисе: удар по мячу ладонной стороной ракетки; для правши это удар с правой стороны тела.",
+      "inBook": true,
+      "examples": [
+        { "en": "His forehand is much stronger than his backhand.", "ru": "Его удар справа намного сильнее, чем слева." },
+        { "en": "She hit a deep forehand down the line.", "ru": "Она пробила глубокий удар справа по линии." },
+        { "en": "Practise your forehand every morning before school.", "ru": "Тренируйте удар справа каждое утро перед школой." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p081-11-runner-bean",
+  "english": "runner bean",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фасоль длинностручковая", "фасоль огненная"],
+      "meaning": "Крупная фасоль с длинными плоскими стручками. Её варят или обжаривают, предварительно сняв с сочного стручка жилку.",
+      "inBook": true,
+      "examples": [
+        { "en": "Slice the runner beans diagonally before boiling them.", "ru": "Нарежьте стручки фасоли наискосок перед варкой." },
+        { "en": "Runner beans are a popular vegetable in British gardens.", "ru": "Длинностручковая фасоль — популярный овощ в британских садах." },
+        { "en": "Take the string off the runner beans before cooking.", "ru": "Перед готовкой снимите с фасоли жилку." }
+      ]
+    }
+  ],
+  "note": "Крупнее и длиннее, чем French bean."
+}

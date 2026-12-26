@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p111-05-spoon",
+  "english": "spoon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "столовая ложка",
+        "ложка"
+      ],
+      "meaning": "Столовый прибор с овальным углублением на конце, которым едят суп или кашу и размешивают сахар.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Stir the sugar with a wooden spoon.",
+          "ru": "Размешайте сахар деревянной ложкой."
+        },
+        {
+          "en": "Add one spoon of salt to the water.",
+          "ru": "Добавьте в воду одну ложку соли."
+        }
+      ]
+    }
+  ],
+  "note": "В рецептах tablespoon — столовая ложка, а teaspoon — чайная ложка."
+}

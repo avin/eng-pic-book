@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p069-04-receipt",
+  "english": "receipt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чек", "квитанция"],
+      "meaning": "Бумажный документ, который подтверждает оплату покупки; его выдают после расчёта.",
+      "inBook": true,
+      "examples": [
+        { "en": "Don't forget to take your receipt.", "ru": "Не забудьте взять чек." },
+        { "en": "Keep the receipt in case you want to return the item.", "ru": "Сохраните чек на случай, если захотите вернуть товар." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p211-13-constellation",
+  "english": "constellation",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["созвездие"],
+      "meaning": "Группа звёзд, которые на небе образуют узнаваемый рисунок и имеют собственное название.",
+      "inBook": true,
+      "examples": [
+        { "en": "Orion is a constellation that you can see in winter.", "ru": "Орион — созвездие, которое видно зимой." },
+        { "en": "The astronomer pointed out the constellation of the Plough.", "ru": "Астроном показал созвездие Большой Медведицы." },
+        { "en": "Can you find any constellations in the night sky?", "ru": "Ты можешь найти какие-нибудь созвездия на ночном небе?" }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["плеяда"],
+      "meaning": "Перенос: группа выдающихся людей или талантов, собранных в одном месте.",
+      "examples": [
+        { "en": "The show featured a constellation of famous actors.", "ru": "В шоу участвовала плеяда известных актёров." },
+        { "en": "The team has a constellation of young talent.", "ru": "В команде собрана плеяда молодых талантов." }
+      ]
+    }
+  ]
+}

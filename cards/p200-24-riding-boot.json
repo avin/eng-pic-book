@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p200-24-riding-boot",
+  "english": "riding boot",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сапог для верховой езды", "сапог"],
+      "meaning": "Высокий кожаный сапог с каблуком, который надевают для верховой езды, чтобы ноге было удобно в стремени.",
+      "inBook": true,
+      "examples": [
+        { "en": "She polished her riding boots until they shone.", "ru": "Она начистила свои сапоги для верховой езды до блеска." },
+        { "en": "Riding boots keep your feet safe in the stirrups.", "ru": "Сапоги для верховой езды защищают ноги в стременах." }
+      ]
+    }
+  ]
+}

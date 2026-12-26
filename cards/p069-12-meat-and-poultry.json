@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p069-12-meat-and-poultry",
+  "english": "meat and poultry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мясо и птица"],
+      "meaning": "Категория продуктов: мясо животных и мясо домашней птицы, например курица или индейка.",
+      "inBook": true,
+      "examples": [
+        { "en": "The meat and poultry section is at the back of the shop.", "ru": "Отдел мяса и птицы находится в глубине магазина." },
+        { "en": "This butcher's sells the best meat and poultry in town.", "ru": "В этой мясной лавке продают лучшее мясо и птицу в городе." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p017-01-shampoo",
+  "english": "shampoo",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шампунь"],
+      "meaning": "Жидкое средство для мытья волос.",
+      "inBook": true,
+      "examples": [
+        { "en": "This shampoo smells of lavender.", "ru": "Этот шампунь пахнет лавандой." },
+        { "en": "Don't forget to buy more shampoo.", "ru": "Не забудь купить ещё шампуня." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["мыть шампунем", "мыть (голову)"],
+      "meaning": "Мыть волосы шампунем. Глагол употребляется реже существительного и обычно означает именно мытьё головы.",
+      "examples": [
+        { "en": "I shampoo my hair every other day.", "ru": "Я мою голову через день." },
+        { "en": "She shampooed her hair twice to get rid of the dust.", "ru": "Она дважды вымыла волосы шампунем, чтобы смыть пыль." }
+      ]
+    }
+  ]
+}

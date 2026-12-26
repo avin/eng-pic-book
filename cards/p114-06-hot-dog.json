@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p114-06-hot-dog",
+  "english": "hot dog",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хот-дог"],
+      "meaning": "Сосиска в хлебной булочке, часто с горчицей, кетчупом или жареным луком.",
+      "inBook": true,
+      "examples": [
+        { "en": "A hot dog with mustard, please.", "ru": "Хот-дог с горчицей, пожалуйста." },
+        { "en": "The children shared a hot dog at the football match.", "ru": "Дети разделили один хот-дог на футбольном матче." },
+        { "en": "Hot dogs are sold from a van outside the park.", "ru": "Хот-доги продают из фургончика у парка." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p243-04-tentacles",
+  "english": "tentacles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["щупальца"],
+      "meaning": "Длинные гибкие отростки у осьминогов, кальмаров, медуз и некоторых других морских животных; ими они хватают добычу.",
+      "inBook": true,
+      "examples": [
+        { "en": "The octopus wrapped its tentacles around the rock.", "ru": "Осьминог обвил щупальцами камень." },
+        { "en": "Jellyfish tentacles can give a painful sting.", "ru": "Щупальца медуз могут больно ужалить." }
+      ]
+    }
+  ],
+  "note": "Единственное число — tentacle."
+}

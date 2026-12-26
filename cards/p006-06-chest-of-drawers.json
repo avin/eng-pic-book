@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p006-06-chest-of-drawers",
+  "english": "chest of drawers",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["комод"],
+      "meaning": "Невысокий шкаф с несколькими выдвижными ящиками для одежды и мелких вещей.",
+      "inBook": true,
+      "examples": [
+        { "en": "She keeps her socks in the top drawer of the chest of drawers.", "ru": "Она держит носки в верхнем ящике комода." },
+        { "en": "The chest of drawers is made of solid oak.", "ru": "Комод сделан из массивного дуба." }
+      ]
+    }
+  ]
+}

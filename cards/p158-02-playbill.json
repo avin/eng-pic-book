@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-02-playbill",
+  "english": "playbill",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "афиша"
+      ],
+      "meaning": "Печатное объявление о спектакле с названием, датой и списком актёров, которое вывешивают у театра или продают в фойе.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The playbill for tonight's show hangs by the door.",
+          "ru": "Афиша сегодняшнего спектакля висит у двери."
+        },
+        {
+          "en": "Read the playbill to find out who plays the lead.",
+          "ru": "Прочитайте афишу, чтобы узнать, кто играет главную роль."
+        },
+        {
+          "en": "I kept the playbill as a souvenir.",
+          "ru": "Я сохранил афишу на память."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском программку спектакля чаще называют programme; playbill звучит старомодно."
+}

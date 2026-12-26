@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p213-04-tropics",
+  "english": "tropics",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тропики", "тропическая зона"],
+      "meaning": "Жаркая область Земли между тропиками Рака и Козерога, где тепло почти круглый год и мало смены сезонов.",
+      "inBook": true,
+      "examples": [
+        { "en": "Many colourful birds live in the tropics.", "ru": "Многие яркие птицы живут в тропиках." },
+        { "en": "It is hot and humid all year round in the tropics.", "ru": "В тропиках круглый год жарко и влажно." },
+        { "en": "Coconuts grow well in the tropics.", "ru": "Кокосовые пальмы хорошо растут в тропиках." }
+      ]
+    }
+  ]
+}

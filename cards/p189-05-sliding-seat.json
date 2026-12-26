@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-05-sliding-seat",
+  "english": "sliding seat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подвижное сиденье", "скользящее сиденье"],
+      "meaning": "Сиденье гребца в академической лодке, которое откатывается назад и подаётся вперёд на роликах вместе с гребком.",
+      "inBook": true,
+      "examples": [
+        { "en": "The rower's sliding seat moves back and forth on small wheels.", "ru": "Подвижное сиденье гребца ездит туда-сюда на маленьких роликах." },
+        { "en": "Rowers push with their legs as the sliding seat rolls back.", "ru": "Гребцы толкаются ногами, и подвижное сиденье откатывается назад." },
+        { "en": "Good technique keeps the sliding seat smooth and steady.", "ru": "Правильная техника делает движение подвижного сиденья плавным и ровным." }
+      ]
+    }
+  ]
+}

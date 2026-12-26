@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p045-04-paper-guide",
+  "english": "paper guide",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["направляющие"],
+      "meaning": "Подвижные планки в принтере или копировальном аппарате, которые прижимают лист бумаги к нужному краю, чтобы он шёл ровно.",
+      "inBook": true,
+      "examples": [
+        { "en": "Adjust the paper guides to fit the sheet.", "ru": "Отрегулируйте направляющие под размер листа." },
+        { "en": "Keep the paper guides close to the edge of the paper.", "ru": "Прижмите направляющие к краю бумаги." },
+        { "en": "A loose paper guide can make the copies crooked.", "ru": "Ослабшая направляющая может испортить копии: они выйдут кривыми." }
+      ]
+    }
+  ]
+}

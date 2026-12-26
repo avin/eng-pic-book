@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p037-11-shiatsu",
+  "english": "shiatsu",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шиацу"],
+      "meaning": "Японский массаж, при котором надавливают пальцами и ладонями на определённые точки тела.",
+      "inBook": true,
+      "examples": [
+        { "en": "I had a shiatsu massage to ease my tight shoulders.", "ru": "Я сделала шиацу, чтобы снять напряжение в плечах." },
+        { "en": "Shiatsu uses firm pressure with the fingers and palms.", "ru": "В шиацу используют сильное надавливание пальцами и ладонями." }
+      ]
+    }
+  ]
+}

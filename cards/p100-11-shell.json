@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p100-11-shell",
+  "english": "shell",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "скорлупа"
+      ],
+      "meaning": "Твёрдая наружная оболочка ореха или яйца, которая защищает то, что внутри.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Crack the shell of the nut carefully.",
+          "ru": "Аккуратно расколите скорлупу ореха."
+        },
+        {
+          "en": "The egg shell was thin and white.",
+          "ru": "Яичная скорлупа была тонкой и белой."
+        },
+        {
+          "en": "There were little bits of shell in the cake.",
+          "ru": "В торте попали маленькие кусочки скорлупы."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "ракушка",
+        "раковина",
+        "панцирь"
+      ],
+      "meaning": "Твёрдый наружный панцирь моллюсков или некоторых животных; дети часто собирают ракушки на пляже.",
+      "examples": [
+        {
+          "en": "We collected pretty shells on the beach.",
+          "ru": "Мы собирали красивые ракушки на пляже."
+        },
+        {
+          "en": "She held a sea shell to her ear.",
+          "ru": "Она приложила морскую ракушку к уху."
+        },
+        {
+          "en": "The crab hid inside its shell.",
+          "ru": "Краб спрятался в своём панцире."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": [
+        "очищать",
+        "лущить"
+      ],
+      "meaning": "Снимать внешнюю оболочку или стручок с продукта, например с гороха, яйца или креветок.",
+      "examples": [
+        {
+          "en": "We shelled the peas for dinner.",
+          "ru": "Мы лущили горох к ужину."
+        },
+        {
+          "en": "She shelled the prawns before cooking them.",
+          "ru": "Она очистила креветки от панциря перед готовкой."
+        },
+        {
+          "en": "Shell the boiled eggs carefully.",
+          "ru": "Аккуратно очистите сваренные яйца от скорлупы."
+        }
+      ]
+    }
+  ]
+}

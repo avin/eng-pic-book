@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p158-16-performance",
+  "english": "performance",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спектакль", "представление"],
+      "meaning": "Публичное показ театральной пьесы, концерта или другого представления для зрителей.",
+      "inBook": true,
+      "examples": [
+        { "en": "The performance starts at half past seven this evening.", "ru": "Спектакль сегодня начинается в половине восьмого." },
+        { "en": "The audience gave the actors a standing ovation after the performance.", "ru": "После спектакля публика стоя аплодировала актёрам." },
+        { "en": "We saw a brilliant performance of Hamlet.", "ru": "Мы посмотрели блестящий спектакль «Гамлет»." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["работа", "производительность"],
+      "meaning": "Насколько хорошо что-то работает или как человек справляется с делом, например машина, команда или ученик.",
+      "examples": [
+        { "en": "The car's performance on the hill was impressive.", "ru": "Работа машины на подъёме впечатляла." },
+        { "en": "Her performance at work improved this year.", "ru": "Её результаты на работе в этом году улучшились." },
+        { "en": "The team's performance in the match was poor.", "ru": "Игра команды в матче была слабой." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-03-dolphin",
+  "english": "dolphin",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дельфин"],
+      "meaning": "Умное морское млекопитающее с вытянутым клювом и высоким спинным плавником; похоже на небольшого кита.",
+      "inBook": true,
+      "examples": [
+        { "en": "Dolphins swam alongside the boat for miles.", "ru": "Дельфины плыли рядом с лодкой на протяжении многих миль." },
+        { "en": "The children watched the dolphins perform tricks at the aquarium.", "ru": "Дети смотрели, как дельфины выполняют трюки в аквариуме." },
+        { "en": "Dolphins talk to each other with clicks and whistles.", "ru": "Дельфины общаются между собой щелчками и свистом." }
+      ]
+    }
+  ]
+}

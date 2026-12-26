@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p203-04-right-field",
+  "english": "right field",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["правое поле"],
+      "meaning": "Правая часть внешнего поля в бейсболе, если смотреть от домашней базы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The ball flew into right field and the crowd cheered.", "ru": "Мяч улетел на правое поле, и трибуны зааплодировали." },
+        { "en": "He plays right field because he has a strong arm.", "ru": "Он играет на правом поле, потому что у него сильная рука." },
+        { "en": "A left-handed batter often hits the ball to right field.", "ru": "Левша-отбивающий часто посылает мяч на правое поле." }
+      ]
+    }
+  ]
+}

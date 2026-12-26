@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p202-11-iron",
+  "english": "iron",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стальная клюшка", "железная клюшка", "айрон"],
+      "meaning": "Клюшка для гольфа с металлической головкой, которой бьют по мячу с средней дистанции. Есть разные номера, от меньшего к большему по силе удара.",
+      "inBook": true,
+      "examples": [
+        { "en": "He used a seven iron to reach the green.", "ru": "Он использовал семёрку, чтобы попасть на грин." },
+        { "en": "The iron sent the ball high into the air.", "ru": "Айрон отправил мяч высоко в воздух." },
+        { "en": "Golfers usually carry several irons in their bag.", "ru": "Игроки обычно берут с собой в сумке несколько айронов." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["гладить"],
+      "meaning": "Разглаживать ткань горячим утюгом, чтобы убрать складки.",
+      "examples": [
+        { "en": "Can you iron my white shirt for the meeting?", "ru": "Можешь погладить мою белую рубашку к совещанию?" },
+        { "en": "She ironed the tablecloth before the party.", "ru": "Перед вечеринкой она погладила скатерть." },
+        { "en": "I hate ironing, so I buy clothes that do not crease.", "ru": "Я терпеть не могу глажку, поэтому покупаю одежду, которая не мнётся." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["железо"],
+      "meaning": "Твёрдый металл, из которого делают инструменты, детали машин и каркасы зданий.",
+      "examples": [
+        { "en": "The gate is made of iron and painted black.", "ru": "Ворота сделаны из железа и покрашены в чёрный цвет." },
+        { "en": "Cast iron pans are heavy but last for many years.", "ru": "Чугунные сковороды тяжёлые, но служат очень долго." },
+        { "en": "Blood contains iron, which helps carry oxygen around the body.", "ru": "В крови содержится железо, которое переносит кислород по телу." }
+      ]
+    }
+  ]
+}

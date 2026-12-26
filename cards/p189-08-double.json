@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p189-08-double",
+  "english": "double",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["двойка", "парная двойка"],
+      "meaning": "Гоночная лодка на двух гребцов, у каждого из которых по два весла.",
+      "inBook": true,
+      "examples": [
+        { "en": "They raced in a double and won by half a length.", "ru": "Они выступали в двойке и выиграли на полкорпуса." },
+        { "en": "A double is harder to balance than a single scull.", "ru": "Двойку труднее удержать в равновесии, чем одиночку." },
+        { "en": "Our coach put the two of us in a double for training.", "ru": "Тренер посадил нас двоих в двойку на тренировку." }
+      ]
+    }
+  ]
+}

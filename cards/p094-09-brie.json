@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p094-09-brie",
+  "english": "brie",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бри"],
+      "meaning": "Мягкий французский сыр с белой съедобной корочкой; при комнатной температуре становится кремовым.",
+      "inBook": true,
+      "examples": [
+        { "en": "We spread brie on slices of crusty baguette.", "ru": "Мы намазывали бри на ломтики хрустящего багета." },
+        { "en": "The brie was warm and gooey after baking.", "ru": "После запекания бри стал тёплым и тягучим." },
+        { "en": "Brie has a soft white rind that you can eat.", "ru": "У бри мягкая белая корочка, которую можно есть." }
+      ]
+    }
+  ]
+}

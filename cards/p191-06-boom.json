@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p191-06-boom",
+  "english": "boom",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гик"],
+      "meaning": "Горизонтальная балка, к которой крепится нижний край паруса; она поворачивается вместе с парусом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The boom swung across the deck when the yacht changed tack.", "ru": "Гик качнулся через палубу, когда яхта меняла галс." },
+        { "en": "Keep your head down, the boom can swing without warning.", "ru": "Пригнитесь, гик может внезапно качнуться." },
+        { "en": "The sailor tightened the boom to control the mainsail.", "ru": "Матрос натянул гик, чтобы управлять гротом." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бум", "подъём"],
+      "meaning": "Период быстрого роста или резкого увеличения спроса, например в экономике или торговле.",
+      "examples": [
+        { "en": "The town enjoyed a boom in tourism during the 1990s.", "ru": "В 1990-е годы в городе был туристический бум." },
+        { "en": "There was a property boom, and house prices doubled.", "ru": "Случился строительный бум, и цены на дома удвоились." },
+        { "en": "Sales of electric bikes have seen a boom this year.", "ru": "В этом году продажи электровелосипедов резко выросли." }
+      ]
+    }
+  ]
+}

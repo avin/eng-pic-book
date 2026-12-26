@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p247-09-magnolia",
+  "english": "magnolia",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["магнолия"],
+      "meaning": "Красивое дерево или кустарник с крупными ароматными цветками, которые часто появляются ещё до распускания листьев.",
+      "inBook": true,
+      "examples": [
+        { "en": "The magnolia in the front garden blooms in early spring.", "ru": "Магнолия в палисаднике цветёт ранней весной." },
+        { "en": "Their house has a big magnolia tree by the door.", "ru": "У их дома возле двери растёт большая магнолия." }
+      ]
+    }
+  ]
+}

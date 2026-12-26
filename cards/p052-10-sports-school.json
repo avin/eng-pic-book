@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p052-10-sports-school",
+  "english": "sports school",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["спортивная школа"],
+      "meaning": "Учебное заведение, где дети и подростки занимаются спортом и одновременно учатся по школьной программе.",
+      "inBook": true,
+      "examples": [
+        { "en": "He moved to a sports school to train as a swimmer.", "ru": "Он перешёл в спортивную школу, чтобы тренироваться как пловец." },
+        { "en": "The sports school has its own pool and running track.", "ru": "У спортивной школы есть собственный бассейн и беговая дорожка." },
+        { "en": "Many young footballers study at the local sports school.", "ru": "Многие юные футболисты учатся в местной спортивной школе." }
+      ]
+    }
+  ]
+}

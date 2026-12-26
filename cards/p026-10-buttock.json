@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-10-buttock",
+  "english": "buttock",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ягодица"],
+      "meaning": "Одна из двух округлых частей тела сзади, внизу спины; обычно используется во множественном числе.",
+      "inBook": true,
+      "examples": [
+        { "en": "He slipped on the ice and landed on his buttocks.", "ru": "Он поскользнулся на льду и сел на пятую точку." },
+        { "en": "The bench was so hard it hurt my buttocks.", "ru": "Скамейка была такой жёсткой, что болели ягодицы." }
+      ]
+    }
+  ]
+}

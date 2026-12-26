@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p246-07-ash",
+  "english": "ash",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ясень"],
+      "meaning": "Лиственное дерево с серой корой и перистыми листьями из нескольких листочков; даёт прочную древесину.",
+      "inBook": true,
+      "examples": [
+        { "en": "An ash tree stood at the end of our road.", "ru": "В конце нашей улицы рос ясень." },
+        { "en": "Ash trees have long, feathery leaves.", "ru": "У ясеней длинные перистые листья." },
+        { "en": "The ash tree lost its leaves early this year.", "ru": "В этом году ясень рано сбросил листву." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пепел", "зола"],
+      "meaning": "Серый порошок, который остаётся после сгорания дров, бумаги или угля.",
+      "examples": [
+        { "en": "She swept the ash from the fireplace.", "ru": "Она вымела золу из камина." },
+        { "en": "Cigarette ash fell onto the carpet.", "ru": "Пепел от сигареты упал на ковёр." },
+        { "en": "The volcano covered the village in grey ash.", "ru": "Вулкан засыпал деревню серым пеплом." }
+      ]
+    }
+  ]
+}

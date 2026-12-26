@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p090-05-soy-beans",
+  "english": "soy beans",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["соя-бобы", "соевые бобы"],
+      "meaning": "Бобы сои; из них делают тофу, соевое молоко и соевый соус, а также соевое масло.",
+      "inBook": true,
+      "examples": [
+        { "en": "Tofu is made from soy beans.", "ru": "Тофу делают из соевых бобов." },
+        { "en": "Soy beans are rich in protein.", "ru": "Соевые бобы богаты белком." },
+        { "en": "Edamame are young soy beans, boiled in their pods.", "ru": "Эдамамэ — молодые соевые бобы, отваренные в стручках." }
+      ]
+    }
+  ]
+}

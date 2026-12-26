@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-09-policeman",
+  "english": "policeman",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["полицейский"],
+      "meaning": "Сотрудник полиции, мужчина, который следит за порядком на улицах и раскрывает преступления.",
+      "inBook": true,
+      "examples": [
+        { "en": "A policeman asked us for directions to the station.", "ru": "Полицейский спросил нас, как добраться до вокзала." },
+        { "en": "The policeman stopped the car at the traffic lights.", "ru": "Полицейский остановил машину на светофоре." }
+      ]
+    }
+  ]
+}

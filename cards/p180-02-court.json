@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p180-02-court",
+  "english": "court",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["площадка"],
+      "meaning": "Игровое поле для гандбола с воротами на концах, ограниченное линиями.",
+      "inBook": true,
+      "examples": [
+        { "en": "The handball court has a goal at each end.", "ru": "На гандбольной площадке по воротам с каждой стороны." },
+        { "en": "The players ran onto the court when the whistle blew.", "ru": "Когда прозвучал свисток, игроки выбежали на площадку." },
+        { "en": "Our school has an indoor court for matches.", "ru": "В нашей школе есть крытая площадка для матчей." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["суд"],
+      "meaning": "Место, где судья рассматривает дела и выносит решения по закону.",
+      "examples": [
+        { "en": "The case will go to court next week.", "ru": "На следующей неделе дело передадут в суд." },
+        { "en": "The judge sent the man to court for trial.", "ru": "Судья направил мужчину на судебное разбирательство." },
+        { "en": "She gave evidence in court about the accident.", "ru": "Она дала показания в суде об аварии." }
+      ]
+    }
+  ]
+}

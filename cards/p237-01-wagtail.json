@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-01-wagtail",
+  "english": "wagtail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["трясогузка"],
+      "meaning": "Маленькая птица с длинным хвостом, который она постоянно покачивает вверх и вниз; часто бегает по земле у воды.",
+      "inBook": true,
+      "examples": [
+        { "en": "A grey wagtail bobbed its long tail along the riverbank.", "ru": "Горная трясогузка покачивала длинным хвостом на берегу реки." },
+        { "en": "We watched a pied wagtail hunting insects near the car park.", "ru": "Мы смотрели, как белая трясогузка охотится на насекомых у парковки." },
+        { "en": "The wagtail flew from stone to stone beside the stream.", "ru": "Трясогузка перелетала с камня на камень у ручья." }
+      ]
+    }
+  ]
+}

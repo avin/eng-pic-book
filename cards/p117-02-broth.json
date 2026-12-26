@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p117-02-broth",
+  "english": "broth",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["бульон"],
+      "meaning": "Прозрачный жидкий отвар из мяса, рыбы или овощей с солью и специями; его подают как первое блюдо или основу для супа.",
+      "inBook": true,
+      "examples": [
+        { "en": "The chicken broth was warm and comforting on a cold day.", "ru": "Куриный бульон был тёплым и успокаивающим в холодный день." },
+        { "en": "Simmer the bones for two hours to make a rich broth.", "ru": "Варите кости два часа, чтобы получился наваристый бульон." },
+        { "en": "She served a bowl of beef broth with bread.", "ru": "Она подала миску говяжьего бульона с хлебом." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p240-06-salmon",
+  "english": "salmon",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "лосось",
+        "сёмга"
+      ],
+      "meaning": "Крупная рыба с розовым жирным мясом, которая живёт в море, а нерестится в реках. Её едят свежей, копчёной или запечённой.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "We had poached salmon with new potatoes.",
+          "ru": "Мы ели лосося, приготовленного на пару, с молодым картофелем."
+        },
+        {
+          "en": "Smoked salmon on bagels is a popular breakfast.",
+          "ru": "Копчёный лосось на бейглах — популярный завтрак."
+        },
+        {
+          "en": "Salmon swims upstream to lay its eggs.",
+          "ru": "Лосось плывёт против течения, чтобы отложить икру."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "adjective",
+      "translations": [
+        "лососевый",
+        "розово-оранжевый"
+      ],
+      "meaning": "Цвет, похожий на цвет мяса лосося: розовато-оранжевый, мягкий и тёплый.",
+      "examples": [
+        {
+          "en": "She painted the bedroom a soft salmon colour.",
+          "ru": "Она выкрасила спальню в мягкий лососевый цвет."
+        },
+        {
+          "en": "The sky turned a salmon pink at sunset.",
+          "ru": "На закате небо стало розово-лососевым."
+        },
+        {
+          "en": "He wore a salmon-coloured shirt to the wedding.",
+          "ru": "На свадьбу он надел рубашку лососевого цвета."
+        }
+      ]
+    }
+  ]
+}

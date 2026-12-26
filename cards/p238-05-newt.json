@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p238-05-newt",
+  "english": "newt",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тритон"],
+      "meaning": "Небольшое земноводное с длинным хвостом, похожее на ящерицу; живёт в пруду и на суше, в сыром месте.",
+      "inBook": true,
+      "examples": [
+        { "en": "A newt swam slowly among the weeds.", "ru": "Тритон медленно плавал среди водорослей." },
+        { "en": "The newt has an orange belly.", "ru": "У тритона оранжевое брюшко." },
+        { "en": "We found a newt in the garden pond.", "ru": "В садовом пруду мы нашли тритона." }
+      ]
+    }
+  ]
+}

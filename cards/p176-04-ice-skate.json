@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-04-ice-skate",
+  "english": "ice-skate",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["конёк", "ботинок с коньком"],
+      "meaning": "Ботинок с металлическим лезвием на подошве, который используют для катания по льду.",
+      "inBook": true,
+      "examples": [
+        { "en": "She laced up her ice-skates before the lesson.", "ru": "Перед занятием она зашнуровала коньки." },
+        { "en": "The new ice-skates were sharp and very comfortable.", "ru": "Новые коньки были хорошо наточены и очень удобны." }
+      ]
+    }
+  ]
+}

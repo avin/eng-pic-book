@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p044-12-stapler",
+  "english": "stapler",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["степлер"],
+      "meaning": "Небольшое приспособление, которое скрепляет листы бумаги металлическими скобками.",
+      "inBook": true,
+      "examples": [
+        { "en": "Can I borrow your stapler for a minute?", "ru": "Можно на минутку одолжить твой степлер?" },
+        { "en": "The stapler jammed, so I used a paper clip instead.", "ru": "Степлер заело, поэтому я использовал скрепку." },
+        { "en": "Put the new staples in the stapler.", "ru": "Вставьте новые скобки в степлер." }
+      ]
+    }
+  ]
+}

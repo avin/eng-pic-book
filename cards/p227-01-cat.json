@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p227-01-cat",
+  "english": "cat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кошка", "кот"],
+      "meaning": "Домашнее животное с мягкой шерстью, которое ловит мышей и любит спать на тёплом месте.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our cat loves sleeping on the warm windowsill.", "ru": "Наша кошка любит спать на тёплом подоконнике." },
+        { "en": "The cat chased the ball across the kitchen floor.", "ru": "Кошка гналась за мячом по кухонному полу." },
+        { "en": "Do you think the cat is hungry again?", "ru": "Как думаешь, кошка опять голодная?" }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "Who let the cat out of the bag?", "ru": "Кто проболтался?" },
+    { "en": "He is a fat cat who never pays his taxes.", "ru": "Он богатей, который никогда не платит налоги." }
+  ]
+}

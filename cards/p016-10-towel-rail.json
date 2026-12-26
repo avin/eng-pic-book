@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p016-10-towel-rail",
+  "english": "towel rail",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вешалка для полотенец", "полотенцесушитель"],
+      "meaning": "Металлическая перекладина на стене ванной, на которую вешают полотенца, чтобы они высохли.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hang the wet towel on the towel rail to dry.", "ru": "Повесьте мокрое полотенце на вешалку, чтобы оно высохло." },
+        { "en": "The heated towel rail keeps the bathroom warm.", "ru": "Полотенцесушитель согревает ванную комнату." },
+        { "en": "The towel rail has come loose from the wall.", "ru": "Вешалка для полотенец отошла от стены." }
+      ]
+    }
+  ]
+}

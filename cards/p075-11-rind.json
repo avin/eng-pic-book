@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-11-rind",
+  "english": "rind",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шкурка", "корка"],
+      "meaning": "Твёрдая наружная оболочка некоторых продуктов: сала, бекона, сыра или цитрусовых. Её обычно срезают перед готовкой или едой.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cut the rind off the bacon before you cook it.", "ru": "Срежьте шкурку с бекона перед приготовлением." },
+        { "en": "You can eat the rind of some cheeses.", "ru": "Корку некоторых сыров можно есть." },
+        { "en": "Grate the lemon rind into the cake mixture.", "ru": "Натрите цедру лимона в тесто для торта." }
+      ]
+    }
+  ]
+}

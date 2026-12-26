@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p196-09-hook",
+  "english": "hook",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "хук"
+      ],
+      "meaning": "Боковой удар по широкой дуге, который наносят согнутой рукой в голову или корпус соперника.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He threw a left hook to the body.",
+          "ru": "Он нанёс левый хук в корпус."
+        },
+        {
+          "en": "A sharp hook caught the boxer on the jaw.",
+          "ru": "Резкий хук пришёлся боксёру в челюсть."
+        },
+        {
+          "en": "Keep your guard up after each hook.",
+          "ru": "Держи защиту поднятой после каждого хука."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "крючок",
+        "крюк"
+      ],
+      "meaning": "Изогнутый металлический предмет, на который что-то вешают или за что-то зацепляют.",
+      "examples": [
+        {
+          "en": "Hang your coat on the hook behind the door.",
+          "ru": "Повесь пальто на крючок за дверью."
+        },
+        {
+          "en": "He caught the fish on a small hook.",
+          "ru": "Он поймал рыбу на маленький крючок."
+        },
+        {
+          "en": "The picture hangs from a brass hook.",
+          "ru": "Картина висит на латунном крючке."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "off the hook",
+      "ru": "выпутаться из беды"
+    }
+  ]
+}

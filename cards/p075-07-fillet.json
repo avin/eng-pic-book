@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p075-07-fillet",
+  "english": "fillet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["вырезка", "филе"],
+      "meaning": "Самая нежная часть мяса или рыбы без костей. Вырезку обычно жарят целиком или порциями.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'd like the salmon fillet, please.", "ru": "Мне, пожалуйста, филе лосося." },
+        { "en": "She cooked a beef fillet for her dinner party.", "ru": "Она приготовила говяжью вырезку на ужин с гостями." },
+        { "en": "The chicken fillets are already skinned and boned.", "ru": "Куриное филе уже очищено от кожи и костей." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["разделывать", "филировать"],
+      "meaning": "Отделять мясо или рыбу от костей, чтобы получить филе. Чаще всего говорят о рыбе.",
+      "examples": [
+        { "en": "The fishmonger filleted the sea bass in seconds.", "ru": "Продавец рыбы разделал морского окуня за считаные секунды." },
+        { "en": "Can you fillet this fish for me?", "ru": "Не могли бы вы разделать для меня эту рыбу?" },
+        { "en": "Ask the butcher to fillet the chicken breasts.", "ru": "Попросите мясника отделить филе от куриных грудок." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p235-07-rook",
+  "english": "rook",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["грач"],
+      "meaning": "Чёрная птица из семейства воронов; гнездится большими колониями на высоких деревьях и отличается светлым, почти голым клювом.",
+      "inBook": true,
+      "examples": [
+        { "en": "A flock of rooks rose noisily from the tall trees.", "ru": "Стая грачей с шумом поднялась с высоких деревьев." },
+        { "en": "The rooks have built their nests high in the oak trees.", "ru": "Грачи свили гнёзда высоко на дубах." },
+        { "en": "We watched the rooks feeding on the ploughed field.", "ru": "Мы смотрели, как грачи клюют на вспаханном поле." }
+      ]
+    }
+  ]
+}

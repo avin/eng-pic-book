@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p176-08-board",
+  "english": "board",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["борт", "бортик"],
+      "meaning": "В хоккее: высокий защитный барьер по краю площадки, от которого отскакивает шайба и который ограничивает игру.",
+      "inBook": true,
+      "examples": [
+        { "en": "The puck bounced off the boards back into play.", "ru": "Шайба отскочила от борта обратно в игру." },
+        { "en": "The defender was pushed hard against the boards.", "ru": "Защитника сильно прижали к бортику." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["доска"],
+      "meaning": "Плоский кусок дерева, пластика или другого материала, например для письма, рисования или как деталь конструкции.",
+      "examples": [
+        { "en": "Please write the homework on the board.", "ru": "Пожалуйста, запишите домашнее задание на доске." },
+        { "en": "He nailed a wooden board across the window.", "ru": "Он прибил деревянную доску поперёк окна." }
+      ]
+    }
+  ]
+}

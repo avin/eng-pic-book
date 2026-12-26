@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-03-jeans",
+  "english": "jeans",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "джинсы"
+      ],
+      "meaning": "Прочные брюки из плотной хлопковой ткани синего цвета, которые носят в повседневной жизни.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He wears jeans and a T-shirt at weekends.",
+          "ru": "По выходным он носит джинсы и футболку."
+        },
+        {
+          "en": "These jeans are too long, so I need to hem them.",
+          "ru": "Эти джинсы слишком длинные, их нужно подшить."
+        },
+        {
+          "en": "She bought a new pair of skinny jeans.",
+          "ru": "Она купила новые узкие джинсы."
+        }
+      ]
+    }
+  ],
+  "note": "Слово всегда во множественном числе: a pair of jeans, пара джинсов."
+}

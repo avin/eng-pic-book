@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p174-09-save-v",
+  "english": "save (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["брать мяч"],
+      "meaning": "Вратарь отражает или ловит удар соперника, не давая мячу попасть в ворота.",
+      "inBook": true,
+      "examples": [
+        { "en": "The keeper saved the shot with his left hand.", "ru": "Вратарь отбил удар левой рукой." },
+        { "en": "She saved a penalty in the last minute.", "ru": "Она взяла пенальти на последней минуте." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["спасать", "сохранять"],
+      "meaning": "Спасать кого-либо от опасности; также сохранять данные, например файл, на компьютере.",
+      "examples": [
+        { "en": "The lifeguard saved the boy from drowning.", "ru": "Спасатель спас мальчика от утопления." },
+        { "en": "Please save your work before you close the file.", "ru": "Пожалуйста, сохрани работу, прежде чем закрыть файл." }
+      ]
+    }
+  ]
+}

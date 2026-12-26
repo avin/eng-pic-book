@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p025-04-abdomen",
+  "english": "abdomen",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["живот", "брюшная полость"],
+      "meaning": "Нижняя часть туловища под грудной клеткой, где находятся желудок и кишечник; более точное, медицинское название живота.",
+      "inBook": true,
+      "examples": [
+        { "en": "The doctor gently pressed on my abdomen.", "ru": "Врач осторожно надавил мне на живот." },
+        { "en": "He had a pain in the upper abdomen after lunch.", "ru": "После обеда у него болел верхний отдел живота." },
+        { "en": "The sea lion has a soft white abdomen.", "ru": "У морского льва мягкий белый живот." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p041-07-security-guard",
+  "english": "security guard",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["охранник"],
+      "meaning": "Человек, который следит за порядком и безопасностью в здании, на предприятии или на мероприятии и не пускает посторонних.",
+      "inBook": true,
+      "examples": [
+        { "en": "The security guard checked our bags at the entrance.", "ru": "Охранник проверил наши сумки у входа." },
+        { "en": "A security guard stood by the gate all night.", "ru": "Всю ночь у ворот стоял охранник." }
+      ]
+    }
+  ]
+}

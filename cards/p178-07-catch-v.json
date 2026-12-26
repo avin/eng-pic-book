@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-07-catch-v",
+  "english": "catch (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["ловить", "поймать"],
+      "meaning": "Взять в руки или поймать летящий предмет, например мяч.",
+      "inBook": true,
+      "examples": [
+        { "en": "She caught the ball with one hand.", "ru": "Она поймала мяч одной рукой." },
+        { "en": "Can you catch the keys I am throwing?", "ru": "Ты можешь поймать ключи, которые я сейчас брошу?" }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["подхватить (болезнь)", "заболеть"],
+      "meaning": "Заразиться болезнью, в первую очередь простудой или гриппом, от другого человека или из-за холода.",
+      "examples": [
+        { "en": "I caught a cold after walking home in the rain.", "ru": "Я простудился, когда шёл домой под дождём." },
+        { "en": "Wrap up warmly so you don't catch a cold.", "ru": "Тепло одевайся, чтобы не подхватить простуду." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "catch a cold", "ru": "подхватить простуду" }
+  ]
+}

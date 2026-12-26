@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p231-12-opossum",
+  "english": "opossum",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["опоссум"],
+      "meaning": "Небольшое сумчатое животное с длинным голым хвостом; ведёт ночной образ жизни и живёт в Америке. При опасности может притвориться мёртвым.",
+      "inBook": true,
+      "examples": [
+        { "en": "The opossum played dead when the dog came near.", "ru": "Опоссум притворился мёртвым, когда подошла собака." },
+        { "en": "Opossums are nocturnal and sleep in trees during the day.", "ru": "Опоссумы ведут ночной образ жизни и днём спят на деревьях." },
+        { "en": "The mother opossum carried her babies in a pouch.", "ru": "Мать-опоссум носила детёнышей в сумке." }
+      ]
+    }
+  ]
+}

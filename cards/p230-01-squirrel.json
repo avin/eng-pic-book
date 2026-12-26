@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p230-01-squirrel",
+  "english": "squirrel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["белка"],
+      "meaning": "Маленький грызун с пушистым хвостом, который живёт на деревьях и запасает орехи на зиму.",
+      "inBook": true,
+      "examples": [
+        { "en": "A grey squirrel buried acorns in our garden.", "ru": "Серая белка закопала жёлуди в нашем саду." },
+        { "en": "The squirrel ran up the oak tree in seconds.", "ru": "Белка за секунды взбежала по дубу." },
+        { "en": "Squirrels store nuts for the winter.", "ru": "Белки запасают орехи на зиму." }
+      ]
+    }
+  ]
+}

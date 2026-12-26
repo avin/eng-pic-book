@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p182-06-volley",
+  "english": "volley",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["удар с лёта", "удар без отскока"],
+      "meaning": "В теннисе: удар по мячу до того, как он отскочил от корта, обычно у сетки.",
+      "inBook": true,
+      "examples": [
+        { "en": "She hit a perfect volley at the net.", "ru": "Она точно пробила удар с лёта у сетки." },
+        { "en": "His volley went just over the baseline.", "ru": "Его удар с лёта ушёл чуть за заднюю линию." },
+        { "en": "A quick volley can catch your opponent off guard.", "ru": "Быстрый удар с лёта может застать соперника врасплох." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["залп", "град"],
+      "meaning": "Много выстрелов, криков или других звуков, которые раздаются почти одновременно.",
+      "examples": [
+        { "en": "A volley of shots rang out across the valley.", "ru": "По долине прокатился залп выстрелов." },
+        { "en": "The team was greeted by a volley of applause.", "ru": "Команду встретил град аплодисментов." },
+        { "en": "The minister faced a volley of questions from journalists.", "ru": "Министра засыпали градом вопросов журналисты." }
+      ]
+    }
+  ]
+}

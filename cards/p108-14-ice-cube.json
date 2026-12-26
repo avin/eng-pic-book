@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p108-14-ice-cube",
+  "english": "ice cube",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кубик льда"],
+      "meaning": "Маленький кусочек льда кубической формы, который кладут в напиток, чтобы его охладить.",
+      "inBook": true,
+      "examples": [
+        { "en": "Add two ice cubes to the glass.", "ru": "Добавьте в стакан два кубика льда." },
+        { "en": "The drink was too warm, so I asked for more ice cubes.", "ru": "Напиток был слишком тёплым, поэтому я попросил ещё кубиков льда." }
+      ]
+    }
+  ]
+}

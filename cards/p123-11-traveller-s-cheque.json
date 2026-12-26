@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p123-11-traveller-s-cheque",
+  "english": "traveller’s cheque",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дорожный чек", "туристический чек"],
+      "meaning": "Чек фиксированной суммы, который можно обменять на наличные в банке, в том числе за границей. Используют вместо наличных во время поездки.",
+      "inBook": true,
+      "examples": [
+        { "en": "I took traveller's cheques to Spain instead of cash.", "ru": "Я взял в Испанию дорожные чеки вместо наличных." },
+        { "en": "You can cash traveller's cheques at most banks.", "ru": "Дорожные чеки можно обменять на наличные в большинстве банков." },
+        { "en": "Keep the receipt separate from your traveller's cheques.", "ru": "Храните квитанцию отдельно от дорожных чеков." }
+      ]
+    }
+  ],
+  "note": "В американском английском — «traveler's check», без «e» после «l»."
+}

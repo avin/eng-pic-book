@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-20-bone",
+  "english": "bone",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кость"],
+      "meaning": "Твёрдая часть скелета человека и животных; кости защищают органы и поддерживают тело.",
+      "inBook": true,
+      "examples": [
+        { "en": "Milk is good for your bones and teeth.", "ru": "Молоко полезно для костей и зубов." },
+        { "en": "I think I've broken a bone in my hand.", "ru": "Кажется, я сломал кость в руке." },
+        { "en": "Watch out for the bones when you eat this fish.", "ru": "Осторожно, в этой рыбе есть кости." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["вынимать кости из"],
+      "meaning": "Вынуть кости из мяса или рыбы перед приготовлением; термин из кулинарии.",
+      "examples": [
+        { "en": "Ask the butcher to bone the chicken for you.", "ru": "Попроси мясника вынуть кости из курицы." },
+        { "en": "She boned the fish before she cooked it.", "ru": "Она вынула кости из рыбы перед готовкой." },
+        { "en": "It takes practice to bone a chicken neatly.", "ru": "Чтобы аккуратно вынуть кости из курицы, нужна практика." }
+      ]
+    }
+  ]
+}

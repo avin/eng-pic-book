@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p091-11-basil",
+  "english": "basil",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["базилик"],
+      "meaning": "Ароматная зелень с крупными гладкими листьями; её широко используют в итальянской кухне, особенно с томатами.",
+      "inBook": true,
+      "examples": [
+        { "en": "Tear a few basil leaves over the pizza.", "ru": "Порвите несколько листьев базилика над пиццей." },
+        { "en": "Tomatoes and basil make a classic summer salad.", "ru": "Помидоры с базиликом — классический летний салат." },
+        { "en": "Pesto is made from basil, garlic and pine nuts.", "ru": "Песто готовят из базилика, чеснока и кедровых орехов." }
+      ]
+    }
+  ]
+}

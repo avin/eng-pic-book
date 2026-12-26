@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p039-09-butcher",
+  "english": "butcher",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мясник"],
+      "meaning": "Торговец, который разделывает и продаёт мясо в мясной лавке.",
+      "inBook": true,
+      "examples": [
+        { "en": "The butcher cut two steaks and wrapped them in paper.", "ru": "Мясник отрезал два стейка и завернул их в бумагу." },
+        { "en": "Ask the butcher for some minced beef.", "ru": "Спросите у мясника фарш из говядины." }
+      ]
+    }
+  ]
+}

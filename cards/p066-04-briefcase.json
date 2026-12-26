@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p066-04-briefcase",
+  "english": "briefcase",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["портфель", "кейс"],
+      "meaning": "Жёсткий или полужёсткий портфель с ручкой, в котором носят документы и бумаги, например на работу.",
+      "inBook": true,
+      "examples": [
+        { "en": "He carried his papers to the office in a leather briefcase.", "ru": "В офис он нёс бумаги в кожаном портфеле." },
+        { "en": "She opened her briefcase and took out the contract.", "ru": "Она открыла портфель и достала договор." }
+      ]
+    }
+  ]
+}

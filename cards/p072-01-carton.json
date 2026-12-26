@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p072-01-carton",
+  "english": "carton",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["картонный пакет", "картонная упаковка"],
+      "meaning": "Коробка или пакет из картона с покрытием, в которых продают молоко, сок, яйца и другие продукты.",
+      "inBook": true,
+      "examples": [
+        { "en": "She poured the milk from the carton into a jug.", "ru": "Она перелила молоко из пакета в кувшин." },
+        { "en": "There is a carton of orange juice in the fridge.", "ru": "В холодильнике есть пакет апельсинового сока." },
+        { "en": "The eggs came in a carton of twelve.", "ru": "Яйца продавались в картонной упаковке по двенадцать штук." }
+      ]
+    }
+  ]
+}

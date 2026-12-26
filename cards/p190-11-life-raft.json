@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-11-life-raft",
+  "english": "life raft",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "спасательный плот"
+      ],
+      "meaning": "Надувной плот, который хранится на корабле и используется, если судно тонет и людям нужно продержаться на воде.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The sailors climbed onto the life raft and waited for rescue.",
+          "ru": "Матросы забрались на спасательный плот и стали ждать помощи."
+        },
+        {
+          "en": "A life raft is kept on every ferry for emergencies.",
+          "ru": "На каждом пароме на случай аварии хранится спасательный плот."
+        },
+        {
+          "en": "The inflated life raft bobbed up and down on the waves.",
+          "ru": "Надутый спасательный плот качался на волнах."
+        }
+      ]
+    }
+  ]
+}

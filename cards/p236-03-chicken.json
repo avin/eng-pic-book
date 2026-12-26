@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p236-03-chicken",
+  "english": "chicken",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["цыплёнок"],
+      "meaning": "Маленькая птица, детёныш домашней курицы, покрытый пухом; вырастает во взрослую курицу.",
+      "inBook": true,
+      "examples": [
+        { "en": "The farmer's new chickens are running around the yard.", "ru": "Новые цыплята фермера бегают по двору." },
+        { "en": "A fluffy yellow chicken hid under its mother's wing.", "ru": "Пушистый жёлтый цыплёнок спрятался под крылом у матери." },
+        { "en": "Our neighbour keeps chickens in a wooden coop.", "ru": "Наш сосед держит кур в деревянном курятнике." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["курица", "курятина"],
+      "meaning": "Мясо домашней птицы, которое готовят и едят; в магазинах его продают целой тушкой или по частям.",
+      "examples": [
+        { "en": "We had grilled chicken and salad for lunch.", "ru": "На обед у нас была жареная курица с салатом." },
+        { "en": "Chicken is usually cheaper than beef in supermarkets.", "ru": "В супермаркетах курица обычно дешевле говядины." },
+        { "en": "She roasted a whole chicken for Sunday dinner.", "ru": "На воскресный ужин она запекла целую курицу." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p058-01-fishmonger-s",
+  "english": "fishmonger’s",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рыбный магазин"],
+      "meaning": "Магазин, где продают свежую и обработанную рыбу, морепродукты и иногда готовые блюда из них.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought fresh salmon at the fishmonger's on the high street.", "ru": "Свежего лосося мы купили в рыбном магазине на главной улице." },
+        { "en": "The fishmonger's opens early, so go before nine.", "ru": "Рыбный магазин открывается рано, поэтому приходите до девяти." },
+        { "en": "My grandfather has been going to the same fishmonger's for forty years.", "ru": "Мой дедушка ходит в один и тот же рыбный магазин уже сорок лет." }
+      ]
+    }
+  ]
+}

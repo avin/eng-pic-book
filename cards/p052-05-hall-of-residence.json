@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p052-05-hall-of-residence",
+  "english": "hall of residence",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["общежитие"],
+      "meaning": "Здание при университете, где живут студенты. В разговорной речи говорят просто halls.",
+      "inBook": true,
+      "examples": [
+        { "en": "She lives in a hall of residence near the campus.", "ru": "Она живёт в общежитии недалеко от кампуса." },
+        { "en": "The hall of residence has a shared kitchen on each floor.", "ru": "В общежитии на каждом этаже есть общая кухня." },
+        { "en": "First-year students usually stay in halls of residence.", "ru": "Студенты первого курса обычно живут в общежитиях." }
+      ]
+    }
+  ],
+  "note": "В британском английском чаще говорят просто halls; в американском — dorm или dormitory."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p196-10-blocking",
+  "english": "blocking",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["блокаж", "блокирование"],
+      "meaning": "Защитное действие: руками или предплечьями перехватывают удар соперника, не давая ему достичь цели.",
+      "inBook": true,
+      "examples": [
+        { "en": "Good blocking saves you from heavy punches.", "ru": "Хорошее блокирование спасает от тяжёлых ударов." },
+        { "en": "His blocking was late, so the hook got through.", "ru": "Он блокировал поздно, поэтому хук прошёл." },
+        { "en": "Practise blocking with your forearms.", "ru": "Тренируй блокирование предплечьями." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p140-11-coupe",
+  "english": "coupe",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["купе"],
+      "meaning": "Легковой автомобиль с двумя дверями и низкой крышей, обычно с двумя местами сзади или без них.",
+      "inBook": true,
+      "examples": [
+        { "en": "He drives a black coupe with leather seats.", "ru": "Он ездит на чёрном купе с кожаными сиденьями." },
+        { "en": "A coupe has less space in the back than a saloon.", "ru": "В купе сзади меньше места, чем в седане." },
+        { "en": "The coupe looked fast even when it was parked.", "ru": "Купе выглядело быстрым, даже когда стояло на парковке." }
+      ]
+    }
+  ]
+}

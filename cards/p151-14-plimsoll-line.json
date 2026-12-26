@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p151-14-plimsoll-line",
+  "english": "Plimsoll line",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ватерлиния", "грузовая марка"],
+      "meaning": "Метка на борту судна, которая показывает, до какого уровня его можно безопасно загружать. Метку наносят на корпус по международным правилам.",
+      "inBook": true,
+      "examples": [
+        { "en": "The cargo ship was loaded well below the Plimsoll line.", "ru": "Грузовое судно загрузили значительно ниже грузовой марки." },
+        { "en": "Inspectors checked that the ship did not sink below its Plimsoll line.", "ru": "Инспекторы проверили, не опустилось ли судно ниже ватерлинии." },
+        { "en": "The mark on the hull is called the Plimsoll line.", "ru": "Метку на корпусе называют ватерлинией Плимсолла." }
+      ]
+    }
+  ],
+  "note": "Слово plimsolls в Британии также означает парусиновые кеды, но здесь речь о метке на корпусе судна."
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p097-15-wedding-cake",
+  "english": "wedding cake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свадебный торт"],
+      "meaning": "Большой многоярусный торт, который подают на свадьбе. Его обычно разрезают молодожёны.",
+      "inBook": true,
+      "examples": [
+        { "en": "The wedding cake had three tiers covered in white icing.", "ru": "Свадебный торт имел три яруса, покрытых белой глазурью." },
+        { "en": "The bride and groom cut the wedding cake together.", "ru": "Жених и невеста вместе разрезали свадебный торт." },
+        { "en": "Our wedding cake was lemon sponge with raspberry filling.", "ru": "Наш свадебный торт был из лимонного бисквита с малиновой начинкой." }
+      ]
+    }
+  ]
+}

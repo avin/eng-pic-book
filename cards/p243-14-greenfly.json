@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p243-14-greenfly",
+  "english": "greenfly",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тля"],
+      "meaning": "Мелкое зелёное насекомое, которое высасывает сок из листьев и стеблей растений и вредит саду.",
+      "inBook": true,
+      "examples": [
+        { "en": "Greenfly were sucking the sap from my roses.", "ru": "Тли высасывали сок из моих роз." },
+        { "en": "Ladybirds eat greenfly, so they help gardeners.", "ru": "Божьи коровки едят тлю, поэтому помогают садоводам." }
+      ]
+    }
+  ]
+}

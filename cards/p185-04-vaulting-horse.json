@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p185-04-vaulting-horse",
+  "english": "vaulting horse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гимнастический конь"],
+      "meaning": "Снаряд спортивной гимнастики: обтянутый кожей корпус на ножках, через который гимнаст прыгает с разбега, опираясь на руки.",
+      "inBook": true,
+      "examples": [
+        { "en": "She ran at the vaulting horse and pushed off with both hands.", "ru": "Она разбежалась к коню и оттолкнулась обеими руками." },
+        { "en": "The vaulting horse was covered in soft leather.", "ru": "Гимнастический конь был обтянут мягкой кожей." },
+        { "en": "He landed on the mat after vaulting over the horse.", "ru": "Перепрыгнув через коня, он приземлился на мат." }
+      ]
+    }
+  ]
+}

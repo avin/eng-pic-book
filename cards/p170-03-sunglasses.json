@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p170-03-sunglasses",
+  "english": "sunglasses",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["солнечные очки"],
+      "meaning": "Очки с тёмными стёклами, которые защищают глаза от яркого солнца.",
+      "inBook": true,
+      "examples": [
+        { "en": "Put on your sunglasses, the sun is very bright today.", "ru": "Надень солнечные очки, сегодня очень яркое солнце." },
+        { "en": "He lost his sunglasses on the beach last week.", "ru": "На прошлой неделе он потерял солнечные очки на пляже." }
+      ]
+    }
+  ]
+}

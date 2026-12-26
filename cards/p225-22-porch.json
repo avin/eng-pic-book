@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p225-22-porch",
+  "english": "porch",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["паперть"],
+      "meaning": "Открытая или полуоткрытая галерея у входа в церковь или собор, где раньше собирались прихожане и просили милостыню.",
+      "inBook": true,
+      "examples": [
+        { "en": "Beggars often sat on the porch of the old cathedral.", "ru": "Нищие часто сидели на паперти старого собора." },
+        { "en": "The wedding photos were taken on the church porch.", "ru": "Свадебные фотографии сделали на паперти церкви." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крыльцо", "веранда"],
+      "meaning": "Небольшая крытая площадка перед входом в дом, обычно со ступеньками и навесом.",
+      "examples": [
+        { "en": "We sat on the front porch with a cup of tea.", "ru": "Мы сидели на крыльце с чашкой чая." },
+        { "en": "The cat was asleep on the porch in the sun.", "ru": "Кошка спала на веранде на солнце." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p178-09-mark-v",
+  "english": "mark (v)",
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "translations": ["прикрывать", "опекать"],
+      "meaning": "В баскетболе и других командных играх: следить за игроком соперника и не давать ему получить мяч.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our captain marked the tallest player on the other team.", "ru": "Наш капитан опекал самого высокого игрока другой команды." },
+        { "en": "Mark your opponent closely when she has the ball.", "ru": "Прикрывайте соперницу плотно, когда у неё мяч." },
+        { "en": "The defender marked him all game and never let him shoot.", "ru": "Защитник весь матч прикрывал его и ни разу не дал бросить." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["отмечать", "ставить отметку"],
+      "meaning": "Ставить знак или пометку на чём-либо, например, чтобы выделить ошибку или правильный ответ.",
+      "examples": [
+        { "en": "Please mark the correct answer with a cross.", "ru": "Пожалуйста, отметьте правильный ответ крестиком." },
+        { "en": "The teacher marked my essay in red ink.", "ru": "Учитель отметил моё сочинение красными чернилами." },
+        { "en": "Mark the place on the map where we parked.", "ru": "Отметьте на карте место, где мы припарковались." }
+      ]
+    }
+  ]
+}

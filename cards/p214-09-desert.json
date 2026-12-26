@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p214-09-desert",
+  "english": "desert",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["пустыня"],
+      "meaning": "Очень сухая местность, где почти не бывает дождей и мало растений; может быть песчаной или каменистой.",
+      "inBook": true,
+      "examples": [
+        { "en": "Camels can survive for days in the desert without water.", "ru": "Верблюды могут несколько дней прожить в пустыне без воды." },
+        { "en": "The Sahara is the largest hot desert in the world.", "ru": "Сахара — самая большая жаркая пустыня в мире." },
+        { "en": "We drove for hours across the empty desert.", "ru": "Мы несколько часов ехали по безлюдной пустыне." }
+      ]
+    }
+  ],
+  "note": "Не путать с dessert («десерт»): в desert ударение на первом слоге, в dessert — на втором."
+}

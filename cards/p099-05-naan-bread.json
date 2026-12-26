@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p099-05-naan-bread",
+  "english": "naan bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["наан", "индийская лепёшка"],
+      "meaning": "Мягкая лепёшка из дрожжевого теста, которую выпекают в тандыре или на сковороде. Распространена в индийской кухне.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered garlic naan bread with the curry.", "ru": "Мы заказали чесночный наан к карри." },
+        { "en": "Naan bread is brushed with butter and baked until golden.", "ru": "Наан смазывают маслом и выпекают до золотистого цвета." },
+        { "en": "Tear off a piece of naan and scoop up the lentil stew.", "ru": "Оторвите кусочек наана и зачерпните им чечевичное рагу." }
+      ]
+    }
+  ]
+}

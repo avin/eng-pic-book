@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p238-11-white-shark",
+  "english": "white shark",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["белая акула"],
+      "meaning": "Очень крупная хищная акула с серой спиной и белым брюхом; считается одной из самых опасных акул.",
+      "inBook": true,
+      "examples": [
+        { "en": "A white shark can swim faster than most fish.", "ru": "Белая акула может плавать быстрее большинства рыб." },
+        { "en": "The white shark has a powerful tail and sharp teeth.", "ru": "У белой акулы мощный хвост и острые зубы." },
+        { "en": "Film makers often make the white shark a villain.", "ru": "Кинематографисты часто делают белую акулу злодеем." }
+      ]
+    }
+  ],
+  "note": "В английском чаще говорят great white shark («большая белая акула»)."
+}

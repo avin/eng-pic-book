@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-14-right-hand-drive",
+  "english": "right-hand drive",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["правосторонний руль", "автомобиль с правосторонним рулём"],
+      "meaning": "Расположение руля справа, как в машинах для стран, где движение левостороннее (например, в Великобритании и Японии).",
+      "inBook": true,
+      "examples": [
+        { "en": "Right-hand drive cars are common in Britain and Japan.", "ru": "Машины с правосторонним рулём распространены в Великобритании и Японии." },
+        { "en": "We imported a right-hand drive van from Japan.", "ru": "Мы привезли из Японии фургон с правосторонним рулём." },
+        { "en": "Overtaking is safer in a right-hand drive car on British roads.", "ru": "На британских дорогах обгонять безопаснее на машине с правосторонним рулём." }
+      ]
+    }
+  ]
+}

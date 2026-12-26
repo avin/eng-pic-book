@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p142-03-hazard-lights",
+  "english": "hazard lights",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["аварийные индикаторы", "аварийная сигнализация"],
+      "meaning": "Одновременно мигающие оранжевые огни на автомобиле, которые включают, чтобы предупредить других водителей об опасности или поломке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Please switch on your hazard lights when you stop on the motorway.", "ru": "Пожалуйста, включите аварийку, когда остановитесь на автостраде." },
+        { "en": "The hazard lights were flashing because the car had broken down.", "ru": "Аварийные огни мигали, потому что машина сломалась." },
+        { "en": "She pressed the button to turn on the hazard lights.", "ru": "Она нажала кнопку, чтобы включить аварийную сигнализацию." }
+      ]
+    }
+  ]
+}

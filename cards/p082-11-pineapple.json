@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p082-11-pineapple",
+  "english": "pineapple",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["ананас"],
+      "meaning": "Тропический фрукт с колючей жёсткой кожурой, сочной жёлтой мякотью и кисло-сладким вкусом.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cut the top off the pineapple and slice it into rings.", "ru": "Отрежьте у ананаса верхушку и нарежьте его кольцами." },
+        { "en": "Ham and pineapple is a classic pizza topping.", "ru": "Ветчина с ананасом — классическая начинка для пиццы." },
+        { "en": "The fresh pineapple tasted sweeter than the tinned kind.", "ru": "Свежий ананас оказался слаще консервированного." }
+      ]
+    }
+  ]
+}

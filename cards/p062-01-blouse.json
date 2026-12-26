@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p062-01-blouse",
+  "english": "blouse",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["блузка"],
+      "meaning": "Женская лёгкая верхняя рубашка из тонкой ткани, которую надевают с юбкой или брюками.",
+      "inBook": true,
+      "examples": [
+        { "en": "She ironed her white blouse for the interview.", "ru": "Она погладила белую блузку перед собеседованием." },
+        { "en": "The blouse has a pretty bow at the neck.", "ru": "У блузки красивый бант у горла." },
+        { "en": "I bought two silk blouses on holiday.", "ru": "В отпуске я купила две шёлковые блузки." }
+      ]
+    }
+  ]
+}

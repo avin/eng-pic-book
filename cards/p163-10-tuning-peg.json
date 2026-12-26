@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p163-10-tuning-peg",
+  "english": "tuning peg",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["колок"],
+      "meaning": "Деревянный или металлический штифт на грифе струнного инструмента; поворачивая его, натягивают или ослабляют струну и меняют высоту звука.",
+      "inBook": true,
+      "examples": [
+        { "en": "Turn the tuning peg slowly until the note sounds right.", "ru": "Медленно поворачивай колок, пока нота не зазвучит верно." },
+        { "en": "The old violin had a loose tuning peg.", "ru": "У старой скрипки разболтался колок." },
+        { "en": "Each string is wound around its own tuning peg.", "ru": "Каждая струна намотана на свой колок." }
+      ]
+    }
+  ]
+}

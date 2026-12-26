@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-11-foxglove",
+  "english": "foxglove",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["наперстянка"],
+      "meaning": "Высокое растение с колокольчатыми цветками на длинном стебле. Все его части ядовиты.",
+      "inBook": true,
+      "examples": [
+        { "en": "Foxgloves grow wild along the path in the woods.", "ru": "Наперстянка растёт в диком виде вдоль тропинки в лесу." },
+        { "en": "The pink foxglove bells looked lovely in the border.", "ru": "Розовые цветки наперстянки красиво смотрелись на клумбе." }
+      ]
+    }
+  ]
+}

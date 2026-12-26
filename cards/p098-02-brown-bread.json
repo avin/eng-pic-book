@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p098-02-brown-bread",
+  "english": "brown bread",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "чёрный хлеб",
+        "коричневый хлеб"
+      ],
+      "meaning": "Тёмно-коричневый хлеб из муки грубого помола с отрубями. В отличие от белого, в нём больше клетчатки.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I prefer brown bread with my soup.",
+          "ru": "К супу я предпочитаю чёрный хлеб."
+        },
+        {
+          "en": "Brown bread has more fibre than white.",
+          "ru": "В чёрном хлебе больше клетчатки, чем в белом."
+        },
+        {
+          "en": "She toasted two slices of brown bread for breakfast.",
+          "ru": "На завтрак она поджарила два ломтика чёрного хлеба."
+        }
+      ]
+    }
+  ],
+  "note": "Не путайте с rye bread: ржаной хлеб в английском называется именно так."
+}

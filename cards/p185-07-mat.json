@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p185-07-mat",
+  "english": "mat",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мат"],
+      "meaning": "Толстый мягкий коврик, на который приземляются гимнасты, борцы или дзюдоисты.",
+      "inBook": true,
+      "examples": [
+        { "en": "She landed softly on the blue gym mat.", "ru": "Она мягко приземлилась на синий гимнастический мат." },
+        { "en": "The coach laid out the mats before the lesson.", "ru": "Перед занятием тренер расстелил маты." },
+        { "en": "Always check that the mat is in place before you vault.", "ru": "Всегда проверяй, что мат на месте, прежде чем прыгать." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коврик"],
+      "meaning": "Небольшой коврик, обычно у входа, для вытирания обуви; также подставка под посуду или вещи.",
+      "examples": [
+        { "en": "Wipe your feet on the mat before you come in.", "ru": "Вытри ноги о коврик, прежде чем войти." },
+        { "en": "Put the bowl on a mat so the table doesn't get wet.", "ru": "Поставь миску на подставку, чтобы стол не намок." },
+        { "en": "There is a welcome mat at the front door.", "ru": "У входной двери лежит коврик." }
+      ]
+    }
+  ]
+}

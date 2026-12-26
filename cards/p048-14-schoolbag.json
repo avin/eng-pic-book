@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p048-14-schoolbag",
+  "english": "schoolbag",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["рюкзак"],
+      "meaning": "Рюкзак, который ученик надевает на спину и носит в нём учебники и тетради в школу.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pulled his schoolbag onto his back and ran out.", "ru": "Он закинул рюкзак на спину и выбежал." },
+        { "en": "Her schoolbag has a broken zip.", "ru": "У её рюкзака сломана молния." },
+        { "en": "Put your schoolbag by the door before dinner.", "ru": "Поставь рюкзак у двери перед ужином." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p022-03-cottage-garden",
+  "english": "cottage garden",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сад в сельском стиле", "садик в деревенском стиле"],
+      "meaning": "Сад в неформальном деревенском стиле, где пышные цветы и травы растут вперемешку, часто около небольшого дома.",
+      "inBook": true,
+      "examples": [
+        { "en": "Roses and foxgloves fill our cottage garden every summer.", "ru": "Каждое лето наш сад в сельском стиле заполняют розы и наперстянки." },
+        { "en": "She loves the cheerful, messy charm of a cottage garden.", "ru": "Ей нравится весёлое, немного небрежное очарование сада в сельском стиле." },
+        { "en": "The cottage garden was full of bees.", "ru": "Сад в сельском стиле был полон пчёл." }
+      ]
+    }
+  ]
+}

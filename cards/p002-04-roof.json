@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p002-04-roof",
+  "english": "roof",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крыша"],
+      "meaning": "Верхняя часть здания, которая защищает его от дождя и снега; обычно покрыта черепицей, шифером или металлом.",
+      "inBook": true,
+      "examples": [
+        { "en": "The roof leaks when it rains heavily.", "ru": "Крыша протекает во время сильного дождя." },
+        { "en": "They replaced the old tiles on the roof.", "ru": "Они заменили старую черепицу на крыше." },
+        { "en": "Cats often sleep on the roof in summer.", "ru": "Летом кошки часто спят на крыше." }
+      ]
+    }
+  ]
+}

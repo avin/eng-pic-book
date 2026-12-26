@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-10-pate",
+  "english": "pâté",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["паштет"],
+      "meaning": "Мягкая намазка из измельчённого мяса, печени или рыбы; её подают на хлебе или на крекерах.",
+      "inBook": true,
+      "examples": [
+        { "en": "We ordered chicken liver pâté as a starter.", "ru": "Мы заказали паштет из куриной печени в качестве закуски." },
+        { "en": "She spread pâté on a crispbread.", "ru": "Она намазала паштет на хлебец." },
+        { "en": "Smoked salmon pâté is delicious with toast.", "ru": "Паштет из копчёного лосося вкусно есть с тостами." }
+      ]
+    }
+  ]
+}

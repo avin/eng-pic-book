@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p094-04-hard-cheese",
+  "english": "hard cheese",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["твёрдый сыр"],
+      "meaning": "Сыр с плотной структурой, который хорошо режется и натирается, например чеддер или пармезан.",
+      "inBook": true,
+      "examples": [
+        { "en": "Hard cheese is better for grating than soft cheese.", "ru": "Твёрдый сыр лучше подходит для тёрки, чем мягкий." },
+        { "en": "Cut a slice of hard cheese for the sandwich.", "ru": "Отрежьте для бутерброда ломтик твёрдого сыра." },
+        { "en": "Most hard cheeses keep for several weeks in the fridge.", "ru": "Большинство твёрдых сыров хранятся в холодильнике несколько недель." }
+      ]
+    }
+  ]
+}

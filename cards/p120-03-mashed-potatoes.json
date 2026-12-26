@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p120-03-mashed-potatoes",
+  "english": "mashed potatoes",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["картофельное пюре"],
+      "meaning": "Варёный картофель, размятый с маслом и молоком до мягкой однородной массы; обычно подаётся с мясом и подливой.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sausages and mashed potatoes are perfect on a cold day.", "ru": "Сосиски с картофельным пюре — идеальный обед в холодный день." },
+        { "en": "My son always asks for extra mashed potatoes.", "ru": "Мой сын всегда просит добавки картофельного пюре." },
+        { "en": "The gravy tastes great on mashed potatoes.", "ru": "Подлива отлично сочетается с картофельным пюре." }
+      ]
+    }
+  ]
+}

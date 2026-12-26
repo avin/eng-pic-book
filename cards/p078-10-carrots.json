@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p078-10-carrots",
+  "english": "carrots",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["морковь", "морковка"],
+      "meaning": "Оранжевый корнеплод с сладковатым вкусом; его едят сырым, тушат, варят в супах и пекут в выпечке.",
+      "inBook": true,
+      "examples": [
+        { "en": "Grate two carrots into the cake mixture.", "ru": "Натрите две морковки в тесто для пирога." },
+        { "en": "She peeled and chopped the carrots for the stew.", "ru": "Она почистила и нарезала морковь для рагу." },
+        { "en": "Carrots are good for your eyes, my mum says.", "ru": "Морковь полезна для глаз, говорит мама." }
+      ]
+    }
+  ]
+}

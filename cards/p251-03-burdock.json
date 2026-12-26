@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p251-03-burdock",
+  "english": "burdock",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лопух", "репейник"],
+      "meaning": "Сорное растение с очень большими листьями и колючими шариками-головками, которые цепляются к одежде.",
+      "inBook": true,
+      "examples": [
+        { "en": "Burdock burrs stuck to my socks after the walk.", "ru": "После прогулки к моим носкам прилипли репьи лопуха." },
+        { "en": "Burdock leaves can be enormous in damp places.", "ru": "Листья лопуха могут быть огромными на влажных местах." },
+        { "en": "The dog came home covered in burdock seeds.", "ru": "Собака пришла домой вся в семенах лопуха." }
+      ]
+    }
+  ]
+}

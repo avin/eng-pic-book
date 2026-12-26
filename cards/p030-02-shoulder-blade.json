@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p030-02-shoulder-blade",
+  "english": "shoulder blade",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лопатка"],
+      "meaning": "Плоская треугольная кость на задней стороне плечевого пояса.",
+      "inBook": true,
+      "examples": [
+        { "en": "He felt a sharp pain in his shoulder blade.", "ru": "Он почувствовал резкую боль в лопатке." },
+        { "en": "The shoulder blade moves when you lift your arm.", "ru": "Лопатка двигается, когда вы поднимаете руку." }
+      ]
+    }
+  ]
+}

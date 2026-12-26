@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p118-04-stir-fry",
+  "english": "stir fry",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["соте", "блюдо из быстро обжаренных овощей"],
+      "meaning": "Блюдо из нарезанных мяса и овощей, быстро обжаренных на сильном огне с небольшим количеством масла в глубокой сковороде или воке.",
+      "inBook": true,
+      "examples": [
+        { "en": "We had a chicken stir fry with noodles tonight.", "ru": "Сегодня вечером мы ели курицу соте с лапшой." },
+        { "en": "Stir fry the vegetables for just two minutes.", "ru": "Обжаривайте овощи всего две минуты." },
+        { "en": "A quick stir fry is perfect after a long day.", "ru": "Быстрое соте — идеально после долгого дня." }
+      ]
+    }
+  ]
+}

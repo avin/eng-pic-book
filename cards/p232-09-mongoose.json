@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-09-mongoose",
+  "english": "mongoose",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мангуст"],
+      "meaning": "Небольшой зверёк с длинным телом и коротким хвостом, известный тем, что охотится на змей.",
+      "inBook": true,
+      "examples": [
+        { "en": "The mongoose attacked the snake quickly and bravely.", "ru": "Мангуст быстро и смело напал на змею." },
+        { "en": "A mongoose stood up on its back legs to look around.", "ru": "Мангуст встал на задние лапы, чтобы осмотреться." }
+      ]
+    }
+  ]
+}

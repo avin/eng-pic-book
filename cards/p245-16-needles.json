@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p245-16-needles",
+  "english": "needles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["хвоя", "хвоинки"],
+      "meaning": "Тонкие узкие листья хвойных деревьев, похожие на иголки; обычно зелёные круглый год.",
+      "inBook": true,
+      "examples": [
+        { "en": "Pine needles covered the ground under the tree.", "ru": "Под деревом земля была покрыта сосновой хвоей." },
+        { "en": "The spruce needles are sharp to touch.", "ru": "Еловая хвоя колется на ощупь." },
+        { "en": "The fir tree dropped needles all over the carpet.", "ru": "Пихта роняла хвою на весь ковёр." }
+      ]
+    }
+  ]
+}

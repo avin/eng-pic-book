@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p232-11-anteater",
+  "english": "anteater",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["муравьед"],
+      "meaning": "Млекопитающее с длинной трубчатой мордой и липким языком, которое питается муравьями и термитами.",
+      "inBook": true,
+      "examples": [
+        { "en": "The anteater catches insects with its long sticky tongue.", "ru": "Муравьед ловит насекомых длинным липким языком." },
+        { "en": "An anteater can eat thousands of ants in one day.", "ru": "Муравьед может съесть тысячи муравьёв за один день." }
+      ]
+    }
+  ]
+}

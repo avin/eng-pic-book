@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p210-07-spacesuit",
+  "english": "spacesuit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["космический скафандр", "скафандр"],
+      "meaning": "Герметичный костюм с системой жизнеобеспечения, в котором астронавт может безопасно работать в открытом космосе.",
+      "inBook": true,
+      "examples": [
+        { "en": "The astronaut put on her spacesuit before the spacewalk.", "ru": "Перед выходом в открытый космос астронавт надела скафандр." },
+        { "en": "A spacesuit protects the body from extreme cold.", "ru": "Скафандр защищает тело от сильного холода." },
+        { "en": "The spacesuit is heavy and hard to move in.", "ru": "Скафандр тяжёлый, и в нём трудно двигаться." }
+      ]
+    }
+  ]
+}

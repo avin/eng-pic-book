@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p061-14-seam",
+  "english": "seam",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["шов"],
+      "meaning": "Линия, в которой сшиты два куска ткани; место соединения на одежде.",
+      "inBook": true,
+      "examples": [
+        { "en": "The seam on his trousers has come undone.", "ru": "Шов на его брюках разошёлся." },
+        { "en": "Sew the seam with strong thread so it lasts.", "ru": "Прошей шов крепкой ниткой, чтобы он был прочным." },
+        { "en": "There is a small seam down the side of the skirt.", "ru": "Вдоль бока юбки идёт небольшой шов." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "The old jacket was coming apart at the seams.", "ru": "Старый жакет трещал по швам." }
+  ]
+}

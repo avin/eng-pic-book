@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p014-12-bedding",
+  "english": "bedding",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["постельные принадлежности", "постельное бельё"],
+      "meaning": "Всё, что кладут на кровать для сна: простыни, одеяла, подушки и пододеяльники.",
+      "inBook": true,
+      "examples": [
+        { "en": "We bought new bedding for the baby's cot.", "ru": "Мы купили новое постельное бельё для детской кроватки." },
+        { "en": "Wash the bedding on a hot cycle to kill germs.", "ru": "Постирайте постельные принадлежности на горячем режиме, чтобы убить микробы." },
+        { "en": "The hotel changes the bedding every day.", "ru": "В гостинице постельное бельё меняют каждый день." }
+      ]
+    }
+  ]
+}

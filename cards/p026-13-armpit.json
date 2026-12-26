@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p026-13-armpit",
+  "english": "armpit",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["подмышка"],
+      "meaning": "Углубление под плечом, там, где рука соединяется с туловищем.",
+      "inBook": true,
+      "examples": [
+        { "en": "He tucked the newspaper under his armpit.", "ru": "Он засунул газету под мышку." },
+        { "en": "The sweater is itchy under the armpits.", "ru": "Свитер колется под мышками." }
+      ]
+    }
+  ]
+}

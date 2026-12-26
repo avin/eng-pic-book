@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p190-15-surfer",
+  "english": "surfer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сёрфингист"],
+      "meaning": "Человек, который катается на волнах, стоя на доске для сёрфинга.",
+      "inBook": true,
+      "examples": [
+        { "en": "The surfers were waiting for the next big wave.", "ru": "Сёрфингисты ждали следующей большой волны." },
+        { "en": "A young surfer paddled out past the breakers.", "ru": "Молодой сёрфингист выгреб за линию прибоя." },
+        { "en": "Every surfer dreams of riding the perfect wave.", "ru": "Каждый сёрфингист мечтает прокатиться на идеальной волне." }
+      ]
+    }
+  ]
+}

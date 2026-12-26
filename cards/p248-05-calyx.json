@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p248-05-calyx",
+  "english": "calyx",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["чашечка"],
+      "meaning": "Наружный круг зелёных листочков у основания цветка, который защищает бутон до его раскрытия.",
+      "inBook": true,
+      "examples": [
+        { "en": "The green calyx protects the flower bud before it opens.", "ru": "Зелёная чашечка защищает бутон до того, как он раскроется." },
+        { "en": "Look closely at the calyx at the base of the rose.", "ru": "Присмотрись к чашечке у основания розы." }
+      ]
+    }
+  ]
+}

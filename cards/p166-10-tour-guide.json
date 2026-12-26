@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p166-10-tour-guide",
+  "english": "tour guide",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["гид", "экскурсовод"],
+      "meaning": "Человек, который водит туристов по местам и рассказывает об их истории и достопримечательностях.",
+      "inBook": true,
+      "examples": [
+        { "en": "Our tour guide knew a surprising amount about the cathedral.", "ru": "Наш гид знал удивительно много о соборе." },
+        { "en": "The tour guide spoke three languages fluently.", "ru": "Экскурсовод свободно говорил на трёх языках." }
+      ]
+    }
+  ]
+}

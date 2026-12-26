@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p188-03-ski-poles",
+  "english": "ski poles",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["лыжные палки"],
+      "meaning": "Две длинные палки с наконечником и петлёй на рукоятке, которыми лыжник отталкивается и сохраняет равновесие.",
+      "inBook": true,
+      "examples": [
+        { "en": "He pushed hard on his ski poles to gain speed.", "ru": "Он сильно отталкивался лыжными палками, чтобы набрать скорость." },
+        { "en": "Don't forget to adjust the length of your ski poles.", "ru": "Не забудь отрегулировать длину лыжных палок." }
+      ]
+    }
+  ]
+}

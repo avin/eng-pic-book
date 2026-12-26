@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p081-14-seed",
+  "english": "seed",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фасолина", "семя"],
+      "meaning": "Семя бобового растения, например фасоли или гороха, которое лежит внутри стручка. Из него может вырасти новое растение.",
+      "inBook": true,
+      "examples": [
+        { "en": "Plant the seeds about five centimetres apart in the soil.", "ru": "Посадите семена в землю примерно на расстоянии пяти сантиметров друг от друга." },
+        { "en": "Soak the dried seeds overnight before you cook them.", "ru": "Замочите сухие семена на ночь перед готовкой." },
+        { "en": "Each seed inside the pod is a small, pale bean.", "ru": "Каждое семя внутри стручка — маленькая бледная фасолина." }
+      ]
+    }
+  ]
+}

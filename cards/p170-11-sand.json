@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p170-11-sand",
+  "english": "sand",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "песок"
+      ],
+      "meaning": "Мелкие зёрна горных пород, из которых состоят пляжи, пустыни и дно рек.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "The children built a castle out of wet sand.",
+          "ru": "Дети построили замок из мокрого песка."
+        },
+        {
+          "en": "Sand got into my shoes at the beach.",
+          "ru": "Песок попал мне в туфли на пляже."
+        },
+        {
+          "en": "There was fine white sand along the shore.",
+          "ru": "Вдоль берега лежал мелкий белый песок."
+        }
+      ]
+    }
+  ]
+}

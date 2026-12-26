@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-14-flipchart",
+  "english": "flipchart",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перекидной блокнот", "флипчарт"],
+      "meaning": "Большой блокнот на подставке: листы перекидывают на следующую страницу. На нём пишут и рисуют во время презентации или совещания.",
+      "inBook": true,
+      "examples": [
+        { "en": "The trainer wrote the main points on the flipchart.", "ru": "Тренер записал главные мысли на перекидном блокноте." },
+        { "en": "We stuck the sales figures on the flipchart during the meeting.", "ru": "Во время совещания мы прикрепили цифры продаж к перекидному блокноту." },
+        { "en": "Could you bring a flipchart and some coloured pens?", "ru": "Не могли бы вы принести флипчарт и цветные маркеры?" }
+      ]
+    }
+  ]
+}

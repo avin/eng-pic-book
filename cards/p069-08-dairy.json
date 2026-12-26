@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p069-08-dairy",
+  "english": "dairy",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["молочные продукты", "молочные изделия"],
+      "meaning": "Продукты, сделанные из молока: молоко, сливки, сыр, йогурт, масло. В супермаркете это обычно отдельный отдел.",
+      "inBook": true,
+      "examples": [
+        { "en": "Butter and cheese are in the dairy section.", "ru": "Масло и сыр находятся в отделе молочных продуктов." },
+        { "en": "I'm allergic to dairy, so I buy oat milk.", "ru": "У меня аллергия на молочные продукты, поэтому я покупаю овсяное молоко." }
+      ]
+    }
+  ]
+}

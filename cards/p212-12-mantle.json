@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p212-12-mantle",
+  "english": "mantle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мантия"],
+      "meaning": "Толстый слой горячих горных пород между земной корой и ядром Земли; породы в нём медленно текут.",
+      "inBook": true,
+      "examples": [
+        { "en": "The mantle is made of hot rock that flows very slowly.", "ru": "Мантия состоит из горячих пород, которые текут очень медленно." },
+        { "en": "Scientists drilled deep to learn more about the mantle.", "ru": "Учёные бурили глубоко, чтобы узнать больше о мантии." },
+        { "en": "The mantle sits between the crust and the core.", "ru": "Мантия находится между корой и ядром." }
+      ]
+    }
+  ]
+}

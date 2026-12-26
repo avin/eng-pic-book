@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p068-08-trolley",
+  "english": "trolley",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тележка"],
+      "meaning": "Большая металлическая тележка на колёсах, в которую кладут покупки в супермаркете.",
+      "inBook": true,
+      "examples": [
+        { "en": "She pushed the trolley slowly down the aisle.", "ru": "Она медленно катила тележку по проходу." },
+        { "en": "Please return the trolley to the car park when you unload.", "ru": "Пожалуйста, верните тележку на стоянку, когда разгрузите покупки." }
+      ]
+    }
+  ],
+  "note": "В американском английском тележку чаще называют cart; в Великобритании trolley — обычное слово."
+}

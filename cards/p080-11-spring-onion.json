@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p080-11-spring-onion",
+  "english": "spring onion",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["зелёный лук", "молодой репчатый лук"],
+      "meaning": "Молодой лук с тонкой белой луковицей и длинными зелёными стеблями. Его едят сырым или добавляют в салаты и блюда в конце готовки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Sprinkle some chopped spring onions over the salad.", "ru": "Посыпьте салат нарезанным зелёным луком." },
+        { "en": "The noodles were topped with spring onions and sesame seeds.", "ru": "Лапшу посыпали зелёным луком и кунжутом." },
+        { "en": "Spring onions taste milder than ordinary onions.", "ru": "Зелёный лук на вкус мягче, чем обычный." }
+      ]
+    }
+  ],
+  "note": "В американском английском это green onion."
+}

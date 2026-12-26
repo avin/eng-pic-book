@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-07-coffee-milkshake",
+  "english": "coffee milkshake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["кофейный молочный коктейль", "кофейный милкшейк"],
+      "meaning": "Холодный напиток из молока, мороженого и кофе, взбитый до густой пенистой консистенции.",
+      "inBook": true,
+      "examples": [
+        { "en": "I'll try the coffee milkshake; I need a pick-me-up.", "ru": "Попробую кофейный молочный коктейль, мне нужно что-то бодрящее." },
+        { "en": "The coffee milkshake tastes like an iced latte.", "ru": "Кофейный молочный коктейль на вкус похож на холодный латте." },
+        { "en": "Coffee milkshakes are popular with teenagers.", "ru": "Кофейные молочные коктейли популярны у подростков." }
+      ]
+    }
+  ]
+}

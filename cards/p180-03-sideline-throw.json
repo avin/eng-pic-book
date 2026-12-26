@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p180-03-sideline-throw",
+  "english": "sideline throw",
+  "senses": [
+    {
+      "partOfSpeech": "phrase",
+      "translations": ["бросок из-за боковой линии", "вбрасывание с боковой линии"],
+      "meaning": "В гандболе: бросок мяча с места за боковой линией, которым возобновляется игра после того, как мяч вышел за пределы площадки.",
+      "inBook": true,
+      "examples": [
+        { "en": "The referee gave the sideline throw to the other team.", "ru": "Судья назначил бросок из-за боковой линии другой команде." },
+        { "en": "After the ball went out, we took a quick sideline throw.", "ru": "После того как мяч вылетел за пределы, мы быстро выполнили бросок из-за боковой линии." },
+        { "en": "She scored from a sideline throw in the last minute.", "ru": "Она забила гол после броска из-за боковой линии на последней минуте." }
+      ]
+    }
+  ]
+}

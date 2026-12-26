@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p063-11-eyelet",
+  "english": "eyelet",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["глазок", "люверс"],
+      "meaning": "Маленькое круглое отверстие в обуви или ткани, укреплённое металлическим или пластиковым кольцом; через него продевают шнурок.",
+      "inBook": true,
+      "examples": [
+        { "en": "Thread the lace through each eyelet.", "ru": "Продень шнурок через каждый глазок." },
+        { "en": "The eyelets on these boots are made of brass.", "ru": "Глазки на этих ботинках сделаны из латуни." },
+        { "en": "One eyelet has come loose, so the lace keeps slipping.", "ru": "Один глазок ослаб, поэтому шнурок всё время выскальзывает." }
+      ]
+    }
+  ]
+}

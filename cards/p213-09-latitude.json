@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p213-09-latitude",
+  "english": "latitude",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["широта"],
+      "meaning": "Угловое расстояние точки на Земле к северу или к югу от экватора; показывает, насколько точка удалена от экватора.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cities at high latitude have long, dark winters.", "ru": "Города на большой широте имеют долгие тёмные зимы." },
+        { "en": "Lines of latitude run parallel to the equator.", "ru": "Линии широты идут параллельно экватору." },
+        { "en": "Britain lies at a high latitude in the northern hemisphere.", "ru": "Великобритания расположена на большой широте Северного полушария." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["свобода действий", "свобода выбора"],
+      "meaning": "Свобода поступать и принимать решения по своему усмотрению в рамках определённых ограничений.",
+      "examples": [
+        { "en": "Parents should give teenagers some latitude.", "ru": "Родители должны давать подросткам некоторую свободу действий." },
+        { "en": "The teacher gave us latitude in choosing our topics.", "ru": "Учитель дал нам свободу в выборе тем." },
+        { "en": "She has little latitude to change the plans.", "ru": "У неё мало возможностей менять планы." }
+      ]
+    }
+  ]
+}

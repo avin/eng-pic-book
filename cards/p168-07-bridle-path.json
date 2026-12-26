@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p168-07-bridle-path",
+  "english": "bridle path",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["дорожка для верховой езды"],
+      "meaning": "Специальная тропа для всадников, обычно в лесу или парке, где можно ездить верхом, не мешая пешеходам.",
+      "inBook": true,
+      "examples": [
+        { "en": "We rode our horses along the bridle path through the forest.", "ru": "Мы ехали на лошадях по дорожке для верховой езды через лес." },
+        { "en": "Please keep to the bridle path and watch out for horses.", "ru": "Пожалуйста, держитесь дорожки для верховой езды и будьте внимательны к лошадям." }
+      ]
+    }
+  ]
+}

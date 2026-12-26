@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p070-06-alcoholic-drinks",
+  "english": "alcoholic drinks",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["алкогольные напитки", "спиртное"],
+      "meaning": "Напитки, содержащие алкоголь, например пиво, вино и крепкие напитки. В магазине их продают только людям старше определённого возраста.",
+      "inBook": true,
+      "examples": [
+        { "en": "You must be 18 to buy alcoholic drinks in the UK.", "ru": "Чтобы купить алкогольные напитки в Великобритании, нужно быть старше 18 лет." },
+        { "en": "The shop keeps its alcoholic drinks behind the till.", "ru": "Магазин хранит алкогольные напитки за кассой." }
+      ]
+    }
+  ]
+}

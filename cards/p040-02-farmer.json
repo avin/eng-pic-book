@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p040-02-farmer",
+  "english": "farmer",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["фермер"],
+      "meaning": "Человек, который выращивает урожай и разводит животных на ферме.",
+      "inBook": true,
+      "examples": [
+        { "en": "The farmer grows wheat and keeps a few cows.", "ru": "Фермер выращивает пшеницу и держит несколько коров." },
+        { "en": "Every morning the farmer feeds the chickens.", "ru": "Каждое утро фермер кормит кур." }
+      ]
+    }
+  ]
+}

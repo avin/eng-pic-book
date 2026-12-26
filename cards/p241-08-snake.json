@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p241-08-snake",
+  "english": "snake",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["змея"],
+      "meaning": "Длинное пресмыкающееся без ног; передвигается, извиваясь, и глотает добычу целиком.",
+      "inBook": true,
+      "examples": [
+        { "en": "The snake slid silently through the long grass.", "ru": "Змея бесшумно скользила по высокой траве." },
+        { "en": "Be careful, there could be a snake under that stone.", "ru": "Будьте осторожны, под тем камнем может быть змея." }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": ["извиваться", "виться"],
+      "meaning": "Двигаться длинными изгибами или выглядеть так, будто извивается. Обычно говорят о дороге или реке.",
+      "examples": [
+        { "en": "The road snakes up the hillside.", "ru": "Дорога извивается вверх по склону холма." },
+        { "en": "The queue snaked around the corner of the building.", "ru": "Очередь тянулась змейкой за угол здания." }
+      ]
+    }
+  ],
+  "phrases": [
+    { "en": "a snake in the grass", "ru": "скрытый враг, предатель" }
+  ]
+}

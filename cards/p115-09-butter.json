@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p115-09-butter",
+  "english": "butter",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "сливочное масло",
+        "масло"
+      ],
+      "meaning": "Жировой продукт, получаемый из сбитых сливок; его намазывают на хлеб и используют для жарки и выпечки.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "Spread a little butter on your toast.",
+          "ru": "Намажьте тост немного сливочным маслом."
+        },
+        {
+          "en": "She melted some butter in the frying pan.",
+          "ru": "Она растопила немного масла на сковороде."
+        },
+        {
+          "en": "Leave the butter out for an hour so it softens.",
+          "ru": "Оставьте масло на час, чтобы оно размягчилось."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": [
+        "смазывать маслом",
+        "мазать маслом"
+      ],
+      "meaning": "Покрывать что-либо тонким слоем масла, чтобы не пригорало или чтобы тесто легко отходило.",
+      "examples": [
+        {
+          "en": "Butter the tin before you add the cake mixture.",
+          "ru": "Смажьте форму маслом, прежде чем добавить тесто."
+        },
+        {
+          "en": "He buttered the bread and added a slice of ham.",
+          "ru": "Он намазал хлеб маслом и положил ломтик ветчины."
+        }
+      ]
+    }
+  ]
+}

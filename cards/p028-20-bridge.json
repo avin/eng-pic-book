@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p028-20-bridge",
+  "english": "bridge",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["перемычка стопы", "перемычка"],
+      "meaning": "Средний участок верхней стороны стопы, который соединяет её переднюю часть с задней.",
+      "inBook": true,
+      "examples": [
+        { "en": "The doctor pressed gently on the bridge of my foot.", "ru": "Врач осторожно надавил на перемычку моей стопы." },
+        { "en": "A tight shoe can put pressure on the bridge of the foot.", "ru": "Тесная обувь может давить на перемычку стопы." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["мост"],
+      "meaning": "Сооружение, по которому переходят или переезжают через реку, дорогу или овраг.",
+      "examples": [
+        { "en": "We walked across the bridge over the river.", "ru": "Мы перешли через мост над рекой." },
+        { "en": "The new bridge will open next spring.", "ru": "Новый мост откроется следующей весной." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p099-03-bagel",
+  "english": "bagel",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "бублик",
+        "бейгл"
+      ],
+      "meaning": "Плотная кольцевидная булочка из дрожжевого теста. Её сначала варят в воде, а потом запекают, поэтому корка упругая.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "I had a bagel with cream cheese and smoked salmon.",
+          "ru": "Я съел бейгл с сливочным сыром и копчёным лососем."
+        },
+        {
+          "en": "Bagels are boiled before they are baked, so the crust is chewy.",
+          "ru": "Бейглы сначала варят, а потом запекают, поэтому корка жевательная."
+        },
+        {
+          "en": "She split the bagel and toasted both halves.",
+          "ru": "Она разрезала бейгл пополам и поджарила обе половинки."
+        }
+      ]
+    }
+  ],
+  "note": "Бейгл плотнее и упруже русского бублика."
+}

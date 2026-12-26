@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p196-05-cross",
+  "english": "cross",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "кросс"
+      ],
+      "meaning": "Прямой удар задней рукой, обычно правой, через центр тела соперника. Его наносят сразу после джеба.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "His cross landed right on the jaw.",
+          "ru": "Его кросс пришёлся прямо в челюсть."
+        },
+        {
+          "en": "Follow the jab with a strong cross.",
+          "ru": "После джеба нанеси сильный кросс."
+        },
+        {
+          "en": "The cross is thrown with the back hand.",
+          "ru": "Кросс наносят задней рукой."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "verb",
+      "translations": [
+        "пересекать",
+        "переходить"
+      ],
+      "meaning": "Двигаться с одной стороны чего-либо на другую: через дорогу, реку, границу.",
+      "examples": [
+        {
+          "en": "Look both ways before you cross the road.",
+          "ru": "Посмотри по сторонам, прежде чем переходить дорогу."
+        },
+        {
+          "en": "The old bridge crosses the river near the mill.",
+          "ru": "Старый мост пересекает реку возле мельницы."
+        },
+        {
+          "en": "We crossed the border before lunch.",
+          "ru": "Мы пересекли границу до обеда."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "крест"
+      ],
+      "meaning": "Фигура из двух перекрещивающихся линий или предмет такой формы; также религиозный символ.",
+      "examples": [
+        {
+          "en": "The church has a stone cross on its roof.",
+          "ru": "На крыше церкви стоит каменный крест."
+        },
+        {
+          "en": "She wore a small silver cross on a chain.",
+          "ru": "Она носила маленький серебряный крест на цепочке."
+        },
+        {
+          "en": "Draw a cross next to the correct answer.",
+          "ru": "Поставь крестик рядом с правильным ответом."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "cross your fingers",
+      "ru": "держать кулаки"
+    }
+  ]
+}

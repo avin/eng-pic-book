@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p219-02-icicle",
+  "english": "icicle",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["сосулька"],
+      "meaning": "Длинная тонкая ледяная сосулька, которая образуется, когда капли воды замерзают на краю крыши или скалы.",
+      "inBook": true,
+      "examples": [
+        { "en": "Long icicles hung from the edge of the roof.", "ru": "С края крыши свисали длинные сосульки." },
+        { "en": "Watch out for falling icicles on the pavement.", "ru": "Осторожно, на тротуаре могут упасть сосульки." }
+      ]
+    }
+  ]
+}

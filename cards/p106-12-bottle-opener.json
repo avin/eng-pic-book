@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p106-12-bottle-opener",
+  "english": "bottle opener",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["открывалка для бутылок", "открывалка"],
+      "meaning": "Небольшой инструмент для снятия металлической крышки с бутылки.",
+      "inBook": true,
+      "examples": [
+        { "en": "Can you pass me the bottle opener, please?", "ru": "Передай, пожалуйста, открывалку для бутылок." },
+        { "en": "I lost the bottle opener, so I used a spoon.", "ru": "Я потерял открывалку, поэтому воспользовался ложкой." },
+        { "en": "Every kitchen drawer seems to have a bottle opener.", "ru": "Кажется, в каждом кухонном ящике есть открывалка." }
+      ]
+    }
+  ]
+}

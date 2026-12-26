@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p229-03-koala",
+  "english": "koala",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["коала"],
+      "meaning": "Древесное австралийское сумчатое животное с густым серым мехом и большими круглыми ушами; питается листьями эвкалипта.",
+      "inBook": true,
+      "examples": [
+        { "en": "A koala spends most of the day asleep in a eucalyptus tree.", "ru": "Коала большую часть дня спит на эвкалипте." },
+        { "en": "The baby koala clung tightly to its mum's back.", "ru": "Детёныш коалы крепко держался за спину мамы." },
+        { "en": "Koalas eat eucalyptus leaves and rarely drink water.", "ru": "Коалы едят листья эвкалипта и почти не пьют воду." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p107-04-a-shot",
+  "english": "a shot",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["стопка", "порция крепкого спиртного"],
+      "meaning": "Небольшая порция крепкого спиртного, которую подают в стопке или маленьком стакане. В барах это обычно 25–50 миллилитров.",
+      "inBook": true,
+      "examples": [
+        { "en": "He ordered a shot of whisky and drank it in one go.", "ru": "Он заказал стопку виски и выпил её залпом." },
+        { "en": "The barman poured a double shot into a small glass.", "ru": "Бармен налил двойную порцию в маленький стакан." }
+      ]
+    }
+  ]
+}

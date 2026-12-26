@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p080-09-acorn-squash",
+  "english": "acorn squash",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["тыква желудеобразная", "тыква-жёлудь"],
+      "meaning": "Небольшая тыква с ребристой тёмно-зелёной кожурой и оранжевой мякотью, по форме похожая на жёлудь. Её обычно запекают целиком или разрезанной пополам.",
+      "inBook": true,
+      "examples": [
+        { "en": "Cut the acorn squash in half and scoop out the seeds.", "ru": "Разрежьте тыкву-жёлудь пополам и выньте семена." },
+        { "en": "Stuff the acorn squash with rice and nuts, then bake it.", "ru": "Начините тыкву-жёлудь рисом с орехами и запеките." },
+        { "en": "A whole acorn squash takes about forty minutes to roast.", "ru": "Целая тыква-жёлудь запекается примерно сорок минут." }
+      ]
+    }
+  ]
+}

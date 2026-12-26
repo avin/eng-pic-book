@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p105-10-toasted-sandwich",
+  "english": "toasted sandwich",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["горячий бутерброд", "тостированный сэндвич"],
+      "meaning": "Бутерброд, поджаренный в тостере или на гриле до хрустящей корочки; обычно с сыром, ветчиной или помидорами.",
+      "inBook": true,
+      "examples": [
+        { "en": "For lunch I had a toasted sandwich with cheese and ham.", "ru": "На обед я съел горячий бутерброд с сыром и ветчиной." },
+        { "en": "The café sells a toasted sandwich for three pounds.", "ru": "В кафе продают горячий бутерброд за три фунта." },
+        { "en": "A toasted sandwich is perfect when it's cold outside.", "ru": "Горячий бутерброд — идеальный вариант, когда на улице холодно." }
+      ]
+    }
+  ],
+  "note": "В разговорной британской речи чаще говорят toastie."
+}

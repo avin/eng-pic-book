@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p154-12-rigging",
+  "english": "rigging",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["такелаж", "оснастка"],
+      "meaning": "Совокупность тросов, канатов и цепей, которыми крепятся мачты и паруса судна.",
+      "inBook": true,
+      "examples": [
+        { "en": "The sailors checked the rigging before the storm.", "ru": "Матросы проверили такелаж перед штормом." },
+        { "en": "Ropes and wires made up the ship's rigging.", "ru": "Канаты и тросы составляли такелаж корабля." }
+      ]
+    }
+  ]
+}

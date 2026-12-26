@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p034-13-nosebleed",
+  "english": "nosebleed",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["носовое кровотечение", "кровь из носа"],
+      "meaning": "Кровотечение из носа, которое может начаться само собой или после удара.",
+      "inBook": true,
+      "examples": [
+        { "en": "He got a nosebleed during the football match.", "ru": "Во время футбольного матча у него пошла кровь из носа." },
+        { "en": "If you have a nosebleed, lean your head forward.", "ru": "Если у вас кровь из носа, наклоните голову вперёд." },
+        { "en": "A nosebleed usually stops after a few minutes.", "ru": "Кровотечение из носа обычно останавливается через несколько минут." }
+      ]
+    }
+  ]
+}

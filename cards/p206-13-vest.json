@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p206-13-vest",
+  "english": "vest",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": [
+        "майка",
+        "нательная майка"
+      ],
+      "meaning": "Нижняя майка без рукавов, которую надевают под рубашку или футболку.",
+      "inBook": true,
+      "examples": [
+        {
+          "en": "He wore a white vest under his shirt.",
+          "ru": "Под рубашкой он носил белую майку."
+        },
+        {
+          "en": "It was so hot that he only had a vest on.",
+          "ru": "Было так жарко, что на нём была только майка."
+        },
+        {
+          "en": "Pack two vests for the summer holiday.",
+          "ru": "Возьмите две майки на летние каникулы."
+        }
+      ]
+    }
+  ],
+  "note": "В британском английском vest — нижняя майка; жилет по-английски waistcoat."
+}

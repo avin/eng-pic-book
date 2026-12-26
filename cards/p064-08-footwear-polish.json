@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p064-08-footwear-polish",
+  "english": "footwear polish",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["крем для обуви", "обувной крем", "гуталин"],
+      "meaning": "Крем или паста для ухода за кожаной обувью. Он придаёт блеск и защищает кожу от влаги.",
+      "inBook": true,
+      "examples": [
+        { "en": "She rubbed black footwear polish into her leather shoes.", "ru": "Она втёрла чёрный крем для обуви в свои кожаные туфли." },
+        { "en": "Use a little footwear polish once a week to keep boots shiny.", "ru": "Наносите немного крема для обуви раз в неделю, чтобы ботинки блестели." }
+      ]
+    }
+  ]
+}

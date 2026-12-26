@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p043-09-assistant",
+  "english": "assistant",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["помощник", "ассистент"],
+      "meaning": "Человек, который помогает начальнику или другому сотруднику: отвечает на звонки, ведёт записи и готовит документы.",
+      "inBook": true,
+      "examples": [
+        { "en": "The manager's assistant booked our flights for the conference.", "ru": "Помощник руководителя заказал нам билеты на конференцию." },
+        { "en": "I need an assistant who can type quickly and answer emails.", "ru": "Мне нужен помощник, который быстро печатает и отвечает на письма." },
+        { "en": "She started as an assistant and is now a director.", "ru": "Она начинала помощником, а теперь она директор." }
+      ]
+    },
+    {
+      "partOfSpeech": "noun",
+      "translations": ["продавец", "продавец-консультант"],
+      "meaning": "Работник магазина, который обслуживает покупателей и помогает им выбрать товар.",
+      "examples": [
+        { "en": "The shop assistant helped me choose a pair of shoes.", "ru": "Продавец помог мне выбрать пару туфель." },
+        { "en": "Ask the shop assistant if they have this in a larger size.", "ru": "Спросите продавца, есть ли это в большем размере." }
+      ]
+    }
+  ]
+}

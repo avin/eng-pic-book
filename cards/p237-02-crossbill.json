@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "wordId": "p237-02-crossbill",
+  "english": "crossbill",
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "translations": ["клёст"],
+      "meaning": "Лесная птица с крест-накрест сросшимися концами клюва, которыми она выковыривает семена из шишек.",
+      "inBook": true,
+      "examples": [
+        { "en": "The crossbill used its crossed beak to open a pine cone.", "ru": "Клёст раскрыл сосновую шишку своим перекрещённым клювом." },
+        { "en": "We spotted a crossbill feeding high in the fir trees.", "ru": "Высоко на елях мы заметили клёста, который кормился." },
+        { "en": "Crossbills are found mostly in pine forests.", "ru": "Клёсты в основном живут в сосновых лесах." }
+      ]
+    }
+  ]
+}
